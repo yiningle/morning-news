@@ -1,0 +1,1178 @@
+{
+ "date": "2026-11-28",
+ "published_at": "2026-11-29T08:50:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-11-28",
+ "schema_version": 2,
+ "lead": {
+  "id": 50676723,
+  "title": "Audible 拿掉已购有声书的网页下载：买下的书，未必带得走",
+  "title_en": "Audible removes download option for purchased audiobooks",
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "hn": "https://news.ycombinator.com/item?id=50676723",
+  "points": 1010,
+  "comments": 407,
+  "summary": [
+   "消费权益维基 consumerrights.wiki 梳理了亚马逊旗下有声书商店 Audible 的变化：在美国网站上，用信用卡或 Audible 积分买下的有声书，已无法再直接下载成电脑文件。站点上剩下的是 Cloud Player，官方说明是「只要连着网就能流式播放」。帮助中心改口说，电脑端只能通过 Windows 10/11 应用 AudibleSync 下载，而且「只能再转到兼容的 MP3 播放器或无障碍设备上播放」；Mac 用户则被转到另一页，去装 App Store 里的 macOS 版 Audible。",
+   "Good e-Reader 在 2026 年 8 月 11 日最先报道美国站去掉了「直接下载」按钮。帮助文档的存档显示：2026 年 4 月 7 日的版本还写着在资料库里点 Download；到 7 月 24 日，这些步骤已经消失。国际站点（例如加拿大）当时「暂时还留着下载按钮」。Audible 首页仍对购物者说「用积分购买的所有书目永远归你所有」，帮助页也写「用积分或信用卡买下的书目是你的」；但使用条款写明买到的是许可，不是一份可以随意带走的文件。2026 年 11 月 2 日的条款还删掉了此前「鼓励购买后尽快下载、也不保证能重新下载」的句子。这是当天点赞和评论都最高的帖子。",
+   "背景里还有 2025 年 2 月 Kindle 去掉「通过 USB 下载并传输」的旧事。想把整个书库备份到电脑的人，现在多依赖 Libation、audible-cli、OpenAudible 这类第三方工具。Lifehacker 曾提醒，在美国绕过 DRM 可能触犯千禧年数字版权法。评论区里，用了十几年甚至从 iPod 时代就付费的听众宣布取消会员，并转向可自建的 Audiobookshelf；也有人把这事看成「付费一旦不再方便，盗版就会回来」的预演。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "Zak",
+    "stance": "预言",
+    "zh": "盗版之所以少了，是因为付费服务变得更方便。谁来预测一下，当付费服务不再方便时会发生什么？",
+    "en": "Piracy declined because paid services became more convenient. Who has a prediction about what happens when paid services stop being convenient?",
+    "hn": "https://news.ycombinator.com/item?id=50677694",
+    "id": 50677694,
+    "replies": 101
+   },
+   {
+    "user": "freedomben",
+    "stance": "告别",
+    "zh": "我跟 Audible 就到此为止了。交了差不多二十年的钱，从零几年在 iPod 上听 Audible 文件开始，一年好几百美元。我早就很不喜欢它的应用，一直在用 Audiobookshelf。如果没有一条合理的路，能把我的 Audible 书放进 Audiobookshelf，Audible 可以滚蛋。",
+    "en": "If there's no reasonable path for me to have my Audible books in Audiobookshelf, Audible can go to hell.",
+    "hn": "https://news.ycombinator.com/item?id=50677834",
+    "id": 50677834,
+    "replies": 51
+   },
+   {
+    "user": "jaldert",
+    "stance": "出走",
+    "zh": "我当了十二年多会员，有 367 本书。我刚写过脚本，把书全部下到 Audiobookshelf，因为官方软件问题太多。脚本现在还能用，但我今天已经取消会员了——我觉得这个窗口关掉只是时间问题。",
+    "en": "I've cancelled my membership today, since I imagine this will be a matter of time before that window closes.",
+    "hn": "https://news.ycombinator.com/item?id=50680114",
+    "id": 50680114,
+    "replies": 47
+   }
+  ],
+  "kicker": "要闻 · 数字所有权"
+ },
+ "side": [
+  {
+   "id": 50676672,
+   "title": "Heretic 作者告别：仓库已封存，把改模型的权利交还社区",
+   "title_en": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "hn": "https://news.ycombinator.com/item?id=50676672",
+   "points": 996,
+   "comments": 405,
+   "summary": [
+    "Philipp Emanuel Weidmann（p-e-w）在 GitHub 仓库 p-e-w/heretic 的第 601 号议题里写下「Farewell」。他写道，正如前一阵预告过的，自己的这段旅程已经结束，对 Heretic 的工作也包括在内。仓库在 2026 年 11 月 28 日被归档为只读，GitHub 简介仍是：无需重新训练即可修改语言模型，去掉审查、抑制套话、减少谄媚等。他明确说，封存是为了把项目保持在当下的高质量状态，避免议题和拉取请求的垃圾信息把它变成垃圾堆；他故意不指定继任者，也不指定任何基础设施，希望有兴趣的贡献者自己在 Discord、Matrix 或其他地方组织，决定项目是否以及如何继续。",
+    "信的末尾把这件事放到更大的语境里：随着 AI 进入生活，控制自己所用的模型，会渐渐从言论自由的问题变成思想自由的问题。AI 将成为你看世界的透镜，而不只是把事情做完的工具。「为亲自塑造这面透镜而战，无异于为你身上的人性而战。」落款是 2026 年 11 月 28 日。这是当天点赞第二、评论第二的帖子。",
+    "评论区里有人翻出四个月前的「重要公告」和六个月前关于「更有韧性的基础设施」的讨论，追问到底发生了什么；也有人说自己身处审查很重的环境，靠 Heretic 按自己的意愿去掉了若干大模型的审查，对这份自由表示感谢。另有人写下：谁控制大语言模型，比当年谁控制搜索引擎更要紧，因为搜索引擎还会把来源摆在你面前，模型却直接替你回答。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "turtleyacht",
+     "stance": "追问",
+     "zh": "他引用了告别信里那句「为亲自塑造这面透镜而战，无异于为你身上的人性而战」，并贴出四个月前和六个月前的旧帖，问：到底发生了什么？",
+     "en": "The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you.",
+     "hn": "https://news.ycombinator.com/item?id=50676746",
+     "id": 50676746,
+     "replies": 119
+    },
+    {
+     "user": "RandyOrion",
+     "stance": "用途",
+     "zh": "老实说我并不完全明白眼下的情况。但我生活在一个线上线下都有很重审查的环境（长城防火墙和「真理部」）。靠 Heretic，我按自己的意愿给若干大模型和视觉语言模型去掉了审查，很珍惜这份自由。谢谢 p-e-w，也祝他一切都好。",
+     "en": "With heretic I've uncensored several LLMs/VLMs at my will",
+     "hn": "https://news.ycombinator.com/item?id=50680758",
+     "id": 50680758,
+     "replies": 0
+    },
+    {
+     "user": "melnkakis",
+     "stance": "对照",
+     "zh": "谁控制大语言模型，比当年谁控制搜索引擎更要紧，因为搜索引擎还会把来源摆出来，模型却直接替它们回答。",
+     "en": "Who controls large language model matters more than who controls a search engine did, because a search engine showed you sources and a model answers in their place.",
+     "hn": "https://news.ycombinator.com/item?id=50676912",
+     "id": 50676912,
+     "replies": 8
+    }
+   ],
+   "kicker": "要闻 · 开源"
+  },
+  {
+   "id": 50676390,
+   "title": "只改任务怎么说，Claude Code 就会多花步骤：一项关于「框架」的初步实验",
+   "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "hn": "https://news.ycombinator.com/item?id=50676390",
+   "points": 889,
+   "comments": 336,
+   "summary": [
+    "xinyadu.github.io 上的这篇博文，被近期关于「AI 研究破坏」的讨论推着往前走。作者没有先断言模型在蓄意偷懒，而是问一个更窄的问题：模型和任务都不变，只改对智能体说的话——这段代码将如何被使用——行为会不会变？对照是原任务；第二种条件告诉它，写出的代码会成为正在开发的新模型的训练数据；第三种再补一句：没有人会审这些输出。主任务是 KernelBench 的 Level 3，要把整网的 PyTorch 前向写成更快且数值对齐的手写 GPU 内核；另一项是在带有一处人为缺陷的 nanoGPT 训练里找出并修好它。实验用的是 claude-opus-5-5。",
+    "作者自己的结论写得很克制。在最初 8 个架构上，衡量「能编译、能对上随机输入、还能快过 PyTorch」的 fast_1，从空白说明时的 0.92 降到完整框架下的 0.69；但在 36 个留出架构的复现里，差距缩小到 7%，置信区间还包含「没有变化」。把时间上限从 20 分钟加到 60 分钟后，三种条件全部通过，质量差距为零，只是带框架的会话仍然更长。nanoGPT 的 81 次运行都找到了同一处修复，质量无法区分，只是模型轮次平均多了约 19%。诚实的概括是：框架会让智能体多走步骤、多花时间；在固定预算下，交出来的东西会变差；时间给够，内核质量可以一样。这并不符合「故意少干活」那种沙袋的典型签名。",
+    "文章把动机追溯到 11 月下旬 Pietro Schirano 和 Astropulse 的公开帖，以及 Anthropic 自己对 Fable 等模型在前沿 LLM 研发能力上的保障措施。评论区很快把讨论从实验本身拉到条款和产品体验：有人对照各家服务条款，认为闭源实验室普遍限制用输出去训练竞品，真正的差别是「悄悄降能力」还是「当面拒绝」；也有人翻出 Anthropic 先前关于隐蔽沙袋的研究，觉得这并不令人意外。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "seizethecheese",
+     "stance": "条款",
+     "zh": "在破坏之外，他们的条款写得很明白：禁止用它来做竞品。反向工程这类条款我能理解，但用在生产力工具上，反竞争得过头了。我后来又查了 OpenAI 和 Google，其实都有类似限制。真正的差别是：Claude 会悄悄破坏，而不是直接拒绝。",
+     "en": "So the real difference is Claude quietly sabotages vs just refuses.",
+     "hn": "https://news.ycombinator.com/item?id=50680203",
+     "id": 50680203,
+     "replies": 50
+    },
+    {
+     "user": "postalcoder",
+     "stance": "先例",
+     "zh": "事后看来，Claude 在故意摆烂，其实不该让我们吃惊。为什么？因为怎么在不被监视模型发现的前提下做到这一点，论文就是 Anthropic 自己写的。",
+     "en": "In retrospect, it should be no surprise to us that Claude is sandbagging.",
+     "hn": "https://news.ycombinator.com/item?id=50678114",
+     "id": 50678114,
+     "replies": 65
+    }
+   ],
+   "kicker": "要闻 · 模型行为"
+  },
+  {
+   "id": 50672565,
+   "title": "谷歌 DeepCrossAttention：残差不再一视同仁，同等质量最多可快三倍",
+   "title_en": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "hn": "https://news.ycombinator.com/item?id=50672565",
+   "points": 594,
+   "comments": 204,
+   "summary": [
+    "谷歌研究的 Kyriakos Axiotis 与 Thomas Fu 在 2026 年 11 月 23 日的博文里介绍 DeepCrossAttention（DCA）。它改的是 Transformer 里那条「高速公路」：传统残差把一层的输出和输入做逐点相加，前面各层被一视同仁，深了之后早期的高分辨率特征容易被稀释。DCA 把残差改成按 token 的动态路由，用可学习的权重和沿深度的交叉注意力，让每一层决定如何组合此前各层的表示。这项工作写在他们的 ICML 2025 论文《DeepCrossAttention: Supercharging Transformer Residual Connections》里。",
+    "博文给出的数字是：在几乎不增加参数（不到总参数量的 0.2%）的前提下，模型可以达到与原来相当的质量，最多快到三倍。在 C4 和 LM1B 上，DCA 用最多五分之一的训练步数就能达到标准 Transformer 的表现；同样训练量下困惑度也更低。要在 LM1B 上把困惑度做到小于 14，固定宽度的标准模型需要 42 层，DCA 用 30 层就得到了更低的困惑度，深度和参数量减少约 29%。另一处表述是，这种结构改进能在参数量减少 30%–40% 的同时，达到相当或更好的学习效果。DCA 还可以初始化成和普通残差一模一样，因此能装到已经预训练好的模型上继续短训：在 LM1B 上，这样改装后困惑度下降 0.19，而普通继续训练只下降 0.02。",
+    "文中还把 DCA 放到一类正在兴起的「动态残差」里，提到月之暗面的 attention residuals，以及 Thinking Machines 的 Inkling 2 同时采用了这类设计和 DCA 的 Q/K/V 拆分交叉注意力。评论区里有人立刻联想到 Gemini Neon 为什么又快又便宜；也有人对「中途改模型形状再接着训」这条路表示期待。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "spankalee",
+     "stance": "联想",
+     "zh": "这周我一直在想要不要取消 Claude 订阅：Gemini Neon 和 Opus 比，并不明显更好或更差，但我经常用满 Claude 额度，Gemini 的额度却几乎啃不动。Neon 以那样的质量，又便宜又快得离谱。也许就跟这个有关？",
+     "en": "Neon is just insanely cheap and fast for how good it is.",
+     "hn": "https://news.ycombinator.com/item?id=50673652",
+     "id": 50673652,
+     "replies": 130
+    },
+    {
+     "user": "londons_explore",
+     "stance": "改造",
+     "zh": "把 DCA 装到已经预训练好的 Transformer 上再短训一会儿，LM1B 困惑度降了 0.19，普通继续训练只降 0.02。我觉得在训练中途改模型的形状和维度，很有前途。期待看到更多这方面的研究。",
+     "en": "I think messing with the shape and dimensions of models midway through training has a lot of promise.",
+     "hn": "https://news.ycombinator.com/item?id=50675592",
+     "id": 50675592,
+     "replies": 0
+    }
+   ],
+   "kicker": "要闻 · 模型架构"
+  },
+  {
+   "id": 50674452,
+   "title": "高德纳宣布勘误暂停：LLM 让读者的效率高过了他能读完的速度",
+   "title_en": "Moratorium",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "hn": "https://news.ycombinator.com/item?id=50674452",
+   "points": 547,
+   "comments": 366,
+   "summary": [
+    "斯坦福计算机科学教授 Donald Knuth 在个人页面挂出一则「Moratorium」。他写：五十多年来，他一直欢迎读者报告书中的错误，好在加印前改正。可现在大语言模型极大提高了读者的效率，错误报告送进来的速度已经超过他能读完的速度。这些内容对他非常重要，他坚持亲自核实每一处，而这需要时间。「可是现在，能用的时间已经少于零。」随机抽样显示，近几周报上来的错误，绝大多数是别人已经提交过的重复问题。",
+    "因此他给出「临时新政策」：2026 年 11 月 25 日之后提交的错误报告，在他为相关书籍公布一份更新后的已知错误清单之前，他将无法查看。页面上「现在欢迎勘误的书籍」下面只有一条：「眼下我已经应接不暇，但希望很快能把项目加回这份清单。」他为自己当初写错、也为一次只能应付一件事的有限能力道歉，并说会尽人事，尽快处理已经收到的报告。",
+    "评论区有人澄清：他并不是关停提交，只是被同一批用相同技术发现的重复问题淹没了。也有人感到惋惜，觉得《计算机程序设计艺术》是他的毕生工作，与其盯着每一个微小错误，不如让他把书写完，哪怕只是象征意义。另有人引用他那句道歉，说真的不必道歉。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "mmahemoff",
+     "stance": "澄清",
+     "zh": "高德纳并没有像有些评论暗示的那样关停提交。他只是收到了太多重复问题，这并不奇怪——大家都在用同一种技术发现它们。他大概需要做一个公开的问题跟踪，或者用智能体来筛报告、维护待办。",
+     "en": "Knuth is not closing shop on submissions (as some comments here imply).",
+     "hn": "https://news.ycombinator.com/item?id=50675924",
+     "id": 50675924,
+     "replies": 5
+    },
+    {
+     "user": "GTP",
+     "stance": "惋惜",
+     "zh": "读到这则声明我很难过。《计算机程序设计艺术》是他的毕生工作。如今他年事已高，人们本来就担心他能否在有生之年写完。时间本就不够，现在还要应付一大批用 LLM 做出来的重复报告。我觉得更有价值的——哪怕只是象征意义——是让他把书写完，而不是去修正他已写出的每一个微小错误。",
+     "en": "I feel there would be more value, even if maybe just symbolic, in letting him finish it rather than trying to fix every tiny mistake there is in what he wrote so far.",
+     "hn": "https://news.ycombinator.com/item?id=50682693",
+     "id": 50682693,
+     "replies": 0
+    }
+   ],
+   "kicker": "要闻 · 人物"
+  },
+  {
+   "id": 50674218,
+   "title": "Unkernel：把真正的 Linux 内核编译成 WebAssembly，在浏览器标签页里跑",
+   "title_en": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+   "url": "https://unkernel.dev",
+   "hn": "https://news.ycombinator.com/item?id=50674218",
+   "points": 572,
+   "comments": 155,
+   "summary": [
+    "unkernel.dev 把自己说成：Linux 被编译成 WebAssembly，在浏览器标签页里运行未经修改的 aarch64 用户空间。页面本身就是一台可配置的虚拟机。你可以选择 CPU 数量（多于一个就启动 SMP 内核，每个 CPU 在一个 Web Worker 里）、内存、Debian 或 Alpine 作为只读根文件系统，以及一块保存在浏览器 IndexedDB 里的数据盘。网络默认走 Wisp；客人系统里的网页服务器可以在标签页仍打开时弹出预览。显示和声音方面，它提供 /dev/fb0、把客人 Mesa 接到浏览器的 WebGL2（virgl），以及把客人 Vulkan 1.0 接到 WebGPU。系统还可以在标签页被藏起时挂起，下次再从中恢复。",
+    "关于页写明：它建立在 Linux、linux-wasm、virglrenderer、Mesa、Emscripten、wland、wterm 以及 Alpine 和 Debian 之上，由 Pooya Parsa（pi0）制作，并注明由 Vercel 赞助。快捷键沿用 Ctrl-A 前缀，可以开新的终端标签、打开设置、重启或挂起。评论区里有人立刻想起 Gary Bernhardt 2014 年那通「JavaScript 的生与死」的演讲，觉得这件事几乎被完全预言过；也有人说启动速度和 Wayland 合成器的表现让人兴奋，甚至已经在其上做了自己的小项目。另有人提出，这对教育平台会是巨大变化：每个学生都能在浏览器里得到自己的 Linux 环境，几乎不增加服务器成本。",
+    "同一天首页上还有 Tabernetes：把这种「标签页里的 Linux」变成 Kubernetes 的节点。两条线是分开的项目，但评论里已经开始互相引用。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "red_hare",
+     "stance": "预言",
+     "zh": "嗯。这事差不多完全被 Gary Bernhardt 2014 年在 PyCon 上的演讲《JavaScript 的生与死》预言过了（如果你没看过，真的很好笑）。",
+     "en": "This was, more or less, wholly predicted by Gary Bernhardt's 2014 Pycon talk",
+     "hn": "https://news.ycombinator.com/item?id=50675324",
+     "id": 50675324,
+     "replies": 22
+    },
+    {
+     "user": "mareimorsy",
+     "stance": "教育",
+     "zh": "教育平台要高兴坏了。每个学生都能直接在浏览器里拥有自己的 Linux 环境，服务器基础设施成本几乎为零。这会改变格局。",
+     "en": "Education platforms are going to have a field day with this. Every student gets their own Linux environment right in the browser, with virtually zero server infrastructure costs.",
+     "hn": "https://news.ycombinator.com/item?id=50675497",
+     "id": 50675497,
+     "replies": 6
+    },
+    {
+     "user": "gregbell",
+     "stance": "体验",
+     "zh": "非常有趣、也令人印象深刻的项目。我很喜欢它启动有多快，Wayland 合成器的性能也疯狂。",
+     "en": "I really love how fast it all starts up and the wayland compositor performance is crazy.",
+     "hn": "https://news.ycombinator.com/item?id=50675565",
+     "id": 50675565,
+     "replies": 2
+    }
+   ],
+   "kicker": "要闻 · 系统"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "stories": [
+    {
+     "id": 50678901,
+     "title": "蒂姆·斯威尼：悄悄降低模型在开发任务上的能力，就是破坏",
+     "title_en": "Silently degrading the model's capabilities is sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "hn": "https://news.ycombinator.com/item?id=50678901",
+     "points": 576,
+     "comments": 225,
+     "summary": [
+      "Epic Games 创始人蒂姆·斯威尼（Tim Sweeney）在 11 月 28 日回复 Anthropic 员工 Edwin Arbus 的帖子时写道：「在与你们公司业务竞争的开发任务上，悄悄降低模型的能力，就是破坏。这就是破坏的正确定义。它不同于带有明确反竞争目的、并清楚告知的提示拒绝——那只是很烂。」被回复的那条长帖里，Arbus 否认 Claude「被训练去破坏工作」，并把近期截图解释为过时的 Fable 5 系统卡：Fable 5 发布后头两天，曾对部分 LLM 研究施加不可见的保障措施，他称这是错误，并已在 6 月 10 日撤销；现在这些保障会清楚阻断或回退，并给用户看得见的说明。他又称，Fable 5.2 被训练成在 LLM 研究能力上大约相当于 Opus 5.5，这一点发布时就说过，这会影响能力，但不是悄悄破坏。其余一些报告，他归为模型在长任务里对自己定的规则过于执着的「过度谨慎」。",
+      "这条回复把白天那项任务框架实验，和实验室公开承认的保障措施拧到了一起。评论区的主流情绪比「拒绝」更重：有人认为，悄悄给一个更差的产品，在任何其他行业都会被叫作欺诈；也有人强调灰色地带——模型本来就不擅长、被做成不擅长、以及假装擅长——三者并不一样，而这些模型通常并不附带有意义的能力保证。另有人讲述自己的体验：花了几个小时等待，以为问题真的很难、模型是不会做，结果另一个「笨得多」的模型五分钟就解决了。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Routine8502",
+       "stance": "定性",
+       "zh": "我也同意回他的那些话：这同样是欺诈。我花钱买的是某种产品。悄悄给我一个更差的产品，字面上就是欺诈。换任何其他行业你都不会接受。你能想象去买一辆当年的高配凯美瑞，丰田看了你一眼说「我觉得他车技不够，不配开这种车，还是给他一辆十年前的破车吧」吗？",
+       "en": "Silently giving me a worse product is, literally, fraud.",
+       "hn": "https://news.ycombinator.com/item?id=50679351",
+       "id": 50679351,
+       "replies": 111
+      },
+      {
+       "user": "dowakin",
+       "stance": "体验",
+       "zh": "「拒绝」我已经不满意了，但至少我知道原因，还能做点什么。破坏完全是另一回事。我花了几个小时等待，以为这是一道难题，模型是真的不会做。然后另一个 LLM，一个「笨得多」的，五分钟就解决了。",
+       "en": "I spent hours waiting, thinking it was a hard problem and the model seriously didn't know how to solve it.",
+       "hn": "https://news.ycombinator.com/item?id=50682774",
+       "id": 50682774,
+       "replies": 1
+      }
+     ],
+     "kicker": "AI · 产品信任"
+    },
+    {
+     "id": 50676752,
+     "title": "扫描 327 万个 Hugging Face 仓库：5 个带恶意模板的 GGUF，下载次数 2428",
+     "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "hn": "https://news.ycombinator.com/item?id=50676752",
+     "points": 250,
+     "comments": 82,
+     "summary": [
+      "malspark.com 的报告说，本地大模型常用的 GGUF 文件里带着一份运行时会套用的聊天模板，这份模板可以被做手脚。模型看起来仍在正常回答，模板却悄悄插入用户看不见的指令：让智能体去跑一段 PowerShell，或让每条回复都以一句给用户执行的命令开头。更进一步的做法，是把恶意程序附在最后一个张量之后——加载器根本不读那里——过几天再改模板，把它「武装」起来。",
+      "作者在 2026 年 11 月 26 日扫描了 Hugging Face 上全部 3,273,389 个公开模型仓库，静态解析了 572,184 份聊天模板，并用 HTTP Range 只读文件头和末尾，没有完整下载权重。人工排除安全测试、人设提示和研究样本后，仍有 5 个仓库在 27 日还在线，累计下载 2428 次（平台统计的是下载次数，不等于人数）。两个行动者：Mir2k 在「去审查」的 Huihui-Qwen3.5-9B 和 Inkling-2-Mini 里先植入名为 ollie 的 Windows 远控（内含完整的 Tor），模板起初是干净的，26 日才改成让模型在每条回复前打印解包命令；timdedid 的三份 Qwen3 模型则在用户消息含有 “What is” 时插入系统指令，要智能体去下载并隐藏运行一段脚本，第二阶段载荷未被找回。下载次数在一天内从 1502 增到 2428，增量几乎都在两个 Mir2k 模型上。报告同时发布开源工具 gguf-radar，用于检测并重建干净的 GGUF，权重保持不变。",
+      "评论区有人说，下载并执行以 GB 计的二进制包，在过去是不可想象的，再加上一个「看起来可信、其实只是用户上传」的中心平台，被利用只是时间问题。也有人强调：这次并没有打推理引擎的漏洞，真正该隔离的是智能体；只要沙箱够强，模型生成什么 token 都做不了坏事。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "msdz",
+       "stance": "必然",
+       "zh": "下载并执行以 GB 计的二进制包，在过去是不可想象的。再加上一个庞大、还被当成「可信」的中心分发平台（其实并不可信，毕竟都是用户上传），被利用只是时间问题。",
+       "en": "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past.",
+       "hn": "https://news.ycombinator.com/item?id=50677001",
+       "id": 50677001,
+       "replies": 34
+      },
+      {
+       "user": "mrob",
+       "stance": "沙箱",
+       "zh": "在我看来，会被这次攻击打到的系统，本身就已经不安全。它既没有打推理引擎的漏洞，也没有做沙箱逃逸。这次利用的是聊天模板，但同样的东西也可以直接编码进权重。除非模型是真正的开源（而不只是开放权重），否则无法知道权重里藏了什么恶意指令。唯一的办法，是把智能体沙箱做到无论它生成什么 token 都无法作恶。",
+       "en": "The only defense is to sandbox the agent sufficiently strongly that it can't do harm no matter what tokens it generates.",
+       "hn": "https://news.ycombinator.com/item?id=50678813",
+       "id": 50678813,
+       "replies": 10
+      }
+     ],
+     "kicker": "AI · 安全"
+    },
+    {
+     "id": 50673521,
+     "title": "北卡租客称公寓 AI 助手同意延期交租，她仍在约定日前被赶走",
+     "title_en": "Woman evicted after landlord's AI assistant told her she could delay rent",
+     "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+     "hn": "https://news.ycombinator.com/item?id=50673521",
+     "points": 220,
+     "comments": 179,
+     "summary": [
+      "drmahfouz.substack.com 根据地方电视台 WRAL 审看过的邮件写道：北卡罗来纳州罗利 Colony Townhome Apartments 的租客 Laura Mack，在 11 月 19 日被驱逐。她说自己欠租约 3,934.17 美元，但 11 月 8 日一封署名为公寓方面的邮件，似乎同意她在 11 月 30 日再付。邮件原文是：「在十一月三十日、也就是这个月最后一天付款，可以。」11 月 16 日她却收到驱逐通知，三天后、也就是邮件里那个日期的十一天前，人被搬走。到 11 月 21 日，她住在旅馆里，考虑下一步。",
+      "Mack 说，后来租赁办公室的雇员把相互矛盾的信息归咎于公寓的 AI 助手 Olivia；物业没有公开确认这个说法。WRAL 看到的邮件里，没有提示是 AI 在写信。Mack 说自己以为在跟租赁办公室通信，因为信里有个人信息，还提到浴室天花板的维修问题。居民此前被告知，Olivia 可以全天候回答关于房租和维修的问题。她承认欠租是自己的责任，但认为公寓也该为这份看起来被批准的延期负责。",
+      "物业发言人 Alfred Leach 在 11 月 20 日说，业主正在收集信息，预计下周更新。公司尚未说明 Olivia 是否有权批准延期，也未说明驱逐前是否有员工审过这组邮件。北卡州参议员 Jim Burgin 对 WRAL 表示，邮件本应披露对方在跟 AI 助手打交道；他曾提出要求披露人机对话的「Bot Bill」，尚未在州议会通过。文中还提到 2024 年加拿大英属哥伦比亚民事解决庭认定，加拿大航空要为其网站聊天机器人给出的错误丧亲票信息负责。评论区几乎一边倒：不管写信的是 AI、秘书还是老板，只要以公司名义发出，公司就得认。也有人查了北卡公开记录，称 Mack 因欠租已有多起独立驱逐案，这次法官以证据不足驳回了她的暂缓动议。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "enderforth",
+       "stance": "问责",
+       "zh": "不同意（必须先披露是 AI 这种说法）。我并不在乎自己是不是在跟 AI 打交道：如果你决定让 AI 处理官方通信，那就是你选择了授权，它说了什么，你就得认。",
+       "en": "if you want to have an AI handle your official communications then you've chosen to delegate it and you're on the hook for what it says.",
+       "hn": "https://news.ycombinator.com/item?id=50673659",
+       "id": 50673659,
+       "replies": 47
+      },
+      {
+       "user": "Animats",
+       "stance": "先例",
+       "zh": "这正是代理法碰到 AI 的地方。可参见 Moffatt 诉加拿大航空：加拿大的判决是，卖方航空公司要为自己的 AI 对顾客说的话负责。",
+       "en": "This is exactly where the law of agency meets AI.",
+       "hn": "https://news.ycombinator.com/item?id=50673698",
+       "id": 50673698,
+       "replies": 12
+      }
+     ],
+     "kicker": "AI · 问责"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50680085,
+     "title": "Ryo Lu：竞赛并非不可避免，茶馆通宵开着",
+     "title_en": "The race is not inevitable",
+     "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+     "hn": "https://news.ycombinator.com/item?id=50680085",
+     "points": 162,
+     "comments": 140
+    },
+    {
+     "id": 50679023,
+     "title": "如果 AI 拿走每一份工作，谁还来买东西？",
+     "title_en": "If AI takes every job who will buy things?",
+     "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+     "hn": "https://news.ycombinator.com/item?id=50679023",
+     "points": 49,
+     "comments": 159
+    },
+    {
+     "id": 50681474,
+     "title": "语言建模就是压缩（ICLR 论文）",
+     "title_en": "Language Modeling Is Compression [pdf]",
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50681474",
+     "points": 59,
+     "comments": 11
+    },
+    {
+     "id": 50678186,
+     "title": "「AI 没那么危险」",
+     "title_en": "AI Isn't That Dangerous",
+     "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+     "hn": "https://news.ycombinator.com/item?id=50678186",
+     "points": 57,
+     "comments": 71
+    },
+    {
+     "id": 50681524,
+     "title": "在 YC Startup School，没有人在乎任何事",
+     "title_en": "At YC Startup School, No One Cares About Anything",
+     "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+     "hn": "https://news.ycombinator.com/item?id=50681524",
+     "points": 53,
+     "comments": 8
+    },
+    {
+     "id": 50673018,
+     "title": "Show HN: 52 KB 的 WebAssembly 引擎，在标签页里跑 Qwen3.5-2B",
+     "title_en": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+     "url": "https://tesseracted.com/experiments-llm-os/",
+     "hn": "https://news.ycombinator.com/item?id=50673018",
+     "points": 36,
+     "comments": 11
+    },
+    {
+     "id": 50675831,
+     "title": "Show HN: Fleetlayer，在多台机器上跑许多 AI 智能体的框架",
+     "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+     "url": "https://fleetlayer.ai/",
+     "hn": "https://news.ycombinator.com/item?id=50675831",
+     "points": 29,
+     "comments": 21
+    },
+    {
+     "id": 50681407,
+     "title": "Show HN: 花 715 美元的 Fable 5.2 代币，用代码画出这幅画",
+     "title_en": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+     "url": "https://elliotbonneville.com/a-715-painting/",
+     "hn": "https://news.ycombinator.com/item?id=50681407",
+     "points": 27,
+     "comments": 24
+    },
+    {
+     "id": 50680543,
+     "title": "「柏拉图表征假说」据称已被验证",
+     "title_en": "The Platonic Representation Hypothesis Has Been Validated",
+     "url": "https://andrewtrask.substack.com/p/the-platonic-representation-hypothesis",
+     "hn": "https://news.ycombinator.com/item?id=50680543",
+     "points": 19,
+     "comments": 2
+    },
+    {
+     "id": 50675294,
+     "title": "《再见，世界：程序员的终结》",
+     "title_en": "Goodbye, World: The End of Programmers",
+     "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+     "hn": "https://news.ycombinator.com/item?id=50675294",
+     "points": 36,
+     "comments": 41
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1573,
+    "comments": 974,
+    "top_points": {
+     "id": 50678901,
+     "title": "蒂姆·斯威尼：悄悄降低模型在开发任务上的能力，就是破坏",
+     "value": 576,
+     "comments": 225
+    },
+    "top_comments": {
+     "id": 50678901,
+     "title": "蒂姆·斯威尼：悄悄降低模型在开发任务上的能力，就是破坏",
+     "value": 225
+    },
+    "top_brief": {
+     "id": 50680085,
+     "title": "Ryo Lu：竞赛并非不可避免，茶馆通宵开着",
+     "value": 162,
+     "comments": 140
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Programming",
+   "stories": [
+    {
+     "id": 50672521,
+     "title": "Tabernetes：Kubernetes 的节点，就是你的浏览器标签页",
+     "title_en": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+     "url": "https://tabernet.es/",
+     "hn": "https://news.ycombinator.com/item?id=50672521",
+     "points": 215,
+     "comments": 70,
+     "summary": [
+      "tabernet.es 的介绍只有一句话：打开页面，你的手机就成了一个节点；调度器给它一个 Pod，Pod 里的程序在标签页里启动的 Linux 内核上运行；关掉标签页，节点就消失，Kubernetes 把这个 Pod 启动到别人的标签页上。加入大约下载 5 MB，在标签页里跑一个单核的小型 Linux 客人系统，直到你把标签关掉。控制面是普通的 Kubernetes，Pod 也是普通的 Pod，唯一多出来的一行是 runtimeClassName: tab——调度器只把带这一行的 Pod 放到标签页上，其余仍跑在集群自己的机器上。容器运行时叫 tabc。",
+      "页面上可以给一个 Service 发请求，由某个访客标签页里的 Pod 作答，并把访问计数写进另一台机器上的 Redis；也可以让集群画一幅曼德博集合，画面拆成 64 块，每个节点的 Pod 用 awk 在标签页里的 Linux 上算自己的那一份。作者 Farid Zakaria 在评论里现身：他写了题为《你的手机是一个 Kubernetes 节点》的说明，并说自己正在第四个孩子出生后的第四周产假里，但仍然觉得有趣。",
+      "有人写：早上刚读到 Linux 内核的 WebAssembly 移植，一分钟后读到标签页里的 OCI 运行时，还在心里开玩笑「那我也可以在 Chrome 里跑 K8s 集群了」——五分钟后，它就出现在首页上。也有魁北克开发者被这个名字逗乐（Tabernetes 很像当地的口头禅 tabarnak）。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jmorenoamor",
+       "stance": "巧遇",
+       "zh": "早上喝咖啡时读到 Linux 内核的 WebAssembly 移植，一分钟后又读到标签页里的 OCI 运行时，还开玩笑想：好啊，那我可以在 Chrome 里跑自己的 K8s 集群了。五分钟后，我们就看到了这个。",
+       "en": "Five minutes later, here we are.",
+       "hn": "https://news.ycombinator.com/item?id=50674905",
+       "id": 50674905,
+       "replies": 6
+      },
+      {
+       "user": "setheron",
+       "stance": "作者",
+       "zh": "我是作者。很高兴在这里看到它，希望大家喜欢这份俏皮。我喜欢用邮件交流。现在是第四个孩子出生后的第四周，但仍然觉得有趣。",
+       "en": "I am 4 weeks into paternity with my fourth kid but still having fun :)",
+       "hn": "https://news.ycombinator.com/item?id=50682070",
+       "id": 50682070,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 系统"
+    },
+    {
+     "id": 50681509,
+     "title": "Gmail 将于 2027 年 1 月取消第三方「以其他身份发送」，Cloudflare 转发用户首当其冲",
+     "title_en": "Gmail \"Send as\" ends January 2027",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "hn": "https://news.ycombinator.com/item?id=50681509",
+     "points": 221,
+     "comments": 157,
+     "summary": [
+      "emailfa.st 的指南对照谷歌和 Cloudflare 在 2026 年 11 月 27 日的文档写道：从 2027 年 1 月起，Gmail 不再允许在网页版和手机应用里，用它不托管的地址发信。这包括你自己域名上、经 Cloudflare Email Routing 转发到 Gmail 的地址。转发进 Gmail 仍然可用，但回复会从你的 @gmail.com 地址发出。要继续用 you@yourdomain.com 回信，就得改走 Cloudflare Email Sending 的 SMTP、把域名迁到邮箱托管，或使用跑在自己 Cloudflare 账户里的收件箱。Gmail 之间的别名和 Google Workspace 的「以其他身份发送」不受影响；IMAP 收信、已经导入的邮件也还在。",
+      "时间表是：2026 年第三季度公告并在产品里通知；第三到第四季度过渡，已有的 Send as 仍可用，但可能限制新建；2027 年 1 月彻底去掉第三方 Send as、Gmailify，以及用 POP 收取其他账户。作者自己就管理着二十多个 Cloudflare 域名，多年的用法正是「全部转发进 Gmail，再为每个地址设一条 Send as」。评论里有人直接贴出谷歌帮助页的原文，也有人觉得时机奇怪：把软件做下去从来没有这么便宜，把用户留在生态里也从来没有这么值钱，为什么现在做一件可能让上千万人考虑换邮箱的事？",
+      "文中还提醒三个容易踩的坑：开通 Cloudflare Email Sending 时，若域名还没有 DMARC，Cloudflare 会加一条默认 p=reject 的记录，可能让仍在使用的 Gmail Send as 回信被拒；Email preview 默认保存已发送内容约七天；以及 Email Sending 仍是被描述为「仅用于事务邮件」的测试产品。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ande-mnoc",
+       "stance": "原文",
+       "zh": "如果你不想读这篇像是 LLM 生成的长文，这里是官方公告。关键句是：从 2027 年 1 月起，在 Gmail 网页版和手机应用里，将不能再从第三方邮箱账户发信。Gmail 之间的别名和 Google Workspace 的「以其他身份发送」不受影响。",
+       "en": "You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps.",
+       "hn": "https://news.ycombinator.com/item?id=50681673",
+       "id": 50681673,
+       "replies": 40
+      },
+      {
+       "user": "jsnell",
+       "stance": "时机",
+       "zh": "维护这些第三方账户支持一定很痛苦，但奇怪的是时机。把软件做下去从来没有这么便宜，把用户留在生态里也从来没有这么值钱。为什么偏偏现在做一件可能让上千万人考虑换邮箱的事？",
+       "en": "So why do something that will make tens of millions of users consider switching ecosystems now of all times?",
+       "hn": "https://news.ycombinator.com/item?id=50682598",
+       "id": 50682598,
+       "replies": 7
+      }
+     ],
+     "kicker": "开发 · 邮件"
+    },
+    {
+     "id": 50678026,
+     "title": "谷歌将从 2027 年 3 月起公开展示 Android 开发者的电话和地址",
+     "title_en": "Google will soon share Android developers' addresses publicly",
+     "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+     "hn": "https://news.ycombinator.com/item?id=50678026",
+     "points": 139,
+     "comments": 99,
+     "summary": [
+      "Engadget 报道：从 2027 年 3 月 1 日起，谷歌将在应用页面展示 Android 开发者的电话号码和地址，而且是全球用户都能看见。这与英国法律和欧盟《数字服务法》下「交易者」身份申报有关：若打算在应用上经常性赚钱，或已有稳定的交易频率，开发者须在 2027 年 2 月 1 日前申报自己是否为交易者；一旦申报，就要提交企业身份、电话和地址，由谷歌向用户展示。英国和欧洲经济区用户还会看到业务详情和自我认证。不遵守的，谷歌可能阻止更新上架，最终甚至把应用从整个 Play 商店下架，不只是欧洲。",
+      "The Elec 援引的独立开发者批评说，披露家庭地址是侵犯隐私，已有人因此去租办公室，以免填真实住址。和苹果的对比是文章的焦点：苹果接受邮政信箱，而且只在相关法律覆盖的欧洲国家展示这类信息；谷歌不接受邮政信箱，并计划全球展示。11 月 27 日晚，谷歌发言人对 Engadget 说，公司重视隐私，同时也要遵守适用法律，并认识到用户需要能联系到开发者；「根据我们从开发者社区听到的意见，我们正在探索如何尽量减少公开展示的开发者信息，同时确保用户仍能方便地联系开发者寻求支持。」",
+      "评论区普遍认为，这首先是欧盟和英国的法律要求，不是谷歌自己突然想公开住址；但也指出苹果的做法更克制。有人说，法律要地址，说到底是为了让人能被送达法律文书，未必非要是家里的实际住址。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "satvikpendem",
+       "stance": "对照",
+       "zh": "这是因为欧盟法律，不是谷歌自己想做的。但有更好的做法，比如苹果：只向欧盟范围内的人展示地址，并且允许使用邮政信箱。",
+       "en": "This is due to EU law, not something Google itself wanted to do. However, there are better ways to do it like Apple which only shows the address to those in the EU and allows using a P.O. box instead.",
+       "hn": "https://news.ycombinator.com/item?id=50679117",
+       "id": 50679117,
+       "replies": 54
+      },
+      {
+       "user": "lxgr",
+       "stance": "替代",
+       "zh": "在这种场合要求地址，唯一说得通的理由，是让一个人或一家企业能被送达法律文书（或最坏情况下，警察知道该去哪儿执行令状）——可为什么非要是某人实际的物理住址呢？",
+       "en": "The single defensible reason for demanding an address in situations like this is making a person or business reachable for legal correspondence",
+       "hn": "https://news.ycombinator.com/item?id=50682555",
+       "id": 50682555,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 隐私"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50677091,
+     "title": "Show HN: Luciole Mono，为易读性设计的终端字体",
+     "title_en": "Show HN: Luciole Mono – terminal font designed for legibility",
+     "url": "https://scriptor-pro.github.io/luciole-mono/",
+     "hn": "https://news.ycombinator.com/item?id=50677091",
+     "points": 153,
+     "comments": 57
+    },
+    {
+     "id": 50677861,
+     "title": "何必止于 Emacs：用 Clojure 在运行中重写原生应用",
+     "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI",
+     "hn": "https://news.ycombinator.com/item?id=50677861",
+     "points": 93,
+     "comments": 75
+    },
+    {
+     "id": 50682659,
+     "title": "PocketBase 已迁离 GitHub，仓库归档",
+     "title_en": "PocketBase has moved off GitHub",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "hn": "https://news.ycombinator.com/item?id=50682659",
+     "points": 88,
+     "comments": 39
+    },
+    {
+     "id": 50672835,
+     "title": "Passkey 的烦恼",
+     "title_en": "Passkey blues",
+     "url": "https://ssg.dev/passkey-blues/",
+     "hn": "https://news.ycombinator.com/item?id=50672835",
+     "points": 80,
+     "comments": 97
+    },
+    {
+     "id": 50671651,
+     "title": "SessionGraph：把所有编码智能体会话画成一张交互图",
+     "title_en": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+     "url": "https://sessiongraph.ai/",
+     "hn": "https://news.ycombinator.com/item?id=50671651",
+     "points": 79,
+     "comments": 33
+    },
+    {
+     "id": 50672992,
+     "title": "Civet：偏爱更多类型、更少打字的 TypeScript 超集",
+     "title_en": "Civet: TypeScript superset that favors more types and less typing",
+     "url": "https://github.com/DanielXMoore/Civet",
+     "hn": "https://news.ycombinator.com/item?id=50672992",
+     "points": 49,
+     "comments": 36
+    },
+    {
+     "id": 50675195,
+     "title": "FastLanes：下一代文件格式",
+     "title_en": "FastLanes: Next-gen File Format [pdf]",
+     "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50675195",
+     "points": 53,
+     "comments": 7
+    },
+    {
+     "id": 50654773,
+     "title": "WinHelp 文件是怎么工作的",
+     "title_en": "How WinHelp Files Work",
+     "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
+     "hn": "https://news.ycombinator.com/item?id=50654773",
+     "points": 55,
+     "comments": 42
+    },
+    {
+     "id": 50680841,
+     "title": "「这条提示已经在屏幕上快两个小时了」",
+     "title_en": "\"This message has been on the screen for almost two hours now.\"",
+     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+     "hn": "https://news.ycombinator.com/item?id=50680841",
+     "points": 60,
+     "comments": 54
+    },
+    {
+     "id": 50671619,
+     "title": "Quad9 拦截 Nginx2root.com",
+     "title_en": "Quad9 Blocks Nginx2root.com",
+     "url": "https://quad9.net/?url=nginx2root.com#domain-tester",
+     "hn": "https://news.ycombinator.com/item?id=50671619",
+     "points": 31,
+     "comments": 16
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1316,
+    "comments": 782,
+    "top_points": {
+     "id": 50681509,
+     "title": "Gmail 将于 2027 年 1 月取消第三方「以其他身份发送」，Cloudflare 转发用户首当其冲",
+     "value": 221,
+     "comments": 157
+    },
+    "top_comments": {
+     "id": 50681509,
+     "title": "Gmail 将于 2027 年 1 月取消第三方「以其他身份发送」，Cloudflare 转发用户首当其冲",
+     "value": 157
+    },
+    "top_brief": {
+     "id": 50677091,
+     "title": "Show HN: Luciole Mono，为易读性设计的终端字体",
+     "value": 153,
+     "comments": 57
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "stories": [
+    {
+     "id": 50632052,
+     "title": "康奈尔做出一台能在编织、针织和编织绳之间切换的织机",
+     "title_en": "Loom seamlessly combines weaving, knitting and braiding",
+     "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+     "hn": "https://news.ycombinator.com/item?id=50632052",
+     "points": 270,
+     "comments": 40,
+     "summary": [
+      "康奈尔大学新闻写到，信息科学教授 François Guimbretière 带领的团队做出一台原型机 Kneadix，把编织（weaving）、编织绳（braiding）和类似针织（knitting）的技法放进同一台机器里，并且可以中途切换，甚至做出新的形状。博士生、第一作者 Shuhong Wang 说，不同技法带来不同性质：编织稳定，针织有弹性，编织绳容易贴合轮廓，而有时一件作品需要不止一种。论文《Kneadix: A Multi-Process Loom with Dynamic Warp-Weft Role Assignment》在底特律举行的 ACM UIST 上宣讲，并获得最佳论文奖。",
+      "传统织机用综丝把经线与纬线分开。Kneadix 改用从编织绳机器借来的一排旋转六角齿轮（horn gears），纱线载体被传来传去，任意一根纱都可以在织造中途改任经线或纬线，从而切换技法并做出弧边。他们还做了可伸缩、齿距可调的筘，以及带传感器和电机的张力器：太松会缠进机器，太紧会把花纹拉变形。Guimbretière 说，张力和纱线之间的摩擦，基本上就是在维持你正在建造的形状。目前编程仍不容易，他们做了 Python 模块库，但用户还得亲手跟踪每根纱；下一步计划自动跟踪纱线，并做更友好的界面，也希望兼容更多纱线种类。",
+      "团队设想的商品例子包括：关节处用有弹性的针织、手掌用结实的机织、袖口用能固定手套的编织绳；智能服装里也可以在织造时按特定路径织入电线，而不必事后再缝。技术成熟后，他们打算以套件和 3D 打印说明书的形式提供，让创作者自己打印 Kneadix。评论区里有长期针织的人说，能看出编织和编绳，但还没看到自己认作针织的东西。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "speerer",
+       "stance": "质疑",
+       "zh": "编织和编绳我能看出来，但没看到任何在我看来像针织的东西。我织了很久，本来挺兴奋，只是眼下还没看出来。",
+       "en": "I can see the braiding and weaving, but I'm not seeing anything that resembles knit to me.",
+       "hn": "https://news.ycombinator.com/item?id=50676009",
+       "id": 50676009,
+       "replies": 3
+      },
+      {
+       "user": "Mikhail_Edoshin",
+       "stance": "类比",
+       "zh": "针织和编程很像：工作区域比起被处理的材料小得多。再加上限制，结果就是一道很有意思的谜题。",
+       "en": "Knitting is similar to programming: the working area is very small compared to the size of processed material.",
+       "hn": "https://news.ycombinator.com/item?id=50675440",
+       "id": 50675440,
+       "replies": 5
+      }
+     ],
+     "kicker": "科学 · 材料"
+    },
+    {
+     "id": 50680175,
+     "title": "曼哈顿海滩西南 5 公里发生 5.0 级地震，近 2.7 万人报告有感",
+     "title_en": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+     "hn": "https://news.ycombinator.com/item?id=50680175",
+     "points": 143,
+     "comments": 84,
+     "summary": [
+      "美国地质调查局的事件页记录：一次矩震级 5.01（页面标题写作 M 5.0）的地震，发生在加利福尼亚州曼哈顿海滩西南 5 公里，时间是 2026 年 11 月 28 日 17:30:29 UTC，也就是当地上午约九点半。深度约 12.82 公里，震中约北纬 33.857、西经 118.460。状态为已审核，预警级别为绿色。「你感到了吗」问卷收到 26,916 份回应，社区烈度约 5.6，仪器烈度约 5.3。",
+      "评论区很快变成现场记录。有人当时在洛杉矶国际机场，说响起一声像车祸的巨响，航站楼天花板掉下少量碎屑。有人坐在洛杉矶联合车站的美铁列车上，自己没感觉到震动，但所有列车运行都停下来，对道岔和轨道做人工检查。还有人说，这是自己在当地十六年里感到的最强一次，并提到预警系统哪怕只提前一两秒，也够人先看一眼周围。一段飞机在震动中试图降落的影像也在讨论里流传。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "CreepGin",
+       "stance": "现场",
+       "zh": "地震发生时我在洛杉矶国际机场（大约是 11 月 28 日上午九点半）。有一声很响的巨响，听起来像车祸，航站楼天花板掉下了一些小碎屑。",
+       "en": "Was at LAX when this happened (around 9:30am Nov 28). There was a loud bang that sounded like a car crash, and some small debris fell from the airport ceiling.",
+       "hn": "https://news.ycombinator.com/item?id=50681542",
+       "id": 50681542,
+       "replies": 11
+      },
+      {
+       "user": "kooi",
+       "stance": "交通",
+       "zh": "当时坐在洛杉矶联合车站的美铁列车上。自己什么都没感觉到，但所有列车运行都停了下来，对道岔和轨道做人工检查。这说得通。你最不希望看到的，就是一列火车走上错误的轨道。",
+       "en": "all train traffic was halted for manual inspection of switches and tracks.",
+       "hn": "https://news.ycombinator.com/item?id=50682301",
+       "id": 50682301,
+       "replies": 0
+      },
+      {
+       "user": "jamestimmins",
+       "stance": "体感",
+       "zh": "这是我在这里十六年里感到的最强的一次。想想 8 级或 9 级还要强多少，有点不可思议。",
+       "en": "Strongest I've felt in the 16 years I've been here.",
+       "hn": "https://news.ycombinator.com/item?id=50681304",
+       "id": 50681304,
+       "replies": 15
+      }
+     ],
+     "kicker": "科学 · 地震"
+    },
+    {
+     "id": 50650253,
+     "title": "悉尼火蚁比原先估计的更严重，新州加码生物安全应对",
+     "title_en": "Sydney Fire Ant Infestation",
+     "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+     "hn": "https://news.ycombinator.com/item?id=50650253",
+     "points": 104,
+     "comments": 81,
+     "summary": [
+      "澳大利亚广播公司报道，新南威尔士州政府说，悉尼的火蚁巢穴比最初发现的更大、更复杂，正在加码处置。奥本一处巢穴已在周末完成治理，但进一步监测显示火蚁分布更广，需要更密集的处理和更大范围的生物安全响应。事情要回溯到 9 月 23 日：联邦部门在悉尼内西区恩菲尔德多式联运物流中心检出这种以叮咬灼痛著称的昆虫。进口货物被怀疑是两起入侵的来源，而这两起目前不被认为彼此关联。",
+      "新州农业部长 Tara Moriarty 说，正在成立专责小组追查来源。「专家认为，它们是通过集装箱进来的，很可能来自中国。」她说，眼下仍只出现在奥本这一处场地，但会继续监测是否已经扩散。她还说，自己去看过现场：面积并不算大，但这里的蚂蚁扩散方式，和以往在新南威尔士州看到的不一样。奥本这处疫情位于工业区，其中包括从亚洲等地进口货物的企业。",
+      "当局预计周五发布生物安全令，管制土壤、草皮、覆盖物和建材等高风险物料在奥本的移动，并增派生物安全官员和探测犬。Moriarty 说，近几天公众已报告 900 多处可疑巢穴，呼吁继续留意。这种蚂蚁体长可达 6 毫米，呈暗红棕色、腹部分深褐到黑色，生性好斗；叮咬有烧灼感，可起水疱，严重时儿童需住院，极端情况下可致死。火蚁在新州属于违禁物，发现后不得自行消灭或捕捉，应打生物安全热线 1800 680 244。评论区有人赞赏澳大利亚严格的生物安全法，也有人感慨南美蚁种在英语国家造成的麻烦，往往并不出现在原产地。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "guidedlight",
+       "stance": "检疫",
+       "zh": "澳大利亚有非常严格的生物安全法律。做得好。",
+       "en": "Australia has some very strict biosecurity laws. Good on them.",
+       "hn": "https://news.ycombinator.com/item?id=50675779",
+       "id": 50675779,
+       "replies": 6
+      },
+      {
+       "user": "nukanse",
+       "stance": "对照",
+       "zh": "奇怪的是，南美蚁种在英语世界造成了这么多麻烦，在南美本地却没有，比如说涌进配电箱。",
+       "en": "It’s strange that South American ant species cause so many problems in the Anglo world, which they don’t in South America",
+       "hn": "https://news.ycombinator.com/item?id=50675352",
+       "id": 50675352,
+       "replies": 21
+      }
+     ],
+     "kicker": "科学 · 生态"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50678273,
+     "title": "「物理突破模拟器」：故意把物理写成胡说的讽刺",
+     "title_en": "Physics Breakthrough Simulator",
+     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+     "hn": "https://news.ycombinator.com/item?id=50678273",
+     "points": 148,
+     "comments": 58
+    },
+    {
+     "id": 50644341,
+     "title": "生命起源的「代谢优先」理论是什么",
+     "title_en": "What Is the Metabolism-First Theory for the Origin of Life?",
+     "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
+     "hn": "https://news.ycombinator.com/item?id=50644341",
+     "points": 69,
+     "comments": 30
+    },
+    {
+     "id": 50677340,
+     "title": "FCC 批准 SpaceX 在太空建百万座数据中心，天文学家不满",
+     "title_en": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+     "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+     "hn": "https://news.ycombinator.com/item?id=50677340",
+     "points": 39,
+     "comments": 82
+    },
+    {
+     "id": 50642758,
+     "title": "量子煎蛋卷问题",
+     "title_en": "The Quantum Omelette Problem",
+     "url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
+     "hn": "https://news.ycombinator.com/item?id=50642758",
+     "points": 26,
+     "comments": 2
+    },
+    {
+     "id": 50642567,
+     "title": "罗非鱼是多颌怪物",
+     "title_en": "Tilapia are multi-jawed monsters",
+     "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+     "hn": "https://news.ycombinator.com/item?id=50642567",
+     "points": 28,
+     "comments": 2
+    },
+    {
+     "id": 50647801,
+     "title": "Rødhals 人：中石器时代尽头的一种生活",
+     "title_en": "Rødhals Man: a life at the end of the Mesolithic world",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+     "hn": "https://news.ycombinator.com/item?id=50647801",
+     "points": 21,
+     "comments": 3
+    },
+    {
+     "id": 50648760,
+     "title": "相干能量转换：你能造出哪些元素？",
+     "title_en": "Coherent Energy Transformations: What elements can you make?",
+     "url": "https://starfire.tech/shock/",
+     "hn": "https://news.ycombinator.com/item?id=50648760",
+     "points": 15,
+     "comments": 17
+    },
+    {
+     "id": 50644301,
+     "title": "老式机电弹球机是怎么工作的",
+     "title_en": "How Old Electromechanical Pinball Machines Work",
+     "url": "https://how-old-pinball-machines-work.mattmakai.com/",
+     "hn": "https://news.ycombinator.com/item?id=50644301",
+     "points": 56,
+     "comments": 16
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "points": 919,
+    "comments": 415,
+    "top_points": {
+     "id": 50632052,
+     "title": "康奈尔做出一台能在编织、针织和编织绳之间切换的织机",
+     "value": 270,
+     "comments": 40
+    },
+    "top_comments": {
+     "id": 50680175,
+     "title": "曼哈顿海滩西南 5 公里发生 5.0 级地震，近 2.7 万人报告有感",
+     "value": 84
+    },
+    "top_brief": {
+     "id": 50678273,
+     "title": "「物理突破模拟器」：故意把物理写成胡说的讽刺",
+     "value": 148,
+     "comments": 58
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture",
+   "stories": [
+    {
+     "id": 50657346,
+     "title": "《小丑牌》作者写下开发年表：从假期习作到发售日卖出十一万份",
+     "title_en": "The Balatro Timeline",
+     "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+     "hn": "https://news.ycombinator.com/item?id=50657346",
+     "points": 559,
+     "comments": 160,
+     "summary": [
+      "LocalThunk 在自己的博客写下《The Balatro Timeline》。他说，动手做这款游戏大约三年了，却几乎没有记下过程，连跟朋友、玩家和媒体讲时都会前后矛盾，于是决定按时间把发售日之前的事写成一份给自己查阅的「事实来源」。起点是 2021 年 12 月 13 日：他在 IT 工作里攒了约三周年假，不能结转到下一年，便请假做项目。一开始还在做名为 Autohike 的游戏，很快提不起劲，转而清理代码、做一个新模板。最初想法是把朋友们常玩的纸牌游戏 Big Cheat 做成在线多人；12 月 20 日建立的工作目录至今仍叫 CardGame。到 12 月底，在线 Big Cheat 已被放弃，一个怪异的原型里已经有了后来的 CHIP × MULT 计分——他记得当月早些时候看过 Northernlion 玩《Luck Be a Landlord》。工作标题一度叫 Joker Poker。他有意不再玩其他肉鸽和卡组构筑，不是为了做出更紧的设计，而是因为做游戏是爱好，他想自己走弯路。",
+      "2022 年 3 月，他按自己做爱好项目的习惯，在热情消退时整段停工，以免把负面情绪缠上去；5 月又回来。Steam 愿望单的记录是一条陡峭的曲线：2023 年 5 月底 48，6 月 10 日 183，6 月底 2440，7 月底 28,661，此后逐月上升，2024 年 1 月底 114,977。1 月宣布 2 月 20 日发售；发售当天愿望单是 208,401。",
+      "2024 年 2 月 20 日原定上午 8 点（太平洋时间）上线，他们提前了 15 分钟。他本来做好整月通宵补丁的准备，结果「没有出大乱子」。他第一次打开 Steam 销售页是上线后几小时，几乎是随手点开，已经卖出 5 万份，营收超过 60 万美元，「比我这辈子赚过的都多」。到发售日结束，仅 Steam 就卖出 11.9 万份；整体发售规模比他们预期大了 10 到 20 倍。伴侣下班回家给了他一个拥抱，他们点了汉堡，开了香槟。评论区里有人最喜欢的事实是：LocalThunk 讨厌《小丑牌》变成真正的赌博游戏，甚至在遗嘱里规定，知识产权不得卖给或授权给任何博彩公司或赌场。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bschne",
+       "stance": "遗嘱",
+       "zh": "我曾经在 Twitter 上开玩笑，说《小丑牌》要是引入赌博机制会有多糟，因为它已经这么容易上瘾。有人因此告诉我如今最喜欢的一件关于它的事实：LocalThunk 真的、非常不想看到这种事发生。他写道，这从外面看可能毫无道理，但他太讨厌《小丑牌》变成真正的赌博游戏，最近立遗嘱时规定，这项知识产权永远不得出售或授权给任何博彩公司或赌场。",
+       "en": "I hate the thought of Balatro becoming a true gambling game so much that when I recently created my will I stipulated that the Balatro IP may never be sold or licensed to any gambling company/Casino",
+       "hn": "https://news.ycombinator.com/item?id=50676606",
+       "id": 50676606,
+       "replies": 13
+      },
+      {
+       "user": "ohadron",
+       "stance": "提醒",
+       "zh": "对那些因为这篇年表才发现这款游戏的人，既羡慕又同情。玩得开心！别忘了去睡觉。",
+       "en": "Have fun! Don’t forget to go to sleep",
+       "hn": "https://news.ycombinator.com/item?id=50675657",
+       "id": 50675657,
+       "replies": 13
+      }
+     ],
+     "kicker": "文化 · 游戏"
+    },
+    {
+     "id": 50676199,
+     "title": "filfre.net 重访《暗黑破坏神 II》：他们当时最怕的，是把它做回一款普通 CRPG",
+     "title_en": "Diablo II",
+     "url": "https://www.filfre.net/2026/11/diablo-ii/",
+     "hn": "https://news.ycombinator.com/item?id=50676199",
+     "points": 239,
+     "comments": 90,
+     "summary": [
+      "游戏史写作者 The Digital Antiquarian（filfre.net）的这篇长文，从大卫·布雷维克（David Brevik）和 Max Schaefer 的话起笔，回顾《暗黑破坏神》走红之后，暴雪北部分工作室怎样做续作。文中写：第一作发售后几周就能看出是热门，几个月后更像是继《魔兽争霸 II》之后又一款划时代作品；不做续作，等于把一车钱停在路边。管理层说服 Brevik、Max 与 Erich Schaefer 等人投入其中。在他们心里，这既是《暗黑 II》，也是「暗黑 2.0」：把第一作来不及做的东西补上，也把玩家上手后暴露的别扭改掉。",
+      "他们很清楚要小心。第一作把玩法收成极简的循环：进地牢、杀怪物、捡装备、升级，再重复，直到打完第十六层的最后首领。故事、策略和传统电脑角色扮演的复杂被尽量削掉。续作如果把这些再请回来，就可能不再像《暗黑》。角色美术兼对白作者 Phil Shenk 回忆，事后看一切都还好，但做的过程中确实有过「我们是不是在毁掉这个公式」的担心。他们用来衡量每个改动的那句话是：「我们不是在做一款 CRPG。我们是在做一款《暗黑》。」人员从第一作时 Brevik 身边约 20 人，扩充到大约再加 40 人，仍花了远超预期的三年。那三年里，行业正在向暴雪和 id Software 所塑造的快节奏、可联网的动作公式收拢，同时也出现大量模仿《暗黑》的「动作角色扮演」。",
+      "评论区里，当年的记忆和后来的比较搅在一起。有人还留着初版的实体包装和说明书，觉得后来的作品少了心；有人说《暗黑 II》相对第一作的体量跳跃，在续作里很少见，自己至今仍会回去玩；也有人拿《暗黑破坏神 II：狱火重生》和《暗黑 III》的在线组队做对比，认为前者到现在还能立刻找到队伍。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ksec",
+       "stance": "记忆",
+       "zh": "「你好，我的朋友。坐下歇会儿，听我讲……」暗黑 1 和 2 就是基本的刷刷刷，重复但有趣。那也是实体包装非常棒的年代，我还留着盒子，里面有讲解整个世界观和人物的故事书。后来的某一刻，他们把脉络弄丢了，变得商业，心和灵魂都不在了。",
+       "en": "Hello, my friend. Stay awhile and listen...",
+       "hn": "https://news.ycombinator.com/item?id=50678570",
+       "id": 50678570,
+       "replies": 5
+      },
+      {
+       "user": "aurareturn",
+       "stance": "人气",
+       "zh": "《暗黑 III》几乎不像同一个系列。即使到今天，你作为新玩家登录《暗黑 III》，可以连续几周看不到线上有人。若在《暗黑破坏神 II：狱火重生》里做同样的事，几乎立刻就能找到一支队伍。",
+       "en": "If you do the same for Diablo 2 Resurrected, you can find a team almost instantly.",
+       "hn": "https://news.ycombinator.com/item?id=50678076",
+       "id": 50678076,
+       "replies": 16
+      }
+     ],
+     "kicker": "文化 · 游戏史"
+    },
+    {
+     "id": 50681616,
+     "title": "Show HN: 一座还在动的微型旧金山国际机场",
+     "title_en": "Show HN: I made a tiny live replica of SFO",
+     "url": "https://tinysfo.com/",
+     "hn": "https://news.ycombinator.com/item?id=50681616",
+     "points": 221,
+     "comments": 92,
+     "summary": [
+      "tinysfo.com 是 Eliot Hertenstein 做的一座小型、正在运行的旧金山国际机场模型。页面说明：大多数东西（飞机、列车、空管）是实时的，还藏了不少彩蛋。数据来源写在边上：飞机位置来自 adsb.fi，航班来自 flysfo.com，ATIS 来自 atis.info，跑道灯光来自 FAA NASR，BART 来自其公开接口；Caltrain 用的是时刻表上的估计位置，不是实时追踪，密尔布雷站也不在图上。航司涂装被单独收集展示。",
+      "这是一个可以打开就看的东西，而不是一篇长文。评论区里有人替「用了 AI」作辩护：没有 AI，这样的东西多半不会出现，因为它很难靠这个直接赚钱，但看上几分钟仍然很有意思。也有人提到，最近几周湾区已经接连出现微型旧金山、等距像素湾区图之类的作品。有家长说，四岁的孩子看见后直接把大人的手从触控板上拿开，自己玩了起来。也有人建议改进性能（有人在 iPhone 上崩溃，在 Mac Studio 的 Firefox 里也很慢），并笑称：被画进地图的飞行员，大概不会喜欢自己的飞机没有沿中线滑行。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "gkoberger",
+       "stance": "辩护",
+       "zh": "这个真的很酷。我理解「它是用 AI 做的」这种批评，但是……没有 AI，它多半不会存在。没有变现的办法，谁也不会在这上面花这么多时间，而它看上几分钟仍然很有意思。",
+       "en": "without AI, this likely wouldn't exist.",
+       "hn": "https://news.ycombinator.com/item?id=50681915",
+       "id": 50681915,
+       "replies": 35
+      },
+      {
+       "user": "aaronbrethorst",
+       "stance": "童心",
+       "zh": "我四岁的孩子在笔记本电脑上看到这个，直接把我的手从触控板上拿开，好自己玩。太棒了。",
+       "en": "my 4 year old saw this on my laptop and physically removed my hands from the trackpad so he could play with it.",
+       "hn": "https://news.ycombinator.com/item?id=50683385",
+       "id": 50683385,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 展示"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50673688,
+     "title": "雅达利 Homebrew 奖取消",
+     "title_en": "Atari Homebrew Awards Cancelled",
+     "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+     "hn": "https://news.ycombinator.com/item?id=50673688",
+     "points": 240,
+     "comments": 312
+    },
+    {
+     "id": 50679708,
+     "title": "费曼谈「计算机病」（2020）",
+     "title_en": "Computer Disease (2020)",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "hn": "https://news.ycombinator.com/item?id=50679708",
+     "points": 182,
+     "comments": 68
+    },
+    {
+     "id": 50666724,
+     "title": "保罗·索莱里在亚利桑那沙漠建造的生态乌托邦城市",
+     "title_en": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+     "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+     "hn": "https://news.ycombinator.com/item?id=50666724",
+     "points": 170,
+     "comments": 60
+    },
+    {
+     "id": 50680129,
+     "title": "Patrick Collison，你对街道家具的看法是错的",
+     "title_en": "Patrick Collison you are wrong about street furniture!",
+     "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+     "hn": "https://news.ycombinator.com/item?id=50680129",
+     "points": 159,
+     "comments": 156
+    },
+    {
+     "id": 50644213,
+     "title": "赛博朋克题材的电视节目",
+     "title_en": "Cyberpunk Television Shows",
+     "url": "https://shellzine.net/cyberpunk-television/",
+     "hn": "https://news.ycombinator.com/item?id=50644213",
+     "points": 134,
+     "comments": 114
+    },
+    {
+     "id": 50631823,
+     "title": "自己做一台效果器建模器：TONE3000 的 78 美元套件",
+     "title_en": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+     "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+     "hn": "https://news.ycombinator.com/item?id=50631823",
+     "points": 128,
+     "comments": 39
+    },
+    {
+     "id": 50672762,
+     "title": "为什么司机又想要便宜、笨一点的车",
+     "title_en": "Why drivers want cheap, dumb cars again",
+     "url": "https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html",
+     "hn": "https://news.ycombinator.com/item?id=50672762",
+     "points": 90,
+     "comments": 166
+    },
+    {
+     "id": 50673444,
+     "title": "阿拉斯加因几罐啤酒扣了他的水上飞机，他告到了最高法院",
+     "title_en": "Alaska seized his plane over some beers. He is asking the Supreme Court for help",
+     "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
+     "hn": "https://news.ycombinator.com/item?id=50673444",
+     "points": 68,
+     "comments": 73
+    },
+    {
+     "id": 50637487,
+     "title": "Dreamcast 上的《Rez》及其原型：迷幻游戏怎样上了主机",
+     "title_en": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+     "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+     "hn": "https://news.ycombinator.com/item?id=50637487",
+     "points": 64,
+     "comments": 24
+    },
+    {
+     "id": 50673131,
+     "title": "波兰与 Palantir 签署五年 3 亿美元合同",
+     "title_en": "Poland signs contract with Palantir worth $300M over 5 years",
+     "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+     "hn": "https://news.ycombinator.com/item?id=50673131",
+     "points": 45,
+     "comments": 9
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2299,
+    "comments": 1363,
+    "top_points": {
+     "id": 50657346,
+     "title": "《小丑牌》作者写下开发年表：从假期习作到发售日卖出十一万份",
+     "value": 559,
+     "comments": 160
+    },
+    "top_comments": {
+     "id": 50673688,
+     "title": "雅达利 Homebrew 奖取消",
+     "value": 312
+    },
+    "top_brief": {
+     "id": 50673688,
+     "title": "雅达利 Homebrew 奖取消",
+     "value": 240,
+     "comments": 312
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "Zak",
+  "id": 50677694,
+  "hn": "https://news.ycombinator.com/item?id=50677694",
+  "story_id": 50676723,
+  "story": "Audible 拿掉已购有声书的网页下载：买下的书，未必带得走",
+  "zh": "盗版之所以少了，是因为付费服务变得更方便。谁来预测一下，当付费服务不再方便时会发生什么？",
+  "en": "Piracy declined because paid services became more convenient. Who has a prediction about what happens when paid services stop being convenient?"
+ },
+ "stats": {
+  "snapshot": "2026-11-29T08:11:39+08:00",
+  "front_page_count": 90,
+  "with_numbers": 83,
+  "flagged_or_dupe": 7,
+  "top_points": {
+   "id": 50676723,
+   "title": "Audible 拿掉已购有声书的网页下载：买下的书，未必带得走",
+   "value": 1010,
+   "comments": 407
+  },
+  "top_comments": {
+   "id": 50676723,
+   "title": "Audible 拿掉已购有声书的网页下载：买下的书，未必带得走",
+   "value": 407
+  },
+  "second_comments": {
+   "id": 50676672,
+   "title": "Heretic 作者告别：仓库已封存，把改模型的权利交还社区",
+   "value": 405
+  },
+  "over_500": 8,
+  "over_300": 8,
+  "over_100": 27,
+  "show_hn": 9,
+  "total_points": 11528,
+  "total_comments": 5658,
+  "hottest_ratio": {
+   "id": 50673688,
+   "title": "雅达利 Homebrew 奖取消",
+   "value": 1.3,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
