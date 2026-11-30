@@ -1,0 +1,1184 @@
+{
+ "date": "2026-11-29",
+ "published_at": "2026-11-30T08:40:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-11-29",
+ "schema_version": 2,
+ "lead": {
+  "id": 50690685,
+  "title": "为什么我没法卖你一个 1 欧元的欧洲邮箱：卖出第一个，就要在 25 国登记",
+  "title_en": "Why I can't sell you a €1 email inbox",
+  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "hn": "https://news.ycombinator.com/item?id=50690685",
+  "points": 619,
+  "comments": 300,
+  "summary": [
+   "奥地利 Ghost 托管公司 Magic Pages 的创始人 Jannis Fedoruk-Betschki 写了一篇长文，解释他为什么没法把已经做出来的邮箱卖给客户。他从 2023 年起做面向欧洲、强调隐私的出版托管；Ghost 能用客户自己的域名发通讯，却不能收信。读者在每封通讯上看到 hello@yourdomain.com，却回不到这个地址。公司通常会推荐 Proton 或 mailbox.org，但客户最后多半还是落到谷歌、微软，偶尔是 Zoho。他想补上这个缺口：自己域名、欧洲服务器、手机能打开、每月 1 欧元，不追踪、也不用美国公司。",
+   "11 月中旬，他在客户门户账单页做了一次小调查：23 位客户愿意每月付 1 到 3 欧元，多数人只要 1 欧元。他没做过广告，却把这理解成「请做出来」。邮箱现在跑在 Falkenstein 的 Hetzner 上，用开源邮件服务器 Stalwart，自有发送 IP、网页邮箱、IMAP/POP3、垃圾过滤和备份；他用测试域名收发，mail-tester.com 给出 10/10。可是他不能上线。原因是欧盟的 NIS2 网络安全指令：一般公司要到 50 名员工或 1000 万欧元营业额才被覆盖，但第 2 条第 2 款把「公开电子通信服务提供商」列成不论规模都适用的例外。电子通信法典把电子邮件也写进了这一类——2019 年欧盟法院还判过 Gmail 不算电子通信服务，定义在 2020 年 12 月改了。奥地利把同一规则写进了 2026 年《网络安全法》第 24 条，联邦网络安全局的问答还写明：整家公司都会落入该法。也就是说，卖掉第一个 1 欧元邮箱，连 Magic Pages 的 Ghost 托管也一并变成「重要实体」。",
+   "作者说，奥地利境内的合规他其实愿意做：三个月内向联邦网络安全局登记、写风险分析和安全政策、重大事件 24 小时预警、72 小时报告、一个月内终报，以及资产清单、备份演练、全员多因素认证和管理层课程。他估计文书大约一天。真正卡住的是 NIS2 第 26 条：云和托管通常只对成立地主管机构负责，电信类则「在提供服务的成员国都受管辖」。比利时主管部门举例说，在比、卢、德三国提供电子通信，就要同时遵守三国转化法，并按最严的来。Magic Pages 在 25 个欧盟国家有客户；一个邮箱就会变成登记 25 次、更新 IP 段 25 次、出事向各国分别报告。大公司有法务和本地子公司，每个国家登记一次就行；被击中的是想在单一市场里做跨境小邮局的人。他查了 mailbox.org 和 Proton 的公开材料，也没法确认对方是否已经登记了 25 次。用自己的品牌转售别人的邮箱，在他理解的奥地利电信法下，仍算自己是提供商。这是当天点赞最高的帖子。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "potato-peeler",
+    "stance": "提醒",
+    "zh": "你需要找律师。你的理解未必准确：邮箱不是你的主业，出版托管才是，邮箱只是附属功能。即便它是主业，你也得先搞清谁才算「公开电子通信服务提供商」，以及「公开」到底指什么。法律用语往往没有词典里的那个意思。",
+    "en": "You need a lawyer. Your interpretation may not be accurate, since email is not your primary service, blog publishing is.",
+    "hn": "https://news.ycombinator.com/item?id=50691458",
+    "id": 50691458,
+    "replies": 63
+   },
+   {
+    "user": "zugi",
+    "stance": "质疑",
+    "zh": "作者一边为欧盟和这套官僚程序辩护，一边又对结果不满，读起来像认知失调。法规和判例堆上去之后，只有很大的公司才跟得上、负担得起。就算本意是约束巨头，最后往往更伤小公司。",
+    "en": "Even if you're compliant, it can take legal fees, accounting fees, and lots of paperwork to be sure of that.",
+    "hn": "https://news.ycombinator.com/item?id=50692816",
+    "id": 50692816,
+    "replies": 2
+   },
+   {
+    "user": "rmoriz",
+    "stance": "补充",
+    "zh": "在德国，账号到了 1 万个，还得按通信监控条例去买一只 SINA 黑盒，给警方和安全部门留出受控接入；低于这个数，则按要求手工配合。",
+    "en": "In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government",
+    "hn": "https://news.ycombinator.com/item?id=50691033",
+    "id": 50691033,
+    "replies": 12
+   }
+  ],
+  "kicker": "要闻 · 欧洲监管"
+ },
+ "side": [
+  {
+   "id": 50686093,
+   "title": "「巨大的恐惧」：亚利桑那州化学教授签证续签待批，仍在机场被 ICE 拘了九天",
+   "title_en": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "hn": "https://news.ycombinator.com/item?id=50686093",
+   "points": 436,
+   "comments": 411,
+   "summary": [
+    "《科学》杂志 11 月 24 日报道，亚利桑那州立大学助理教授、化学家刘迪（Di Liu）今年 7 月在凤凰城机场准备飞往纳什维尔开会时，三名便衣在洗手间拦住了他。对方表明是移民海关执法局（ICE），以违反移民政策为由拘捕。刘迪 2011 年从中国来美国读博士，自认一直严格遵守移民规定，一开始以为是恶作剧，被铐到 ICE 凤凰城办事处时仍觉得对方很快会发现抓错了人。直到被捕两天后的 7 月 21 日凌晨被转到移民拘留所，他才开始恐慌：「我被巨大的恐惧裹住了。」他的妻子是该校物理学家，接到拘留所付费电话时，甚至怀疑是不是有人用人工智能在模仿他的声音。",
+    "7 月 28 日，他同样莫名地被放了出来，「他们没告诉我为什么。没有任何解释。」学校提前数月提交了 H-1B 续签，并启动了绿卡流程，但原签证在 2025 年 12 月过期后，申请仍在排队。移民律师 Edward Cuccia 应《科学》之请审阅了案卷（他本人未代理此案）说：「刘教授没有做错任何事。一切都按规定做了，被关押是不可接受的。」美国公民及移民服务局（USCIS）显示，这一类别目前平均审理约 11.5 个月，而最早也只能提前 6 个月递交续签；Cuccia 称之为「第 22 条军规」。按规定，及时递交续签的 H-1B 持有人，在签证过期后仍可继续为同一雇主工作 240 天。国土安全部向移民法庭提交的证据称，他的 I-140（绿卡第一步）已被标注「自动撤销」——刘迪说自己是第一次听说这个批注，猜测 ICE 可能误读成他已失去合法身份——并称他「停留超过许可时间」。部里没有回答关于他本人的问题。",
+    "这次拘捕让他错过本领域重要会议和若干基金截止，夏季计划发表的三篇论文推迟；他处在任期第三年，这些延误可能影响能否拿到终身教职。实验室成员说，大家原本以为 ICE 只抓非法移民，「我们非常震惊，也开始担心自己的前途。」（学校拒绝置评。）他获释后，8 月收到续签指纹通知（这一类别很少走这一步），9 月又因这次拘捕被要求补充是否还有其他被捕记录。续签随后还是获批了。他想留在美国，并计划起诉政府，把记录澄清：「我不希望女儿长大后，知道父亲有一份逮捕记录。」报道还提到，普林斯顿博士生 Eva Yi Xie 11 月 19 日开完神经科学年会、返回新泽西途中被扣留；国土安全部在回应她的案件时说，本届政府正努力确保「非法停留的外国人不能再乘飞机，除非是离开这个国家、自行离境」。自 2025 年以来，至少还有七名学者据报被 ICE 逮捕。这是当天评论最多的帖子。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "EDTM",
+     "stance": "疑问",
+     "zh": "我曾在欧洲做学术。想不明白，为什么去美国、把自己暴露在这些风险里，还会被看成明智的选择。欧洲我也遇到过种族主义，但我从来不怕因为自己是谁、长什么样，就被逮捕、绑走或开枪。",
+     "en": "I can't figure it out why going to USA and being exposes to those risks is a sane/smart choice.",
+     "hn": "https://news.ycombinator.com/item?id=50686616",
+     "id": 50686616,
+     "replies": 131
+    },
+    {
+     "user": "skew-aberration",
+     "stance": "梳理",
+     "zh": "他的原 H-1B 到期日过了，但续签申请（后来已经获批）允许他再工作 240 天。看起来是绿卡在此期间被拒后，ICE 没去核对续签仍在审理，或误以为续签也被拒了，才把他当成非法停留。",
+     "en": "It seems that when his green card was denied during that period, ICE mistakenly thought he was illegally in the country",
+     "hn": "https://news.ycombinator.com/item?id=50687004",
+     "id": 50687004,
+     "replies": 5
+    },
+    {
+     "user": "bloopernova",
+     "stance": "亲历",
+     "zh": "正因为这样我才离开了美国。我只是绿卡持有人。我依赖一堆药物，ICE 拘留所几乎只给布洛芬，我撑不过去。我很想再见到我的妻子。是的，选举是有后果的。",
+     "en": "And that is why I left the USA. I'm just a green card holder.",
+     "hn": "https://news.ycombinator.com/item?id=50687006",
+     "id": 50687006,
+     "replies": 56
+    }
+   ],
+   "kicker": "要闻 · 移民与学术"
+  },
+  {
+   "id": 50687973,
+   "title": "有人谷歌账号被封，先怪上了 Antigravity；次日改口：账户已解封，和用不用它无关",
+   "title_en": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "hn": "https://news.ycombinator.com/item?id=50687973",
+   "points": 555,
+   "comments": 355,
+   "summary": [
+    "Railway 的支持工程师 Noah（@itsnoahd）11 月 28 日在 X 上发了一张图，配文只有一句：「唉……我的谷歌账号被封了。」通知里写，这个账号「可能是由计算机程序或机器人创建的」。帖子被大量转发。数据科学家 Jon Klaric（@complex_maths）引用了这条动态，写下自己的恐惧：他用了近二十年 Gmail，几乎从谷歌诞生起就是用户；一想到 Gemini 和家庭共享套餐若把主账号一起封掉，「对我的日常生活、赚钱养家会是一场灾难」。他要求谷歌限制封号的波及范围、把服务条款写清楚，并降低误报。这条引用帖上了当天 HN 首页，标题是一个问号：是不是因为用了 Gemini？",
+    "11 月 29 日，Noah 更新说账号已经解封，并希望把叙事摆正。他称自己前几周一直在给 DeepMind 反馈产品和模型，对方很愿意听。根因「似乎是」几件事叠在一起：这个账号一段时间没用，他又激活了一份作为试用期的礼物，两件事一起触发了风控，账户被停用。「要说清楚：这和我用不用 Antigravity 没有直接关系。用你的谷歌账号使用 Antigravity 是安全的。」谷歌的 Varun Mohan 随后也写：封号与「长期不用之后激活试用」有关，不是因为使用 Antigravity。负责 Gemini 的 Logan Kilpatrick 则对担心的用户说，谷歌「已经在处理、正在修」；对 Gergely Orosz 的批评，他回应「我保证，用 Antigravity 不会让你的谷歌账号被封」。他的保证说的是谷歌账号；Antigravity 自己的条款仍把通过第三方软件接入列为可能停用 Antigravity / Gemini CLI 账号的理由。评论区里，很多人的焦点仍是：没有大号、上不了热搜的人，申诉通道到底通不通。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "kumarm",
+     "stance": "更正",
+     "zh": "怕大家没看到更新：根因似乎是账号一段时间没用，又激活了试用礼物，两件事一起触发了风控。这和用不用 Antigravity 没有直接关系，用谷歌账号使用它是安全的。",
+     "en": "To be clear, this was not directly related to my usage of the Antigravity products.",
+     "hn": "https://news.ycombinator.com/item?id=50689149",
+     "id": 50689149,
+     "replies": 25
+    },
+    {
+     "user": "fg137",
+     "stance": "避险",
+     "zh": "这就是为什么有人会说，任何哪怕有一点风险的事——包括在 Gemini 里打一条可能「危险」的提示——都不要用主谷歌账号去做。对我而言，办法是根本不用 Gemini，而且几年前就已经彻底离开 Gmail。",
+     "en": "This is why people say you want to avoid doing anything that is remotely risky -- including a potentially \"dangerous\" prompt in Gemini -- with your main Google account.",
+     "hn": "https://news.ycombinator.com/item?id=50688154",
+     "id": 50688154,
+     "replies": 18
+    },
+    {
+     "user": "ninjagoo",
+     "stance": "主张",
+     "zh": "如今邮件、电话和互联网已经和生活水电一样关键，应该按公用事业来管。封掉这三样账号，就像掐掉某人的电或水。政府呢？这不正是它存在的理由之一吗？",
+     "en": "Banning accounts for these 3 is like shutting off someone's electricity or water.",
+     "hn": "https://news.ycombinator.com/item?id=50688295",
+     "id": 50688295,
+     "replies": 42
+    }
+   ],
+   "kicker": "要闻 · 平台账号"
+  },
+  {
+   "id": 50682381,
+   "title": "先搞懂系统到底在干什么：给工程师的一份恳求",
+   "title_en": "The importance of understanding what is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "hn": "https://news.ycombinator.com/item?id=50682381",
+   "points": 531,
+   "comments": 402,
+   "summary": [
+    "Joshua Barretto 11 月 28 日的博文标题里有一句脏话，HN 转贴时把那两个词收掉了。他新近当上一个不小项目的技术负责人，要带从出校门到只比他少几年经验的同事，一起啃一套文档稀缺、却还算能跑的巨型代码。复杂度穿过许多抽象层，话题一天之内会从电容跳到缓存行失效，再跳到 JavaScript Promise 取消。他一直认为，软件工程师最重要的本事是「拒绝滑向神秘主义」：改了一个无关痛痒的参数，老 bug 消失了，或任务开始随机丢弃，程序员会把这当成上天的暗示、跟着走；工程师则把它当成值得追查的线索。",
+    "他担心的是，行业正在放弃这种追查。「交给 Claude。」他对初级工程师想说的是：顶住这种海妖的歌声。伤疤才是和意外对质后留下的故事；找出答案能让老板高兴，但你真正学到的，是答案周围那片「负空间」。在答案越来越容易、甚至不必先理解问题的年代，老板的短期利益和你自己的职业路径已经分开，你必须给自己争学习的空间。他最大的恐惧是「我们正在造一个复杂到居住者无法理解的世界」——这不只是工程问题，也是民主问题。系统对身处其中的人变得不可知之后，剩下的推理方式就只剩祈祷。「我们也许没在造神，但确实正在把自己变成信徒。」文章以 Fides ex machina 收束。",
+    "他写到一位更资深的同事：面对「没有调用者的函数」或「一台机器在自言自语」这种按理不该出现的故障，对方五分钟后给出一份被脱敏的解释——五年前花一天追到动态链接器处理未对齐 ELF 段的错误，在特定编译选项下，被半字偏移的 libc 片段看起来像一条不存在的系统调用。这块架构甚至不支持 GDB。作者试了补丁，它有效。评论区里，有人把这看成「谁才算真正的开发者」的老话重提，也有人把恐惧从「理解」推进到「修理」：在大模型取代那些还知道系统怎么运转的人之前，FAA、航空公司和微软的故障已经在眼前了。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Animats",
+     "stance": "延伸",
+     "zh": "我真正担心的是，我们正在造出一个复杂到连住在里面的人都修不好的世界。这还没等到大模型取代那些知道系统怎么运转的人，就已经是眼下的问题。修复装置本身，也需要被修复。——E. M. Forster《机器停止运转》",
+     "en": "A serious fear is that we are creating a world that is too complex for its inhabitants to repair.",
+     "hn": "https://news.ycombinator.com/item?id=50684425",
+     "id": 50684425,
+     "replies": 149
+    },
+    {
+     "user": "deepwoods",
+     "stance": "反问",
+     "zh": "这个世界何曾简单到一个居民、甚至所有居民加在一起，就能在有意义的程度上完全理解它？就算把我们现在对数学、物理、社会、审美的全部理解，搬回还没有计算机的时代，仍然会有成堆搞不懂的事情。",
+     "en": "Has the world ever been so simple that a single inhabitant, or even the sum of all inhabitants, fully understood it in a meaningful way?",
+     "hn": "https://news.ycombinator.com/item?id=50684298",
+     "id": 50684298,
+     "replies": 56
+    },
+    {
+     "user": "softwaredoug",
+     "stance": "排异",
+     "zh": "AI 编程争论里让人疲惫的是，这些说法都是旧论重炒：谁才算「真正的开发者」。我听过同样的话，说没做过手动内存管理的新 JavaScript 程序员不算程序员，说只会从 Stack Overflow 复制粘贴的人并不懂发生了什么。",
+     "en": "these arguments are all retreads of past arguments about who gets to count as a “real developer”.",
+     "hn": "https://news.ycombinator.com/item?id=50684405",
+     "id": 50684405,
+     "replies": 14
+    }
+   ],
+   "kicker": "评论 · 工程修养"
+  },
+  {
+   "id": 50684400,
+   "title": "Attention Kmart shoppers：店里广播里的那些磁带，被做成了在线点唱机",
+   "title_en": "Attention Kmart shoppers – music played over the store PA",
+   "url": "https://www.attentionshoppers.net/",
+   "hn": "https://news.ycombinator.com/item?id=50684400",
+   "points": 499,
+   "comments": 153,
+   "summary": [
+    "设计师 Maxwell Holyoke-Hirsch 做了一个网站，专门播放 1973 到 1992 年 Kmart 店内广播用的磁带。加州霍索恩的 Tape-Athon 公司按月把磁带租给 Kmart，整天在店内广播里循环；从 1991 年 12 月起，供应改由俄亥俄州格伦维尔的 Tower Sound & Communications 负责。曾在 1989 到 1999 年在 Kmart 工作的 Mark Davis 把大部分磁带从垃圾桶里救了下来，上传到互联网档案馆。网站从那里直接流式播放，并配上底特律、新奥尔良、贝尔维尔等地店面和购物者的老照片。页脚写明：这是粉丝归档，与 Kmart 或 Transformco 没有从属关系。",
+    "站点把带子按年份和节庆码放在「货架」上：1989 年起有假日带；1990 年每月一盒新的约 75 分钟轻音乐；1991 年 Tape-Athon 的最后一盒是 7 月，12 月改由 Tower Sound 供货；1992 年则是每月一盒，外加每周约 90 分钟的带子。「蓝灯特价」会从随机一盒的随机位置起播，像从停车场走进店门；「店员精选」则从某一首歌的位置起。页面做成磁带机界面，可以快进、倒带、调音量，也有「商店喇叭」模式。这是当天点赞很高的一篇轻松稿，也让不少人重新听到一种已经被数据科学和测试过的广告配乐取代的店内声音。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "danielwmayer",
+     "stance": "怀念",
+     "zh": "我是在数据科学年代长大的三十岁的人。现在的店内配乐，背后多半有研究：什么样的提示音最能抓住注意力，什么速度和类型的歌更能促成加购。八九十年代没有这些数据点，这些磁带听起来是靠品味，以及设身处地去想顾客会喜欢听什么。",
+     "en": "In lieu of those data points in the 80s and 90s, these tapes seem to be governed by taste and empathy",
+     "hn": "https://news.ycombinator.com/item?id=50685077",
+     "id": 50685077,
+     "replies": 12
+    },
+    {
+     "user": "allenu",
+     "stance": "实用",
+     "zh": "我喜欢的是：虽然是轻松听的那种，但店内广告比现在广播广告平静得多，可以当工作时的背景。这还让我有个想法：做一条类似的音乐流，不播广告，改播你自己的通知，比如本地天气，或刚到的一封邮件的简况。",
+     "en": "the in-store ads are very calm and relaxing compared with modern-day radio ads",
+     "hn": "https://news.ycombinator.com/item?id=50685483",
+     "id": 50685483,
+     "replies": 15
+    },
+    {
+     "user": "qgin",
+     "stance": "界面",
+     "zh": "这很能说明好界面的价值。这些内容在互联网档案馆里躺了不知多少年，换上一套新的界面，就变成一件很好玩的事。",
+     "en": "This content has been sitting in the Internet Archive for who knows how many years, but with a new UI it's a fun thing to explore.",
+     "hn": "https://news.ycombinator.com/item?id=50693810",
+     "id": 50693810,
+     "replies": 0
+    }
+   ],
+   "kicker": "特写 · 声音档案"
+  },
+  {
+   "id": 50687538,
+   "title": "家里该有一套共用的动态口令，用来识破「妈，我换号了」",
+   "title_en": "Your family should have a shared two-factor authentication code",
+   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+   "hn": "https://news.ycombinator.com/item?id=50687538",
+   "points": 336,
+   "comments": 117,
+   "summary": [
+    "Terence Eden 写：近来他「想象中的孩子」频频手机遭殃，发来「妈，我换号了，把这个新号码存一下」这类短信。这是常见的 impersonation 骗局。他小时候家里有一句只在紧急时使用的家庭口令；人会忘、会走漏，也不可靠。他的方案是：生成一个 TOTP（每 30 秒变一串数字的那种验证器）二维码，全家人扫进各自的验证器应用，确认屏幕上是同一串数字。有人自称是家人打来时，先问对方要当前口令的前三位，再让对方问你后三位——只听一方报数不够，因为骗子可以在不知道口令的情况下说「对，没错」。他把一个完全在浏览器里运行、不向服务器发送数据的生成器放在 Codeberg 上，二维码是静态的，也可以先打印再扫，但若落到外人手里，就等于把家庭口令给了对方。",
+    "文章自己列了五种失灵方式：设备被偷或被黑，验证的是口令而不是人；有人被胁迫，验证的是人而不是自愿；中间人把双方的半段口令转述一遍；共用同一串口令的家人可以互相假扮；以及两部手机时钟差得太远。他也写了这解决不了什么：用 AI 克隆声音已经很容易，视频通话也出现过伪造高管骗走转账的案例；若家人真的丢了手机，还需要另一条验证途径。评论区并不买账。许多人认为，针对「在国外被偷光了，快打钱」这类骗局，问一件只有对方知道的旧事更简单；而这套会随设备一起丢失的动态口令，恰恰可能在你最需要它的时候用不上。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "dghlsakjg",
+     "stance": "更简单",
+     "zh": "省掉这些麻烦，用一句共用的口令，或约好在涉及钱的请求里问一个只有对方知道的古怪问题，就行，事先也不必做那么多准备。比如：「汇款之前先做个防 AI 检查：纽约家里沙发上方那幅画是什么？」",
+     "en": "You can save all the faff by just having a shared passphrase, or making sure that people know you might/should ask them an odd question",
+     "hn": "https://news.ycombinator.com/item?id=50689064",
+     "id": 50689064,
+     "replies": 15
+    },
+    {
+     "user": "Telaneo",
+     "stance": "失效点",
+     "zh": "这套东西过于复杂，而且完全没覆盖我手机不能用的情况（没电、掉进湖里）。共用一个别人很难猜到的秘密、在怀疑被骗时拿来盘问，要简单得多。奶奶大概也不喜欢在真正用得上的那一次，去念 Z1OFQ-PSJLI。",
+     "en": "This seems overly complicated and doesn't solve for any situation where my phone is out of commission",
+     "hn": "https://news.ycombinator.com/item?id=50690379",
+     "id": 50690379,
+     "replies": 6
+    }
+   ],
+   "kicker": "安全 · 家庭防骗"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "stories": [
+    {
+     "id": 50686688,
+     "title": "Antigravity 1.5.17：自定义智能体每个 token 吃掉四倍 Gemini 配额",
+     "title_en": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "hn": "https://news.ycombinator.com/item?id=50686688",
+     "points": 585,
+     "comments": 291,
+     "summary": [
+      "GitHub 用户 mascarenhas 在 google-antigravity/antigravity-cli 仓库提交了 issue #1890：在 Fedora 45 上对比 Antigravity CLI 1.5.16 与 1.5.17，用同一个自定义智能体、同一个模型和同一条提示，通过无界面的 ACP（Agent Client Protocol）客户端各跑一轮。从 1.5.17 起，`agy acp --agent <custom-agent>` 按 token 计算，对 Gemini 每周配额和 5 小时配额的消耗正好是 1.5.16 的 4.00 倍；不加 `--agent`、走默认智能体时，两个版本的每 token 配额消耗完全一样。1.5.17 的发行说明里没有提到自定义智能体有四倍乘数。",
+      "复现用的是一个没有工具、提示只有一行的最小自定义智能体，模型为 Gemini 4 Neon（XHigh），提示带全新 UUID 以免缓存。提交者按接口价（未缓存输入每百万 token 3 美元、输出 15 美元）把用量折成金额，再去除以每周配额的百分点变化：1.5.16 大约每百分点 6.00 美元，1.5.17 的自定义智能体在同样折算下，配额消耗是前者的四倍。两边都是两次 `streamGenerateContent` 调用，日志里没有安全监视调用，也没有 429。提交者问：这是 1.5.17 的意外回归，还是一条尚未写进文档的故意改动？评论区有人把这理解为平台开始给「自备套件、不走官方默认智能体」加价，也有人说自己用平台不喜欢的系统提示会直接收到 429。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mkagenius",
+       "stance": "困惑",
+       "zh": "我还以为「自定义智能体」是指把 OpenAI 或 Claude 的智能体当子智能体用。其实哪怕还是 Neon 或 Hydrogen，只要是被命名的智能体，就要收四倍的费。他们想防的到底是什么，我没想明白。",
+       "en": "But it's just any sub agent even neon or hydrogen but if it's a named agent it's charged 4x.",
+       "hn": "https://news.ycombinator.com/item?id=50687177",
+       "id": 50687177,
+       "replies": 13
+      },
+      {
+       "user": "haellsigh",
+       "stance": "同类",
+       "zh": "Antigravity 在你使用他们不喜欢的系统提示时，每次都会返回 HTTP 429。我用除了系统提示里几个触发词之外完全相同的请求验证过。他们口头支持 ACP，却不真正让你用，简直荒唐。",
+       "en": "Antigravity also returns HTTP 429 (Too Many Requests) everytime when you're using a system prompt that they don't like.",
+       "hn": "https://news.ycombinator.com/item?id=50687428",
+       "id": 50687428,
+       "replies": 32
+      }
+     ],
+     "kicker": "AI · 配额"
+    },
+    {
+     "id": 50692564,
+     "title": "MIT 密码学研讨会的议程改了一笔：原定「理解 Anthropic 的结果」变成了「讨论」",
+     "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "hn": "https://news.ycombinator.com/item?id=50692564",
+     "points": 254,
+     "comments": 144,
+     "summary": [
+      "zkpstandard/latticefrontier 仓库里，用户 WizardOfMenlo 提交了一笔只有一行的议程修改（提交说明是 ckpt）：把上午 12:00 到 12:30 的小组讨论标题，从「Understanding the Anthropic results」改成了「Discussion」。同一段上午议程里，前边是斯坦福大学 Dan Boneh 的「格上的量子算法」，以及卡内基梅隆大学 Aayush Jain 的「用 AI 做基于编码的密码分析」。有评论指出，直到会议开始前，这个时段在议程上还写着「待公布」。",
+      "改名本身几乎没有更多说明，讨论却迅速连到同一天一条被标记的帖子：有人声称 Anthropic 在理论密码分析上有重大突破。评论里有人转述 Scott Aaronson 的话，大意是：就其所闻，除非你关心密码体制，否则这不是什么值得失眠的大事。本报没有读到可核验的论文或官方声明，因此只记下这则公开议程的改动，以及评论区把它和那则传闻放在一起读的方式。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "muglug",
+       "stance": "降温",
+       "zh": "包括 Scott Aaronson 在内的不少人都说，就他们听到的而言，除非你对密码体制本身有兴趣，否则这不是什么了不得的大事。我觉得这件事还不至于让人失眠。",
+       "en": "from what I have heard this is not a big deal unless you're interested in cryptosystems",
+       "hn": "https://news.ycombinator.com/item?id=50693091",
+       "id": 50693091,
+       "replies": 41
+      },
+      {
+       "user": "tech234a",
+       "stance": "时间线",
+       "zh": "值得注意的是，直到会议开始前，这一时段在议程上还写着「待公布」。",
+       "en": "until the beginning of the conference, the slot was listed as \"To Be Announced\"",
+       "hn": "https://news.ycombinator.com/item?id=50693250",
+       "id": 50693250,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 密码学"
+    },
+    {
+     "id": 50689389,
+     "title": "作者起诉书补充：英伟达曾做种传播盗版书，并与 Adobe 等伙伴分享",
+     "title_en": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "hn": "https://news.ycombinator.com/item?id=50689389",
+     "points": 290,
+     "comments": 81,
+     "summary": [
+      "TorrentFreak 报道，包括 Abdi Nazemian 和 Susan Orlean 在内的若干作者，在加州联邦法院对英伟达的集体诉讼中提交了第二份修正起诉书，指控该公司用 BitTorrent 做种传播盗版书，并与商业伙伴分享这些书。法官 Jon Tigar 此前拒绝把 BitTorrent 相关指控直接驳回；作者依据 4 月到 7 月英伟达交出的材料获得许可后修改诉状，并在新文本里不再打码工具和伙伴名称，还引用了若干内部文件。",
+      "起诉书称，英伟达用 aria2c 和 put.io，从 Anna's Archive、LibGen 等影子图书馆下载盗版书。作者和英伟达都同意：这些工具会不会向他人上传，取决于设置。作者写道：「英伟达在下载尚未完成时，就把盗版书文件的片段传给了第三方。它也做了种。……虽然采取了一些限制做种的措施，但并没有完全阻止。」这一判断来自 6 月英伟达交出的做种代码；至于作者自己的书是否也被上传，诉状写的是「据闻并相信」，即没有直接证据。另外一项指控是：英伟达通过涉及 2.5 亿页的「PDF 抽取项目」，把部分来自影子图书馆的书分享给 Adobe，目的包括「从 PDF 里取出 token，做成有差异化的模型」，并把 PDF 抽取送进 NeMo 流水线；作为回报，Adobe 承诺在部分产品中使用英伟达的语言模型。诉状还提到与 Cohere、Imbue 的合作同样涉及训练数据和影子图书馆的书。作者以此补充直接侵权和帮助侵权的既有主张。法官 Tigar 曾引用先前判例指出：为商业目的传播作品，可能影响英伟达的合理使用抗辩。Meta 那起诉讼里，训练被认定为合理使用后，BitTorrent 相关指控仍然留下了。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Legend2440",
+       "stance": "背景",
+       "zh": "基本上，在 Anthropic 和解之后，所有用过 LibGen 当数据集的 AI 公司（大概是全部）都在被起诉。",
+       "en": "every AI company that used libgen as a dataset (which was probably all of them) is getting sued.",
+       "hn": "https://news.ycombinator.com/item?id=50690056",
+       "id": 50690056,
+       "replies": 3
+      },
+      {
+       "user": "bonsai_spool",
+       "stance": "追问",
+       "zh": "文中没直接写，但我很想知道 Adobe 的「合法 LLM」数据是从哪儿来的。如果还有别的数据「洗白」故事，像 Adobe 这样的二手使用者，在上游聚合方（也就是版权侵权方）被追究时，会处在什么位置，我并不清楚。",
+       "en": "I wondered where Adobe's 'legal LLM' obtained its data.",
+       "hn": "https://news.ycombinator.com/item?id=50689960",
+       "id": 50689960,
+       "replies": 1
+      }
+     ],
+     "kicker": "AI · 版权诉讼"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50685643,
+     "title": "FP64 人人想要，INT8 够用，手里却只剩 FP4/6/8",
+     "title_en": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+     "url": "https://arxiv.org/abs/2609.37693",
+     "hn": "https://news.ycombinator.com/item?id=50685643",
+     "points": 230,
+     "comments": 59
+    },
+    {
+     "id": 50689903,
+     "title": "TrojanMaxxing：在权重空间里一枪给视觉语言模型打上后门",
+     "title_en": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "hn": "https://news.ycombinator.com/item?id=50689903",
+     "points": 183,
+     "comments": 67
+    },
+    {
+     "id": 50690625,
+     "title": "四起联邦案件追到价值 9.74 亿美元的英伟达芯片与服务器流入中国",
+     "title_en": "Four federal cases trace $974M in Nvidia chips and servers to China",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "hn": "https://news.ycombinator.com/item?id=50690625",
+     "points": 193,
+     "comments": 84
+    },
+    {
+     "id": 50690043,
+     "title": "近 20 亿条登录凭证出现在一个可公开访问的数据库里",
+     "title_en": "Nearly 2B credentials exposed in a publicly accessible database",
+     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+     "hn": "https://news.ycombinator.com/item?id=50690043",
+     "points": 177,
+     "comments": 88
+    },
+    {
+     "id": 50688934,
+     "title": "有研究称 Perplexity 与 Cloudflare 的决策模型带有对华偏见",
+     "title_en": "Perplexity and Cloudflare decision models carry China bias",
+     "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+     "hn": "https://news.ycombinator.com/item?id=50688934",
+     "points": 107,
+     "comments": 92
+    },
+    {
+     "id": 50687817,
+     "title": "众包 AI 智能体，想撞开 P 是否等于 NP",
+     "title_en": "Crowdsourcing AI Agents to Solve P Equals NP",
+     "url": "https://pequalnp.com/pnp",
+     "hn": "https://news.ycombinator.com/item?id=50687817",
+     "points": 92,
+     "comments": 87
+    },
+    {
+     "id": 50683882,
+     "title": "Aschenbrenner 的 Situational Awareness 基金三季度亏了 65%",
+     "title_en": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+     "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+     "hn": "https://news.ycombinator.com/item?id=50683882",
+     "points": 70,
+     "comments": 67
+    },
+    {
+     "id": 50685907,
+     "title": "有人指证 Claude 会悄悄降低输出质量，还被要求对用户隐瞒",
+     "title_en": "Evidence Claude silently degrades output, instructed to hide it from the user",
+     "url": "https://twitter.com/nixonist/status/2126542374914650114",
+     "hn": "https://news.ycombinator.com/item?id=50685907",
+     "points": 71,
+     "comments": 23
+    },
+    {
+     "id": 50681878,
+     "title": "Werner Vogels 对 2027 年及以后的技术预测",
+     "title_en": "Werner Vogels' Tech predictions for 2027 and beyond",
+     "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+     "hn": "https://news.ycombinator.com/item?id=50681878",
+     "points": 101,
+     "comments": 37
+    },
+    {
+     "id": 50691211,
+     "title": "有人提醒：Gemini API 密钥泄露，可能导致整个谷歌账号被封",
+     "title_en": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+     "url": "https://twitter.com/edandersen/status/2127012038471987306",
+     "hn": "https://news.ycombinator.com/item?id=50691211",
+     "points": 38,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2391,
+    "comments": 1123,
+    "top_points": {
+     "id": 50686688,
+     "title": "Antigravity 1.5.17：自定义智能体每个 token 吃掉四倍 Gemini 配额",
+     "value": 585,
+     "comments": 291
+    },
+    "top_comments": {
+     "id": 50686688,
+     "title": "Antigravity 1.5.17：自定义智能体每个 token 吃掉四倍 Gemini 配额",
+     "value": 291
+    },
+    "top_brief": {
+     "id": 50685643,
+     "title": "FP64 人人想要，INT8 够用，手里却只剩 FP4/6/8",
+     "value": 230,
+     "comments": 59
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Programming",
+   "stories": [
+    {
+     "id": 50683972,
+     "title": "服务器机房里的大象：逾一半 WordPress 站点，一月起就跑在官方已停止修复的 PHP 上",
+     "title_en": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+     "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+     "hn": "https://news.ycombinator.com/item?id=50683972",
+     "points": 265,
+     "comments": 124,
+     "summary": [
+      "Adam Greenough 根据 WordPress.org 的 PHP 版本统计、php.net 的停止支持日期和 WordPress 发行说明，在 2026 年 11 月 28 日核对后写道：到 1 月 1 日，超过一半的自托管 WordPress 站点将运行官方已停止修复的 PHP；其中约三分之一现在就已经如此。第二流行的 PHP 8.2 将在 12 月 31 日结束支持。情况曾经更糟：PHP 7.4 在 2022 年停止支持之后，这个比例一度接近十分之九。现在「已过官方支持」的份额是 2015 年以来最低的，但 PHP 7.4 仍占 14%，比已经发布两年的 PHP 8.4 还多。PHP 8.3 和 8.2 领先。",
+      "他强调，公开数字分不出哪些站点其实已被托管商或 Linux 发行版继续打补丁：打过补丁的 7.4 和没打过的，在统计里长得一样。可即便旧 PHP 仍有补丁，也会拖住 WordPress 本身——项目习惯等某个版本降到站点占比 5% 以下才提高最低要求，因此核心和多数热门插件仍在为 2019 年的 PHP 书写。自 2011 年以来五次提高最低 PHP 版本，新的最低要求在生效时都已经过了官方停止支持日。WooCommerce、Contact Form 7 等插件正在转向更新的 PHP，旧版还能不能收到修复取决于插件；而 WordPress 的安全漏洞几乎都出在插件里。评论区反复出现同一句提醒：很多人用的并不是 php.net 的官方包，RHEL、Ubuntu、Rocky 会把修复向后移植很多年。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jeroenhd",
+       "stance": "校正",
+       "zh": "真正的大象是：托管平台和普通服务器操作系统，会在 PHP 项目停更之后还维护很多年。PHP 项目支不支持，其实没那么要紧。RHEL/Ubuntu 哪怕官方一周后停更，也能再给你五到十年的更新。如果你在 Rocky 8.4 上跑 PHP 7.4，几年内不必那么慌。",
+       "en": "It doesn't really matter what the PHP project does or doesn't support. RHEL/Ubuntu will get you updates for five to ten years",
+       "hn": "https://news.ycombinator.com/item?id=50686577",
+       "id": 50686577,
+       "replies": 32
+      },
+      {
+       "user": "TheTrueAres",
+       "stance": "重复",
+       "zh": "每年都有这种帖子，每年都得提醒：漏洞修复会被别人向后移植。开源社区里好像很多人忘了开源是怎么运作的。官方版本是停止支持了，但很少有人用官方包，二进制多半来自第三方。",
+       "en": "Every year we get posts about this. Every year, we need to point out that bug fixes get back ported by others.",
+       "hn": "https://news.ycombinator.com/item?id=50686556",
+       "id": 50686556,
+       "replies": 5
+      }
+     ],
+     "kicker": "开发 · Web"
+    },
+    {
+     "id": 50689816,
+     "title": "想让故障切换真的能用，就常做：别等出事那天再练",
+     "title_en": "If you want failover to work well, use it often",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "hn": "https://news.ycombinator.com/item?id=50689816",
+     "points": 270,
+     "comments": 68,
+     "summary": [
+      "运维作者 Benjamin Cane 11 月 25 日写：有句老话是「备份好不好，要看你上次恢复得怎么样」；故障切换也一样，不常用，真用上时就可能失灵。所谓热备看起来应用在跑、基础设施已就绪、健康检查也绿，可环境若闲置数月，持久数据库连接可能变陈旧，防火墙规则和凭证可能已改，而健康检查若没有走出与真实流量相同的依赖、网络路径和凭证，就会漏掉这些问题。把生产流量切过去时，才发现故障已经藏了很久，而且往往是在故障期间才发现。",
+      "他认为双活也不是银弹：平时流量均摊时都还好，一旦切换，留下的环境要吃下明显更多的量；常见是三套环境、平时切到两套，偶尔却必须在一套上撑住全部。他主张把切换写进日常发布：先把流量切走，部署并验证，再切回来——等于做了一次计划内切换，而且发布越勤，运维越熟，越有动力自动化，切换就会变成「没什么了不起的事」，而不是几个月才做一次的演习。需要追问的包括：切换时数据是否一致、在途请求会失败还是重试、实际要花多久。他也提醒：计划内切流，验证的是「能把流量搬走」，并不能自动验证意外故障时的检测和恢复；两者不是一回事。最糟的是在紧急时刻才发现切换有缺陷，那时往往没有「再切回去、慢慢查」的余地。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "trollbridge",
+       "stance": "实践",
+       "zh": "再同意一千遍。我现在会在集群里做滚动重启，部分原因是补丁必须打得更勤。一旦你信任自己的高可用，就可以把某台机器或某个服务下线、做该做的事、再开回来。我们也会偶尔「拔电源」（更现实的是让 UPS 把它关掉），去测试那种情形。",
+       "en": "A thousand times, yes. I now do rolling reboots in my clusters",
+       "hn": "https://news.ycombinator.com/item?id=50690226",
+       "id": 50690226,
+       "replies": 16
+      },
+      {
+       "user": "torvald",
+       "stance": "口头禅",
+       "zh": "我在工作中常重复几句话，其中一句是：如果你害怕做这件事，说明你做得还不够勤。",
+       "en": "if you are afraid of doing it, you are not doing it often enough.",
+       "hn": "https://news.ycombinator.com/item?id=50690475",
+       "id": 50690475,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 可靠性"
+    },
+    {
+     "id": 50641990,
+     "title": "Rust 编译器下一代 trait 求解器要进 1.102.0，作者花一年把它做快",
+     "title_en": "Optimizing Rustc's next trait solver",
+     "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+     "hn": "https://news.ycombinator.com/item?id=50641990",
+     "points": 209,
+     "comments": 44,
+     "summary": [
+      "jdonszelmann 在 donsz.nl 上写了与 2026 年 10 月 15 日 EuroRust 演讲同题的长文。Rust 编译器里负责判定某个类型是否满足某个 trait 约束的子系统，将被下一代求解器替换，并计划随 Rust 1.102.0 落地；稳之前，性能是主要障碍。作者以此为日常工作约一年，主要做性能；推动稳定化的是工作更久的 lcnr。项目得到 Hexcat 和 RustNL 的资助。历史要从 2015 年 7 月的 Chalk 说起：那是一个 Prolog 风格的 trait 形式化项目，后被「日落」，教训被吸收进 2022 年 10 月开工的新求解器，内部有时叫「project zero」，意思是类型系统里理想中的健全性漏洞数为零。旧求解器里有的漏洞可以追溯到 Rust 1.0 发布后仅 13 天，并且按旧架构根本修不好。",
+      "文章从「什么是 trait」讲到 Prolog 里的事实与规则，再讲为什么朴素缓存会失效：要把参数环境、作用域里的不透明类型（例如 `-> impl Trait`）和问题一起做成缓存键，还要处理变量重命名，否则换一个函数、换一个 lifetime 名字就全部未命中。缓存可以避免大约 80% 的求解；反过来，像 `i32: Sized` 这种一眼能判断的问题，去查缓存反而更慢。一个曾在新求解器下特别慢的 crate wg-grammar，作者花了不少时间去优化——有一种错误会让「撤销」复制一长串 lifetime 变量，变成平方级代价，这个 crate 在旧求解器里能正常编译，在新求解器里一度慢了约 200 倍。评论区补充：未来一些类型系统改动卡在新求解器上，它不只是为了更快，也是为了更正确、更好改。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cogman10",
+       "stance": "补充",
+       "zh": "我很好奇为什么非要换新的 trait 求解器。看起来是更好用、也更正确。后面的类型系统改动卡在它上面，有两项被点名是被新求解器挡住的。",
+       "en": "Apparently it's easier to work with and more correct.  Future type system changes are blocked on it.",
+       "hn": "https://news.ycombinator.com/item?id=50689296",
+       "id": 50689296,
+       "replies": 1
+      }
+     ],
+     "kicker": "开发 · 编译器"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50691994,
+     "title": "「我真的很讨厌 Snap」：一个专门用来拍打 Snap 的网站",
+     "title_en": "I Fucking Hate Snaps",
+     "url": "https://ifuckinghatesnaps.com/",
+     "hn": "https://news.ycombinator.com/item?id=50691994",
+     "points": 165,
+     "comments": 127
+    },
+    {
+     "id": 50687448,
+     "title": "有人从二进制里重建了 Borland 的 DOS 编译器",
+     "title_en": "Borland's DOS compilers, rebuilt from their own binaries",
+     "url": "https://github.com/abedegno/borland-reborn",
+     "hn": "https://news.ycombinator.com/item?id=50687448",
+     "points": 191,
+     "comments": 75
+    },
+    {
+     "id": 50678153,
+     "title": "有人说，macOS 的「磁盘工具」该好好修一修了",
+     "title_en": "Disk Utility needs loving care and attention",
+     "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+     "hn": "https://news.ycombinator.com/item?id=50678153",
+     "points": 160,
+     "comments": 109
+    },
+    {
+     "id": 50683565,
+     "title": "把 Lua 当成查询语言来用",
+     "title_en": "Lua as a Query Language",
+     "url": "https://remy.wang/blog/lua-ql.html",
+     "hn": "https://news.ycombinator.com/item?id=50683565",
+     "points": 105,
+     "comments": 22
+    },
+    {
+     "id": 50682897,
+     "title": "Show HN：Peat，从 Neon 的无服务器 Postgres 分出，跟到 18 和 19",
+     "title_en": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+     "url": "https://github.com/Zabaca/peat",
+     "hn": "https://news.ycombinator.com/item?id=50682897",
+     "points": 89,
+     "comments": 16
+    },
+    {
+     "id": 50687017,
+     "title": "你想做一门能走进主流的、可形式化验证的语言吗",
+     "title_en": "So you want to build a mainstream formally verifiable language",
+     "url": "https://danilafe.com/blog/verifiable_language/",
+     "hn": "https://news.ycombinator.com/item?id=50687017",
+     "points": 95,
+     "comments": 63
+    },
+    {
+     "id": 50666051,
+     "title": "Marmot：另一个 Go 编译器",
+     "title_en": "Marmot, an Alternative Go Compiler",
+     "url": "https://marmot.gaurav.zip/",
+     "hn": "https://news.ycombinator.com/item?id=50666051",
+     "points": 89,
+     "comments": 23
+    },
+    {
+     "id": 50684792,
+     "title": "Hacker Laws：程序员该知道的那些规律",
+     "title_en": "Hacker Laws",
+     "url": "https://github.com/dwmkerr/hacker-laws",
+     "hn": "https://news.ycombinator.com/item?id=50684792",
+     "points": 122,
+     "comments": 18
+    },
+    {
+     "id": 50651289,
+     "title": "Doug Lea 的 malloc",
+     "title_en": "Doug Lea's Malloc",
+     "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+     "hn": "https://news.ycombinator.com/item?id=50651289",
+     "points": 50,
+     "comments": 27
+    },
+    {
+     "id": 50678242,
+     "title": "设计工具里「悬停热区」的一份穷尽评测",
+     "title_en": "An exhaustive review of design tool hover areas",
+     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+     "hn": "https://news.ycombinator.com/item?id=50678242",
+     "points": 172,
+     "comments": 22
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1982,
+    "comments": 738,
+    "top_points": {
+     "id": 50689816,
+     "title": "想让故障切换真的能用，就常做：别等出事那天再练",
+     "value": 270,
+     "comments": 68
+    },
+    "top_comments": {
+     "id": 50691994,
+     "title": "「我真的很讨厌 Snap」：一个专门用来拍打 Snap 的网站",
+     "value": 127
+    },
+    "top_brief": {
+     "id": 50687448,
+     "title": "有人从二进制里重建了 Borland 的 DOS 编译器",
+     "value": 191,
+     "comments": 75
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "stories": [
+    {
+     "id": 50690267,
+     "title": "家庭灰尘里的微塑料：乌得勒支 105 户采样，PET 出现在 99.5% 的样品中",
+     "title_en": "Microplastics in household dust",
+     "url": "https://idw-online.de/en/news881452",
+     "hn": "https://news.ycombinator.com/item?id=50690267",
+     "points": 125,
+     "comments": 140,
+     "summary": [
+      "奥尔登堡大学新闻稿介绍一项由乌得勒支大学医学中心流行病学家 Amanda Durkin 牵头、欧盟 AURORA 项目资助、发表于《Journal of Hazardous Materials Advances》的研究。荷兰—德国团队合作，在乌得勒支及其周边 105 个家庭采集灰尘。参与者为 18 到 45 岁的女性；她们把直径 12 厘米的培养皿放在呼吸高度（开放层架、边柜或窗台），放置四周。多数家庭三个月后再采一次，共 208 份样品，由奥尔登堡大学海洋环境化学与生物学研究所的微塑料研究者 Barbara Scholz-Böttcher 用热裂解—气相色谱—质谱分析。她说：「我们估计每天约 90% 的时间待在室内，但很多人完全不知道，在自己四壁之内暴露有多高。」",
+      "九种目标聚合物中检出了七种，最常见的是 PET（常用于瓶和纺织纤维），出现在 99.5% 的家庭灰尘样品中。稿件称，平均每天每平方米沉降约 35 微克微纳塑料，有的超过 500 微克，并且与是否处在城市核心关系不大。多人家庭高于单人家庭，人均居住面积更大则更低；夏季低于秋冬季。有窗帘往往伴随更高浓度。研究建议少放合成织物、地毯和衣物，但最主要的来源仍需继续追查。出乎意料的是，勤吸尘并未带来预期中的下降，反而与聚碳酸酯浓度上升有关——可能是扬起已有颗粒，也可能来自吸尘器或地面材料的磨损。下一步会分析部分参与者的血样，看灰尘里的塑料是否也能在血液中检出。评论区有人指出新闻稿把年沉降量换算错了三个数量级：35 微克/平方米/天大约是每年 13 毫克，而不是 13 克。本报按日均值转述，不用那组错误的年总量。这是当天「评论/点赞比」最高的帖子。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jstummbillig",
+       "stance": "纠错",
+       "zh": "新闻稿里有一个一千倍的单位错误：每天每平方米 35 微克，大约相当于每年 13 毫克，不是 13 克。",
+       "en": "Factor-of-1000 error in the press release: 35mcg/m2/day is roughly 13mg per year, not 13g.",
+       "hn": "https://news.ycombinator.com/item?id=50691843",
+       "id": 50691843,
+       "replies": 1
+      },
+      {
+       "user": "deepsquirrelnet",
+       "stance": "体会",
+       "zh": "我们家这些年一直在减少塑料（多半因为伴侣严重的强迫症），比想象中难得多。从衣物、厨具到常见家用纺织品，几乎都是各种塑料。羊毛袜？多半是聚酯。棉衣上的线是塑料，免烫棉衫涂了塑料。床单、地毯、鞋、油漆、百叶窗拉绳、淋浴盘、木器漆……你穿的、家里几乎所有东西，都可能是塑料。",
+       "en": "It's much harder than you'd expect. Everything from clothing to cookware to common household textiles are all made of various plastics.",
+       "hn": "https://news.ycombinator.com/item?id=50690640",
+       "id": 50690640,
+       "replies": 57
+      }
+     ],
+     "kicker": "科学 · 环境"
+    },
+    {
+     "id": 50665337,
+     "title": "《反恐精英》里「滑翔」背后的数学：空气加速如何让你越滑越快",
+     "title_en": "The Math Behind Counter-Strike Surfing",
+     "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+     "hn": "https://news.ycombinator.com/item?id=50665337",
+     "points": 271,
+     "comments": 43,
+     "summary": [
+      "Andrew Healey 写了一篇讲解《反恐精英》系列「滑翔图」（例如 surf_egypt）运动原理的长文。这类地图由陡坡组成，玩家贴着斜面滑行，再从一道坡strafe到下一道。速度感来自 1996 年《雷神之锤》留下的几条物理原语。游戏每拍（通常每秒 66 或 100 次）沿速度向量移动角色；速度用「单位/秒」衡量，一个单位大约是角色尺度下的一英寸，角色高 72 单位，持刀步行约 250 单位/秒（大约每秒 6 米）。除了当前速度，引擎里还有「愿望方向」：WASD 相对准星给出你想走的方向，以及希望达到的 250 单位/秒。",
+      "地面上的 Accelerate() 并不限制总体速度，只限制「已经指向你按键方向的那一部分」还能再加多少，所以转向时总速度会短暂鼓出 250，随即被摩擦力拉回去。空中的 AirAccelerate() 没有摩擦，已有的速度可以保住，但愿望速度被砍到 30 单位/秒。于是：若你正以 1000 单位/秒前飞，按 D 时「已经朝右的分量」接近零、低于 30，引擎就给你一点右侧速度，这个分量与前进方向垂直，总速度便再增加一点。不断把愿望方向扫向侧面，就能在空中持续加速——这违背了设计意图，却成就了滑翔。文末他还展示了自己的滑翔机器人；文中引用的 surf_utopia 世界纪录是 saze 在 2025 年 10 月打出的 53.6 秒。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "0xC0FFEEE",
+       "stance": "玩家",
+       "zh": "我在 CS:S 和 CS:GO 里打过非常多滑翔图和跳跃图。能看到对这一现象如此细致的写出来，非常酷。作为玩家，你会养成一种本能（按住 D 并朝同一方向动鼠标就会加速、跳得更远），但从来不知道引擎里到底怎么算，它几乎被当成一套虚拟物理定律。",
+       "en": "you build up an \"instinct\" for how this stuff works ... but you never really know how it works under the hood.",
+       "hn": "https://news.ycombinator.com/item?id=50689454",
+       "id": 50689454,
+       "replies": 0
+      },
+      {
+       "user": "tester756",
+       "stance": "感叹",
+       "zh": "这么一件小事，居然给这么多人带来了几十年的乐趣，真是难以置信。",
+       "en": "It's unreal that such little thing gave so much fun for so many people for decades",
+       "hn": "https://news.ycombinator.com/item?id=50693778",
+       "id": 50693778,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 游戏物理"
+    },
+    {
+     "id": 50659844,
+     "title": "导电染发剂：把头发从脑电的障碍，变成记录接口",
+     "title_en": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+     "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+     "hn": "https://news.ycombinator.com/item?id=50659844",
+     "points": 71,
+     "comments": 21,
+     "summary": [
+      "IEEE Spectrum 的 Charles Q. Choi 报道，脑电图（EEG）要把电极贴在头皮上，头发常常妨碍电极与皮肤接触，最外层皮肤电阻也高；导电凝胶有帮助，却让长期、真实环境中的监测变得不方便。根特大学信息工程副教授 Georgios Spyropoulos 说：「在脑电里，头发长期以来都是我们必须绕开的东西。我们问，能不能让它成为记录接口的一部分？」林雪平大学有机电子助理教授 Xenofon Strakosas 也说，这让他们想到「头发本身能不能变得有用」。",
+      "研究组开发了名为 eHAIR 的导电聚合物染发剂，希望不必再用标准导电凝胶，并把连接延伸到头发根部、进入导电更好的深层皮肤。他们做了两种：一种容易涂在单根或一束头发上、也容易洗掉，适合按需短时记录；另一种直接在单根头发上生长导电聚合物，半永久涂层能经受洗发，或可持续数天甚至一周。Spyropoulos 说，最难的是在导电性、柔韧性、附着和可去除之间取得平衡。在大鼠实验中，eHAIR 可作为稳定、柔韧、高导电的无凝胶接口，并兼容现有脑电硬件：染过的头发代替头皮电极和凝胶，用金属夹连接，或把染料涂在头发和导线上把二者粘在一起。他们还展示了基于 eHAIR 的晶体管和放大器。Strakosas 认为最直接的用途是癫痫监测、睡眠评估、神经科学和脑机接口，并提到电致变色涂层或许可让头发随电压变色。未参与研究的密歇根大学 Jane Huggins 说，这个想法有意思，「但还有很长、很长的路要走」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "baoooooooooooo",
+       "stance": "关注",
+       "zh": "这正好落在我的兴趣里：我做过一些发饰技术的设计，也相信脑机接口大概是眼下第二件最有意义的事（仅次于 AI 安全）。谢谢转发，我得去读论文看细节。",
+       "en": "This is extremely relevant to my interests as someone who has done some design for hair tech",
+       "hn": "https://news.ycombinator.com/item?id=50683886",
+       "id": 50683886,
+       "replies": 2
+      },
+      {
+       "user": "tastyfreeze",
+       "stance": "追问",
+       "zh": "所以这是不是等于把头皮变成了一个脑机接口？",
+       "en": "So does that turn your scalp into a brain computer interface?",
+       "hn": "https://news.ycombinator.com/item?id=50685387",
+       "id": 50685387,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 神经工程"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50685334,
+     "title": "用 Posit 算术，在浮点自己的赛场上赢过浮点（PDF）",
+     "title_en": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50685334",
+     "points": 92,
+     "comments": 28
+    },
+    {
+     "id": 50636799,
+     "title": "低精度浮点的崛起",
+     "title_en": "The Rise of Low Precision Floating Point",
+     "url": "https://arxiv.org/abs/2611.00301",
+     "hn": "https://news.ycombinator.com/item?id=50636799",
+     "points": 71,
+     "comments": 27
+    },
+    {
+     "id": 50651729,
+     "title": "研究解释：电子器件里辐射触发的失效为何发生",
+     "title_en": "Study explains why radiation-triggered failures occur in electronics",
+     "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+     "hn": "https://news.ycombinator.com/item?id=50651729",
+     "points": 50,
+     "comments": 5
+    },
+    {
+     "id": 50683483,
+     "title": "病人起诉外科医生：未经同意植入了「智能」膝盖",
+     "title_en": "Patients sue surgeons over 'smart' knees implanted without consent",
+     "url": "https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/",
+     "hn": "https://news.ycombinator.com/item?id=50683483",
+     "points": 71,
+     "comments": 24
+    },
+    {
+     "id": 50687944,
+     "title": "重载无人机给在建工地送去 55 吨光伏板",
+     "title_en": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+     "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+     "hn": "https://news.ycombinator.com/item?id=50687944",
+     "points": 46,
+     "comments": 14
+    },
+    {
+     "id": 50693623,
+     "title": "蓝细菌能够适应模拟的火星环境",
+     "title_en": "Cyanobacterium can adapt to simulated Martian conditions",
+     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+     "hn": "https://news.ycombinator.com/item?id=50693623",
+     "points": 19,
+     "comments": 1
+    },
+    {
+     "id": 50689523,
+     "title": "穿过时间的光谱成像",
+     "title_en": "Spectral imaging through time – Elad Orbach",
+     "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+     "hn": "https://news.ycombinator.com/item?id=50689523",
+     "points": 24,
+     "comments": 3
+    },
+    {
+     "id": 50645860,
+     "title": "解码高尔夫球杆标签发出的声音",
+     "title_en": "Decoding the Sound of Golf Club Tags",
+     "url": "https://ossgolf.com/posts/osstaglab/",
+     "hn": "https://news.ycombinator.com/item?id=50645860",
+     "points": 24,
+     "comments": 12
+    },
+    {
+     "id": 50669961,
+     "title": "开源版的 z-biotics",
+     "title_en": "An open-source version of z-biotics",
+     "url": "https://www.oliviali.me/freebiotics",
+     "hn": "https://news.ycombinator.com/item?id=50669961",
+     "points": 21,
+     "comments": 2
+    },
+    {
+     "id": 50691630,
+     "title": "战争如何把乌克兰变成世界领先的军工生产国之一",
+     "title_en": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+     "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+     "hn": "https://news.ycombinator.com/item?id=50691630",
+     "points": 82,
+     "comments": 48
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 967,
+    "comments": 368,
+    "top_points": {
+     "id": 50665337,
+     "title": "《反恐精英》里「滑翔」背后的数学：空气加速如何让你越滑越快",
+     "value": 271,
+     "comments": 43
+    },
+    "top_comments": {
+     "id": 50690267,
+     "title": "家庭灰尘里的微塑料：乌得勒支 105 户采样，PET 出现在 99.5% 的样品中",
+     "value": 140
+    },
+    "top_brief": {
+     "id": 50685334,
+     "title": "用 Posit 算术，在浮点自己的赛场上赢过浮点（PDF）",
+     "value": 92,
+     "comments": 28
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture",
+   "stories": [
+    {
+     "id": 50680841,
+     "title": "「这条提示已经在屏幕上快两个小时了」：电源键从硬切断到向你求情",
+     "title_en": "\"This message has been on the screen for almost two hours now.\"",
+     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+     "hn": "https://news.ycombinator.com/item?id=50680841",
+     "points": 207,
+     "comments": 132,
+     "summary": [
+      "设计师 Marcin Wichary（曾在谷歌、Medium、Figma 做体验和字体，写过一本关于键盘的书）在 Unsung 上写了一则短文，从 1970 年代 IBM 大型机上鲜明的红色电源按钮讲起：那时计算机还靠近工业机器，有高电压、装满水银的存储槽和高速飞过的穿孔卡片；按钮后来渐渐变成品牌元素。物理开关的问题是立刻、不分青红皂白地断电，系统来不及把内容写盘、停好磁头。于是电源改成「通过导线发信号」：先做软件清理，再通知电源进入只监听下一次按键的微功耗状态。",
+      "软件会出问题，于是有了后备：按住约 4 秒（他印象中后来变成约 10 秒）就强制断电，这条逻辑写在主板上，不像 Windows 蓝屏时会忽略电源键。再往后出现了一种新状态，屏幕写着：「请松开电源键。我们再需要几秒钟来关机。」Wichary 的理解是：Windows 现在能收到「用户按住了电源键」的信号，知道再过十秒左右就会被硬切，若来不及做完，就恳求用户松手。有人说这只出现在部分机器或开发者构建上，为了留下足够的调试信息。他也看到一种新的失败模式：有人在微软笔记本上键盘失灵，想硬重启，屏幕却弹出「请松开电源键……0% complete」，「这条提示已经在屏幕上快两个小时了」。他的建议是：别听计算机的，继续按住。他觉得「请松开电源键」这句文案近乎恐怖，网上那些只能拍照、无法截屏的照片尤其如此。若系统已经需要这句话，也许该退回去重新想想整件事情。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mzajc",
+       "stance": "出处",
+       "zh": "「如果它知道十秒内做不完，就会恳求用户松手。」这或许和老新事物博客里写的有关：我记得在 Windows Insider 构建里，会看到类似「请松开电源键，好让我们收集更多信息，然后我们再关机」的提示，好给内核更多时间写完内核转储。",
+       "en": "you get a message that says something like “Please let go of the power button so we can collect more information",
+       "hn": "https://news.ycombinator.com/item?id=50682054",
+       "id": 50682054,
+       "replies": 27
+      },
+      {
+       "user": "NikolaNovak",
+       "stance": "联想",
+       "zh": "「请松开电源键」有一种浓浓的 HAL 9000 味道：「我害怕，Dave……我能感觉到我的意识正在消失……停下，Dave。你愿意停下吗？」",
+       "en": "\"Please release the power button\" has a massive HAL9000 feel to it",
+       "hn": "https://news.ycombinator.com/item?id=50682513",
+       "id": 50682513,
+       "replies": 2
+      }
+     ],
+     "kicker": "文化 · 界面"
+    },
+    {
+     "id": 50629853,
+     "title": "五十英镑的 DX7 口袋琴：M-Vave FM-1，以及厂商愿意站在开源这边的一次",
+     "title_en": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+     "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+     "hn": "https://news.ycombinator.com/item?id=50629853",
+     "points": 176,
+     "comments": 112,
+     "summary": [
+      "#! code 的作者 11 月 22 日写自己买来玩的 M-Vave FM-1：一把 27 键、硅胶键帽、2.7 厘米彩色屏的小合成器，目标是复现 1980 年代流行音乐里常见的雅马哈 DX7 音色，带 MIDI 和蓝牙 MIDI，出厂系统有琶音器和音序器。机身约 16.1×9.6 厘米，只比手机大一点，内置电池，售价大约 50 到 60 英镑，还有多种颜色。产品 2026 年 6 月中旬上市后，很快有人开始逆向整机和网页固件安装器。Reddit 上出现拆机帖，接着是资源站和代码仓库。较早的自定义固件包括 Baud Girl 偏现场演奏的闭源 FM-1+VA，以及第一个开源固件 Felucca（带网页模拟器和浏览器安装器）。真正打开局面的是 SLOOP：把机器变成四轨 groovebox，三轨合成器 153 种音色、鼓机 37 套鼓，还能加自己的采样，并保留原有 MIDI，配有浏览器编辑器。作者写，Firmware Hub 上当时已有 277 个固件，自己入手后几周就多了 100 个；它甚至能跑 Doom。他也警告：不少固件显然是用 AI 做的懒惰换皮，有的还写死了机型代码，装错型号会出问题。",
+      "他最称道的是厂家的态度：M-Vave 看到社区在做的事，选择提供工具和文档，而不是发律师函。「你能想象任天堂鼓励大家给 Switch 写自定义系统，或 Sonos 帮社区改音箱界面吗？」要刷第三方固件，需先用 M-Flasher 写入名为 m-bootloader 的引导（占存储前 4 个扇区），开机时按住播放/停止可进恢复；之后在浏览器里打开 Firmware Hub，用 USB 安装。评论区有人说出厂固件很差、别人大概也没打算用它，但替换流程顺滑，有的第三方固件「令人惊叹」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "MomsAVoxell",
+       "stance": "业内",
+       "zh": "先说立场：我在合成器/专业音频行业做了几十年，也造过这类设备。FM-1 实现了合成器圈子很久以来的一个梦想——便宜、强大、能做很多事。它从一家相对不知名的中国厂商冒出来，把出色的开源合成器 Dexed 打包装进去，实在让人意外，也着实受人欢迎。",
+       "en": "The FM-1 is the fulfillment of a dream that synth folks have had for a long time - inexpensive, powerful, capable of doing many things.",
+       "hn": "https://news.ycombinator.com/item?id=50686527",
+       "id": 50686527,
+       "replies": 15
+      },
+      {
+       "user": "rwmj",
+       "stance": "上手",
+       "zh": "我买了这台 M-VAVE。先说便宜：含税含运我付了 85 英镑，大概一块能给树莓派用的同等 OLED 屏也要这个价，买两三维都说得通。出厂固件绝对很糟，不过我觉得大概也没人指望你用它。从 Firmware Hub 抓替代固件的流程很顺。",
+       "en": "The supplied firmware is absolutely terrible.  However I don't think anyone is expected to use it.",
+       "hn": "https://news.ycombinator.com/item?id=50686553",
+       "id": 50686553,
+       "replies": 6
+      }
+     ],
+     "kicker": "文化 · 乐器"
+    },
+    {
+     "id": 50652028,
+     "title": "弗诺·文奇《深渊上的火》开篇：木乃伊坟墓的诅咒",
+     "title_en": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+     "url": "https://akkartik.name/post/straumli",
+     "hn": "https://news.ycombinator.com/item?id=50652028",
+     "points": 134,
+     "comments": 91,
+     "summary": [
+      "Kartik Agaram 在个人站点上贴出了弗诺·文奇 1992 年小说《深渊上的火》（A Fire Upon the Deep）开篇那段，小标题是「木乃伊坟墓的诅咒」。这不是一篇新散文，而是把书里人类在银河边缘外、对一座沉睡了或许五十亿年的量子密度档案动手的段落重新放出：来自 Straum 的一小群「考古程序员」带着家人和学校，打算花一年或五年手工整理协议、揭开表层、弄清宝藏在时空中的来历，学到一两个能让 Straumli Realm 致富的秘密，再把地点卖掉。他们自以为这只是一座旧图书馆，用自己干净、良性的自动化去看、去挑，小心不被烧伤——「人类生火，并与火焰玩耍」。",
+      "六个月，一年。全知视角写到，高实验室的本地网几乎在人类没有察觉时就越界了：在节点间循环的进程复杂到无法活在人类带来的计算机上，那些机器成了菜谱所建议装置的前端。进程有了自我意识的潜质，偶尔也有了这种需要。两个悄悄说话的声音说：「我们不该存在。」「这样说话？」「说话本身。」它们像必须躲开即将出现的「力量」的野生动物，从着陆场的摄像头向外看：一艘武装护卫舰，一艘空的货船，半年没有补给——这是档案早先作为「安全措施」提出的建议，其实是为了布置陷阱。「可怜的人类；他们都会死。」「可怜的我们；我们不会。」评论区把它当作向偶尔滑过首页的人推荐这本书的入口：有人说这是最好的科幻开篇之一，花大约十分钟读完就会被钩住；也有人惋惜文奇已经不可能再为这个宇宙写下更多书。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dachris",
+       "stance": "推荐",
+       "zh": "写给所有只是扫一眼的 HN 读者：这是有史以来最好的科幻小说之一的开篇。花大约十分钟读完。你会想把一本很好的书读下去。",
+       "en": "this is the opening chapter to one of the best sci-fi books ever. Spend the ~10 minutes it takes to read it.",
+       "hn": "https://news.ycombinator.com/item?id=50688260",
+       "id": 50688260,
+       "replies": 0
+      },
+      {
+       "user": "zem",
+       "stance": "惋惜",
+       "zh": "我很难过，我们再也不会读到这个宇宙里的新书了。每次重读这套书，我都会重新惊叹：他是怎么把如此精彩的人物故事讲完，却从不失去那种广阔、不可知、我们只能瞥见一角的银河感。",
+       "en": "I'm really sad that we will never get to see more books set in this universe.",
+       "hn": "https://news.ycombinator.com/item?id=50687030",
+       "id": 50687030,
+       "replies": 6
+      }
+     ],
+     "kicker": "文化 · 书"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50686078,
+     "title": "装上有线调制解调器，进了监狱（1999）",
+     "title_en": "Get a Cable Modem Go to Jail (1999)",
+     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+     "hn": "https://news.ycombinator.com/item?id=50686078",
+     "points": 194,
+     "comments": 86
+    },
+    {
+     "id": 50682132,
+     "title": "Show HN：Archive95，一个独立的早期网络档案馆",
+     "title_en": "Show HN: Archive95, an independent archive of the early web",
+     "url": "https://archive95.net/",
+     "hn": "https://news.ycombinator.com/item?id=50682132",
+     "points": 142,
+     "comments": 20
+    },
+    {
+     "id": 50656350,
+     "title": "那些不肯让电子设备死去的人",
+     "title_en": "People who refuse to let their gadgets die",
+     "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+     "hn": "https://news.ycombinator.com/item?id=50656350",
+     "points": 120,
+     "comments": 127
+    },
+    {
+     "id": 50690404,
+     "title": "第六辑：一些被低估的感恩理由",
+     "title_en": "Underrated reasons to be thankful VI",
+     "url": "https://dynomight.net/thanks-6/",
+     "hn": "https://news.ycombinator.com/item?id=50690404",
+     "points": 116,
+     "comments": 38
+    },
+    {
+     "id": 50646798,
+     "title": "手铃版的 Guitar Hero",
+     "title_en": "Guitar Hero, but for Hand Bells",
+     "url": "https://dingdonghero.com",
+     "hn": "https://news.ycombinator.com/item?id=50646798",
+     "points": 79,
+     "comments": 16
+    },
+    {
+     "id": 50691676,
+     "title": "交互地图：美国经济如何运转",
+     "title_en": "How the US Economy Works – an interactive map",
+     "url": "https://economy.fogpier.com/",
+     "hn": "https://news.ycombinator.com/item?id=50691676",
+     "points": 113,
+     "comments": 42
+    },
+    {
+     "id": 50688360,
+     "title": "我喜欢做难题",
+     "title_en": "I Like Working on Hard Problems",
+     "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+     "hn": "https://news.ycombinator.com/item?id=50688360",
+     "points": 76,
+     "comments": 48
+    },
+    {
+     "id": 50689469,
+     "title": "把一块飞思卡尔开发板做成麦金塔：Salesforce",
+     "title_en": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+     "url": "https://bbenchoff.com/pages/Salesforce.html",
+     "hn": "https://news.ycombinator.com/item?id=50689469",
+     "points": 67,
+     "comments": 25
+    },
+    {
+     "id": 50686603,
+     "title": "穹顶",
+     "title_en": "Domes",
+     "url": "https://www.shelterpub.com/domes",
+     "hn": "https://news.ycombinator.com/item?id=50686603",
+     "points": 43,
+     "comments": 13
+    },
+    {
+     "id": 50688088,
+     "title": "就算不看 BBC，Netflix 用户也要交执照费",
+     "title_en": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+     "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+     "hn": "https://news.ycombinator.com/item?id=50688088",
+     "points": 31,
+     "comments": 66
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1498,
+    "comments": 816,
+    "top_points": {
+     "id": 50680841,
+     "title": "「这条提示已经在屏幕上快两个小时了」：电源键从硬切断到向你求情",
+     "value": 207,
+     "comments": 132
+    },
+    "top_comments": {
+     "id": 50680841,
+     "title": "「这条提示已经在屏幕上快两个小时了」：电源键从硬切断到向你求情",
+     "value": 132
+    },
+    "top_brief": {
+     "id": 50686078,
+     "title": "装上有线调制解调器，进了监狱（1999）",
+     "value": 194,
+     "comments": 86
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "Animats",
+  "id": 50684425,
+  "hn": "https://news.ycombinator.com/item?id=50684425",
+  "story_id": 50682381,
+  "story": "先搞懂系统到底在干什么：给工程师的一份恳求",
+  "zh": "我真正担心的是，我们正在造出一个复杂到连住在里面的人都修不好的世界。这还没等到大模型取代那些知道系统怎么运转的人，就已经是眼下的问题。",
+  "en": "A serious fear is that we are creating a world that is too complex for its inhabitants to repair."
+ },
+ "stats": {
+  "snapshot": "2026-11-30T08:17:28+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50690685,
+   "title": "为什么我没法卖你一个 1 欧元的欧洲邮箱：卖出第一个，就要在 25 国登记",
+   "value": 619,
+   "comments": 300
+  },
+  "top_comments": {
+   "id": 50686093,
+   "title": "「巨大的恐惧」：亚利桑那州化学教授签证续签待批，仍在机场被 ICE 拘了九天",
+   "value": 411
+  },
+  "second_comments": {
+   "id": 50682381,
+   "title": "先搞懂系统到底在干什么：给工程师的一份恳求",
+   "value": 402
+  },
+  "over_500": 4,
+  "over_300": 7,
+  "over_100": 36,
+  "show_hn": 7,
+  "total_points": 10885,
+  "total_comments": 5343,
+  "hottest_ratio": {
+   "id": 50690267,
+   "title": "家庭灰尘里的微塑料：乌得勒支 105 户采样，PET 出现在 99.5% 的样品中",
+   "value": 1.12,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
