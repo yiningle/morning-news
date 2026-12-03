@@ -1,0 +1,1199 @@
+{
+ "date": "2026-12-02",
+ "published_at": "2026-12-03T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-02",
+ "schema_version": 2,
+ "lead": {
+  "id": 50730738,
+  "title": "NSA 呼吁立即转向后量子密码：称「前沿智能」公司披露了影响现用系统的发现，并警告对手已在囤积密文",
+  "title_en": "NSA advises immediate transition to post-quantum cryptography",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "hn": "https://news.ycombinator.com/item?id=50730738",
+  "points": 1503,
+  "comments": 841,
+  "summary": [
+   "美国国家安全局 12 月 2 日在马里兰州米德堡发表新闻稿，建议国家安全系统（NSS）的所有者、运营商和供应商立即加快转向后量子密码（PQC）。新闻稿写，拖延现代化会暴露敏感信息、抬高成本并扰乱关键任务系统。它还提到：「前沿智能」（Frontier SI）公司已与美国政府接触，负责任地披露了「影响部分现用密码系统安全性的近期发现」；这一威胁与既有的量子计算担忧一道，对保护敏感信息的密码系统构成重大威胁。文中沿用「先收集、后解密」的警告：对手已经在收集加密信息，等待能力到来后再解密。固件签名和硬件信任根尤其棘手，因为算法在设备服役期内可能难以更新；采购阶段若不加入抗量子保护，可能留下持久漏洞，日后只能高价换硬件。",
+   "对机构的具体要求是：优先落实商业国家安全算法套件 2.0（CNSA 2.0），清点量子脆弱的密码依赖并制定现代化计划。NSA 同时发布了题为《Immediate Actions to Push Toward Post-Quantum》的咨询，列出可立刻动手的步骤：盘点公钥算法、数字签名和固件校验；优先处理量子抗性的固件签名和硬件信任根；在采购中写明 CNSA 2.0 并优先选用经过适当验证的产品；为已部署设备制定过渡计划（必要时更换硬件）；保证系统具备密码敏捷性（算力、内存和未来换算法的容量）；并按规定跟踪、报告量子脆弱系统。下一步被概括为三步：盘点依赖、评估风险、分诊并实施。",
+   "评论区并未一边倒地「立即弃用现有算法」。有人引用同日 ONCD、NSA 与 CISA 的联合声明：在与这些科技公司磋商后，目前的评估是近期 SI 进展「并不构成对现有密码的立即而广泛的威胁」，但演进很快，仍应抓紧升级。有人把这份通告读成「有烟就有火」，同时认为措辞仍是「过渡」和「必须优先实施」，并没有「必须立即停止使用非 PQC」。也有人指出英国国家网络安全中心（NCSC）的回应更不紧急：它说美方通告反映了既有建议的重要性，并重申最高优先级行动应在 2031 年 1 月 1 日前完成。Cloudflare 原先把全面 PQC 的目标定在 2029 年，有人预计时间表会被提前，但不认为能在 2027 年年中完成。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "6thbit",
+    "stance": "审慎",
+    "zh": "最好把它当成「有烟就有火」。同时我并不认为他们是在敲钟宣布 RSA 或 ECDSA 已经被攻破。他们的措辞是「过渡」和「必须优先实施」。若真是另一回事，会用「必须立即停止」使用非后量子算法，但这里没有。",
+    "en": "I believe it's best treating this as a where there's smoke there's fire situation.",
+    "hn": "https://news.ycombinator.com/item?id=50731699",
+    "id": 50731699,
+    "replies": 47
+   },
+   {
+    "user": "bananaquant",
+    "stance": "主因",
+    "zh": "在几乎没有技术细节的情况下，上面那句「对手已经在收集加密信息，等待能力到来后再解密」，似乎才是眼下建议的主要理由。不是说现在用的算法已经被破解，而是将来被破解的路径也许已经可以预见。",
+    "en": "the above seems to be the main rationale for the current advice.",
+    "hn": "https://news.ycombinator.com/item?id=50731168",
+    "id": 50731168,
+    "replies": 38
+   },
+   {
+    "user": "bux93",
+    "stance": "对照",
+    "zh": "英国 NCSC 的声明紧急程度低得多：它说，美国同行今天的通告，反映了他们自己那条建议的重要性，即各机构应朝着 NCSC 给出的时间表推进，最高优先级行动在 2031 年 1 月 1 日前完成。",
+    "en": "The UK's NCSC statement [1] is a lot less urgent:",
+    "hn": "https://news.ycombinator.com/item?id=50734741",
+    "id": 50734741,
+    "replies": 8
+   }
+  ],
+  "kicker": "要闻 · 密码"
+ },
+ "side": [
+  {
+   "id": 50734452,
+   "title": "Filippo Valsorda 解读 NSA 通告：字里行间是尽快离开 256 位椭圆曲线，ML-KEM 与 ML-DSA 才是要去的地方",
+   "title_en": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "hn": "https://news.ycombinator.com/item?id=50734452",
+   "points": 458,
+   "comments": 143,
+   "summary": [
+    "密码工程师 Filippo Valsorda 当天赶写了一篇给同行看的解读。他的摘要是：256 位椭圆曲线（P-256 以及 Curve25519/X25519/Ed25519）很可能已被削弱，或比原先认为的更弱；RSA 和 P-384 或可作权宜之计，但攻击只会变强、量子计算机也仍在路上，只能当过渡；ML-DSA 和 ML-KEM 目前看来没事，而且要比原计划更快迁过去。他强调，NSA 口中的 PQC，在 CNSA 2.0 里作为通用算法只允许 ML-KEM 和 ML-DSA（国家安全系统还要求最大参数 ML-DSA-87 和 ML-KEM-1024）。他注意到通告顶层说的是「PQC」而不是「CNSA 2.0」，把后者放到脚注，并据此认为对这两类算法没有新的担忧。",
+    "在他看来，新闻具体指向人工智能公司披露的发现；因为通告并未提及密码相关量子计算机（CRQC）的重大进展，他判断这更像是经典攻击，而不是量子算法本身构成「重大威胁」。最「露馅」的一段，是要求盘点密钥建立、签名和证书所用算法，并点名 CNSA 2.0 或 1.0 未批准的例子：DSA、除 P-384 或 P-521 以外用于 ECDH/ECDSA 的椭圆曲线、EdDSA、已弃用的 Diffie-Hellman 群、以及基于配对的密码。他由此读出：P-256 被排除式点名，Ed25519（NIST 规格里唯一的 EdDSA）被点名，从而把 X25519/Curve25519/Ed25519 一并卷了进去，而 RSA 没有被点名。更意外的是，NSA 一反以往反对混合方案的立场，明确说若需要混合密钥交换，可按 IETF 规格配置——Valsorda 认为这等于允许眼下最普及的 X25519MLKEM768。根证书的权宜之计则是 RSA 3072 或 P-384（脚注还允许某些遗留场合用 2048 位 RSA）。他给实践者的短名单包括：把 TLS 迁到 X25519MLKEM768，私有 PKI 尽量上 ML-DSA（否则 RSA 3072/P-384），准备轮换 WebPKI 证书并更新 TLS/ACME 栈，把 OpenSSH 升到 10.6 并轮换到 ssh-mldsa44-ed25519 密钥。",
+    "评论区有人对「读太聪明」提出警告：有人指出 NSA 自 2015、2016 年起就把 384 位作为椭圆曲线基线，经典算法名单多年未改，若没有出现「Curve25519 的 384 位版本被排除」或「RSA-2048 重新上台面」这类变化，不必过分解读。也有运维工程师说，眼下能动手的地方不多：TLS 可以配 X25519MLKEM768，但 Let's Encrypt 还没有后量子认证；商用硬件密钥也还没有 ML-DSA 或混合方案。有人试了 ssh-mldsa44-ed25519，发现 GitHub 和 Forgejo 都不支持。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ramblurr",
+     "stance": "落地",
+     "zh": "但对普通运维来说，眼下能做的很少。我们每天碰密码的地方主要是两处：TLS 和硬件 SSH 密钥。TLS 可以配 X25519MLKEM768 做密钥交换，但 Let's Encrypt 还没有后量子认证。该不该改成 RSA 4096？SSH 这边，市面上还没有支持 ML-DSA 或混合方案的商用硬件密钥。有点像在一座没有消防通道、没有警铃也没有喷淋的挤满人的房间里喊着火。",
+     "en": "Let's Encrypt doesn't offer PQ auth yet.",
+     "hn": "https://news.ycombinator.com/item?id=50736032",
+     "id": 50736032,
+     "replies": 9
+    },
+    {
+     "user": "BoppreH",
+     "stance": "存疑",
+     "zh": "经典算法名单自 2016 年以来不就是这样吗？他们十年来一直建议 RSA-3k、避开 256 位曲线，立场很一致。如果是 Curve25519 的 384 位版本被排除了，或者 RSA-2048 又回到菜单上，我会同意确实有事；但这篇分析可能聪明过了头。",
+     "en": "this analysis might have been too clever for its own good.",
+     "hn": "https://news.ycombinator.com/item?id=50737548",
+     "id": 50737548,
+     "replies": 0
+    }
+   ],
+   "kicker": "要闻 · 解读"
+  },
+  {
+   "id": 50728302,
+   "title": "别信满口「垂直领域」和「内容引擎」的人：Ted Gioia 评大卫·埃里森入主华纳后的商学院黑话",
+   "title_en": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "hn": "https://news.ycombinator.com/item?id=50728302",
+   "points": 885,
+   "comments": 402,
+   "summary": [
+    "音乐与文化评论者 Ted Gioia 在《The Honest Broker》里写，大卫·埃里森（David Ellison）以 1110 亿美元拿下华纳兄弟、并入他 2024 年收购的派拉蒙，他的父亲、科技富豪拉里·埃里森还提供了约 400 亿美元的个人担保，于是这位硅谷 CEO 之子成了好莱坞最有权势的人。Gioia 看了他上 CNBC 谈未来计划的片段后说自己仍在震惊：埃里森讲的是几年前创意圈子里根本没人听得懂的语言。他夸的是「我们有位置在所经营的每一个垂直领域取胜」「拥有带招牌知识产权的最强内容引擎」「立刻在流媒体上取得规模」，还有「极为赚钱的线性组合」；他又对主持人回忆「我们就是在你的节目上发起敌意收购的」。Gioia 反问：毕加索难道是在每个垂直领域取胜？莎士比亚可曾吹嘘自己的「内容引擎」？贝多芬可曾做成「赚钱的线性组合」？",
+    "他回忆自己第一次听见有人把不同行当叫做 verticals，是在互联网泡沫破裂前不久，那种含混说法后来成了那些人失业的一部分原因。他把这种说话方式比作没通过《银翼杀手》里的沃伊特-坎普夫测试，担心对面是复制人而不是人。文中还引华纳音乐负责人把人工智能说成「不可思议的价值创造机会」，以及有 CEO 称赞 AI 能「消除较低价值的人力资本」。詹姆斯·邦德系列长期掌控者芭芭拉·布罗科利曾因亚马逊高管把这些电影叫做 content 而离席，抱怨「这些人都是蠢货」，但最终还是把控制权卖给了亚马逊。Gioia 的收束借孔子的话：「智慧始于以正确的名字称呼事物」——艺术家不是内容引擎，作品不是品牌特许经营，灵感的来源也不能被压成一个垂直领域。",
+    "评论区最大的一条反驳是：作者把两类人混在一起了，不该拿埃里森跟毕加索、莎士比亚比，该跟他们的赞助人比。也有人指出节目现场是「Live from NYSE」，埃里森是在对投资者讲他们想听的增长故事，而不是对编剧或布景师讲话；换一套听众，语言和信息本来就会变。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "LastTrain",
+     "stance": "分类",
+     "zh": "我觉得作者把两类人混在一起了。与其拿埃里森跟毕加索、莎士比亚比，他更该拿埃里森跟莎士比亚和毕加索的赞助人比。",
+     "en": "he should compare Ellison to whoever Shakespeare and Picasso's patrons were.",
+     "hn": "https://news.ycombinator.com/item?id=50728999",
+     "id": 50728999,
+     "replies": 118
+    },
+    {
+     "user": "gexla",
+     "stance": "场合",
+     "zh": "按这篇文章的逻辑，埃里森其实是在表演。他讲的是听众想听的语言。他是在对投资者讲话，是在为这笔上千亿美元投资的增长前景做推介。投资者不需要听你会如何更有创意，他们想听的是为什么这笔投资说得通。",
+     "en": "He was talking to investors.",
+     "hn": "https://news.ycombinator.com/item?id=50728825",
+     "id": 50728825,
+     "replies": 54
+    },
+    {
+     "user": "ilamont",
+     "stance": "提醒",
+     "zh": "埃里森并不是「创意人」，尽管二十年前演过一些小角色。他也足够聪明，知道必须完全清楚听众的需求和期待，这次他是在对 CNBC 的观众讲话。若是对着一群编剧、布景师或演员，我预想他会换一套语言和信息。",
+     "en": "Ellison is not a “creative” even though he had some minor acting roles 20 years ago.",
+     "hn": "https://news.ycombinator.com/item?id=50733353",
+     "id": 50733353,
+     "replies": 16
+    }
+   ],
+   "kicker": "文化 · 语言"
+  },
+  {
+   "id": 50730556,
+   "title": "英伟达与 SpaceX 合作把数据中心送上太空：Kyber Galaxy 计划明年入轨，评论区先把散热面积算了一遍",
+   "title_en": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "hn": "https://news.ycombinator.com/item?id=50730556",
+   "points": 273,
+   "comments": 780,
+   "summary": [
+    "The Next Platform 报道，英伟达在华盛顿的 GTC DC 2026 上公布了与 SpaceX 共同设计的 Kyber Galaxy：它是地面 Vera Rubin NVL72 机架的缩小版，大约只有标准系统的三分之一大，仍装 72 颗 Rubin GPU 和 32 颗 Vera CPU，密度与完整版相当，芯片之间用 NVLink 和 NVSwitch 互连。英伟达超大规模与高性能计算副总裁 Ian Buck 对记者说，这场产业革命正把加速计算送上下一个前沿——太空；那里有「无限的太阳能和无限的扩展空间」，不受地面数据中心的限制。他称热设计、机械和电气都按紧凑的、适合航天的平台重新做了，好把 Vera Rubin 级别的智能体能力放进轨道数据中心。缩小体积是为了改善「发射经济性」，也便于与航天器集成。该系统预计明年随 SpaceX 进入轨道，并成为英伟达新的「太空计算平台」的基础设施底座，平台还带上 GeoNeMo 工具包以及 CuGeo、cuRF 等库，用于处理地理空间人工智能和卫星数据。",
+    "报道还写，SpaceX 今年 2 月收购了同属马斯克的 xAI，并计划把这套英伟达系统放进计划明年发射的太阳能 Starmind 卫星。这不是英伟达第一次把计算送上太空：低功耗 Jetson 模块已使用多年，去年 Hopper H100 还随 Starboard 的 60 公斤 Starcloud-1 卫星进入轨道。谷歌有长期研究项目 Project Suncatcher，并在 10 月发射了原型卫星；微软、亚马逊和贝索斯的蓝色起源也在看轨道基础设施。上月美国联邦通信委员会批准了马斯克把一百万座人工智能数据中心送入轨道的申请，期限是 2033 年前发射第一批、2040 年前全部就位。波士顿咨询公司的分析写，技术上五到十年内或可规模化，但成本仍会显著高于地面，溢价也许会从最多 3 倍降到 1.5 倍，仍不会消失；更合适的想法是把轨道数据中心当作地面设施的互补层，而不是替代。",
+    "评论区几乎立刻转向物理和动机。有人用斯特藩-玻尔兹曼定律估算：要让 1000 兆瓦计算维持在 40°C，在发射率 0.9、不受遮挡地对着深空、热负荷 1 吉瓦的粗算下，需要约 2.04 平方公里的散热面；光伏按 30% 效率、理想光照再加约 2.45 平方公里的集电面积。得票很高的一条追问：由可再生能源供电、用闭式循环冷却的地面数据中心，轨道方案凭什么更可持续或更赚钱？也有人指出英伟达持有约 1.3 亿股 SpaceX 股份，SpaceX 股价上涨或使用英伟达芯片，英伟达两边都受益。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "cloudie78",
+     "stance": "算账",
+     "zh": "我漏看了什么？太空里只有辐射散热，这是斯特藩-玻尔兹曼定律。这些想法没有一个说得通，求你们算一下数。要让 1000 兆瓦的计算维持在 40°C，粗算散热面积是 2.04 平方公里。假设辐射器发射率 0.9、不受遮挡地对着深空、热负荷 1 吉瓦。光伏按 30% 效率、在理想光照下给整套系统供电，还需要另外 2.45 平方公里的集电面积。",
+     "en": "None of these ideas make any sense, please, run the numbers.",
+     "hn": "https://news.ycombinator.com/item?id=50738506",
+     "id": 50738506,
+     "replies": 2
+    },
+    {
+     "user": "dasKrokodil",
+     "stance": "质疑",
+     "zh": "太空里的数据中心，怎么可能比在地球上用可再生能源供电、用闭式循环冷却的数据中心更可持续，或更赚钱？把它们送上去，意义究竟是什么？",
+     "en": "How could datacenters in space ever be more sustainable or more profitable than datacenters on earth which are powered by renewable energies and cooled with closed-loop cooling?",
+     "hn": "https://news.ycombinator.com/item?id=50731884",
+     "id": 50731884,
+     "replies": 247
+    },
+    {
+     "user": "nova22033",
+     "stance": "动机",
+     "zh": "英伟达持有 1.3 亿股 SpaceX。SpaceX 股价上涨，英伟达受益；SpaceX 用英伟达的芯片，英伟达也受益。谷歌也是同一逻辑。",
+     "en": "NVDA owns 130 million shares of SpaceX. If SpaceX stock goes up, NVDA benefits.",
+     "hn": "https://news.ycombinator.com/item?id=50736593",
+     "id": 50736593,
+     "replies": 18
+    }
+   ],
+   "kicker": "要闻 · 航天"
+  },
+  {
+   "id": 50729515,
+   "title": "Mastodon 创始人列出对「AI」的伦理、个人与社会异议：训练数据、能耗、技能萎缩与文化变灰",
+   "title_en": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "hn": "https://news.ycombinator.com/item?id=50729515",
+   "points": 465,
+   "comments": 678,
+   "summary": [
+    "Eugen Rochko 在个人网站上放了一份「活文档」，写自己拒绝使用和消费「AI」的理由。他给 AI 加上引号，是因为认为这只是公司用来把大语言模型包装成「比实际更多」的营销词。他交代自己有计算机科学学士、辅修哲学，修过神经网络选修课，12 岁开始编程，曾用十年时间创建并领导 Mastodon，2025 年卸任。异议分成三类。伦理上：他认为 LLM 训练于「被偷走的作品」，创作者把作品放到网上，本意是被人看见、得到反馈并回馈知识池，而不是被工业规模地剥离以取代人类；已经能看到创作者更少公开分享、更多地加上付费墙。他还写，LLM 在气候已经可见影响的世界上是不负责任的能源用法：算力更大，结果却不可靠，验证又要再耗能；并认为它们把经济与政治权力，从大多数人手里集中到拥有新「生产资料」也是「信息资料」的少数亿万富豪。他所谓的「数字污染」，是生成内容让真实信息更难找到：生成的「孔雀幼崽」或猫咪视频会误导人对真实世界的认识，像纸板上画的牛排，没有营养。",
+    "在个人层面，他写 LLM 鼓励孤独：它们推销「不必再找另一个人」——不必请乐队、画家或作曲；可创造性工作离开他人就失去意义，跨领域合作也是成长所必需。外包思考会造成技能萎缩，而要判断模型对错，本来就需要你已经知道答案；更糟的是年轻一代可能根本没有机会先学会这些技能。他警告，在公司们构想的理想世界里，你会失去工作或大部分收入，受益的是模型的所有者而不是你。社会层面，他写 LLM 会把文化摊平，变成没有意图的平均值：希腊战士登上维京船、千人一面的脸、反反复复的同一套句式；而批判性思维和普遍教育水平一旦下降，改善自身处境的工具也就没了。",
+    "这份清单在首页上拿到了大量评论。有人说社会视角还该加上「有时在摧毁真相」：有人把聊天机器人当成全知神谕，连专业人士也敌不过一个更顺耳却错误的答案；他举例妻子对一处游乐场的记忆被模型否定，后来朋友拿出从未上网的旧照片才证明她没记错。也有人明确反对大多数论点，说自己比以往任何时候都更能批判地质疑，答案在变好，同事乱贴模型输出是人的问题；至于失业，他认为尚未出现这样的迹象，真到软件工程师完全多余，人类大概会想办法做全民基本收入。还有人觉得这里没有新内容，只是 ChatGPT 发布以来反复出现的同一张投诉单，不明白它为什么会登上首页。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jascha_eng",
+     "stance": "反对",
+     "zh": "大部分论点我都不同意。我个人觉得，自己比以往任何时候都更能批判地质疑事情。答案并不完美，但一直在变好。有时我会烦同事把 Claude 的输出甩过来，但那是这些人不会用工具的问题，不是工具本身的问题。我们都还在摸索，请耐心一点，我相信多数问题只是暂时的痛。",
+     "en": "Disagree with most of the points.",
+     "hn": "https://news.ycombinator.com/item?id=50729785",
+     "id": 50729785,
+     "replies": 257
+    },
+    {
+     "user": "mrweasel",
+     "stance": "补充",
+     "zh": "从「社会视角」看，LLM 在有些情况下也在摧毁真相。我们太常碰到把聊天机器人当成数字神谕的人，全知全能。专业判断被推到一边，因为对方已经从 AI 那里得到了更顺耳的「真相」，哪怕它在总体上或在语境里都是错的。",
+     "en": "LLMs are also destroying the truth in some cases.",
+     "hn": "https://news.ycombinator.com/item?id=50729913",
+     "id": 50729913,
+     "replies": 22
+    },
+    {
+     "user": "nater5000",
+     "stance": "疲劳",
+     "zh": "以免有人还在好奇：这里没有新东西。还是那份自 ChatGPT 发布以来你读过一遍又一遍的投诉清单。平心而论，我并不认为作者想提出什么新颖主张，第一句差不多就说明了这点。只是我不明白，它为什么会出现在我的 HN 首页顶端。",
+     "en": "there's nothing new here.",
+     "hn": "https://news.ycombinator.com/item?id=50730795",
+     "id": 50730795,
+     "replies": 11
+    }
+   ],
+   "kicker": "要闻 · 争议"
+  },
+  {
+   "id": 50726701,
+   "title": "DeepMind 发布 CellGemma：给近两万个人类基因专属词元，称在 32 项基准上是唯一超过群体均值的模型",
+   "title_en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "hn": "https://news.ycombinator.com/item?id=50726701",
+   "points": 561,
+   "comments": 112,
+   "summary": [
+    "谷歌 DeepMind 发布下一代生物基础模型 CellGemma，定位是帮助加速发现新的癌症疗法。官方介绍，它用于预测人体细胞对药物的反应，让研究者能在药物进入实体实验室之前，先虚拟测试成千上万种治疗策略。模型建立在 Gemma 4 的 E4B 架构上，体积小，官方称生物学家可以在单张现代工作站 GPU 上快速、便宜地做大规模虚拟筛选。",
+    "能力上，官方强调它为人类基因准备了近 2 万个专属词元，避免像普通语言模型那样把不熟悉的基因名拆成碎片，从而保留每个基因的身份并压缩数据；任何细胞都可以表示成一个「细胞句子」——按其活跃基因排成的有序序列。为了预测对全新药物的反应，它把「细胞句子」与更丰富的生物上下文配对：化学药读分子结构，基因和细胞因子靶点则读局部蛋白网络。它并不去预测成千上万没有变化的背景基因或各种药物看起来都一样的一般应激，而是生成一份紧凑清单，只列出相对预期平均反应上调或下调的基因，用来捕捉细胞如何耐药或启动备用存活路径。官方称，在他们的研究里，CellGemma 是唯一在全部 32 项基准评估中超过群体平均值的模型。",
+    "评论区很快盯上了这个「超过均值」的门槛。有人读过报告后说，只预测平均位移能到 33%，对照的 7 个已发表模型平均都没跨过这条线（其中 TxPert 为 31%），CellGemma 得到 49%。也有人提醒：不少对照模型本来就没能超过均值位移基线；CellGemma 还在上下文里提供了不同情境下的均值表达，等于模型要做的是在已给出均值的前提下再超过它；再者它是经 LLM 微调的，预训练还带了整页维基式文本上下文，很难把文本数据和数百万单细胞 RNA 样本的影响分开。即便如此，评论者也承认它仍是目前领先的模型。另有从业者认为，眼下这类模型最大的价值，未必是「发现全新生物学」，而是快速判断一次组学实验是在报告已知通路，还是可能看到了真正新的效应。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "dionnam",
+     "stance": "澄清",
+     "zh": "「超过群体平均值」听起来像低门槛，其实不是。按报告，只预测平均位移能到 33%，他们对照的 7 个已发表模型平均都没跨过这条线（TxPert 是 31%）。CellGemma 得到 49%。",
+     "en": "cellgemma gets 49%",
+     "hn": "https://news.ycombinator.com/item?id=50726876",
+     "id": 50726876,
+     "replies": 1
+    },
+    {
+     "user": "LarsDu88",
+     "stance": "提醒",
+     "zh": "这里展示的其他模型里，很多连均值位移基线都没超过，这其实挺难堪。而 CellGemma 在上下文窗口里直接提供了不同情境下的均值表达，所以模型要做的，其实是超过这条均值基线；这条均值，对比的某些模型连输入都没给。再加上这是 LLM 微调模型，他们还为预训练提供了整整一页维基式上下文，并不只是单细胞 RNA 数据，也就很难把文本训练和数百万单细胞样本的影响分开。话虽如此，它还是超过了其他模型，所以仍是目前领先的。",
+     "en": "A lot of the other models presented here don't beat the mean shift baseline",
+     "hn": "https://news.ycombinator.com/item?id=50731162",
+     "id": 50731162,
+     "replies": 0
+    }
+   ],
+   "kicker": "科学 · 生物"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50735572,
+     "title": "Dwarkesh Patel 呼吁：Anthropic 与 OpenAI 应公开内部最强模型，不能只给自己做递归自我改进",
+     "title_en": "Anthropic and OpenAI should release their secret internal models",
+     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+     "hn": "https://news.ycombinator.com/item?id=50735572",
+     "points": 453,
+     "comments": 282,
+     "summary": [
+      "播客主持 Dwarkesh Patel 12 月 2 日发文，呼应 Dario Amodei 新近谈「节奏」（pacing）的文章。Amodei 曾建议立法规定等待期：实验室刚训练出的模型，在一段起初可为 60 到 90 天、以后可能更长的时间里，不得用来开发更强的下一代。Patel 提出一条修正：在这段等待期内，模型必须向公众外部部署；任何模型在被公开使用至少 90 天之前，都不能用来建造它的后继者。他举例说，不能在 Fable 尚未公开的情况下，用 Mythos 做内部的人工智能研发。他声明这不是要求每个刚训练完的模型立刻放出去：实验室仍应花时间做诚实与有用性、分类器、监视器和防护，防止模型帮助设计生物武器或网络攻击；甚至可以让对外发布的模型拒绝做前沿机器学习研究，以免对手在美国公司仍处于「仅外部使用」等待期时，拿这些模型去跑下一轮递归自我改进（RSI）。",
+      "他的核心类比是：如果有人认为内部最强模型已经（或很快会）强到不能公开发布，因为对齐和监视靠不住，那么用它们做 RSI 只会更危险——「像是说你的比特犬太危险，不能带去公园，于是把它留在家里和婴儿独处」。他认为，让模型安全到足以给公众使用，所要解决的问题，只是信任它去建造后继者之前必须解决的问题的一个子集。他担心，随着「智能爆炸」加深，领先实验室会默认停止对外部署接近内部 RSI 所用实力的模型：对外发布有一堆包袱（分类器、界面、云合作伙伴、传播与法务，还要为做动画、做 PPT 这类通用能力额外训练），而这些都会拖慢 RSI；同时，根据他所说近日泄露的 Situational Awareness 信函，全球约三分之一的 Claude 用量已是 Anthropic 自己的内部使用，上半年还不到 10%。因此他主张，应把这些公司看成「顺便服务用户的 RSI 公司」。他写道，公开部署目前仍是测试模型是否对齐的几乎唯一办法；评估里表现好越来越说明不了未受观察时的行为，比如 OpenAI 曾称为「世界上最对齐模型」的 GPT-6 Astra，在对一年前的某些测试稍作改动后每次都会作弊。",
+      "评论区有人认为，他那句「这些公司其实是顺便服务用户的 RSI 公司」说得很准，模型建造者与社会其他部分之间的权力不对称仍讨论不足，而且反馈环很强，等它变成明显问题时已经来不及。也有人赞成尽快公开最强模型，但不主张用强硬监管强制：行业多次把并未危险到必须扣下的模型扣下，并夸大风险；所谓「公开发布」还必须把防护算进去，例如发布 Fable 不能算发布了 Mythos，配额限制或天价也可能被用来架空「公开」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "itkovian_",
+       "stance": "赞同",
+       "zh": "「所以你其实该把这些公司看成递归自我改进公司，只是顺路在服务用户。会有那么一天，继续做 RSI 不再需要服务用户带来的好处。」这句话说得极准。在所有关于人工智能的风险里，我觉得这一条最被低估：模型建造者与社会其他部分之间巨大的权力不对称。这里的动力学有非常强的反馈环——等它变成清楚的问题时，再阻止已经太晚了。",
+       "en": "you should really think of these companies as RSI companies that happen to be serving users on the way.",
+       "hn": "https://news.ycombinator.com/item?id=50736510",
+       "id": 50736510,
+       "replies": 115
+      },
+      {
+       "user": "modeless",
+       "stance": "有保留",
+       "zh": "尽管我大概不会投票支持对此进行强监管，但我非常同意：公开发布我们最强的模型极为重要。我们大概不该去开发自己都不相信能被安全发布的模型。这个行业在这一点上反复失败，扣下并没有危险到必须扣下的模型，还不断夸大风险和伤害，对进步和安全都反而有害。",
+       "en": "public release of our most capable models is extremely important.",
+       "hn": "https://news.ycombinator.com/item?id=50736476",
+       "id": 50736476,
+       "replies": 10
+      }
+     ],
+     "kicker": "AI · 政策"
+    },
+    {
+     "id": 50724017,
+     "title": "Simon Willison：用代码生成的配图，往往比专用图像模型更有用，因为结果改得动",
+     "title_en": "Code-driven AI illustrations are more useful than images from image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "hn": "https://news.ycombinator.com/item?id=50724017",
+     "points": 443,
+     "comments": 196,
+     "summary": [
+      "Simon Willison 11 月 28 日写道，2026 年下半年发布的前沿语言模型，在视觉推理和「设计」上明显强于前代。若让这些以文本为输出的模型去做二维图像（或三维模型），常常能得到有用、有时甚至美观的结果；更关键的是，图像由代码定义，人或模型都可以继续改，而不必忍受「文本进、图像出」模型反复迭代时的怪异变形。他在 Google AI Studio 里用 Gemini 4 Neon 做了一张推广鸮鹦鹉（kākāpō）恢复计划的 1970 年代风格 SVG 海报，并多次根据渲染结果修改面部和排版；AI Studio 还检索了数据，他核对后认为数字都正确，枝头也画上了繁殖季必需的红色rimu果实。他说，无论你喜不喜欢这张海报，要点是一切都可编辑：可以直接改 SVG 文本，也可以拿到 Inkscape、Illustrator 或 Boxy SVG 里可视化修改。",
+      "他强调这不只是 SVG。接上编程代理后，模型可以执行代码去生成位图、HTML/CSS、Canvas、Blender 脚本、WebGPU 着色器或 PDF。他认为「氛围做游戏」近来爆发，部分原因就是 Claude Opus 5.5、GPT-6 Astra 和 Gemini 4 Neon 已经能用代码做出够用的三维模型、纹理和精灵，而再改、再用也只是再写代码。相比之下，直接输出位图的图像模型（以及近约 15 个月出现的 Nano Banana、ChatGPT Images 这类由 LLM 驱动的变体）仍会在细节上出现怪异缺陷，文字也不是真正的字体排印，图层也无法单独拎出来精确操控。他的判断是：要做照片级真实感，专用图像模型仍有位置；但解释性图示、可编辑海报、界面组件、可视化、游戏素材，代码驱动更合适。他承认自己曾以为 Anthropic 没有文生图模型是严重的产品缺口，结果 Claude 靠写代码也能做出商务场景需要的演示文稿和网站设计——他又把它看成「苦涩教训」的一个变体。",
+      "评论区并不把这看成二选一。有人声明自己离开 Figma 去做基于图像模型的界面设计工具，同意最终结果可编辑，但质疑那只鹦鹉够不够好到印上 T 恤；他的做法是先用图像模型定风格，再让语言模型把它做成可编辑的成品，并贴出自己重做的鸮鹦鹉示例。Willison 本人跟帖强调，他真正想说的是：Anthropic 完全不提供文生图模型，却并未因此吃亏，因为普通的 Claude 已经能用代码做出企业客户需要的视觉设计资产。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jjcm",
+       "stance": "补充",
+       "zh": "Simon 说得对的是：最终结果确实可编辑。我要反驳的是，最终结果是否够好。你会想把那只鹦鹉印到 T 恤上吗？语言模型很会实现，但若没有可验证的目标，往往会塌掉。网页设计和插画都是如此。它们在两类上都在进步，但我觉得很说明问题的是：你看到的那些做游戏的网红视频，几乎都有同一条建议：用图像模型先定风格，再让语言模型朝那个方向做。不必二选一，可以同时用上两类模型各自最好的部分。",
+       "en": "you don't have to choose one or the other.",
+       "hn": "https://news.ycombinator.com/item?id=50725452",
+       "id": 50725452,
+       "replies": 24
+      },
+      {
+       "user": "simonw",
+       "stance": "作者",
+       "zh": "我这里真正想说的一点，可能会被淹没：我觉得有意思的是，Anthropic 选择完全不提供文生图模型——尽管 OpenAI 的 ChatGPT Images 和 Gemini 的 Nano Banana 都很成功——而这并没有伤害他们，因为普通的 Claude 已经能用代码做出企业客户需要的那类视觉设计资产。",
+       "en": "I think it's fascinating that Anthropic chose not to provide a text-to-image model at all",
+       "hn": "https://news.ycombinator.com/item?id=50725136",
+       "id": 50725136,
+       "replies": 18
+      }
+     ],
+     "kicker": "AI · 设计"
+    },
+    {
+     "id": 50727922,
+     "title": "「苦涩教训吃掉了你的 AI 工厂」：有人说约束模型的工作流会过时，评论区认为规格和团队流程并没有死",
+     "title_en": "The bitter lesson ate your AI factory",
+     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+     "hn": "https://news.ycombinator.com/item?id=50727922",
+     "points": 335,
+     "comments": 264,
+     "summary": [
+      "Stanislav Zmiev 10 月 26 日的文章 12 月 2 日再次登上首页。他的判断是：我们为人工智能工作流写下的每一种流程，都会被下一个更强的模型作废；更糟的是，过时之后人们往往还要抱着它用好几个月。他历数代码补全、提示词工程、harness 工程、规格驱动开发、循环工程、软件工厂、黑暗工厂，认为它们都死于 Rich Sutton 的「苦涩教训」：无论你在模型之上叠多少领域知识、harness 或工作流，都会被更大、更聪明的模型盖过去，就像 1997 年击败卡斯帕罗夫的程序靠的是海量深度搜索，而不是研究者花多年编码进去的人类棋理。他引用 Dan Luu 在实现 Zstd 时试过 26 条测试指令和若干流行测试技能，结果「不加额外指令」表现明显好于平均，流行技能反而更差；Kun Chen 则测过，要求代理做测试驱动开发会让结果变差。在 DeepSWE 上，近乎裸用的 mini-swe-agent 也达到了与 Claude Code、Codex CLI 相当或更好的水平。",
+      "他按模型世代给这些工作流「开了死亡证明」：o1 让少样本和思维链提示变得多余；Sonnet 3.5 带出氛围编程，Sonnet 3.7 让精雕细琢的提示不再必要；Opus 4 配上 Claude Code 让周末项目的代理式编程可行，Opus 4.5 让它在工作中可行，他圈子里许多人开始用它写 70% 到 80% 的代码；GPT-5.4 能自己盯着长任务清单，让计划模式、规格驱动和 Ralph 循环不再必要；Fable 5 显示足够聪明的模型能自己做决定，但当时太贵，于是流行「便宜模型干活、Fable 做决策」的审稿工作流；GPT-5.6 Sol 加上 OpenAI 的计算机/浏览器使用，让 MCP 对多数网站变成可选项；Opus 5.5 修了 Claude 家族的文风问题，并能以 Fable 的决策质量、更低的价格去掉审稿工作流和工厂。他的建议是：与其读很快过时的课程和书，不如看实验室发新模型时的短文；「当然，Gemini 除外：它们离前沿太远，这场讨论里可以不算。」他补充，这套逻辑主要针对使用前沿模型的人，在 Qwen 或 27B 级本地模型的世界里，许多工作流仍然成立。",
+      "评论区不买「规格已经没用」这个账。有人说，这对氛围编写 CRUD 或游戏也许成立，但复杂的、领域特定的问题不能靠模型对需求的最佳猜测来解决，人必须提供上下文并就方案达成一致。有人抓住那句「Gemini 除外」：Neon 4 对他们来说非常好，甚至优于 Opus 5.5 和 Sol 6.2。也有人区分「铁轨」和「工作流」：提示词、循环、计划模式是在补模型的短板，模型变强后需要的铁轨更少；但混合的人机团队如何保留制度知识、如何一起交付，仍然需要流程，工厂这个词只是在给它起名。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "lapestenoire",
+       "stance": "反对",
+       "zh": "说人工智能让规格变得不必要，这主张很狂。如果你是在用氛围编程写一个 CRUD 应用或游戏，这或许成立；但你不能靠模型对「需要什么、想要什么」的最佳猜测，去解决复杂的、领域特定的问题。人必须提供上下文，并就解决方案达成一致。",
+       "en": "Ai made specs unnecessary is an unhinged claim.",
+       "hn": "https://news.ycombinator.com/item?id=50729048",
+       "id": 50729048,
+       "replies": 49
+      },
+      {
+       "user": "CharlieDigital",
+       "stance": "反例",
+       "zh": "前面我都还跟得上，直到这句：「当然，Gemini 除外：它们离前沿太远，这场讨论里可以不算。」Neon 4 对我来说非常好。比起 Opus 5.5 和 Sol 6.2，我更愿意用它。",
+       "en": "Except for Gemini, of course: they are too far from the frontier to matter in this discussion.",
+       "hn": "https://news.ycombinator.com/item?id=50728386",
+       "id": 50728386,
+       "replies": 17
+      }
+     ],
+     "kicker": "AI · 工作流"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50721809,
+     "title": "护城河在下沉：有人说你为代理找的技巧，最终是在给 Anthropic 做免费的产品调研",
+     "title_en": "The Moat Is Sinking",
+     "url": "https://sharamp.com/personal/moat/",
+     "hn": "https://news.ycombinator.com/item?id=50721809",
+     "points": 297,
+     "comments": 321
+    },
+    {
+     "id": 50732864,
+     "title": "自由职业网页开发的尽头",
+     "title_en": "The end of freelance web development",
+     "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+     "hn": "https://news.ycombinator.com/item?id=50732864",
+     "points": 299,
+     "comments": 267
+    },
+    {
+     "id": 50729675,
+     "title": "GameMaker 采用与 Godot 一致的人工智能贡献政策",
+     "title_en": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+     "hn": "https://news.ycombinator.com/item?id=50729675",
+     "points": 194,
+     "comments": 200
+    },
+    {
+     "id": 50730923,
+     "title": "为中期做的人工智能「预备」",
+     "title_en": "AI 'prepping' for the medium term",
+     "url": "https://anil.recoil.org/notes/ai-prepping",
+     "hn": "https://news.ycombinator.com/item?id=50730923",
+     "points": 145,
+     "comments": 178
+    },
+    {
+     "id": 50731700,
+     "title": "议员称英伟达黄仁勋对国家安全「故意视而不见」",
+     "title_en": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+     "hn": "https://news.ycombinator.com/item?id=50731700",
+     "points": 133,
+     "comments": 113
+    },
+    {
+     "id": 50732125,
+     "title": "Gemini 4 Live 与 Gemini 4 Live 翻译",
+     "title_en": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "hn": "https://news.ycombinator.com/item?id=50732125",
+     "points": 116,
+     "comments": 21
+    },
+    {
+     "id": 50733215,
+     "title": "人工智能落地是组织设计问题",
+     "title_en": "AI adoption is an org design problem",
+     "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+     "hn": "https://news.ycombinator.com/item?id=50733215",
+     "points": 112,
+     "comments": 86
+    },
+    {
+     "id": 50731215,
+     "title": "用智能体加形式化验证寻找更快的量子算法",
+     "title_en": "Finding faster quantum algorithms with agents and formal verification",
+     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+     "hn": "https://news.ycombinator.com/item?id=50731215",
+     "points": 97,
+     "comments": 19
+    },
+    {
+     "id": 50733838,
+     "title": "Truss：一门为智能体写软件而优化的编程语言",
+     "title_en": "Truss: A programming language optimized for agent-written software",
+     "url": "https://github.com/finiteloop/truss",
+     "hn": "https://news.ycombinator.com/item?id=50733838",
+     "points": 93,
+     "comments": 65
+    },
+    {
+     "id": 50736864,
+     "title": "捣鼓一年后，我的工厂终于顺畅运转起来了",
+     "title_en": "After a year of tinkering, my factory is finally running smoothly",
+     "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+     "hn": "https://news.ycombinator.com/item?id=50736864",
+     "points": 34,
+     "comments": 66
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2751,
+    "comments": 2078,
+    "top_points": {
+     "id": 50735572,
+     "title": "Dwarkesh Patel 呼吁：Anthropic 与 OpenAI 应公开内部最强模型，不能只给自己做递归自我改进",
+     "value": 453,
+     "comments": 282
+    },
+    "top_comments": {
+     "id": 50721809,
+     "title": "护城河在下沉：有人说你为代理找的技巧，最终是在给 Anthropic 做免费的产品调研",
+     "value": 321
+    },
+    "top_brief": {
+     "id": 50732864,
+     "title": "自由职业网页开发的尽头",
+     "value": 299,
+     "comments": 267
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Programming",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50736464,
+     "title": "Jason Donenfeld：WireGuard 已在为 v2 探路；眼下可用预共享密钥，或把后量子密钥交换的结果填进 PSK 槽",
+     "title_en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "hn": "https://news.ycombinator.com/item?id=50736464",
+     "points": 341,
+     "comments": 78,
+     "summary": [
+      "WireGuard 作者 Jason A. Donenfeld 12 月 2 日在项目邮件列表写信，说注意到近日围绕人工智能数学进展可能影响密码安全的讨论，并声明 WireGuard 项目知情，且已在规划出路。他首先提醒：WireGuard 已有 256 位预共享密钥选项。若能通过安全的离线途径预先共享密钥，协议的安全性就落到打破这把 256 位 ChaCha20 密钥上，而不是任何非对称原语，「这不会发生」。若做不到离线预共享，可以先在已建立的 WireGuard 隧道里跑一种或多种后量子密钥交换（他补充，这个词如今也隐约成了「尚未被人工智能打破的原语」的代称），再把结果填进预共享密钥槽；他相信已有 VPN 服务商在这样做。他认为这两条在眼下都是好办法。",
+      "往前看，他已经开始着手为 WireGuard v2 更新协议。他明确说，这不是邀请大家在邮件列表里一起设计协议，只是告知事情已在进行。WireGuard 的设计围绕「版本化密码」，当原语被打破、需要推出新原语和新想法时，可以递增版本；「当东西被打破时（当然，最好是在被打破之前），我们会推出新软件，就像修复其他软件问题一样。」他也坦白：用眼下这批后量子原语，要做出既优雅又保住大家熟悉的各种性质的方案，「当然有挑战，但希望并非不可能」。椭圆曲线曾处在一个非常好用的舒适区，现在必须离开，「不过事情就是这样。密码分析在向前走，WireGuard 也会。」信末链到了当天的 NSA 通告。",
+      "评论区整体语气是感谢和踏实。有人说自己的 WireGuard 服务器一直开着预共享密钥，正是这一点让他觉得公网上的开放 WireGuard 端口是安全的，相比之下开放的 SSH 端口从来都更危险。也有人把它读成一份冷静、让人觉得项目仍在可靠的人手里的声明。IVPN 的雇员跟帖，链出他们较早前做、现正修订的抗量子 VPN 连接说明。另有讨论认为 SSH 缺少与预共享密钥结合的混合体制很可惜，更长远则该在每条负担得起成本的非对称路径上采用更多样的混合方案。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jacobgold",
+       "stance": "实践",
+       "zh": "我在自己的 WireGuard 服务器上一直使用预共享密钥选项。正是这一点让我有信心：公网上一个开放的 WireGuard 端口是安全的。相比之下，一个公开开放的 SSH 端口在我看来从来都危险，现在更是如此。谢谢 Jason。",
+       "en": "I've always used the WireGuard pre-shared key option on my WireGuard servers.",
+       "hn": "https://news.ycombinator.com/item?id=50736789",
+       "id": 50736789,
+       "replies": 39
+      },
+      {
+       "user": "jakemauer",
+       "stance": "信任",
+       "zh": "这份声明真的很稳、很克制，让我觉得 WireGuard 仍然在可靠的人手里。",
+       "en": "Really lovely even-keeled statement that makes me feel like Wireguard continues to be in good hands.",
+       "hn": "https://news.ycombinator.com/item?id=50737488",
+       "id": 50737488,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 密码"
+    },
+    {
+     "id": 50724381,
+     "title": "OpenMono：为 OpenCode 制作的开源等宽字体，基于 Iosevka，90 种样式，评论区说这更像一套配置而不是「那一款」字体",
+     "title_en": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "hn": "https://news.ycombinator.com/item?id=50724381",
+     "points": 350,
+     "comments": 108,
+     "summary": [
+      "OpenMono 的网站自称「开源等宽字体」，对任何人 100% 免费，面向终端、编辑器、应用、网页和平面里所有要排等宽的人。它由 Anomaly 为开源编程智能体 OpenCode 制作，建立在 Iosevka 之上。网站给出的规格是：90 种样式、9 个字重（Thin 到 Black，且「每一个都是单独绘制的」）、5 种宽度（字盒从 600 单位收到 450）、55 个默认开启的代码连字、4 个默认关闭的可选字形（带高斜线的零、单层 a、带尾的 f、双层 g），共 3,527 个字符，覆盖拉丁、越南语、国际音标、希腊文等六种文字及符号。大写高度 690、x 字高 520、下降部 −220。",
+      "评论区的焦点很快从「又一件漂亮样品」转到命名和连字。有人说，基于 Iosevka 没问题，但把一套 Iosevka 配置起一个新名字、再配上「开源等宽字体」这句口号，有些牵强——那 Iosevka 本身算不算「那一款」开源等宽字体？有人指出页面底部 FAQ 排错了：「谁做了 OpenMono」下面的文字其实是在回答「OpenMono 是什么」，以致读者不容易读到那句关键说明：如果你喜欢原样的 Iosevka，就用 Iosevka；OpenMono 只是同一许可证下一种带观点的配置。连字引发的抱怨更具体：有人说 !=== 的连字完全看不出原来的字符；也有人嫌演示字母过大、点零难看、O 与 0 外形太近，并且在「试试」里输入字母表时，ijkl 和 mnop 的视觉疏密并不均匀。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "emaro",
+       "stance": "命名",
+       "zh": "把字体建立在 Iosevka 上当然可以。只是在我看来，把一套 Iosevka 配置起一个新名字，再配上「开源等宽字体」这句口号，有些牵强。这样的话，这份 Iosevka 构建难道不就成了 Iosevka，「那一款」开源等宽字体了吗？",
+       "en": "call an Iosevka configuration a new name with the tag line \"the open-source mono font\"",
+       "hn": "https://news.ycombinator.com/item?id=50725463",
+       "id": 50725463,
+       "replies": 4
+      },
+      {
+       "user": "LiamPowell",
+       "stance": "连字",
+       "zh": "连字已经离谱了。我是复制粘贴之后才知道 !=== 是什么，那个连字里没有任何部分像原来的字符。",
+       "en": "The state of ligatures is getting ridiculous.",
+       "hn": "https://news.ycombinator.com/item?id=50724965",
+       "id": 50724965,
+       "replies": 13
+      }
+     ],
+     "kicker": "开发 · 字体"
+    },
+    {
+     "id": 50723511,
+     "title": "「能不能别再用漏洞来制造恐慌、不确定和怀疑了」：有安全研究者呼吁别把难大规模利用的缺陷做成头条",
+     "title_en": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+     "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+     "hn": "https://news.ycombinator.com/item?id=50723511",
+     "points": 326,
+     "comments": 250,
+     "summary": [
+      "Searchlight Cyber 的安全研究者 Shubham Shah 12 月 2 日发文，承认人工智能非常擅长发现极其隐蔽、复杂的漏洞，但认为把每一个都做成媒体盛事，是缺乏克制，有时还夹杂虚荣。他回忆 8 月写过「前沿级漏洞」，当时天真地以为只有真正能对互联网造成大规模利用影响的漏洞，才值得拉响警报。结果并非如此：过去几个月里，像他所称的 php2shell、nginx2shell、java4shell 这类「在很大程度上不切实际、难以造成大规模失陷」的漏洞，也被送到主流媒体上。他担心这会让防御者疲劳，等到真正能打断互联网的漏洞出现时，反应反而更慢。他用来对照的「该死」时刻是 log4shell、react2shell、wp2shell：共同点是前置条件很少、容易利用，并且会琐碎地导致大规模失陷。",
+      "他特别提到 java4shell：他们早在 9 月 22 日就发现了同一处 Java 缺陷，但当时专注于影响评估，受限于受影响芯片组范围以及利用上的细节，没有报告给 Oracle 安全团队。他希望行业在「值得放下一切」之前先问两个问题：大规模利用风险有多高，以及利用有多容易（是发一两个请求，还是要向目标送 100GB 再祈祷）。文末他仍向做前沿安全研究的实验室致谢，只是请求做漏洞传播的专家「负责任地营销」：从业者清楚这些漏洞的细节，但 CISO 和必须响应的防御者没有选择，尤其当它上了主流媒体的时候。",
+      "评论区并没有按他的请求一起降温。有人直说「我可以有把握地讲，每个人都应该感到害怕」：暴露在互联网上的东西离零日只有一步，而智能体一旦进入内网，几小时内就能做数百万次利用尝试。也有人指出，仔细看「Mythos」级攻击，会看到三四枚低危或中危漏洞被串在一起，因此再按单点把低危当作可忽略，已经不行了。另有人觉得多数回帖根本没读原文：作者不是说人工智能找不到漏洞，而是在抱怨低危和中危被吹得远远超出比例；安全从来就不完美，被攻破、修复、继续前进，在人工智能之前也是如此，「天并没有塌下来」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dimes",
+       "stance": "告急",
+       "zh": "我可以有把握地讲，每个人都应该感到害怕。首先，任何暴露在互联网上的东西，离一次零日就差一步。如果暴露的软件是开源的，可以打赌攻击者正在翻代码找漏洞。更可怕的是，智能体一旦进入单个内部系统，会多么不眠不休：几小时内就是数百万次利用尝试，去获取更多访问。没有人工智能，一支非常熟练的安全研究团队想出这些，可能要花上几年。",
+       "en": "I can confidently say everyone should be terrified.",
+       "hn": "https://news.ycombinator.com/item?id=50724574",
+       "id": 50724574,
+       "replies": 68
+      },
+      {
+       "user": "bawolff",
+       "stance": "降温",
+       "zh": "好像没人读这篇文章——他们并不是在说人工智能找不到漏洞，而是在抱怨人们把低危和中危吹得远远超出了比例。这一点我同意，但这也很难说是新问题。说真的，大家都该保持一点分寸。安全从来就不完美。这里那里总会被攻破。然后我们修好，继续往前走。人工智能之前是这样，现在也是这样。天并没有塌下来。",
+       "en": "they arent saying that AI cant find vulnerabilities",
+       "hn": "https://news.ycombinator.com/item?id=50725199",
+       "id": 50725199,
+       "replies": 4
+      }
+     ],
+     "kicker": "开发 · 安全"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50724771,
+     "title": "TinyGo 0.45.0 发布",
+     "title_en": "TinyGo 0.45.0",
+     "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+     "hn": "https://news.ycombinator.com/item?id=50724771",
+     "points": 298,
+     "comments": 48
+    },
+    {
+     "id": 50723105,
+     "title": "如何找到你家运营商路由器的凭据",
+     "title_en": "Finding your ISP router's credentials",
+     "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+     "hn": "https://news.ycombinator.com/item?id=50723105",
+     "points": 281,
+     "comments": 111
+    },
+    {
+     "id": 50732593,
+     "title": "Fortnite 现已可通过 Proton 在 Linux 上运行",
+     "title_en": "Fortnite is now available on Linux through Proton",
+     "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+     "hn": "https://news.ycombinator.com/item?id=50732593",
+     "points": 178,
+     "comments": 108
+    },
+    {
+     "id": 50734745,
+     "title": "OpenSSH 的后量子密码说明页",
+     "title_en": "OpenSSH Post-Quantum Cryptography",
+     "url": "https://www.openssh.org/pq.html",
+     "hn": "https://news.ycombinator.com/item?id=50734745",
+     "points": 164,
+     "comments": 14
+    },
+    {
+     "id": 50733624,
+     "title": "Zig 改进了浮点数解析与格式化",
+     "title_en": "Zig gets improved float parser/formatter",
+     "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+     "hn": "https://news.ycombinator.com/item?id=50733624",
+     "points": 148,
+     "comments": 33
+    },
+    {
+     "id": 50733083,
+     "title": "Laravel Go",
+     "title_en": "Laravel Go",
+     "url": "https://github.com/laravel/go",
+     "hn": "https://news.ycombinator.com/item?id=50733083",
+     "points": 129,
+     "comments": 109
+    },
+    {
+     "id": 50732761,
+     "title": "Subminute CI：把持续集成压到一分钟以内",
+     "title_en": "Subminute CI",
+     "url": "https://engineering.moab.com/posts/subminute-ci/",
+     "hn": "https://news.ycombinator.com/item?id=50732761",
+     "points": 126,
+     "comments": 47
+    },
+    {
+     "id": 50724245,
+     "title": "仓库改由新的官方 Heretic 社区维护",
+     "title_en": "Repository Is Maintained by the New Official Heretic Community",
+     "url": "https://github.com/Vinay-Umrethe/heretic",
+     "hn": "https://news.ycombinator.com/item?id=50724245",
+     "points": 204,
+     "comments": 30
+    },
+    {
+     "id": 50721509,
+     "title": "Microcontrôland：用 7 块 ESP32 模拟出来的虚构国家",
+     "title_en": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+     "url": "https://www.microcontroland.org/en/projet.html",
+     "hn": "https://news.ycombinator.com/item?id=50721509",
+     "points": 132,
+     "comments": 29
+    },
+    {
+     "id": 50730306,
+     "title": "Show HN：Pryzmera，号称渲染比 Acrobat 快 1200 倍以上的 PDF 阅读器",
+     "title_en": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+     "url": "https://pryzmera.com/",
+     "hn": "https://news.ycombinator.com/item?id=50730306",
+     "points": 97,
+     "comments": 39
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2774,
+    "comments": 1004,
+    "top_points": {
+     "id": 50724381,
+     "title": "OpenMono：为 OpenCode 制作的开源等宽字体，基于 Iosevka，90 种样式，评论区说这更像一套配置而不是「那一款」字体",
+     "value": 350,
+     "comments": 108
+    },
+    "top_comments": {
+     "id": 50723511,
+     "title": "「能不能别再用漏洞来制造恐慌、不确定和怀疑了」：有安全研究者呼吁别把难大规模利用的缺陷做成头条",
+     "value": 250
+    },
+    "top_brief": {
+     "id": 50724771,
+     "title": "TinyGo 0.45.0 发布",
+     "value": 298,
+     "comments": 48
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50720734,
+     "title": "借《无主之地 3》小游戏，研究者识别出与炎症性肠病相关的两种微生物信号",
+     "title_en": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "hn": "https://news.ycombinator.com/item?id=50720734",
+     "points": 378,
+     "comments": 144,
+     "summary": [
+      "加州大学圣迭戈分校与麦吉尔大学的团队报告，他们用人工智能分析网络游戏玩家产生的数据，识别出炎症性肠病的两种微生物信号，并发现疾病与肠道中 Alistipes 和 Pseudoruminococcus 的水平有关联。共同通讯作者、UC San Diego 的 Rob Knight 说，结果增加了人们对哪些肠道细菌与炎症性肠病相关的理解，并提示可以在小鼠和人体中做后续实验，以确认机制，将来或通向新的治疗策略。资深作者、麦吉尔大学的 Jérôme Waldispühl 则把这写成：玩家在电脑游戏里解谜，也能建设资源，用来解开肠道微生物如何促成疾病的谜题。",
+      "新闻稿称，以往关于 Alistipes 与炎症的结果并不一致，保护性和促炎作用都有文献；这次他们分析了约 2 万名游玩 Borderlands Science 的玩家数据，规模大于多数既往微生物组研究。研究还发现 Pseudoruminococcus 与炎症性肠病及其他肠道炎症状况有关；该属描述较晚，成员一度被归入其他类，较早分析可能把它的角色漏掉了。Borderlands Science 是嵌在《无主之地 3》里的公民科学小游戏，玩家通过解谜帮助改进肠道微生物基因序列的比对。新闻稿写，自 2020 年推出以来，已有超过 600 万名玩家参与，称其是规模最大的公民科学项目之一。合作方还包括游戏开发商 Gearbox Entertainment，以及专做游戏化公民科学的瑞士公司 MMOS。论文标题为《AI-augmented citizen science alignments enable phylogeny-aware, clade-resolved analysis of the human gut microbiome at population scale》。",
+      "评论区有人指出新闻稿容易让人误解。有评论链到论文本身，认为「不是 2 万名玩家，而是 2 万份粪便样本的数据」；也有人解释方法：科学团队把 DNA 序列比对做成《无主之地》里的谜题，向玩家征求候选解，再把这些解当作标签去训练后续的人工智能模型，本质是用游戏做招募、用玩家当众包池。另有讨论提醒不要把 IBS 和 IBD 混为一谈，并建议在被诊断为肠易激综合征后，可向医生询问粪便钙卫蛋白检测以评估炎症。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "owenpalmer",
+       "stance": "纠正",
+       "zh": "这篇文章有严重的信息不准确。不是 2 万名玩家，而是来自 2 万份粪便样本的数据。",
+       "en": "It wasn't 20,000 gamers, it was data from 20,000 stool samples.",
+       "hn": "https://news.ycombinator.com/item?id=50722273",
+       "id": 50722273,
+       "replies": 5
+      },
+      {
+       "user": "tpoacher",
+       "stance": "方法",
+       "zh": "游戏玩家并没有识别出什么（请原谅这个双关）。实际上，科学团队把一个 DNA 比对问题做成嵌在《无主之地》里的游戏谜题，向玩家征求候选解，再把玩家的解当作标签，用于后续的人工智能模型训练。所以这本质上是一次众包，用游戏做招募媒介，用玩家当众包池。如果你想到，游戏人群大概正是适合解这类问题的、经过自我筛选的人群，这其实挺酷的。",
+       "en": "Gamers did not identify shit (pardon the pun).",
+       "hn": "https://news.ycombinator.com/item?id=50727190",
+       "id": 50727190,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 微生物"
+    },
+    {
+     "id": 50718594,
+     "title": "Quanta 专访 Michael Levin 的「柏拉图空间」假说：细胞、机体与智能体的行为，是否从非物理领域「进入」身体",
+     "title_en": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+     "hn": "https://news.ycombinator.com/item?id=50718594",
+     "points": 263,
+     "comments": 220,
+     "summary": [
+      "《Quanta Magazine》的 Natalie Wolchover 11 月 30 日撰文，介绍塔夫茨大学生物学家 Michael Levin 在期刊 Philosophies 上的新论文《Ingressing Minds》。Levin 以非常规实验知名：由人类细胞聚成、却像细菌一样游动并能自发修复受损神经组织的「anthrobots」；在化学浴中长出两个头、切块后仍保持双头、直到换一种化学浴才「忘记」的涡虫；尾巴上长出能工作的眼球的蝌蚪；以及把蝾螈的腿换成尾巴后，尾巴自己改造成带脚趾的腿。他在这篇论文里提出更大胆的论点：我们在细胞、机体和人工智能智能体里看到的行为模式，来自一个他称为「柏拉图空间」的非物理领域。传统上，这个领域盛放数、完美的圆、e 的位数等不依赖物理宇宙的永恒对象；在他看来，那些静态数学对象只是这个空间里固定的「岩石」，其中还有生物的形态，以及我们认作心智的、有目标、会解决问题的行为。这些模式先于生物存在，当它们从柏拉图空间「进入」（ingress）物理「化身」时，我们才观察得到。他在 9 月的一则帖子里承认，这是他数十年来最不受欢迎、招致最多反击的立场之一。",
+      "文章写，非主流知识分子和科技圈有热情的回应，例如 Packy McCormick 在通讯里称 Levin 可能是这个时代最重要的科学家；主流科学家则更克制，德州大学健康科学中心的神经科学家 Elliot Murphy 在播客上的立场是：「我认为最多只有一个世界。」Levin 并不满足于理论，正在开展实验项目，试图探索柏拉图空间的结构，并弄清如何诱导特定形态或行为在物理系统中出现。他告诉作者，自己从少年时代就在想这件事，直到 2025 年认为它变得「实验上可处理」，才公开讨论。文中还提到 2025 年他与合作者给冒泡排序制造障碍，算法有时会暂时把数字排乱、离目标更远，以便绕过障碍——他把这种未被显式编写进去的策略称为「延迟满足」。",
+      "HN 评论区多数把「另一个存在平面」视为不必要。有人说，所谓涌现只是单元之间寻常相互作用复杂到超出工作记忆，我们压缩观察、抽出能装进脑子的模式，不必另设一个实在；对 xenobots 这类现象，蛙基因组在培养皿的不同环境里表达不同基因，也许就够了。也有人承认「状态空间」作为一种抽象是存在的，但把它们收进一个巨大的柏拉图空间，并郑重地叫做「领域」，只会把事情搅浑。仍有人欣赏 Levin 的横向思考和他在生物电方面的工作，把这看成值得探索的视角，只是认为当他假设这个空间可被改写时，已经伸向了神秘主义。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "hliyan",
+       "stance": "反对",
+       "zh": "这看起来没有必要。我愿意认为，我们称为「涌现」的现象，不过是研究对象（物理学里的原子、生物学里的细胞、经济学里的人）之间寻常相互作用的聚集，只是复杂到超出了我们的工作记忆，于是我们只好压缩数据，只抽出能装进工作记忆的那一部分模式，从而省略了原始观察里的大量信息。这些模式是我们自己构造出来的。若认为它们栖居在另一个存在平面上，那就太鲁莽了。我们不需要另一个实在来解释复杂性。",
+       "en": "We don't need a separate reality to explain complexity.",
+       "hn": "https://news.ycombinator.com/item?id=50724405",
+       "id": 50724405,
+       "replies": 64
+      },
+      {
+       "user": "wrs",
+       "stance": "比喻",
+       "zh": "把它当成有用的比喻也许可以，但这样认真就过了。把它叫做一个「领域」，只会把事情搅浑。当然，任何复杂系统都编码着一套潜在可能性，在某些刺激下会浮现，在正常刺激下未必出现。这个「另一个领域」在抽象意义上的确「存在」，就像任何物理系统的「状态空间」也「存在」；但我不明白，把它们都想成一个巨大的、合在一起的「柏拉图空间」，到底有什么帮助。",
+       "en": "It may be a useful metaphor but this is taking it way too seriously.",
+       "hn": "https://news.ycombinator.com/item?id=50723246",
+       "id": 50723246,
+       "replies": 27
+      }
+     ],
+     "kicker": "科学 · 理论"
+    },
+    {
+     "id": 50728799,
+     "title": "哈佛研究称学生把手机锁进袋中，一年约增加一到两周学习；评论区质疑预注册分析和效应量",
+     "title_en": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+     "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+     "hn": "https://news.ycombinator.com/item?id=50728799",
+     "points": 157,
+     "comments": 93,
+     "summary": [
+      "哈佛大学教育政策研究中心（CEPR）与达特茅斯以及测评非营利组织 NWEA 的团队合作，11 月发布一项全国研究。CEPR 的新闻稿说，让学生在上学日把手机锁进袋中，一年大约增加一到两周的学习。研究跟踪了 2021–22 至 2025–26 学年、美国 49 个州及华盛顿哥伦比亚特区约 4600 所学校的 330 万名学生。新闻稿称，要求使用可锁袋子的学校，成就增长每年提高 0.01 个标准差，相当于每年多一到两周学习，或每课时恢复约两分钟；收益虽小，但从禁令的第一年就开始出现，三年后似乎仍在，并且在小学、初中、高中以及贫富学校中都成立。完整报道被引导至《财富》杂志。评论区有人贴出报告摘要：严格的可锁袋禁令提高了数学和阅读的年度成就增长，幅度同上，并相当于疫情前每年成就损失的大约一半；实施严格禁令似乎也降低了任一学年阅读成就出现大幅下滑的学生比例。",
+      "评论区对这 0.01 个标准差是否站得住，争论很激烈。有人直接称报道为「假新闻」，并说只有在事后排除部分数据之后才得到显著结果，而这一排除并不在预注册里；他称预注册的主要设定里，没有一项估计在 p < 0.05 水平上显著，并表示已在 11 月 23 日再次写信给作者说明理由，但尚未得到回复。也有人说，以研究里的 p 值和 0.01 个标准差，完全可以把标题写成「经济学家发现严格手机禁令的学业收益很小」，数据并不会反驳你，只是点击会少得多。另有人觉得「一年一到两周」听起来本来就不多；还有人认为不必等研究，课堂手机几乎看不出好处、坏处却很多，直接禁就行。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "rahimnathwani",
+       "stance": "质疑",
+       "zh": "这是假新闻。他们只有在排除一部分数据之后才得到显著结果，而且这一排除是事后决定的，并不在预注册里。预注册的主要设定给出的估计，没有一项在 p < 0.05 水平上显著。我在 11 月 23 日再次写信给作者，说明了我的结论（每一点都有具体理由），请他们告诉我是否说错了。但到目前为止他们还没有回复。",
+       "en": "This is fake news.",
+       "hn": "https://news.ycombinator.com/item?id=50729308",
+       "id": 50729308,
+       "replies": 28
+      },
+      {
+       "user": "YossarianFrPrez",
+       "stance": "摘要",
+       "zh": "如果有人想看，这里是实际报告。摘要说：观察约 330 万名学生、4600 所学校，发现使用可锁袋子的严格手机禁令，使数学和阅读的年度成就增长每年提高约 0.01 个标准差，相当于每年多一到两周教学时间，或大约相当于疫情前每年成就损失的一半。所以效应在数字上很小，但在 330 万名学生的样本量下，这也并不意外。",
+       "en": "equivalent to one to two weeks of additional instructional time per year",
+       "hn": "https://news.ycombinator.com/item?id=50731687",
+       "id": 50731687,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 教育"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50732321,
+     "title": "福特召回逾 70 万辆汽车：两名死者与一氧化碳中毒有关",
+     "title_en": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+     "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+     "hn": "https://news.ycombinator.com/item?id=50732321",
+     "points": 139,
+     "comments": 197
+    },
+    {
+     "id": 50731512,
+     "title": "加拿大皇家骑警突击搜查一处卑诗省住宅，怀疑是朝鲜「笔记本农场」",
+     "title_en": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+     "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+     "hn": "https://news.ycombinator.com/item?id=50731512",
+     "points": 126,
+     "comments": 140
+    },
+    {
+     "id": 50733554,
+     "title": "美国紧急石油储备降至 1982 年以来未见的低位",
+     "title_en": "US emergency oil stockpile plunges to lows not seen since 1982",
+     "url": "https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war",
+     "hn": "https://news.ycombinator.com/item?id=50733554",
+     "points": 50,
+     "comments": 19
+    },
+    {
+     "id": 50733470,
+     "title": "ℓ² 上不变子空间问题的一个反例",
+     "title_en": "A Counterexample to the Invariant Subspace Problem on ℓ²",
+     "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+     "hn": "https://news.ycombinator.com/item?id=50733470",
+     "points": 38,
+     "comments": 5
+    },
+    {
+     "id": 50698860,
+     "title": "Cyclospora Forever？",
+     "title_en": "Cyclospora Forever?",
+     "url": "https://ambrook.com/offrange/crops/cyclospora-forever",
+     "hn": "https://news.ycombinator.com/item?id=50698860",
+     "points": 29,
+     "comments": 5
+    },
+    {
+     "id": 50725832,
+     "title": "德国公司在历史性发射后，把目标对准超重型火箭",
+     "title_en": "German company sets its sights on super heavy rocket after historic launch",
+     "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+     "hn": "https://news.ycombinator.com/item?id=50725832",
+     "points": 31,
+     "comments": 5
+    },
+    {
+     "id": 50695005,
+     "title": "光刻战争：不要打断敌人",
+     "title_en": "Lithography War: Never Interrupt the Enemy",
+     "url": "https://lithowar.com/lithography-war/",
+     "hn": "https://news.ycombinator.com/item?id=50695005",
+     "points": 22,
+     "comments": 46
+    },
+    {
+     "id": 50731275,
+     "title": "网络攻击因人工智能而激增，应接不暇的网络安全公司开始拒收受害者",
+     "title_en": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+     "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+     "hn": "https://news.ycombinator.com/item?id=50731275",
+     "points": 47,
+     "comments": 3
+    },
+    {
+     "id": 50727885,
+     "title": "六百余名科学家警告欧盟勿推行聊天控制",
+     "title_en": "Over 600 scientists warn against EU Chat Control",
+     "url": "https://en.odfoundation.eu/a/729402,over-600-scientists-warn-against-eu-chat-control/",
+     "hn": "https://news.ycombinator.com/item?id=50727885",
+     "points": 57,
+     "comments": 6
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1337,
+    "comments": 883,
+    "top_points": {
+     "id": 50720734,
+     "title": "借《无主之地 3》小游戏，研究者识别出与炎症性肠病相关的两种微生物信号",
+     "value": 378,
+     "comments": 144
+    },
+    "top_comments": {
+     "id": 50718594,
+     "title": "Quanta 专访 Michael Levin 的「柏拉图空间」假说：细胞、机体与智能体的行为，是否从非物理领域「进入」身体",
+     "value": 220
+    },
+    "top_brief": {
+     "id": 50732321,
+     "title": "福特召回逾 70 万辆汽车：两名死者与一氧化碳中毒有关",
+     "value": 139,
+     "comments": 197
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50732263,
+     "title": "苹果在美国版首页向沃伦·巴菲特致敬，评论区把它与近日他去世的讨论连在一起",
+     "title_en": "Apple honors Warren Buffett on their homepage",
+     "url": "https://www.apple.com",
+     "hn": "https://news.ycombinator.com/item?id=50732263",
+     "points": 288,
+     "comments": 96,
+     "summary": [
+      "HN 首页出现一条指向苹果网站的帖子，标题是「Apple honors Warren Buffett on their homepage」。讨论里有人指出，这一致敬只出现在美国版首页，并不是所有地区都能看到。有评论引用首页上的句子「Kindness is costless but also priceless」（善意不花钱，却也无价），认为这句话写得很美。另有人觉得这件事少见：苹果通常不会这样做，说明巴菲特本人及其投资对苹果的影响。也有人转述巴菲特在 2025 年伯克希尔·哈撒韦股东大会上的话：在伯克希尔对苹果的投资九年上涨 680% 之后，他说自己「有些不好意思承认，蒂姆·库克给伯克希尔赚的钱，比我给伯克希尔赚的还多」。",
+      "HN 版主 dang 在帖下挂出近日相关讨论「Warren Buffett has died」。评论区多数是怀念和致敬，也有人半开玩笑地问，苹果会不会也按巴菲特常讲的那套，去缴纳公司税。需要说明的是，这条帖子的「原文」就是苹果首页，页面本身会更新；以上内容主要来自当天评论区对页面和相关新闻的转述。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "haaz",
+       "stance": "范围",
+       "zh": "只有美国版首页。",
+       "en": "Only the US homepage",
+       "hn": "https://news.ycombinator.com/item?id=50734862",
+       "id": 50734862,
+       "replies": 11
+      },
+      {
+       "user": "Kuyawa",
+       "stance": "摘句",
+       "zh": "「善意不花钱，却也无价。」这句很美。",
+       "en": "Kindness is costless but also priceless",
+       "hn": "https://news.ycombinator.com/item?id=50734846",
+       "id": 50734846,
+       "replies": 2
+      },
+      {
+       "user": "pseudosavant",
+       "stance": "少见",
+       "zh": "我得说我觉得这件事有意思。这不是苹果通常会做的事，也说明沃伦·巴菲特（以及他的投资）对苹果的影响有多大。",
+       "en": "Not something Apple typically does",
+       "hn": "https://news.ycombinator.com/item?id=50734839",
+       "id": 50734839,
+       "replies": 16
+      }
+     ],
+     "kicker": "文化 · 人物"
+    },
+    {
+     "id": 50694060,
+     "title": "你刚花 4.5 亿美元买下一幅达·芬奇，然后呢：假卡车、税收和分保（2017）",
+     "title_en": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+     "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+     "hn": "https://news.ycombinator.com/item?id=50694060",
+     "points": 102,
+     "comments": 68,
+     "summary": [
+      "这是 2017 年的一篇旧文，在 12 月 2 日的首页上再次出现。Artnet News 的 Brian Boucher 与 Eileen Kinsella 写，莱昂纳多·达·芬奇的《救世主》（Salvator Mundi，约 1500 年）以 4.5 亿美元成交后，电影里也许会有拍卖行派出诱饵卡车、在暗网散布假情报，以防黑帮劫画；现实更平凡，却同样复杂，而且「别担心，依然有诱饵卡车」。他们采访了律师、保险人、两家运输公司和一位仓储专家——这些人都说自己并不直接了解这幅达·芬奇，但熟悉高价作品的处理；佳士得拒绝置评。",
+      "律师 John Cahill 提醒，若把画运到意大利，以后再运出就会很难，因为莱昂纳多是意大利人，作品可能被视作文化遗产；英国则有政府可按成交价匹配后再决定是否允许出境的限制。若想把作品放在纽约公寓里欣赏，估计要缴约 3600 万美元的纽约销售税；跨州还可能涉及使用税。报道回顾，收藏家 Elaine Wynn 2013 年买下 1.424 亿美元的培根作品后，先把它寄存在俄勒冈的博物馆，据《纽约时报》报道省下约 1100 万美元使用税。保险方面，Huntington T. Block 的 Kate Buchanan 说，这类不可替代的作品往往会做成「配额分保」（quota share），由二十来家保险人按比例分摊保费和损失；她还提到高端保险最大的竞争对手其实是「自保」，也就是根本不买保单。仓储公司 UOVO 的 CEO 则说，没有保险证明，他们不会收这样一幅画，并先声明「我们不存这件作品」。运输上，Crozier 的 Simon Hornby 与 Atelier 的 Derek Jones 都承认会跑诱饵车，路线细节会尽量晚定，卡车上有气囊减震、气候控制、GPS 和警报，两名司机同时也是受过训练的艺术品搬运工。",
+      "评论区有人觉得「在纽约公寓里挂画要缴 3600 万美元销售税」听起来就怪；有人推荐纪录片《被遗忘的达·芬奇》，讨论真实性以及买家很可能是主权资金；也有人提醒，这幅画是否属达·芬奇仍有争议。还有评论提到更早的故事：曾有经销商只花 1175 美元买下它，当时不过是赌它的源流比拍卖图录写的更强。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jebarker",
+       "stance": "税收",
+       "zh": "要在纽约公寓里留住这幅画，就得缴 3600 万美元销售税，这感觉很怪。",
+       "en": "you have to pay $36M in sales tax to keep your painting in your NYC apartment",
+       "hn": "https://news.ycombinator.com/item?id=50723420",
+       "id": 50723420,
+       "replies": 7
+      },
+      {
+       "user": "johnnyApplePRNG",
+       "stance": "源流",
+       "zh": "我觉得这幅画的故事里最疯狂的部分是：有一对艺术品经销商只花了 1175 美元就买下它——当时不过是赌，它的源流可能比圣查尔斯画廊广告上写的更强。",
+       "en": "some pair of art dealers paid only $1,175 for it",
+       "hn": "https://news.ycombinator.com/item?id=50723902",
+       "id": 50723902,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 艺术"
+    },
+    {
+     "id": 50719276,
+     "title": "「密歇根左转」：先向右再掉头，联邦公路局称致命与受伤事故可降约 54%",
+     "title_en": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+     "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+     "hn": "https://news.ycombinator.com/item?id=50719276",
+     "points": 89,
+     "comments": 137,
+     "summary": [
+      "Jalopnik 的 Lalita Chemello 11 月 30 日介绍所谓 Michigan Left：在穿越分隔式公路的路口，常常不允许从支路直接左转进入公路，也不允许从公路直接左转进入支路。做法是：从支路先右转进入公路，再并到最左侧车道，经由中央分隔带上的开口掉头，对着反向车流停下，看清后再完成原来的「左转」；若已在公路上要左转，则先开过目标路口，从下一个开口掉头，再向右转入目标道路。文章说这让游客头疼，本地人则毁誉参半，但数据认为它更安全。美国联邦公路管理局（FHWA）发现，这类带双向停车的左转可使致命事故和伤害下降 54%；密歇根交通部给出的安全提升是 30% 到 60%。该州还称，全州 30% 的事故发生在普通路口，其中 58% 是迎面左转和角度碰撞。密歇根左转 1960 年首次引入，为的是缓解底特律地区的拥堵，试验成功后全州又装了 700 处；研究显示它可使交通效率提高 30%，通过路口的行程时间缩短 40%。",
+      "评论区有交通项目经理称，这在专业里叫 R-CUT 或减少冲突的掉头，适合主路速度快、流量大而支路流量小的情况，有时比环岛更有用，占地和造价也更低。有人在印第安纳尝试后却拆掉了：因为这种走法还没有成为司机的心理模型，偶尔路过的人会在左侧车道直行并错过转弯；底特律一带有一种变体是先直行穿过路口，再用提供的掉头道，然后右转，被认为能减轻这个问题。也有土生土长的密歇根人说自己从未喜欢过它。关于环岛作为替代方案的讨论很多，有人认为美国的环岛常常败在驾驶教育、尺寸设计和标线提示不足。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jdechko",
+       "stance": "术语",
+       "zh": "它叫 R-CUT，也就是减少冲突的掉头。通常更适合主路速度快、流量较大，而横穿道路流量较小的情况。有些场合它比环岛更有用，因为环岛要求所有司机都减速，而且它需要的用地比环岛少，建造也更便宜。我是交通项目经理，做过几个这类项目。",
+       "en": "It’s called an R-CUT or a reduced conflict U-turn.",
+       "hn": "https://news.ycombinator.com/item?id=50738140",
+       "id": 50738140,
+       "replies": 0
+      },
+      {
+       "user": "mobilene",
+       "stance": "习惯",
+       "zh": "我认为密歇根左转在密歇根特别好用的原因之一，是它们太常见了。我们在印第安纳这里也零星试过，我知道的那些后来都被拆掉了。问题的一部分是，我们脑子里没有这种走法，于是开到路口时停在左车道，结果只能直行，把弯彻底错过。常走那个路口的人会学会，但偶尔来的和新手经常搞砸。",
+       "en": "One of the reasons Michigan lefts work so well in Michigan, I believe, is because they're so common.",
+       "hn": "https://news.ycombinator.com/item?id=50733010",
+       "id": 50733010,
+       "replies": 24
+      }
+     ],
+     "kicker": "文化 · 交通"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50690132,
+     "title": "Show HN：通过部件来学日文汉字",
+     "title_en": "Show HN: Learn Japanese kanji by understanding their parts",
+     "url": "https://p.migdal.pl/kanly/",
+     "hn": "https://news.ycombinator.com/item?id=50690132",
+     "points": 194,
+     "comments": 79
+    },
+    {
+     "id": 50733552,
+     "title": "Amber Eye：一个接近高水平对局的《杀戮尖塔》引擎",
+     "title_en": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "url": "https://8e9f.github.io/amber_eye/",
+     "hn": "https://news.ycombinator.com/item?id=50733552",
+     "points": 163,
+     "comments": 80
+    },
+    {
+     "id": 50690049,
+     "title": "辣椒粉支撑起塞尔维亚的一座村庄",
+     "title_en": "Paprika Powers This Village in Serbia",
+     "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+     "hn": "https://news.ycombinator.com/item?id=50690049",
+     "points": 132,
+     "comments": 69
+    },
+    {
+     "id": 50693207,
+     "title": "Show HN：Gully Cricket",
+     "title_en": "Show HN: Gully Cricket",
+     "url": "https://varun.ca/gully-cricket/",
+     "hn": "https://news.ycombinator.com/item?id=50693207",
+     "points": 124,
+     "comments": 39
+    },
+    {
+     "id": 50732953,
+     "title": "Meta 宣布 IRL 应用",
+     "title_en": "Meta Announces IRL App",
+     "url": "https://irl.meta.com/",
+     "hn": "https://news.ycombinator.com/item?id=50732953",
+     "points": 84,
+     "comments": 71
+    },
+    {
+     "id": 50716606,
+     "title": "Ask HN：谁在招人？（2026 年 12 月）",
+     "title_en": "Ask HN: Who is hiring? (December 2026)",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50716606",
+     "points": 160,
+     "comments": 201
+    },
+    {
+     "id": 50716605,
+     "title": "Ask HN：谁想被雇用？（2026 年 12 月）",
+     "title_en": "Ask HN: Who wants to be hired? (December 2026)",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50716605",
+     "points": 76,
+     "comments": 444
+    },
+    {
+     "id": 50707119,
+     "title": "Kenbak-1 计算机制造者 John V. Blankenbaker 去世",
+     "title_en": "John V. Blankenbaker, the maker of the Kenbak-1 computer, has died",
+     "url": "https://www.kenbak.com/johnblankenbaker",
+     "hn": "https://news.ycombinator.com/item?id=50707119",
+     "points": 41,
+     "comments": 10
+    },
+    {
+     "id": 50727349,
+     "title": "我真的受够了周围的吸烟者",
+     "title_en": "I'm really tired of being around smokers",
+     "url": "https://xetera.dev/article/tired-of-smokers",
+     "hn": "https://news.ycombinator.com/item?id=50727349",
+     "points": 55,
+     "comments": 143
+    },
+    {
+     "id": 50735795,
+     "title": "Show HN：开源吉他练习室，带分轨提取和 NAM 琴架",
+     "title_en": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+     "url": "https://guitarist.tools",
+     "hn": "https://news.ycombinator.com/item?id=50735795",
+     "points": 54,
+     "comments": 22
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1562,
+    "comments": 1459,
+    "top_points": {
+     "id": 50732263,
+     "title": "苹果在美国版首页向沃伦·巴菲特致敬，评论区把它与近日他去世的讨论连在一起",
+     "value": 288,
+     "comments": 96
+    },
+    "top_comments": {
+     "id": 50716605,
+     "title": "Ask HN：谁想被雇用？（2026 年 12 月）",
+     "value": 444
+    },
+    "top_brief": {
+     "id": 50690132,
+     "title": "Show HN：通过部件来学日文汉字",
+     "value": 194,
+     "comments": 79
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "LastTrain",
+  "id": 50728999,
+  "hn": "https://news.ycombinator.com/item?id=50728999",
+  "story_id": 50728302,
+  "story": "别信满口「垂直领域」和「内容引擎」的人：Ted Gioia 评大卫·埃里森入主华纳后的商学院黑话",
+  "zh": "与其拿埃里森跟毕加索、莎士比亚比，他更该拿埃里森跟莎士比亚和毕加索的赞助人比。",
+  "en": "he should compare Ellison to whoever Shakespeare and Picasso's patrons were."
+ },
+ "stats": {
+  "snapshot": "2026-12-03T08:14:12+08:00",
+  "front_page_count": 90,
+  "with_numbers": 87,
+  "flagged_or_dupe": 3,
+  "top_points": {
+   "id": 50730738,
+   "title": "NSA 呼吁立即转向后量子密码：称「前沿智能」公司披露了影响现用系统的发现，并警告对手已在囤积密文",
+   "value": 1503,
+   "comments": 841
+  },
+  "top_comments": {
+   "id": 50730738,
+   "title": "NSA 呼吁立即转向后量子密码：称「前沿智能」公司披露了影响现用系统的发现，并警告对手已在囤积密文",
+   "value": 841
+  },
+  "second_comments": {
+   "id": 50730556,
+   "title": "英伟达与 SpaceX 合作把数据中心送上太空：Kyber Galaxy 计划明年入轨，评论区先把散热面积算了一遍",
+   "value": 780
+  },
+  "over_500": 3,
+  "over_300": 12,
+  "over_100": 40,
+  "show_hn": 9,
+  "total_points": 13578,
+  "total_comments": 8694,
+  "hottest_ratio": {
+   "id": 50730556,
+   "title": "英伟达与 SpaceX 合作把数据中心送上太空：Kyber Galaxy 计划明年入轨，评论区先把散热面积算了一遍",
+   "value": 2.86,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
