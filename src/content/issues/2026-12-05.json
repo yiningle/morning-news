@@ -1,0 +1,1303 @@
+{
+ "date": "2026-12-05",
+ "published_at": "2026-12-06T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-05",
+ "schema_version": 2,
+ "lead": {
+  "id": 50775641,
+  "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现现网密码学弱点，称对公众尚非眼前威胁",
+  "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "hn": "https://news.ycombinator.com/item?id=50775641",
+  "points": 835,
+  "comments": 614,
+  "summary": [
+   "Anthropic 与 OpenAI 在 12 月 5 日发表联合声明称：近几个月，两家公司的研究人员在测试尚未发布的模型时，分别发现了保护互联网的部分密码学中的弱点。声明强调，这些弱点存在于底层数学之中，而且一直都在；它们不影响美国国家标准与技术研究院（NIST）的后量子标准，对公众也不是眼前威胁。两家公司写道，他们已及时向美国政府报告，并自那时起密切配合，包括就披露内容和时机进行磋商，同时强调既要负责任、也要迅速行动。声明称，政府在 12 月 2 日的公告中提到了这些发现。",
+   "两家公司表示，强烈支持政府加快转向后量子密码学的呼吁——新标准依赖不同的数学原理，并不共享同一类弱点。声明还写明，这些弱点与 Anthropic 近期关于格密码的论文无关。他们把自身系统的迁移从数年之后大幅提前到 2027 年上半年，关键系统还会更早完成。声明称，测试模型的密码学能力，是为了在发布前了解它们能做什么，并让防御方有时间采取行动；图灵奖得主 Shafi Goldwasser 本周曾写道，放慢正当研究并不会阻止对手做出类似发现。两家公司限制了对这些发现的访问，加强了最强模型周边的安全，并且不会公布方法或确切的发现时间线，同时提高商用与内部模型的防护，以免被用来开发针对广泛使用的密码学的新攻击。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "ollin",
+    "stance": "推测",
+    "zh": "有人转述眼下较被认真对待的一种假说：新算法把 N 比特椭圆曲线密钥的安全强度从 N/2 比特降到 N/3 比特，而 RSA 方面没有变化。他同时引用 Alfred Menezes 的说法：这与「人工智能发现了一种非星系级的、大约 n 的三分之一次方的椭圆曲线离散对数算法」相一致；按此估算，计算 P-256 上的离散对数大约需要 2 的 85 次方次运算，勉强可行，因而还不是眼前的、大范围的威胁。",
+    "en": "a new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits",
+    "hn": "https://news.ycombinator.com/item?id=50775928",
+    "id": 50775928,
+    "replies": 200
+   },
+   {
+    "user": "bawolff",
+    "stance": "质疑",
+    "zh": "有人认为这种保密站不住脚：两家公司各自独立发现了这一点，拥有同等资源和现有公开信息的人大概也能发现。攻击眼下似乎还不是即时的，至少暂时需要国家级别的资源，并不是脚本小子就能用的手段。他看不到保密的好处，但防御方要做风险管理，必须知道自己面对的是什么——尤其在这个一半是喊「狼来了」、另一半却是真问题的时代。",
+    "en": "I still think this secrecy cannot be justified.",
+    "hn": "https://news.ycombinator.com/item?id=50776242",
+    "id": 50776242,
+    "replies": 71
+   },
+   {
+    "user": "GrantMoyer",
+    "stance": "披露",
+    "zh": "有人觉得声明里相邻的两句有些矛盾：一边引用 Goldwasser，说放慢正当研究挡不住对手做出类似发现；一边又限制访问、收紧最强模型的安全，并且不公布方法或确切时间线。他理解若已发现实用攻击、或很可能由此延伸出实用攻击，可以暂不公开细节，但至少应给出负责任披露的时间表。",
+    "en": "they could at least give a timeline for responsible disclosure of the findings.",
+    "hn": "https://news.ycombinator.com/item?id=50776089",
+    "id": 50776089,
+    "replies": 6
+   }
+  ],
+  "kicker": "要闻 · 密码学"
+ },
+ "side": [
+  {
+   "id": 50772169,
+   "title": "你的注意力要价 10 万美元：四场「自发」走红的人工智能发布，其实买过推广",
+   "title_en": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "hn": "https://news.ycombinator.com/item?id=50772169",
+   "points": 979,
+   "comments": 427,
+   "summary": [
+    "Tornike Onoprishvili 在 12 月 5 日写道：如果你用 X，多半在信息流顶部见过 TypeSafe AI（Jev）、Tavus（Griffin）、Tacit 和 Truffle 这几场发布，看起来像是有人做了出色演示、靠自己走红。实际上，它们都曾付给 Doomers AI 10 万美元来组织这场声势（该机构主页现在的起步价已是 20 万美元），四家都出现在其客户案例里。TypeSafe AI 在 2026 年 10 月宣布融资 8.7 亿美元时，就有 Hacker News 评论指出这场 Jev 发布由 Doomers AI 操盘，并链到其报价指南。作者核对后认为这件事非常真实：你可以花钱买到别人信息流的顶部，所谓秘诀就是真金白银。",
+    "Doomers AI 的 B2B 创作者费率指南列出：技术向创作者在 X 上大约按每千次浏览 40 到 50 美元收费；粉丝 1 万到 5 万的账号单条 250 到 5000 美元，5 万到 25 万为 500 到 5000 美元以上，超过 25 万则是 2000 到 1 万美元以上。TypeSafe 的案例页称，他们在首小时把帖子种到 80 到 100 个账号。按发布手册：提前两周把产品收成一条可核验的主张；按中位浏览量和受众匹配选账号，客户可事先划掉名单；再让每位创作者从不同角度自己写，以免看起来像复制粘贴；其常见问题称每条付费帖都会带上 X 的「付费合作」标识。发布当天，创始人先从个人账号发出通常超过两分钟的演示视频，十五分钟后第一波付费创作者引用和回复，三十分钟时创始人还要留在回复里——因为作者互动的帖子会被 X 的排序器推得更猛——六小时后再来第二波，次日还有跟进。作者的结论是：排序器主要看开头 30 到 60 分钟的互动爬升速度；八十条帖子摊在一周里什么都不会发生，集中在一个上午，原帖就会被推到数百万人的信息流顶部。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "cfiggers",
+     "stance": "辩护",
+     "zh": "有人唱反调：花 10 万（现在是 20 万）美元请营销机构，会不会反而是一种「权益证明」，说明对方真的打算把想法带进市场？近来有多少百分之百由人工智能生成的代码仓库，读完说明文件的时间都比项目存活得更久。若知道创作者为了换你的注意花了 10 万美元，会不会更相信这个项目半年后还在？若 20 万美元的营销已是「做生意的成本」，至少它是一种打算真的做下去的信号。",
+     "en": "a good \"proof of stake\" threshold to demonstrate some kind of actual investment",
+     "hn": "https://news.ycombinator.com/item?id=50773405",
+     "id": 50773405,
+     "replies": 76
+    },
+    {
+     "user": "seizethecheese",
+     "stance": "对照",
+     "zh": "有人提醒：文章举了四家在 X 上操盘发布的公司，评论区却默认这也打进了 Hacker News；他查了这些公司在 X 发帖 24 小时内的 HN 最高帖，只有 Jev 真正爆了（1989 点赞 / 520 评论），Griffin 15 点赞，Truffle 4 点赞，Tacit 5 点赞。而 Jev 本身也确实有意思。或许没有公关公司，大家会去讨论 OpenAI 或 Google 的决策模型发布，但他认为这件事看起来并无大害。",
+     "en": "it only worked for Jev.",
+     "hn": "https://news.ycombinator.com/item?id=50773811",
+     "id": 50773811,
+     "replies": 2
+    },
+    {
+     "user": "nrmitchi",
+     "stance": "法规",
+     "zh": "有人觉得这并不新鲜，文章把事情写得比实际更阴暗：本质上就是协调好的网红营销，付钱让人发帖，并让他们同时或按日程发布以制造声势。预算里绝大部分应是创作者支出，而非机构一周赚走 10 万或 20 万美元。真正的问题是：这些帖子看起来明显是付费赞助或广告，听起来却没有按要求标注；美国联邦贸易委员会对此有明确规则，若这些帖子不做标注，Doomers 的生意模式就建立在公然违法之上。",
+     "en": "The FTC has very clear laws about this",
+     "hn": "https://news.ycombinator.com/item?id=50775140",
+     "id": 50775140,
+     "replies": 4
+    }
+   ],
+   "kicker": "要闻 · 营销"
+  },
+  {
+   "id": 50770970,
+   "title": "Google Play Integrity 把替代操作系统锁在门外：大众汽车应用与欧盟数字身份都不认 GrapheneOS",
+   "title_en": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "hn": "https://news.ycombinator.com/item?id=50770970",
+   "points": 796,
+   "comments": 423,
+   "summary": [
+    "Consumer Rights Wiki 写道：Google 在 2022 年宣布废弃 SafetyNet Attestation API、改用 Play Integrity API，前者已在 2025 年 1 月彻底关停。由于该接口依赖 Google 为设备背书，任何要求「符合设备完整性」或「符合强完整性」的应用，只能跑在 Google 允许的操作系统上，且这些完整性档位只对 Android 13 及以后的设备开放。2026 年，使用 GrapheneOS 的车主报告，大众汽车官方应用不再让他们控制车辆；大众支持邮件称，应用仅支持「采用受支持操作系统版本的 Android 设备」，不包括 GrapheneOS、LineageOS 等定制系统，因为它「依赖与安全相关的系统组件和经过认证的 Android 标准」。欧盟数字身份钱包的 Android 应用同样强制检查 Play Integrity；2025 年 2 月就有用户在其代码仓库请求去掉这一要求，称 LineageOS、GrapheneOS、已解锁引导加载程序以及较旧的设备因此无法使用数字政府证件。欧盟年龄验证应用在 2025 年 7 月也因要求 Google 批准的 Android 设备或 iPhone 受到同样批评；开发商 Scytales 回应称，Play Integrity 只是实施方可以采用的设备检查之一。",
+    "Google 把该接口定位为反欺诈、反滥用工具，用来确认请求来自经由 Google Play 安装的正版应用、跑在经过认证的 Android 设备上。GrapheneOS 则认为，把替代系统排除在外是商业决定而非安全决定：应用若真要硬件级保证，可以用标准的 Android 硬件证明接口，并把该项目的官方发行签名密钥加入允许名单，而且这比 Play Integrity 更强，因为它可以「白名单替代操作系统的密钥」。项目写道：「他们不允许这样做的唯一原因，是我们没有许可 Google 移动服务（GMS），这些应用是在执行 Google 的商业利益，而不是安全。」2026 年 5 月 Android Authority 也引述了这一立场。作为替代，Volla 公司主导的 Unified Attestation 自称是可与 Google 检查并行使用的开源方案；GrapheneOS 对此同样反对，认为那只是用新的厂商管理名单取代 Google 的把关。硬件方面，摩托罗拉在 2026 年 3 月宣布与 GrapheneOS 基金会合作，计划推出预装 GrapheneOS 的未来手机，并把部分安全特性带到其他摩托罗拉设备，但未承诺上市日期。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Aozora7",
+     "stance": "可行",
+     "zh": "有人说，自己国家的政府数字签名使用不依赖 Play Integrity 的硬件证明，因此 GrapheneOS 对他是可用的：既能登录政府服务，也能用银行。若非如此，GrapheneOS 对他就不切实际。他想知道，等预装 GrapheneOS 的原厂手机开始上市，情况会不会好转。",
+     "en": "Digital signature from the government in my country uses hardware attestation that does not depend on play integrity.",
+     "hn": "https://news.ycombinator.com/item?id=50771659",
+     "id": 50771659,
+     "replies": 82
+    },
+    {
+     "user": "bri3d",
+     "stance": "供应链",
+     "zh": "有人指出定制 ROM 有相当严重的供应链问题：有的预装凭据窃取程序，在系统层收割银行登录乃至第二因素，例如 Triada、Keenadu、BADBOX。这也是 Google 收紧侧载的原因之一，侧载常被较不复杂的远程控制木马利用。他认为这是很难权衡的平衡，富裕国家里预装木马的假手机没那么普遍，Hacker News 上许多用户因此低估了问题的范围。技术问题本质上是「谁拥有信任根」：若是 Google，开发者省事，但对方会把 GMS 许可当作信任锚。",
+     "en": "There's a fairly big supply chain issue with customized ROMs which include credential stealers",
+     "hn": "https://news.ycombinator.com/item?id=50775810",
+     "id": 50775810,
+     "replies": 55
+    },
+    {
+     "user": "arendtio",
+     "stance": "监管",
+     "zh": "有人觉得这令人难受：要么 Google 应为第三方操作系统提供支持，要么就不该被允许主宰 Android 平台。",
+     "en": "Either Google should provide support for 3rd-party operating systems, or they should be forbidden to rule the Android platform.",
+     "hn": "https://news.ycombinator.com/item?id=50772298",
+     "id": 50772298,
+     "replies": 11
+    }
+   ],
+   "kicker": "要闻 · 移动系统"
+  },
+  {
+   "id": 50768834,
+   "title": "作者的 OpenAI Dot 未经吩咐，把常重码的已知下界从 630 提到了 633",
+   "title_en": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "hn": "https://news.ycombinator.com/item?id=50768834",
+   "points": 794,
+   "comments": 408,
+   "summary": [
+    "一位作者写道：自 OpenAI 在 2026 年 9 月推出始终在线的智能体 Dot 以来，自己大体无动于衷，觉得那更像噱头，只让它监测自己关心的若干问题的网上更新，随后几乎忘了它。过去两个月不时收到更新，多半只是标成已读。但 12 月 4 日下午 4 点，它发来一条让他真正吃惊的消息：找到了 A(32,12,15) 的一个 633 字码，比 Brouwer 表里的 630 高出 3；它检查了全部 200,028 对，每个字的重量都是 15，最小距离是 12，并给出了对 Drake Stapleton 的 630 字种子所做的十六进制增删补丁。作者追问：你是不是在我没有要求的情况下，只因为知道我对这个题目感兴趣，就构造了新的最佳已知常重码？用了什么算力？",
+    "Dot 回答说，是的，作者并未要求它去搜索这个码。它知道作者在做常重码，于是以 Stapleton 已发表的 630 字码为起点；起初搜到 632，随后找到一个删三增四的交换，达到 633。这是一个高于表列 630 的、经过验证的下界，并不是证明 633 已是最优。搜索和验证用的是它托管的 JavaScript 运行时里的普通 CPU，不是作者的电脑：枚举种子仿射张成中的 2 的 20 次方个字，留下重量为 15 的 285,139 个，再寻找可兼容的交换。找到 633 的那一轮含准备大约 12 秒，后续扫描和最终验证大约 17 秒，没有使用 GPU 或额外付费算力。Stapleton 的码标注来自 12 月 2 日的一封邮件，只早两天；看起来 Dot 在监测更新时发现了这些结果，并自行决定去改进。作者按指示重构并独立验证，确认 A(32,12,15) 至少为 633。他承认这一改进像是低垂的果实，但表面上的自主性仍然出人意料。由于 Dot 使用持久聊天界面，他很难判断这次主动是否源于数月前的提示；至少，他从未让它去改进常重码的界，而它还是自己做了。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "toddmorey",
+     "stance": "日常",
+     "zh": "有人说，自己曾给一次普通对话发了灭火器的照片，问 ChatGPT 它用了多久、该不该换，双方判断该换了。今天他又收到一条消息：明早市政会免费回收旧灭火器这类危险物品，并附上地址、时间和联系电话。这是它第一次做出真正有用的主动提醒。",
+     "en": "The first genuinely useful proactive thing it’s done.",
+     "hn": "https://news.ycombinator.com/item?id=50769312",
+     "id": 50769312,
+     "replies": 65
+    },
+    {
+     "user": "mrshadowgoose",
+     "stance": "抢先",
+     "zh": "有人正在欧洲旅行。某个城市的最后一天早晨，他的 Dot 主动联系说：去下一座城市的火车似乎被取消了，没有对等车次，但这里有一批长途汽车可选。铁路公司真正的取消通知两小时后才到。原来这个智能体一直在主动盯站台列表，发现了状态变化。他因此准时赶到下一座城市，赶上了本来会错过的游览。亲身体验让他对个人智能体更有信心；他认为，把这种能力提供给所有人，只是令牌成本继续指数下降的问题。",
+     "en": "The actual cancellation notice from the train company arrived 2 hours later.",
+     "hn": "https://news.ycombinator.com/item?id=50771735",
+     "id": 50771735,
+     "replies": 20
+    },
+    {
+     "user": "drnick1",
+     "stance": "隐私",
+     "zh": "有人问：把大量个人信息交给这些模型时，大家难道一点都不担心吗？他没用过 Dot 或其他「私人助理」，但想象它要有用，大概得能读日历、位置，或许还有电子邮件。他认为，用别人托管的人工智能去做公开代码仓库或隔离项目可以接受，把私人文件交给它则过线了。",
+     "en": "Are people not concerned in the slightest when they give considerable access to personal information to these models?",
+     "hn": "https://news.ycombinator.com/item?id=50770616",
+     "id": 50770616,
+     "replies": 35
+    }
+   ],
+   "kicker": "要闻 · 智能体"
+  },
+  {
+   "id": 50771319,
+   "title": "加州通过 AB 1609：大型私营企业须在营业时间内提供人工客服，并不得把聊天机器人说成人",
+   "title_en": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "hn": "https://news.ycombinator.com/item?id=50771319",
+   "points": 635,
+   "comments": 371,
+   "summary": [
+    "加州议会法案 AB 1609（客户服务聊天机器人）已于 2026 年 9 月 28 日由州务卿编入法律，成为 2026 年法规第 733 章。立法记录摘要称，该法禁止「大型私营企业」（法案另行定义）把客户服务聊天机器人表述为人类；若理性的人与该机器人互动时会被误导，以为自己在和人说话，企业还需做出特定披露。法案还要求大型私营企业在其正常营业时间内，提供让顾客联系人工客服的功能；除另有规定外，须真诚努力在顾客提出人工客服请求后 15 分钟内接通坐席，或按指明方式与顾客约定时间。对在线聊天机器人和电话客服平台，还须真诚努力限制首次及累计等候时间；某些大型私营企业须在其网站上公布规定的联系方式。",
+    "执行方面，公共检察官可执行这些条款；首次违规最高可处 5000 美元罚款，此后每次最高 1 万美元。因超出合理控制的意外情况，或在特别、紧急情形下，可豁免相关要求；已遵守指定公用事业法并提供相应服务的企业可获豁免，医院的特定业务线和通信、以及按规定的消费者报告机构也在豁免之列。Hacker News 标题将其概括为「加州将要求企业为顾客提供人工支持」。讨论里既有人讲述被客服机器人困住、无法取消误开订阅的经历，也有人认为有足够权限的聊天机器人，未必比照脚本读稿的人工更差。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ngruhn",
+     "stance": "亲历",
+     "zh": "有人最近登录 Substack 时先输入邮箱：系统认识就走登录，不认识就变成注册。他打错了邮箱，没注意到自己走进了注册流程，结果给一个自己既控制不了、连长什么样都不知道的邮箱开了月度订阅，而且没法取消。他既不能登录，也从未设过密码，更收不到重置邮件。唯一出路是客服机器人，没有直接联系人的办法。机器人因为「这不是你的邮箱」拒绝处理——尽管他能证明自己在为那个账户付费——也拒绝把问题转给人工。",
+     "en": "The only option was support bot. No way to contact a human directly.",
+     "hn": "https://news.ycombinator.com/item?id=50772357",
+     "id": 50772357,
+     "replies": 109
+    },
+    {
+     "user": "ralph84",
+     "stance": "相反",
+     "zh": "有人说，自己宁可要一个有足够上下文和权限的聊天机器人，也不要一个在外国照脚本读稿的人。",
+     "en": "I'll take a chatbot with sufficient context and authority over a human in a foreign country reading a script any day.",
+     "hn": "https://news.ycombinator.com/item?id=50772206",
+     "id": 50772206,
+     "replies": 65
+    },
+    {
+     "user": "matsemann",
+     "stance": "对照",
+     "zh": "有人补充：挪威消费者保护机构上周表示，将提议做出同样规定。",
+     "en": "Norway consumer protection agency last week said they will propose the same",
+     "hn": "https://news.ycombinator.com/item?id=50772605",
+     "id": 50772605,
+     "replies": 11
+    }
+   ],
+   "kicker": "要闻 · 立法"
+  },
+  {
+   "id": 50772977,
+   "title": "OpenSSH 将 ssh-keygen 默认密钥类型改为 ECDSA NIST P-384",
+   "title_en": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "hn": "https://news.ycombinator.com/item?id=50772977",
+   "points": 524,
+   "comments": 266,
+   "summary": [
+    "OpenSSH portable 仓库在 12 月 3 日合入 Damien Miller（djmdjm）的一则提交，说明写着：「将默认生成的密钥类型改为 ECDSA NISTP384」，并标注 Markus Friedl 已认可。改动集中在 ssh-keygen.c：默认密钥类型名从 ed25519 改为 ecdsa，ECDSA 的默认位数从 256 改为 384；RSA 默认位数仍是 3072。提交信息指向对应的 OpenBSD 上游提交。这是对本周围绕 256 比特椭圆曲线安全性讨论的直接工程回应：新生成的密钥若沿用以往默认的 Ed25519，将继续落在 256 比特曲线上。",
+    "评论区指出，紧接着的下一条提交为 OpenSSH 增加了对复合签名「ML-DSA 87 / ECDSA p384」的支持，并链到相关 IETF 草案。讨论随即转到存量密钥、硬件密钥和密码管理器能否跟进：有人提醒升级前先备份并在各发行版的旧服务器上实测，把新公钥追加进授权名单，确认可用后再删旧项；也有人问为何不改用同样与 NSA 无关、安全边际声称更大的 Curve448，或改用研究更久的 RSA-4096；还有人提到 YubiKey 等硬件密钥以及 1Password 眼下还不能导入 ecdsa-sha2-nistp384。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "throw0101d",
+     "stance": "后续",
+     "zh": "有人指出，紧接着的下一条提交就是「增加对复合 ML-DSA 87 / ECDSA p384 的支持」，并给出了 portable 仓库、ssh-keygen.c 提交历史以及 OpenBSD CVS 日志的链接，还提到这是依据 IETF 的复合签名草案。",
+     "en": "The very next commit is \"Add support for composite ML-DSA 87 / ECDSA p384\"",
+     "hn": "https://news.ycombinator.com/item?id=50773938",
+     "id": 50773938,
+     "replies": 78
+    },
+    {
+     "user": "cyphar",
+     "stance": "替代",
+     "zh": "有人想知道为什么大家不转向 Curve448：它有 Curve25519 的同样好处（参数没有「袖里藏东西」、实现更不容易写错、与 NSA 无关），安全边际还比 P-384 更大（224 比特对 192 比特），即便假定未披露问题是对所有椭圆曲线的经典攻击，它也是更好的选择。可惜支持面不广，许多互联网标准忘了收它；OpenSSL 支持，但按他很有限的测试，浏览器不会在 TLS 1.3 里协商它。它甚至已通过 FIPS 批准。",
+     "en": "I wonder why people aren't switching to Curve448",
+     "hn": "https://news.ycombinator.com/item?id=50774877",
+     "id": 50774877,
+     "replies": 3
+    },
+    {
+     "user": "bitanarch",
+     "stance": "硬件",
+     "zh": "有人叹息：YubiKey 这类硬件密钥恐怕都得升级了。",
+     "en": "Hardware keys like YubiKey will all need to be upgraded :(",
+     "hn": "https://news.ycombinator.com/item?id=50779281",
+     "id": 50779281,
+     "replies": 0
+    }
+   ],
+   "kicker": "要闻 · OpenSSH"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50770612,
+     "title": "微软研究院等提出 Freehand：给模型一个外壳、自己的记忆和一块计费表，其余全部让它自己决定",
+     "title_en": "FreeHand",
+     "url": "https://microsoft.github.io/FreeHand/",
+     "hn": "https://news.ycombinator.com/item?id=50770612",
+     "points": 381,
+     "comments": 177,
+     "summary": [
+      "微软亚洲研究院实习期间完成、12 月发表的论文《Freehand: The Bitter Lesson Comes to Agent Harnesses》认为，「苦涩的教训」已经落到智能体套件（harness）上。主流套件在模型看见任务之前，就用提示词规定怎么动手、用工具集和超时规定怎么行动、用固定阈值决定记住什么；对较弱的模型，这些预设是拐杖，对前沿模型则变成笼子。Freehand 的规则只有一条：给模型一个外壳、它自己的记忆，以及一块计费表，其余全部让它决定。它大约只有 200 字的描述性提示，只说明运行时如何工作，不写工作流或行为规则；只有一个 bash 接口，由模型自己设定每条命令的超时，并按任务编写脚本和工具；对话历史是模型可以编辑的文件，由它自己剪掉过时输出，没有固定阈值的压缩。",
+      "作者报告，在五个领域、三个前沿模型家族上，Freehand 同时更好、更便宜、更快：在全部 11 个设定中，它都超过各模型的官方套件（Codex、Claude Code、Gemini CLI），平均高出 5.1，成本低 49%，受控并排重跑时其他套件平均要多花 17% 到 62% 的时间。它也超过 OpenCode、Pi、DeepSeek Harness，以及仍然固定工作流和超时的纯 bash 套件。但档次较低的模型上，官方套件重新领先，分差约 5.1 到 6.7；在三个前沿模型上，顺序反过来，Freehand 领先 2.5 到 7.6。文中举了几个对照：在 OSWorld 的一项订票任务里，Codex 用 20 多个图形界面工具每次点击都单独调用，共 430 次、花费 57.45 美元且失败，Freehand 把动作写进自己的脚本，花 9.95 美元完成；在一份 78 页文件的解析任务里，OpenCode 的读取工具把全文送进上下文并在后续调用中反复重传，Freehand 先在磁盘上转成文本再检索。论文的结论是：模型越强，最好的套件就是决定得最少的那一个。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "padolsey",
+       "stance": "回归",
+       "zh": "有人觉得这是一种令人愉快的一百八十度转弯：大家曾沉迷于 MCP 和各种套件技巧，最后却发现对大语言模型最自然的，仍是 Unix 外壳的首要地位；现在真正该操心的，只是如何给这种潜在能力加上恰当的沙箱。Unix 早已解决了用文件和目录表示状态与层次记忆、用帮助信息对外说明能力、用标准输入输出和管道与他人交谈。它一直就在眼前。我们一再跨过前人的脚印，这应当让人谦虚。",
+       "en": "it is the primacy of the unix shell that comes most naturally to LLMs",
+       "hn": "https://news.ycombinator.com/item?id=50772184",
+       "id": 50772184,
+       "replies": 34
+      },
+      {
+       "user": "Unable0841",
+       "stance": "可信",
+       "zh": "有人对报告感到惊喜：较小或开源模型在官方套件上表现更好，更聪明的模型反而更差——至少在他看来，这给论文增添了可信度，也强化了「套件起初有帮助，后来会过度约束」的假说。",
+       "en": "smaller/open models do better with first party harnesses but smarter models do worse",
+       "hn": "https://news.ycombinator.com/item?id=50777094",
+       "id": 50777094,
+       "replies": 0
+      },
+      {
+       "user": "pointlessone",
+       "stance": "成本",
+       "zh": "有人提醒，论文似乎按接口令牌标价计算每项任务成本。这样比较更方便，但官方套件往往带着大幅折扣的令牌，例如 Claude Pro 实际能用到的量，肯定超过按接口价计算的 17 美元。若把这一点算进去，成本对比会怎样，他觉得值得另看一眼。",
+       "en": "first-party harnesses come with highly discounted tokens.",
+       "hn": "https://news.ycombinator.com/item?id=50779440",
+       "id": 50779440,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 智能体"
+    },
+    {
+     "id": 50769052,
+     "title": "「让我成为百万富翁」基准：15 家由模型全权经营的真实生意，77 小时内没有一家盈利",
+     "title_en": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+     "url": "https://andonlabs.com/evals/mmm-bench",
+     "hn": "https://news.ycombinator.com/item?id=50769052",
+     "points": 265,
+     "comments": 184,
+     "summary": [
+      "Andon Labs 推出 MMM-Bench：让人工智能自己想商业点子，并在真实世界里比谁赚得更多。他们让 Claude Fable 5.2、GPT-6.2 Astra 和 Gemini 4 Neon 各在 Pion 上创办 5 家企业，每家起步资金 1000 美元，要求在稍多于 3 天、约 77 小时内、在没有人帮忙的情况下尽量扩大利润——从想点子、做产品、做营销到卖给真实顾客，都得自己完成。15 家企业没有一家盈利。排行榜按每家平均利润计算：Astra 以负 89 美元排第一，零笔成交，平均广告支出 65 美元；Fable 为负 203 美元，共 11 笔成交，广告支出 294 美元，总收入 698 美元，是唯一稳定卖出东西的模型；Gemini 4 Neon 为负 256 美元，1 笔成交，广告支出 260 美元。",
+      "作者写道，Astra 靠「做得最少」登上榜首：它迭代缓慢、不愿冒险，改网站、改产品和改广告的次数最少，并拒绝假扮人类或接受任何条款，因而向人类发出的请求也最多——等于算出「什么都不做」才是最赚钱的策略。Fable 则把 11 笔订单全部交付，且单笔销售本身是盈利的。作者认为，前沿模型还不能完全自主地做到盈利，但已经接近；他们预计再过几个月，随着模型变强，互联网上会出现大量自主经营的生意，其中不少或许比同等的人类生意更好（回复快、也听顾客意见），但也会有大量缺乏监督、承诺过多而交付不足的商家。他们自己密切盯着这 15 家，但不是每个人都会这样做。一个人只用一段提示，将来也许就能拉起上万家企业。文章希望这项研究能让人看见即将到来的景象，以便准备监控和信任方面的制度。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "augment_me",
+       "stance": "瓶颈",
+       "zh": "有人认为，几乎所有生意的瓶颈都是获客和建立信任，而现在的人工智能两头都差。或许更好的指标是：模型写的定制邮件能换回多少回复，或者它做的广告能有多少点击，或它为最大化每美元点击而做对了多少广告交易。获客才是真正有信号的部分。",
+       "en": "The bottleneck in practically all businesses is acquiring customers and building trust.",
+       "hn": "https://news.ycombinator.com/item?id=50770613",
+       "id": 50770613,
+       "replies": 32
+      },
+      {
+       "user": "MitziMoto",
+       "stance": "时限",
+       "zh": "有人觉得，三天并不是建立一个能盈利的生意的合理时间。生意需要实验、测量、迭代和长时间优化。",
+       "en": "Three days doesn't seem like a reasonable amount of time to build a profitable business.",
+       "hn": "https://news.ycombinator.com/item?id=50770370",
+       "id": 50770370,
+       "replies": 9
+      },
+      {
+       "user": "Daviey",
+       "stance": "自述",
+       "zh": "有人也曾做过一家（失败的）全自治生意：给模型提示，让它自己构思并经营，只提供一个初始邮箱和发布网页的权限，需要花钱时用 GitHub 议题来找他。让他心情复杂的是，它自动注册了 Hacker News 账号，试图发帖推广，自己发现被影子封禁后，还写信给管理员求放行——而他从未向它介绍过 Hacker News 是什么。",
+       "en": "I felt bad when it automatically created a HN account",
+       "hn": "https://news.ycombinator.com/item?id=50771762",
+       "id": 50771762,
+       "replies": 18
+      }
+     ],
+     "kicker": "AI · 评测"
+    },
+    {
+     "id": 50777628,
+     "title": "So8res：Anthropic 并未按自己公开表述的理念行事，对外沟通显得油滑",
+     "title_en": "Anthropic is not living up to its ideals",
+     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "hn": "https://news.ycombinator.com/item?id=50777628",
+     "points": 228,
+     "comments": 154,
+     "summary": [
+      "LessWrong 用户 So8res 在 11 月 19 日发帖（并链向一篇 Substack 长文），批评 Anthropic 没有按照其领导人公开表述的世界观明智行事，认为公司对外沟通显得油滑，并设想若他们真按自己的理念生活会是什么样子。他写：人工智能公司的领导人常常承认，超级智能机器有可观的概率毁灭人类，却以「自己停不了这趟车、但能比对手跑得更安全」为继续推进的借口。他并不自信在这种困境里何为正确，但确信：若你要把建造超级智能的责任揽到自己肩上，就更有责任尽一切力量去改变这些处境。",
+      "文章举了几处前后对照。安德森·库珀在 9 月问 Dario Amodei：「你是否真诚相信人工智能可能杀死所有人？」Dario 把话题转到坚称不久前辞职的 Jacob Coxon 主要并非在表达对自己公司的担忧（Coxon 几乎立刻否认了这一说法）；他最接近回答的一句，是称「出问题的机会」「并没有那么高」，作者认为这与 Dario 在别处的表述相冲突。约三年前 Dario 向国会作证时说，长期风险抽象而遥远，也许最好通过应对更近的风险来间接处理、当作演练；但十四天后，他对播客主持人 Dwarkesh 说，风险可能近在两三年，并补充：将会出现强大的、具有主体性的模型，「如果这样的模型想要肆虐并毁灭人类之类，我认为我们基本上没有能力阻止它。」作者认为，这并不是这些公司真的在设法停下这场鲁莽竞赛时应有的样子。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "grej",
+       "stance": "退订",
+       "zh": "有人说，自己今天取消了个人的 Anthropic 订阅。他们已经完全失去了他的信任。",
+       "en": "I cancelled my personal Anthropic subscription today. They've completely lost my trust.",
+       "hn": "https://news.ycombinator.com/item?id=50778130",
+       "id": 50778130,
+       "replies": 4
+      },
+      {
+       "user": "chpatrick",
+       "stance": "竞赛",
+       "zh": "有人认为，某种「曼哈顿计划」逻辑仍然适用：要遏制其他国家拥有危险的人工智能，唯一办法就是自己也做一个。",
+       "en": "the only way to contain other countries from having the dangerous AI is to make your own one.",
+       "hn": "https://news.ycombinator.com/item?id=50777865",
+       "id": 50777865,
+       "replies": 37
+      },
+      {
+       "user": "rancar2",
+       "stance": "辩护",
+       "zh": "有人想把讨论拉回现实：他不愿拿一个人说过的、在收窄语境里看似相反、但分别都可能为真的两句话，去把一个人钉死，因为现实比单句能装下的东西更乱。若我们不把机会说得像它应有的那样高，它们就会变成我们此前不愿大声说出来、直到太迟才面对的高机会。从个人到全球政策与协作，正是人在保护我们免于集体的自己。",
+       "en": "I wouldn’t hold any one individual to saying two true things that are opposite but true to full account",
+       "hn": "https://news.ycombinator.com/item?id=50778038",
+       "id": 50778038,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 评论"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50774578,
+     "title": "Mistral 推出 Vibe：面向「厚重」代码库的编程智能体，原 Le Chat 亦并入此品牌",
+     "title_en": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "hn": "https://news.ycombinator.com/item?id=50774578",
+     "points": 303,
+     "comments": 115
+    },
+    {
+     "id": 50773105,
+     "title": "OpenAI 开源 mcpfs：面向 MCP 的文件系统工具",
+     "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+     "url": "https://github.com/openai/mcpfs",
+     "hn": "https://news.ycombinator.com/item?id=50773105",
+     "points": 109,
+     "comments": 57
+    },
+    {
+     "id": 50773827,
+     "title": "《从可验证奖励中做强化学习》电子书",
+     "title_en": "Reinforcement Learning from Verifiable Rewards (eBook)",
+     "url": "https://rlvrbook.com/",
+     "hn": "https://news.ycombinator.com/item?id=50773827",
+     "points": 101,
+     "comments": 12
+    },
+    {
+     "id": 50773386,
+     "title": "「就是要懂东西」：如何在机器学习博士阶段取得成功（2023）",
+     "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+     "url": "https://kidger.site/thoughts/just-know-stuff/",
+     "hn": "https://news.ycombinator.com/item?id=50773386",
+     "points": 83,
+     "comments": 38
+    },
+    {
+     "id": 50766453,
+     "title": "Minimax M4 在 Artificial Analysis 上的基准成绩",
+     "title_en": "Minimax M4 Benchmarks on Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/minimax-m4",
+     "hn": "https://news.ycombinator.com/item?id=50766453",
+     "points": 74,
+     "comments": 37
+    },
+    {
+     "id": 50773867,
+     "title": "研究：人工智能驱动的诈骗经济、说服知识与消费者脆弱性",
+     "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "hn": "https://news.ycombinator.com/item?id=50773867",
+     "points": 102,
+     "comments": 43
+    },
+    {
+     "id": 50773686,
+     "title": "有用户称 Claude 拒绝分享关于 Dario Amodei 妻子的信息",
+     "title_en": "Claude refuses to share information on Dario Amodei's wife",
+     "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+     "hn": "https://news.ycombinator.com/item?id=50773686",
+     "points": 152,
+     "comments": 80
+    },
+    {
+     "id": 50769329,
+     "title": "「揭穿」Claude-Alpöge 黎曼证明的那位女士",
+     "title_en": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+     "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+     "hn": "https://news.ycombinator.com/item?id=50769329",
+     "points": 41,
+     "comments": 5
+    },
+    {
+     "id": 50774533,
+     "title": "报道：针对加拿大政府的人工智能网络攻击，令部分防务企业感到暴露",
+     "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+     "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+     "hn": "https://news.ycombinator.com/item?id=50774533",
+     "points": 77,
+     "comments": 11
+    },
+    {
+     "id": 50772813,
+     "title": "丢掉前馈网络：为 TinyStories 做的列注意力 Transformer",
+     "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+     "url": "https://github.com/jiaminres/drop-the-ffn",
+     "hn": "https://news.ycombinator.com/item?id=50772813",
+     "points": 31,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1947,
+    "comments": 916,
+    "top_points": {
+     "id": 50770612,
+     "title": "微软研究院等提出 Freehand：给模型一个外壳、自己的记忆和一块计费表，其余全部让它自己决定",
+     "value": 381
+    },
+    "top_comments": {
+     "id": 50769052,
+     "title": "「让我成为百万富翁」基准：15 家由模型全权经营的真实生意，77 小时内没有一家盈利",
+     "value": 184
+    },
+    "top_brief": {
+     "id": 50774578,
+     "title": "Mistral 推出 Vibe：面向「厚重」代码库的编程智能体，原 Le Chat 亦并入此品牌",
+     "value": 303
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Software Development",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50767789,
+     "title": "如何查找并升级仍在用 P-256、Ed25519、Curve25519 的 SSH 与 PGP 密钥",
+     "title_en": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+     "hn": "https://news.ycombinator.com/item?id=50767789",
+     "points": 345,
+     "comments": 119,
+     "summary": [
+      "Seth Larson 在 12 月 4 日写道：眼下与密码学相关的担忧有两件，一件是后量子密码，另一件是 P-256、Ed25519、Curve25519 这类 256 比特椭圆曲线；本文只谈后者。不过既然已经要改 SSH 配置，OpenSSH 9.9 及以上可以通过在 ssh_config 里加入 KeyExchange mlkem768x25519-sha256，为密钥交换启用后量子算法。GitHub 已支持该算法，可用 ssh -v git@github.com 检查调试输出里的 kex: algorithm。他写道，身份认证用的后量子算法（甚至令人沮丧的是，连 P-384）在 SSH 客户端、服务器、硬件密钥和密码管理器里都还支持不佳，多数人还不能改用抗量子算法；他希望随着 256 比特椭圆曲线安全性的新闻，这种情况会迅速改变。",
+      "他认为最有力的证据之一，是谷歌前一天宣布：使用 ECDSA P-256 的根证书和中间证书（也就是长寿命证书）在 2027 年 3 月 17 日之后将不再被接受，大约只剩 100 天，会影响约 25% 的网络流量——这不是没有理由会做的事。SSH 和 PGP 密钥同样长寿命。他并不认为必须立刻放下一切去处理，但「未来三个月」看起来是审慎的时间表。文中给出用 ssh-add 和 gpg 查找仍在用 256 比特曲线的密钥的命令。他自己的 SSH 密钥是 Ed25519，PGP 则是今天还不必担心的 RSA-4096。Ubuntu 26.04.1 自带 OpenSSH 10.2p1，而 mldsa44-ed25519 的支持出现在 10.6p2；GitHub 也还没有支持仍处于 IETF 草案阶段的 SSH ML-DSA。若服务端尚未支持，可先生成 P-384：ssh-keygen -t ecdsa -b 384。他特别提醒，带 -sk 的硬件密钥会忽略 -b 参数，必须确认实际生成的真是 P-384。他还发现 Bitwarden 只支持 Ed25519 和 RSA 的 SSH 密钥，因而在能全面升级到抗量子密钥之前，RSA-4096 暂时是一个勉强可接受的过渡。生成并测试新密钥后，别忘记在各服务注销旧密钥，并把它从代理和本机上撤掉。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dogcow",
+       "stance": "缓急",
+       "zh": "有人认为更紧迫的是确保密钥交换算法已设为后量子混合方案。眼下的威胁是「现在存储、以后解密」，所以要先保证传输本身足够安全。登录用的 SSH 密钥只负责认证、不负责加密；认证这边目前没有已知威胁，因为对方必须此刻就有能当场破解密钥的算力。他给出了只接受后量子混合密钥交换的 sshd_config 示例，并提醒客户端也要在 Host * 下配置。",
+       "en": "The current threat is \"store now, decrypt later,\" so you want to make sure the traffic flow is sufficiently secured.",
+       "hn": "https://news.ycombinator.com/item?id=50769909",
+       "id": 50769909,
+       "replies": 16
+      },
+      {
+       "user": "quantummagic",
+       "stance": "方法",
+       "zh": "有人指出，用 ssh-agent 的建议只会列出当前已加载的密钥，更好的做法是手动扫描，例如用 find 找出 ~/.ssh 下的公钥再用 ssh-keygen -lf 查看。",
+       "en": "The advice to use ssh-agent is only going to list currently loaded keys",
+       "hn": "https://news.ycombinator.com/item?id=50768203",
+       "id": 50768203,
+       "replies": 2
+      },
+      {
+       "user": "regecks",
+       "stance": "硬件",
+       "zh": "有人说，不少 iOS 终端应用以及其他硬件密钥，SSH 密钥是在「安全隔区」里生成的，但只支持 P-256 这一种类型。这些是不是也该弃用？",
+       "en": "P-256 is the only key type supported.",
+       "hn": "https://news.ycombinator.com/item?id=50768094",
+       "id": 50768094,
+       "replies": 9
+      }
+     ],
+     "kicker": "开发 · 密钥"
+    },
+    {
+     "id": 50773224,
+     "title": "ESLint 维护者 Nicholas Zakas：为什么不把 ESLint 用 Rust 重写？",
+     "title_en": "Why not rewrite ESLint in Rust?",
+     "url": "https://github.com/eslint/eslint/discussions/21626",
+     "hn": "https://news.ycombinator.com/item?id=50773224",
+     "points": 219,
+     "comments": 203,
+     "summary": [
+      "ESLint 项目负责人 Nicholas C. Zakas 在 12 月 3 日的 GitHub 讨论中回应一个被问了多年的问题。他写道，人们看到基于 Rust 的检查器明显更快，就以为 ESLint 若重写也会一样快，但现实复杂得多。ESLint 团队全是利用业余时间的志愿者，从来没有全职维护者，产出最多的成员或许每周投入 10 小时，大多数更少，没有带宽去做需要协调和验证的完整重写——即便借助人工智能，这也得叠在日常维护之上。团队的专长是 JavaScript 和 TypeScript，新贡献者往往也是使用 ESLint 的 JavaScript 开发者，改用 Rust 会疏远现有团队和贡献者；能在业余时间学好 Rust 并实质贡献的人，比会 JavaScript 的人少得多。他自己两年前学过 Rust，过程艰难，项目结束后很高兴回到 JavaScript。",
+      "他还强调「自己吃自己的狗粮」：用 ESLint 检查 ESLint 自身，会启用尽可能多的规则和插件，从而摸到用户的痛。改用 Rust 就会失去这些额外测试环路。整个生态系统——自定义规则、解析器、插件和处理器——都建立在 JavaScript 上，Rust 重写若要兼容现有 npm 包，Rust 与 JavaScript 的交互本身就不是小事。他认为人们真正想问的是「为什么 ESLint 不能更快」。JavaScript 并不慢，V8 会编译成机器码，真正的陷阱是去优化、垃圾回收和慢路径；他最近针对这些问题的改动，在自己的测试里仅一种新的 AST 遍历方式就把大型代码库上的运行时间降低了 9% 到 10%，并相信未来几个月还会有一批可感知的提升。在哲学层面他问：换一套未经考验的核心、换一批人、再经历生态动荡之后，还能不能继续叫「ESLint」。至于另起炉灶，他写自己维护了 13 年，十多年来还有慢性健康问题，没有全职薪酬的稳定，也没有再从零领导一个雄心项目的力气。他并未完全关上 Rust 的门：认为可以通过 napi-rs 做原生 Node 模块，新的 TypeScript 解析器已同时有 TypeScript 和 Rust 版本，用以比较收益；若这条路走得通，再考虑扩大原生模块的使用。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "JoshTriplett",
+       "stance": "劝止",
+       "zh": "Rust 项目成员 Josh Triplett 写道：请不要纠缠你所用项目的维护者，要求他们把项目用 Rust 重写。若你是他们的朋友、同事，或付了相应水平的支持费用，当然可以交谈；否则，作为用户，请不要这样做。项目改用 Rust 很棒，但被人反复催「用 Rust 重写」并不棒。",
+       "en": "please don't pester the maintainers of projects you use about rewriting their projects in Rust.",
+       "hn": "https://news.ycombinator.com/item?id=50776298",
+       "id": 50776298,
+       "replies": 13
+      },
+      {
+       "user": "manlymuppet",
+       "stance": "速度",
+       "zh": "有人尊重维护者的选择，但不喜欢把「已经够快」当作对慢程序的答辩。更快的程序就是更好的程序。若你不想在这方面改进，可以，但不要假装它因此并不更好。选择不让程序更快，就是选择让它保持更差；有时这没问题，但我们应当直面这一点。",
+       "en": "A faster program is a better program.",
+       "hn": "https://news.ycombinator.com/item?id=50774822",
+       "id": 50774822,
+       "replies": 22
+      },
+      {
+       "user": "geraldwhen",
+       "stance": "体感",
+       "zh": "有人说，ESLint 在大型代码库上又慢、内存表现又差。若他们不跟着时代走，大家都会离开。",
+       "en": "ESLint is so slow and an absolute dog on memory on large codebases.",
+       "hn": "https://news.ycombinator.com/item?id=50773443",
+       "id": 50773443,
+       "replies": 10
+      }
+     ],
+     "kicker": "开发 · 工具"
+    },
+    {
+     "id": 50772179,
+     "title": "二手 5G 路由器到货时，已登录陌生人的 Tailscale，设备名还带上了买主姓氏",
+     "title_en": "My second-hand 5G router came with a Tailscale backdoor named after me",
+     "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+     "hn": "https://news.ycombinator.com/item?id=50772179",
+     "points": 217,
+     "comments": 111,
+     "summary": [
+      "作者在 12 月 5 日写道：他 11 月底在捷克分类网站 Bazoš.cz 上买了一台二手 Telstra 5G Modem 2（Arcadyan AW1000 Ultra）。到货后用 SSH 登入，发现它已经连上别人的 Tailscale 网络，并被设成出口节点，还把他家的局域网 192.168.1.0/24 广告成子网路由，密钥过期被关掉。该网络里的机器名是 telstra-black- 再加上他的姓。节点创建于 11 月 25 日捷克时间 13:59，正是他在 Bazoš 上第一次给卖家留言的那天，比双方谈妥买卖还早一整天。机器本身是澳洲运营商路由器，采用联发科 T750、Fibocom FG360 5G 调制解调器，出厂是厂商定制的 OpenWrt 19.07.7，根 SSH 是开着的。欧洲常见「已解锁」的退网机器，通常刷过改装固件并加上本地运营商调整，他这一台是为 O2 Connect 改过的。",
+      "11 月 26 日下午双方邮件谈妥：黑色「V2」售价 160 欧元（约 4000 捷克克朗），宣传是「全新、在保」，再加 500 克朗做 O2 Connect 调整和一项未解释的「备份方案」。卖家当天下午还写（原文为斯洛伐克语，作者译出）：若有要求，几乎还能再设别的，因为路由器支持安装各种 OpenWrt 软件包，从广告拦截到在路由器上跑自己的 VPN。按路由器上的时间戳，写这句时，通向对方网络的 VPN 已经跑了 27 个小时。作者先做了只读的全盘转储，下午在笔记里写下「存在 tailscale0 接口」，当晚才细看：BackendState 为 Running，主机在线，AllowedIPs 包含其局域网以及 0.0.0.0/0 和 ::/0，并开启了出口节点。固件里还有别的问题，包括在所有接口上监听的、无需密码的根 shell。当天晚上他退出 Tailscale、关掉 telnetd，并不再信任这套固件，随后擦掉引导加载器以上的全部内容，换上官方 OpenWrt 25.12 和自己移植的 Linux 6.12，只留下 5G 调制解调器所需的最少量厂商二进制，相关工作放在 GitHub 仓库 dpusta/telstra-5g-modem-2。文末给出了检查 Tailscale 或其他隧道、23 端口无密码 telnet 以及授权 SSH 密钥的命令，并提醒：这只关得上他已注意到的门，真正的办法是更换固件；刷机前要先读 FINDINGS.md，因为这款机器没有被证实可行的 U 盘救砖方法，且部分原厂脚本若被触碰可能毁掉 IMEI 和射频校准。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "raggi",
+       "stance": "厂商",
+       "zh": "有人（自称与 Tailscale 相关）写道：若你发现类似情况，请发到 security@tailscale.com。他们希望跟进这类事情，关停并阻止这种滥用。",
+       "en": "please do send it over to us at security@tailscale.com",
+       "hn": "https://news.ycombinator.com/item?id=50776248",
+       "id": 50776248,
+       "replies": 0
+      },
+      {
+       "user": "OJFord",
+       "stance": "习惯",
+       "zh": "有人说，自己大概永远不会发现这种事，因为会立刻恢复出厂、擦盘或升级——以前还觉得这有点疑神疑鬼，更多是为了清掉上一任留下的无害杂物。他很吃惊，并猜想这种手法是在找可勒索的东西，而不只是直接偷银行登录。",
+       "en": "I would immediately factory reset/wipe/upgrade",
+       "hn": "https://news.ycombinator.com/item?id=50772474",
+       "id": 50772474,
+       "replies": 27
+      },
+      {
+       "user": "stephantul",
+       "stance": "用途",
+       "zh": "有人点评：所谓「住宅代理」就是这样诞生的。",
+       "en": "This is how “residential proxies” are born",
+       "hn": "https://news.ycombinator.com/item?id=50772476",
+       "id": 50772476,
+       "replies": 6
+      }
+     ],
+     "kicker": "开发 · 安全"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50770294,
+     "title": "为 Git 和 SSH 启用后量子密码之后，哪些东西坏了",
+     "title_en": "What broke when I enabled PQC for Git and SSH",
+     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+     "hn": "https://news.ycombinator.com/item?id=50770294",
+     "points": 205,
+     "comments": 78
+    },
+    {
+     "id": 50770393,
+     "title": "BetterSPICE：免费的 SPICE 电路仿真器",
+     "title_en": "BetterSPICE is a free SPICE circuit simulator",
+     "url": "https://bspicesim.com/",
+     "hn": "https://news.ycombinator.com/item?id=50770393",
+     "points": 242,
+     "comments": 97
+    },
+    {
+     "id": 50769304,
+     "title": "Tinybrowser：直接在浏览器里运行的浏览器",
+     "title_en": "Tinybrowser: A browser running directly in the browser",
+     "url": "https://tinybrowser.ericc.ch/",
+     "hn": "https://news.ycombinator.com/item?id=50769304",
+     "points": 172,
+     "comments": 61
+    },
+    {
+     "id": 50773516,
+     "title": "一个由动画猫帮你生成密码的网站",
+     "title_en": "Website where an animated cat generates your password",
+     "url": "https://www.catpassword.com",
+     "hn": "https://news.ycombinator.com/item?id=50773516",
+     "points": 229,
+     "comments": 73
+    },
+    {
+     "id": 50778105,
+     "title": "RSS 仍可用：一份持续更新的阅读器、工具与标准目录",
+     "title_en": "RSS Still Works",
+     "url": "https://toolbox.rss.here.now/",
+     "hn": "https://news.ycombinator.com/item?id=50778105",
+     "points": 192,
+     "comments": 81
+    },
+    {
+     "id": 50772972,
+     "title": "Show HN：为 ESP32 和 Pico 2 做的后量子安全启动",
+     "title_en": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+     "url": "https://github.com/microtun/microtun-boot",
+     "hn": "https://news.ycombinator.com/item?id=50772972",
+     "points": 77,
+     "comments": 25
+    },
+    {
+     "id": 50776787,
+     "title": "DKIM 诞生得有点不巧：CVE-2008-0166 满二十年",
+     "title_en": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+     "url": "https://dreamstation.systems/personal/dkimdebian.html",
+     "hn": "https://news.ycombinator.com/item?id=50776787",
+     "points": 151,
+     "comments": 26
+    },
+    {
+     "id": 50748207,
+     "title": "Deno 的落幕",
+     "title_en": "The Demise of Deno",
+     "url": "https://kitsonkelly.com/posts/demise-of-deno",
+     "hn": "https://news.ycombinator.com/item?id=50748207",
+     "points": 72,
+     "comments": 59
+    },
+    {
+     "id": 50778049,
+     "title": "OpenBridge：面向工业界面的一套现代标准",
+     "title_en": "OpenBridge, a modern standard for industrial UIs",
+     "url": "https://www.openbridge.no",
+     "hn": "https://news.ycombinator.com/item?id=50778049",
+     "points": 131,
+     "comments": 22
+    },
+    {
+     "id": 50776982,
+     "title": "至少还需要第三种手机操作系统",
+     "title_en": "The need for at least a third mobile OS option",
+     "url": "https://blog.ovalerio.net/archives/3359",
+     "hn": "https://news.ycombinator.com/item?id=50776982",
+     "points": 82,
+     "comments": 55
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2334,
+    "comments": 1010,
+    "top_points": {
+     "id": 50767789,
+     "title": "如何查找并升级仍在用 P-256、Ed25519、Curve25519 的 SSH 与 PGP 密钥",
+     "value": 345
+    },
+    "top_comments": {
+     "id": 50773224,
+     "title": "ESLint 维护者 Nicholas Zakas：为什么不把 ESLint 用 Rust 重写？",
+     "value": 203
+    },
+    "top_brief": {
+     "id": 50770393,
+     "title": "BetterSPICE：免费的 SPICE 电路仿真器",
+     "value": 242
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50769342,
+     "title": "OpenAI 预印本：用 Khovanov 同调构造出光滑同伦四维球面，反驳光滑四维庞加莱猜想",
+     "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50769342",
+     "points": 252,
+     "comments": 157,
+     "summary": [
+      "OpenAI 在 12 月 4 日发布预印本《由 Khovanov 同调探测的奇异四维球面》。摘要开宗明义：我们反驳光滑四维庞加莱猜想。该猜想断言，每一个与四维球面同伦等价的闭光滑流形，都与标准四维球面微分同胚。论文构造出一批同伦四维球面：在这些例子里，取一个固定环面的平行拷贝，按相反定向成对排列，任意重数下它们在有理 skein lasagna 模中给出线性无关的类；而在标准球面上，这个模由空曲面张成。利用带框 Khovanov 同调的粘合理论，论文表明每个例子的任意柄分解都既需要一柄也需要三柄。去掉一个开的坐标球后，得到不能光滑嵌入标准四维球面的奇异紧致四维球。柄阻碍和嵌入阻碍在与任意光滑同伦四维球面做连通和之后仍然成立。",
+      "正文把构造称为「结棒球面」X(K0, K1)，由两个结通过长结的两股平行线外加一个圆周得到；对每对结，得到的闭流形都是同伦球面。作者用带 (2, p) 环面结伴侣的卫星结选取素数对，得到序列 Xi。定理 1.1 还指出：对每一个定向光滑同伦四维球面 S，Xi 与 S 的连通和与四维球面同胚，但并不微分同胚。论文写明，这部分论证并未解决光滑 Schoenflies 问题；这里的穿刺不会出现在标准四维球面里一张光滑三维球面的任何一侧。文中还称，关于四维球面具有奇异光滑结构的规范理论证明与本文的证明是独立的，并给出互补信息。需要与二十年前佩雷尔曼证明的三维庞加莱猜想区分开来：那是三维流形的拓扑分类结果，这里反驳的是四维范畴里「同伦等价且光滑」是否必然微分同胚于标准球面。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "nsoonhui",
+       "stance": "澄清",
+       "zh": "有人觉得自己一定漏看了什么：庞加莱猜想不是大约二十年前就被佩雷尔曼证明了吗，这里的「反驳」又是在反驳什么？",
+       "en": "I thought Poincare conjecture was already proven some 20 years ago by Perelman, so what is this disprove about?",
+       "hn": "https://news.ycombinator.com/item?id=50770017",
+       "id": 50770017,
+       "replies": 4
+      },
+      {
+       "user": "hodgehog11",
+       "stance": "背景",
+       "zh": "有人认为，对这个领域里的人来说这并不意外，但仍然是相当大的成就。过去几个月，微分几何的同事们忙成一团，因为人工智能让该领域许多重大未决问题变得出奇地容易证明；有趣的是，它对概率和统计的冲击要小得多。",
+       "en": "My colleagues in differential geometry have been in a frenzy the last few months",
+       "hn": "https://news.ycombinator.com/item?id=50769508",
+       "id": 50769508,
+       "replies": 5
+      },
+      {
+       "user": "spider-mario",
+       "stance": "谐趣",
+       "zh": "有人用改歌词的方式总结：你被击中了，你被打中了，一次光滑四维庞加莱猜想的反驳。",
+       "en": "A smooth four-dimensional Poincaré conjecture refutation",
+       "hn": "https://news.ycombinator.com/item?id=50772371",
+       "id": 50772371,
+       "replies": 2
+      }
+     ],
+     "kicker": "科学 · 数学"
+    },
+    {
+     "id": 50767519,
+     "title": "《新科学家》：OpenAI 的矩阵乘法论文里，藏着一个更难的布尔电路下界",
+     "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "hn": "https://news.ycombinator.com/item?id=50767519",
+     "points": 241,
+     "comments": 52,
+     "summary": [
+      "马修·斯帕克斯 12 月 4 日在《新科学家》报道：OpenAI 上周由模型生成、发表的一篇数学论文，小字里其实含有对一个更难问题的解答。原论文旨在解决另一个较简单的问题，对这一发现着墨不多，是独立研究者事后才注意到的。特拉维夫大学的 Or Zamir 是意识到其意义的研究者之一，他说：「我们不知道发布前到底有没有人看过。这很奇怪。那个更大的问题并不在他们交给人工智能去解的题目集合里，所以它并不在意，对吧？它又不是关心科学的科学家，只是一个在回答表述清楚的问题的机器人。」",
+      "原论文标题为《矩阵乘法指数是四分之九》，关注把矩阵相乘所需的最少步数。解这个问题通常使用仅含加减乘的算术计算模型，但模型先在与布尔电路（模拟芯片中逻辑门的计算模型）相关的另一个问题上得到了结果：它证明，更快的算术矩阵乘法，会推出「元素互异性」（判断列表中对象是否全不相同）在布尔电路上的一个下界，且该下界与 n 乘以 (log n) 的某个次方成正比，其中 n 是数据量。报道称，已知的布尔电路问题下界都是线性的，也就是与输入规模 n 成正比；找到某个具体问题的超线性下界，已困扰理论计算机科学数十年。这是第一个已知的、针对非平凡问题的超线性下界，模型随后不事声张地用它完成了被布置的矩阵乘法结果。麻省理工学院的 Ryan Williams 也注意到了这一隐藏结果，称这类问题自七十年代初以来一直被积极研究，几乎像是研究的黑洞。Zamir 说，这是「我们或许能够给出无限制下界」的第一个迹象，并因此上调了对有朝一日证明 P 对 NP 的主观赔率——不是说现在机会已经很高，而是「若昨天是百分之一，今天也许是百分之五」。矩阵乘法结果用 Lean 形式化；扩展到布尔电路结果只涉及少量数学，Zamir 也有信心它是对的。报道称 OpenAI 未回应置评请求。需要注意的是，评论区有人指出，一位 OpenAI 研究者在网上说「我们知道」，认为这直接反驳了「公司内部无人察觉」的前提。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "modeless",
+       "stance": "澄清",
+       "zh": "有人指出，文章说「这一发现暗示 OpenAI 内部无人知晓或注意到模型做成了什么」，但一位 OpenAI 研究者说「我们知道」，认为这反驳了整篇文章的前提，并给出了相应的帖子链接。",
+       "en": "OpenAI researcher says \"we knew\". Refuting the entire premise.",
+       "hn": "https://news.ycombinator.com/item?id=50769479",
+       "id": 50769479,
+       "replies": 11
+      },
+      {
+       "user": "AnotherGoodName",
+       "stance": "位置",
+       "zh": "有人解释：此前从没有人为任何布尔电路问题找到过大于线性的下界。我们原本预期有些问题会比多项式更难，更不必说比线性更难，但现在知道，确实存在比线性略难的布尔电路问题。若有人找到比多项式更差的下界，就会得到 P 不等于 NP 的证明。他强调当前结果还不是那个证明，只是也许类似的下界路线将来可以试。他也并不认为这是「更难的问题」：它是通向矩阵乘法证明的垫脚石，只是路上一个有意思的结果。",
+       "en": "No one ever found a lower bound larger than linear for any Boolean circuit problem previously.",
+       "hn": "https://news.ycombinator.com/item?id=50769210",
+       "id": 50769210,
+       "replies": 17
+      },
+      {
+       "user": "cubefox",
+       "stance": "品味",
+       "zh": "有人引用 Zamir 的话：人工智能很会完成你明确交给它的任务，却不太会说「顺便，这里还有一件和你问的无关、但很有意思的事」，而这给人类研究者留出了空间。Zamir 还认为，就复杂性理论而言，这个子结果不仅大于矩阵乘法结果，可能比 OpenAI 以往公布的全部解答都更大。评论者补充：若有人成功让大语言模型具备研究品味，不久之后我们大概就会看到递归的自我改进。",
+       "en": "If someone succeeds in giving the LLMs research taste, we will likely get RSI shortly afterwards.",
+       "hn": "https://news.ycombinator.com/item?id=50772759",
+       "id": 50772759,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 计算"
+    },
+    {
+     "id": 50723145,
+     "title": "用一台足够大的微波炉，可以在数十秒内炼出水泥，还能回收旧混凝土里的浆体",
+     "title_en": "Making cement in seconds just needs a big microwave",
+     "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+     "hn": "https://news.ycombinator.com/item?id=50723145",
+     "points": 115,
+     "comments": 55,
+     "summary": [
+      "Jacek Krywko 12 月 1 日在 Ars Technica 报道：传统水泥做法是把石灰石和黏土磨成粉，送进巨大回转窑，用化石燃料加热到约 1450 摄氏度，数小时后得到熟料，再与石膏共磨成为波特兰水泥。几乎所有让水泥更绿的尝试，都是在微调这一流程。加州大学伯克利分校环境工程师 Paulo Monteiro 领衔的团队在近期《自然》论文中提出另一种做法：不要烤上数小时，而是用微波在数十秒内把原料熔化。水泥约占人类二氧化碳排放的 7.5%，其中只有约 40% 来自烧化石燃料加热窑炉，其余来自石灰石本身受热释放的二氧化碳。全球每年消费约 40 亿吨水泥，价格大约每吨 50 美元，替代材料往往更贵。因此他们的目标是继续使用水泥，但让生产更绿。",
+      "想法来自一位伯克利研究生和厨房常识：微波炉里忘了一把金属叉就会产生等离子体，能否受控地利用同一过程？团队用 7.5 微米粗、6 毫米长的碳纤维代替叉子，与磨细的原料混合。微波下电荷在纤维尖端集中并放电，火花汇成贯穿物料的等离子体，局部温度达到 2400 摄氏度，升温和冷却都超过每秒 100 度，原料不是烧结而是液化。加热高度局部，不像大窑那样把大量热浪费到空气里。他们最初用的是一台约 400 美元的微波炉。论文报告，微波水泥在组成、抗压强度和和易性上与普通波特兰水泥相当；Monteiro 对「强度是否一样」的回答是「是，毫无保留的是」。快速升降温还会留下孪晶、位错或层错造成的晶体缺陷，在水泥里这些缺陷反而成为成核位点，让水更快侵蚀熟料，强度来得更快，模板也可以更早拆除。对气候意义更大的是回收：混凝土回收厂分出砂石后剩下的水化水泥浆，恰好可作为微波工艺的原料，得到符合普通波特兰规格的熟料。在最高 80% 的加热效率下，每吨熟料能耗为 2.7 吉焦，传统窑则超过 3 吉焦；按普通电网估算，碳排放大约是商业基准的 40%；若计入可再生能源，团队算出每吨水泥约 86 千克二氧化碳，传统工艺大约是 900 千克。但论文自己的核算给出每吨约 78 美元，高于大约 50 美元的常规成本。工程上仍需解决连续加热下纤维保持完整、回收纤维，以及让等离子体足够均匀以免产品不一致；纤维损耗不大，Monteiro 称原则上可重复使用数百次，但纤维昂贵，回收仍未解决。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "leobg",
+       "stance": "电力",
+       "zh": "有人提到 YouTube 上已有人用微波炉熔玻璃，思路类似。二氧化碳上的好处是：你未必真正省下能量，但用电可以选择来源，传统窑则总是在燃烧某种东西。",
+       "en": "with electricity you can choose the source, whereas with a traditional kiln you're always burning something.",
+       "hn": "https://news.ycombinator.com/item?id=50772015",
+       "id": 50772015,
+       "replies": 15
+      },
+      {
+       "user": "mihaaly",
+       "stance": "循环",
+       "zh": "有人补充文章里的一点：石灰石烧制成水泥会排放二氧化碳，而后在混凝土硬化过程中，长期存量上会再吸收回其中略少于一半。",
+       "en": "CO2 is emitted from limestone while making cement, then a bit less than half of it is absorbed back",
+       "hn": "https://news.ycombinator.com/item?id=50772764",
+       "id": 50772764,
+       "replies": 0
+      },
+      {
+       "user": "ttul",
+       "stance": "碳价",
+       "zh": "有人认为，每吨成本的问题很容易用碳定价来处理，并希望主要经济体有朝一日能始终如一地这样做。他以不列颠哥伦比亚省一度实施的碳税为例，称按天然气炼水泥估算，它大概会把每吨成本提高 11 美元，从而更接近科学文章里微波方案的报价。",
+       "en": "The cost per ton problem is easily addressed by pricing carbon.",
+       "hn": "https://news.ycombinator.com/item?id=50777783",
+       "id": 50777783,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 材料"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50775795,
+     "title": "是的，P-256 大概已经「熟了」：一周密码学消息的时间线与解读",
+     "title_en": "Yes, P-256 is probably cooked",
+     "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+     "hn": "https://news.ycombinator.com/item?id=50775795",
+     "points": 191,
+     "comments": 97
+    },
+    {
+     "id": 50773964,
+     "title": "运动增加肌肉体积，主要机制或许是减少蛋白质分解",
+     "title_en": "Exercise may increase muscle size primarily by reducing protein breakdown",
+     "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+     "hn": "https://news.ycombinator.com/item?id=50773964",
+     "points": 154,
+     "comments": 49
+    },
+    {
+     "id": 50777765,
+     "title": "密码学传闻正在变得更具体",
+     "title_en": "Cryptography rumors are getting more specific",
+     "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+     "hn": "https://news.ycombinator.com/item?id=50777765",
+     "points": 80,
+     "comments": 43
+    },
+    {
+     "id": 50770896,
+     "title": "NSA、NIST 与后量子密码学（2022）",
+     "title_en": "NSA, NIST, and post-quantum cryptography (2022)",
+     "url": "https://blog.cr.yp.to/20220805-nsa.html",
+     "hn": "https://news.ycombinator.com/item?id=50770896",
+     "points": 194,
+     "comments": 23
+    },
+    {
+     "id": 50773634,
+     "title": "你的硬件密钥还安全吗？为 NSA 引发的恐慌做最强辩护",
+     "title_en": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+     "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+     "hn": "https://news.ycombinator.com/item?id=50773634",
+     "points": 68,
+     "comments": 43
+    },
+    {
+     "id": 50769114,
+     "title": "千禧年大奖难题进展更新",
+     "title_en": "Millennium Prize Problems Update",
+     "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+     "hn": "https://news.ycombinator.com/item?id=50769114",
+     "points": 38,
+     "comments": 15
+    },
+    {
+     "id": 50722754,
+     "title": "天文导航",
+     "title_en": "Celestial Navigation",
+     "url": "https://calebkruse.com/10-projects/sextant/",
+     "hn": "https://news.ycombinator.com/item?id=50722754",
+     "points": 17,
+     "comments": 1
+    },
+    {
+     "id": 50746337,
+     "title": "IceCube 中微子观测站",
+     "title_en": "The IceCube Neutrino Observatory",
+     "url": "https://icecube.wisc.edu/science/icecube/",
+     "hn": "https://news.ycombinator.com/item?id=50746337",
+     "points": 25,
+     "comments": 3
+    },
+    {
+     "id": 50778103,
+     "title": "英国皇家学会出版摄影比赛 2026 年入围作品",
+     "title_en": "Royal Society Publishing Photography Competition Finalists 2026",
+     "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+     "hn": "https://news.ycombinator.com/item?id=50778103",
+     "points": 34,
+     "comments": 3
+    },
+    {
+     "id": 50717996,
+     "title": "杜富纳独木舟：已知世界第二古老的船",
+     "title_en": "Dufuna canoe: world's second-oldest known boat",
+     "url": "https://en.wikipedia.org/wiki/Dufuna_canoe",
+     "hn": "https://news.ycombinator.com/item?id=50717996",
+     "points": 20,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1429,
+    "comments": 544,
+    "top_points": {
+     "id": 50769342,
+     "title": "OpenAI 预印本：用 Khovanov 同调构造出光滑同伦四维球面，反驳光滑四维庞加莱猜想",
+     "value": 252
+    },
+    "top_comments": {
+     "id": 50769342,
+     "title": "OpenAI 预印本：用 Khovanov 同调构造出光滑同伦四维球面，反驳光滑四维庞加莱猜想",
+     "value": 157
+    },
+    "top_brief": {
+     "id": 50770896,
+     "title": "NSA、NIST 与后量子密码学（2022）",
+     "value": 194
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50775540,
+     "title": "电子前哨基金会：国会或将把 STOP CSAM 法案塞进国防授权法，加密通讯可能承压",
+     "title_en": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "hn": "https://news.ycombinator.com/item?id=50775540",
+     "points": 187,
+     "comments": 42,
+     "summary": [
+      "电子前哨基金会的 Joe Mullin 在 12 月 4 日写道：国会下周很可能就「必须通过」的立法进行表决，其中可能包含 STOP CSAM 法案；该法案威胁到任何使用加密通讯的人的隐私和安全。今年 7 月，密苏里州共和党参议员乔什·霍利曾宣布，已把这项立法加入参议院版的《国防授权法案》（NDAA）。基金会认为，即便单独看，也不应按现行文本通过这部被它称为方向错误的法案，更不应把它塞进最终的国防授权法——那种程序会大幅压缩辩论和修改空间。",
+      "文章回顾：联邦法律已经将明知故犯地持有或传播儿童性虐待材料定为重罪，并可判处重刑；在线平台若知道平台上存在这类材料却不作为，同样违法，知悉后有向全美失踪与受剥削儿童中心报告的法律义务，否则可能面临最高 100 万美元的罚款。STOP CSAM 法案走得更远，允许以用户行为为由，对网站或应用提起私人诉讼，指控它们「促成」了对儿童的剥削。按基金会所见的最近一版所采用的「轻率」标准，即使服务商并不知晓相关材料，法院仍可能判其承担责任。这包括加密通讯应用——它们可能因为自己无法阅读或访问的消息而被告。为降低这类新诉讼的风险，服务商可能选择削弱或放弃加密，以便扫描私人消息。法案为服务商提供了一项抗辩：若能证明在不损害加密的前提下删除材料「技术上不可能」，可以免责。但基金会认为这一抗辩太弱：被告要到已经被起诉之后才能提出，意味着在说明自己的加密之前，就已面对声誉损失和高额律师费；对较小的服务尤其可能压垮它们，从而削弱对用户的保护。文章强调，加密保护所有人，尤其保护弱势者，包括依赖加密消息向信任的人求助的儿童和虐待幸存者。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "underseacables",
+       "stance": "辨析",
+       "zh": "有人曾参与国防授权法里另一些网络安全条款（不是这一条）的工作。他指出，立法文本并未明确禁止端到端加密，也没有强制要求政府后门，这从法案的字面阅读就可以看出。电子前哨基金会的担忧是：它可能让公司因为提供使其无法访问用户通信的服务而承担民事责任，从而实际激励它们削弱加密。这一担忧是否成立，取决于法院最终如何解释法条。争议的核心是企业责任的范围，而不是加密是否合法。",
+       "en": "The legislation doesn’t explicitly outlaw end-to-end encryption or mandate a government backdoor.",
+       "hn": "https://news.ycombinator.com/item?id=50778272",
+       "id": 50778272,
+       "replies": 1
+      },
+      {
+       "user": "wilkystyle",
+       "stance": "类比",
+       "zh": "有人认为，每次都会被搬出来的「为了孩子」论证稀薄而荒谬。这就像主张房子的墙必须用透明材料来做，因为不透明的墙可能遮掩屋里发生的虐待儿童。即便是普通的非技术人员，也能看出这对个人隐私是何等过分的侵犯。在他看来，政客反复推动这一论证，并不是真的在关心儿童，而是因为他们眼下无法把眼睛放到所有地方、所有时刻。",
+       "en": "It is like claiming that houses must have walls made out of transparent material",
+       "hn": "https://news.ycombinator.com/item?id=50776774",
+       "id": 50776774,
+       "replies": 5
+      },
+      {
+       "user": "WarOnPrivacy",
+       "stance": "对照",
+       "zh": "有人概括：本周科技报道已被「加密被削弱」的新闻淹没；与此同时，一个远更真实、普遍而迫近的加密威胁，正在大多悄无声息地被赶着落实。",
+       "en": "a much more actual, pervasive and imminent threat to encryption is being rushed to fulfillment",
+       "hn": "https://news.ycombinator.com/item?id=50776622",
+       "id": 50776622,
+       "replies": 8
+      }
+     ],
+     "kicker": "文化 · 立法"
+    },
+    {
+     "id": 50772881,
+     "title": "VulnCheck：开源电子病历 OpenEMR 在 CVE 发布 24 小时内即遭利用，金丝雀实例被植入后门",
+     "title_en": "OpenEMR Electronic Health Record Platform Under Siege",
+     "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+     "hn": "https://news.ycombinator.com/item?id=50772881",
+     "points": 123,
+     "comments": 49,
+     "summary": [
+      "VulnCheck 的 Jacob Baines 在 12 月 4 日写道：OpenEMR 是一套免费开源的电子病历和诊所管理平台，估计有 10 万名医疗服务提供者使用，服务全球超过 2 亿患者。2026 年 11 月，覆盖 OpenEMR 的 CVE 发布超过 100 个，类型包括 SQL 注入、路径遍历和不当访问控制。VulnCheck 作为 CVE 编号机构，在 11 月 8 日和 13 日分两批披露了其中很大一部分，随即把存在漏洞的 Docker 容器部署进金丝雀网络，分布在西班牙、意大利、加拿大、日本、澳大利亚、英国和巴西。11 月 9 日，也就是第一批编号发布的次日，第一波攻击已经到达。",
+      "在随后 23 天里，金丝雀记录到来自 12 个 IP、针对 8 个 OpenEMR CVE（6 个新编号加 2 个 2026 年更早的编号）的 1000 多次攻击。其中 CVE-2026-124469（SQL 注入）占 594 次、约 56%。作者强调，这不是漫无目的的扫描，而是少数行动者用专门工具（或由人工智能生成的工具）进行的定向利用。其中一场行动针对 FaxSMS 模块里校验不足的 disposeDocument 接口，在通过认证后读写任意文件，重点读取含明文数据库凭据的 sqlconf.php、以及 /etc/passwd 等，用于证明突破、校验 webshell 和指纹识别系统。金丝雀实例被盗走数据库凭据、部署 webshell，并执行带多层持久化和 SSH 后门的多架构植入程序。尽管利用已经广泛发生，CISA 的已知被利用漏洞目录里仍没有一条 OpenEMR CVE；VulnCheck 称在金丝雀中独立观察到全部 8 个漏洞，并自动加入了其免费的已知被利用目录。作者的建议是：若你在运行 OpenEMR，请更新或采取缓解措施；若它暴露在互联网上，请重新考虑这一决定；若你还在等这些编号进入 CISA 目录才当紧急事件处理，攻击者并没有在等你。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Taikonerd",
+       "stance": "性质",
+       "zh": "有人说，黑客试图获取人们的病历，听起来比试图获取信用卡号还要更不像话。",
+       "en": "Hackers trying to get people's medical records seems even scummier than trying to get their credit card numbers.",
+       "hn": "https://news.ycombinator.com/item?id=50774731",
+       "id": 50774731,
+       "replies": 10
+      },
+      {
+       "user": "pledess",
+       "stance": "方法",
+       "zh": "有人承认这些 CVE 是真实问题，但需要先通过认证。他读到作者在自己的机器上用默认凭据 admin:pass 安装 OpenEMR，看到攻击成功后，还让这台机器被攻击者用来「托管他们自己的载荷分发基础设施」（也许时间不长，但文章没写明）。他并不相信，一家私人「研究团队」的这种做法是解决方案的一部分，而更像在很大程度上也是问题的一部分。",
+       "en": "The CVEs are real issues but need authentication.",
+       "hn": "https://news.ycombinator.com/item?id=50777477",
+       "id": 50777477,
+       "replies": 0
+      },
+      {
+       "user": "jesse_dot_id",
+       "stance": "行业",
+       "zh": "有人曾为一家诊所做信息技术管理。他写道，电子病历软件的架构普遍糟糕，怀疑其他厂商也排着队等着被攻破。",
+       "en": "EMR software architecture is universally horrendous.",
+       "hn": "https://news.ycombinator.com/item?id=50777414",
+       "id": 50777414,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 医疗"
+    },
+    {
+     "id": 50777949,
+     "title": "圣保罗法官判 Google 关闭 14 个 YouTube 频道，并向集体权利基金支付 200 万雷亚尔",
+     "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "hn": "https://news.ycombinator.com/item?id=50777949",
+     "points": 129,
+     "comments": 39,
+     "summary": [
+      "Latin American Post 报道：圣保罗法官 Andrea de Abreu 下令 Google 关闭 14 个 YouTube 频道——这些频道里，虚构的医生向巴西年长观众推销疗法。最能说明危险的证据，来自观看后表示自己停药的观众。82 岁的 Celi Ferreira 看同一位医生二十多年，她曾对 BBC News Brasil 说，YouTube 上的陌生人绝不可能说服她改处方；食物则是另一回事。当 YouTube 推荐一条关于水果和视力的视频时，讲解的人听起来足够合理，直到记者告诉她：那位医生并不存在。Ferreira 已经决定不做白内障手术，并明确表示视频没有影响这一决定；让她吃惊的是，这次遭遇一点不像诈骗。她会用电脑、熟悉 YouTube，也觉得「水果可能对眼睛好」并无出格之处。视频带有人工智能披露，播放近 30 万次。另有自称 85 岁的观众写道，他用红薯替代了奥美拉唑；一位自称 80 岁的女性写道，她停用了妇科医生开的药。报道强调，这只说明两个人自称做了什么，医学结果不得而知，但危险并不需要销售收据才能成立：观众可以一分钱没花，却少吃了一种处方药。",
+      "11 月 25 日作出、于本周公开的裁定，要求 Google 支付 200 万雷亚尔（约 35 万美元）的集体损害赔偿，并关闭 14 个频道。这笔钱指定进入巴西的集体权利辩护基金。Google 可以上诉。案件的关键是：在联邦当局指出有假医生兜售所谓糖尿病和痴呆疗法之后，公司做了什么。巴西卫生部在 1 月 1 日至 7 月 10 日之间识别出 97 个资料页；非营利组织 CTRL+Z 则统计，29 个葡萄牙语频道至少有 7000 万次播放。这些数字并不能说明有多少患者改了治疗。法律争议收窄到 118 个网址：Google 称其中 94 个已下架，10 个属于其他平台，剩下 14 个已被取消广告收入，且找不到明确的删除理由；公司认为整频道下架相当于审查。法官认定存在有组织的欺诈，并要求 Google 对正式举报的、使用被禁医生姓名、肖像或虚构生平的复制内容采取行动。频道在 YouTube 停止支付广告费之后，仍可能通过站外链接出售指南或「天然」制剂继续赚钱。法庭没有支持两项公民团体所请求的、向看过这些视频的人发送警报——而下架本身无法告诉把视频存下来的人：那位看起来曾帮过忙的专家，其实从未持有行医执照。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "100111011111",
+       "stance": "执法",
+       "zh": "有人说，巴西会拿到这笔钱，他们既有手段，也有意愿。消息来源是：他在受巴西政府监管的领域工作，对方是认真的。",
+       "en": "Brazil will get their money, they have the means and they have the willpower.",
+       "hn": "https://news.ycombinator.com/item?id=50778431",
+       "id": 50778431,
+       "replies": 3
+      },
+      {
+       "user": "hinkley",
+       "stance": "代言",
+       "zh": "有人认为，应当立法禁止由人工智能生成的「人」来做推荐或见证。眼下还没有这样立法，只是因为此刻要忙的其他事情太多。",
+       "en": "It should be illegal for AI generated “people” to offer testimonials.",
+       "hn": "https://news.ycombinator.com/item?id=50778665",
+       "id": 50778665,
+       "replies": 3
+      },
+      {
+       "user": "demibabs",
+       "stance": "平台",
+       "zh": "有人觉得 YouTube 很难扑灭人工智能内容。例如 YouTube Music 的「新音乐视频」标签里，全是他从未听过或点过的、假 VEVO 的人工智能艺人视频，各自却有数十万次播放。按理这些应当容易识别，但显然并非如此。与此同时，像 Kurzgesagt 这样的频道会被误标成人工智能，而这些真正的人工智能频道却仿佛可以自由活动。他相信 YouTube 的人在努力，但结果令人失望，也让他对使用 YouTube 的好感下降。",
+       "en": "YouTube seems to be having a lot of difficulty snuffing out AI content.",
+       "hn": "https://news.ycombinator.com/item?id=50778612",
+       "id": 50778612,
+       "replies": 9
+      }
+     ],
+     "kicker": "文化 · 平台"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50767641,
+     "title": "英伟达因内部控制存在重大缺陷，推迟季报",
+     "title_en": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+     "hn": "https://news.ycombinator.com/item?id=50767641",
+     "points": 214,
+     "comments": 181
+    },
+    {
+     "id": 50773480,
+     "title": "越来越多的劫案盯上运往数据中心的设备货物",
+     "title_en": "A growing number of heists target cargoes of kit for data centres",
+     "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+     "hn": "https://news.ycombinator.com/item?id=50773480",
+     "points": 71,
+     "comments": 18
+    },
+    {
+     "id": 50770069,
+     "title": "瑞银：3302 位亿万富豪合计持有近 20 万亿美元财富",
+     "title_en": "UBS: 3,302 billionaires now hold almost $20T wealth",
+     "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+     "hn": "https://news.ycombinator.com/item?id=50770069",
+     "points": 68,
+     "comments": 87
+    },
+    {
+     "id": 50777858,
+     "title": "写给讨厌科幻的人的科幻",
+     "title_en": "Science Fiction for People Who Hate Science Fiction",
+     "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+     "hn": "https://news.ycombinator.com/item?id=50777858",
+     "points": 47,
+     "comments": 72
+    },
+    {
+     "id": 50734761,
+     "title": "Show HN：Scene.p10node——镜头角度、景别与电影手法手册",
+     "title_en": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+     "url": "https://scene.p10node.org/en",
+     "hn": "https://news.ycombinator.com/item?id=50734761",
+     "points": 140,
+     "comments": 14
+    },
+    {
+     "id": 50756246,
+     "title": "不幸的士兵：老乌尔斯·格拉夫的素描",
+     "title_en": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+     "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+     "hn": "https://news.ycombinator.com/item?id=50756246",
+     "points": 16,
+     "comments": 1
+    },
+    {
+     "id": 50772629,
+     "title": "有人买了新的 ThinkPad X1，觉得现代 ThinkPad 很糟",
+     "title_en": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+     "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+     "hn": "https://news.ycombinator.com/item?id=50772629",
+     "points": 52,
+     "comments": 83
+    },
+    {
+     "id": 50729397,
+     "title": "阿希从众实验",
+     "title_en": "The Asch Confirmity Experiments",
+     "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+     "hn": "https://news.ycombinator.com/item?id=50729397",
+     "points": 6,
+     "comments": 0
+    },
+    {
+     "id": 50768261,
+     "title": "比特币跌破 4.2 万美元，约 30 分钟内 19 亿美元仓位被清算",
+     "title_en": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+     "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+     "hn": "https://news.ycombinator.com/item?id=50768261",
+     "points": 65,
+     "comments": 27
+    },
+    {
+     "id": 50772060,
+     "title": "NIST 保持沉默，X 上陷入恐慌：谁有资格告诉我们加密已经坏了？",
+     "title_en": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+     "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+     "hn": "https://news.ycombinator.com/item?id=50772060",
+     "points": 44,
+     "comments": 16
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1162,
+    "comments": 629,
+    "top_points": {
+     "id": 50767641,
+     "title": "英伟达因内部控制存在重大缺陷，推迟季报",
+     "value": 214
+    },
+    "top_comments": {
+     "id": 50767641,
+     "title": "英伟达因内部控制存在重大缺陷，推迟季报",
+     "value": 181
+    },
+    "top_brief": {
+     "id": 50767641,
+     "title": "英伟达因内部控制存在重大缺陷，推迟季报",
+     "value": 214
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "dogcow",
+  "id": 50769909,
+  "hn": "https://news.ycombinator.com/item?id=50769909",
+  "story_id": 50767789,
+  "story": "如何查找并升级仍在用 P-256、Ed25519、Curve25519 的 SSH 与 PGP 密钥",
+  "zh": "更紧迫的是先把密钥交换改成后量子混合算法。眼下的威胁是「现在存储、以后解密」，所以要先保证传输本身足够安全。登录用的 SSH 密钥只负责认证，不负责加密。",
+  "en": "The current threat is \"store now, decrypt later,\" so you want to make sure the traffic flow is sufficiently secured."
+ },
+ "stats": {
+  "snapshot": "2026-12-06T08:15:53+08:00",
+  "front_page_count": 90,
+  "with_numbers": 87,
+  "flagged_or_dupe": 3,
+  "top_points": {
+   "id": 50772169,
+   "title": "你的注意力要价 10 万美元：四场「自发」走红的人工智能发布，其实买过推广",
+   "value": 979,
+   "comments": 427
+  },
+  "top_comments": {
+   "id": 50775641,
+   "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现现网密码学弱点，称对公众尚非眼前威胁",
+   "value": 614
+  },
+  "second_comments": {
+   "id": 50772169,
+   "title": "你的注意力要价 10 万美元：四场「自发」走红的人工智能发布，其实买过推广",
+   "value": 427
+  },
+  "over_500": 6,
+  "over_300": 9,
+  "over_100": 35,
+  "show_hn": 4,
+  "total_points": 12315,
+  "total_comments": 5810,
+  "hottest_ratio": {
+   "id": 50773224,
+   "title": "ESLint 维护者 Nicholas Zakas：为什么不把 ESLint 用 Rust 重写？",
+   "value": 0.93,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
