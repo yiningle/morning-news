@@ -1,0 +1,1303 @@
+{
+ "date": "2026-12-06",
+ "published_at": "2026-12-07T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-06",
+ "schema_version": 2,
+ "lead": {
+  "id": 50784883,
+  "title": "腾讯混元：开源模型要成为数学家可靠的研究助手，Hy4 攻克一项悬置 65 年的几何问题",
+  "title_en": "Making open-source models reliable research assistants for mathematicians",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "hn": "https://news.ycombinator.com/item?id=50784883",
+  "points": 737,
+  "comments": 279,
+  "summary": [
+   "腾讯混元团队在一篇研究长文中写道，他们希望开源模型也能成为数学家可靠的研究助手。文章称，封闭前沿模型迄今已攻克纳维－斯托克斯方程和黎曼猜想两项千禧年大奖难题，但外界看不到推理过程；公开可用的 GPT、Claude 等权重仍不开放，数学家无法检查思维链，更无从研究其机制。团队从文献并咨询领域专家，整理出 140 道明确表述、尚未解决的开放数学问题，覆盖几何、分析、代数、数论、组合、图论与理论计算机科学，作为无污染的评测场。参评模型包括封闭的 GPT-6.1 Sol、GPT-5.6 Sol，以及开源或中文模型 Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash、Qwen4-Max 和 GLM-5.4；中文模型在 Claude Code 套件下运行，GPT 系列在 Codex 下运行，每道题至少独立跑两次，由 GPT-6 Astra（max）初评并由人类专家复核。",
+   "文章称，GPT-6.1 Sol 以每次 1.55 美元的成本取得 59.3% 的单次通过率（pass@1），在准确率与成本上都明显领先。其余模型大致落在同一条成本－性能曲线上：DeepSeek V4.1 Flash（0.42 美元，20.4%）、Hy4（4.81 美元，26.4%）、Kimi K3.1 Pro（11.31 美元，31.4%）和 GPT-5.6 Sol（14.30 美元，43.9%）。Hy4 在几何层析成像的一道 1961 年问题（Hammer 提问：需要多少束 X 射线才能唯一确定凸体）上取得突破：Falconer 与 Gardner 在 1983 年已证明，当两源连线与平面凸体相交时两束定向点 X 射线即足够，连线完全落在体外的情形一直未决。Hy4 在 8 次独立尝试中有 7 次承认无法求解，剩余一次给出完整证明，并与多代理定理证明系统 HyProver 一起把结果推广到任意维与更广的 i-弦函数。团队表示共解决 65 道开放问题（Hy4 单独 52 道，加上 HyProver 再增 13 道），并公开 Hy4 在其所解 52 道题上全部原始思维链轨迹（成功与失败均包含），同时开源 HyProver。在幻觉率上，文章称 GPT-6.1 Sol 声称完整的证明中仅 1.2% 被判定有错或有缺口，Hy4 为 9.5%；在未解出的尝试里，Hy4 有 95.7% 明确承认证明不完整。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "coffinbirth",
+    "stance": "质疑",
+    "zh": "有人认为，这些大模型并不是单靠「纯粹智力」解出数学题，而是把 Lean 当作试错反馈环，花足够的时间和代币去逼近答案。在他看来，真正的明星是 Lean，而不是驱动这个反馈环的模型；一家机构能解多少题，本质上取决于能投入多少时间和金钱。",
+    "en": "The big star here is Lean, not the models used to operate the feedback-loop.",
+    "hn": "https://news.ycombinator.com/item?id=50785862",
+    "id": 50785862,
+    "replies": 109
+   },
+   {
+    "user": "lsb",
+    "stance": "观察",
+    "zh": "有人觉得更惊人的是：Hy4 在 Artificial Analysis Intelligence 指数上仅为 35，部分对照模型体量是它的三倍（文中称 Hy4 为 8000 亿参数、500 亿激活），却仍然挖出这些有意思的结果。他愿意打赌，最新的本地 Qwen 模型配上合适的套件，也能在数学里找到新东西。",
+    "en": "I'd bet money that the newest local qwen models, with the right harnesses, could also find interesting new results in math",
+    "hn": "https://news.ycombinator.com/item?id=50785163",
+    "id": 50785163,
+    "replies": 101
+   },
+   {
+    "user": "albert_e",
+    "stance": "澄清",
+    "zh": "有人看到评论区把「65」既理解成解题总数、又理解成某一问题的年岁，特意写明：腾讯系统在 140 道基准题里一共解出 65 道开放问题，其中 52 道由独立的 Hy4 直接完成，另 13 道是 Hy4 与多代理定理证明系统 HyProver 配合后补上的。",
+    "en": "A total of 65 open mathematical problems were solved by Tencent's systems out of the 140 benchmark problems",
+    "hn": "https://news.ycombinator.com/item?id=50785214",
+    "id": 50785214,
+    "replies": 0
+   }
+  ],
+  "kicker": "要闻 · 数学与模型"
+ },
+ "side": [
+  {
+   "id": 50776982,
+   "title": "「至少还需要第三个手机操作系统」：作者从 Android 迁到 Ubuntu Touch，认为去谷歌刷机已经不够",
+   "title_en": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "hn": "https://news.ycombinator.com/item?id=50776982",
+   "points": 442,
+   "comments": 428,
+   "summary": [
+    "Gonçalo Valério 在 10 月 25 日的博客中写道，他最近开始为 Ubuntu Touch 做探索和开发，并已把第一台设备从 Android 迁到 Ubuntu Touch，整个「周日项目」不到一小时就完成了。他写到，去年年底才意识到，安卓和 iOS 之外真的需要一个可行的第三选择；此前他仍相信 LineageOS、GrapheneOS 这类去谷歌 ROM，再装上 F-Droid、打开开发者选项就够用。但最近的事件和趋势让他觉得，用户和开发者对自己设备和软件的控制权正在流失。",
+    "他写道，iOS 一向封闭，苹果对设备的控制超过用户；安卓理论上仍是开放替代，实践中谷歌却在逐步缩小这一差距——最近要在自己的设备上运行软件，还得向谷歌付费申请许可，即便付了钱，安装流程也可能耗时 24 小时。电脑上你仍可以把 Windows 换成 Linux、BSD 等并自由运行软件，手机却越锁越死，替代 ROM 也在被屏蔽。生活已高度依赖手机应用，他担心人们很快会发现：要在自己的国家做公民，先得成为两家外国公司的客户。他认为真正的替代不应是又一个属于大型科技公司的封闭系统，也不该是一堆无法形成规模的微型系统；更可行的是把不满现状的人集中到已有社区的项目上。他列出目前会亲自试用、也许会贡献的候选：SailfishOS、Nura（原 postmarketOS）和 Ubuntu Touch，并说自己并不在意哪一个胜出，只希望其中之一能真正起飞。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "yoavm",
+     "stance": "主张",
+     "zh": "有人认为眼下缺的主要是监管。过去几个月，他只用几个小时的人工智能，就把 PostmarketOS 跑上了各种未获官方支持的设备，几乎所有部件都能工作；只要引导程序是开放的（这也可以靠监管推动），让 Linux 在给定设备上跑起来差不多已是已解决的问题。应用生态也比以前容易：许多日常软件他每周都在自己用「氛围编程」写出来。真正无法自己写的是银行、政府数字身份、学校课表这类关键应用，于是还得再带一台设备——所以需要监管，迫使关键应用采用开放标准。",
+     "en": "I believe that what we're missing now is mainly regulation.",
+     "hn": "https://news.ycombinator.com/item?id=50782845",
+     "id": 50782845,
+     "replies": 63
+    },
+    {
+     "user": "Kristopher1337",
+     "stance": "现实",
+     "zh": "有人指出，基于 Linux 的手机系统其实早已存在，问题是手机制造商不愿为这些系统提供硬件支持，结果要么是破解式移植，要么是体验不佳的开源硬件。真正的难点在于：最可能成为早期用户的人，往往也是手头握着高端机的人。Ubuntu Touch 已经存在很久，若不能用上最新的骁龙处理器和调制解调器芯片，Linux 手机系统很难有大变化。",
+     "en": "We already have Linux based mobile operating systems.",
+     "hn": "https://news.ycombinator.com/item?id=50779730",
+     "id": 50779730,
+     "replies": 48
+    },
+    {
+     "user": "Danox",
+     "stance": "条件",
+     "zh": "有人说，第三套手机系统必须和硬件一起做出来才行；寄生在另一家公司的现有硬件上行不通。简言之，你得做一家垂直整合的计算公司，把操作系统和硬件当成一件事来设计。",
+     "en": "You have to design the OS and the hardware as one",
+     "hn": "https://news.ycombinator.com/item?id=50780314",
+     "id": 50780314,
+     "replies": 13
+    }
+   ],
+   "kicker": "要闻 · 移动系统"
+  },
+  {
+   "id": 50781892,
+   "title": "英特尔确认多代处理器超线程缺陷：硅片层面标记为「不修复」",
+   "title_en": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "hn": "https://news.ycombinator.com/item?id=50781892",
+   "points": 301,
+   "comments": 141,
+   "summary": [
+    "多家媒体根据英特尔 2026 年 11 月规格更新报道：Alder Lake（勘误 ADL095）、Raptor Lake 及 Refresh（RPL081）、Meteor Lake（MTL085）以及部分 Core Ultra 200U（ARL080）处理器存在超线程相关缺陷。问题表现为：在超线程开启时，当同一物理核上的另一条逻辑线程在特定微架构条件下执行长延迟指令，本条逻辑线程的指令执行可能被推迟。英特尔将硅片层面标为「No Fix」，即不计划改硬件，但提到主板或笔记本厂商可能通过 BIOS、固件缓解。英特尔未说明会触发问题的具体指令、发生频率或真实性能影响，仅称系统软件「可能表现不符预期」。该问题只影响开启超线程的系统。",
+    "报道指出，这与此前 Raptor Lake 因过高电压请求导致的不稳定性（如勘误 RPL063）不是同一件事。英特尔已在较新的 Arrow Lake、Lunar Lake 等产品上放弃超线程，并计划在 2028 年的 Coral Rapids 至强处理器上再引入同时多线程。评论区有人贴出英特尔官方勘误链接，也有人把这篇聚合稿指回 TechPowerUp 的原始报道。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "nubinetwork",
+     "stance": "辨析",
+     "zh": "有人引用缺陷描述后表示不解：他以为超线程的本意就是「只有所需功能空闲时才能共用核心」；如果核心已经忙着，这看起来不像缺陷，倒更像调度器把不匹配的任务绑在了同一核上。",
+     "en": "I thought the whole thing about hyperthreading was that the core could only be used if the needed functionality was actively unused.",
+     "hn": "https://news.ycombinator.com/item?id=50783891",
+     "id": 50783891,
+     "replies": 4
+    },
+    {
+     "user": "CoastalCoder",
+     "stance": "对照",
+     "zh": "有人记得英特尔入职培训视频曾以 FDIV 事件为案例，强调必须坦诚面对处理器问题。在他看来，眼下这种处理方式与那套强调并不一致。",
+     "en": "Intel's onboarding video strongly emphasized the importance of candor about processor issues",
+     "hn": "https://news.ycombinator.com/item?id=50782239",
+     "id": 50782239,
+     "replies": 27
+    },
+    {
+     "user": "pjmlp",
+     "stance": "经验",
+     "zh": "有人根据自己的经验说，超线程本来就是多核尚未普及时的权宜之计；共享执行单元上的互相干扰，加上两条线程互相踢掉对方的缓存条目，往往比把工作拆到多个物理核、再加少量同步点更糟，因而怀疑它现在还值不值得开。",
+     "en": "hyper threading was anyway a workaround until multicore became widely available",
+     "hn": "https://news.ycombinator.com/item?id=50782894",
+     "id": 50782894,
+     "replies": 10
+    }
+   ],
+   "kicker": "要闻 · 芯片"
+  },
+  {
+   "id": 50784182,
+   "title": "网传 OpenAI 首席财务官称，向《华尔街日报》提供的「30 亿美元广告年化收入」是用一天数据年化出来的",
+   "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "hn": "https://news.ycombinator.com/item?id=50784182",
+   "points": 334,
+   "comments": 191,
+   "summary": [
+    "用户 NIK（@ns123abc）在 12 月 4 日的一条帖子中写道：OpenAI 首席财务官透露，他们向《华尔街日报》提供的「30 亿美元广告年化收入」（$3B ad run rate）实际上是用一天的数据年化出来的，而且那一天是网络星期一（Cyber Monday）。帖子配有片段视频，并成为当天讨论最多的商业话题之一。",
+    "评论区有人对照《华尔街日报》相关报道的表述——公司称 ChatGPT 广告业务在今年早些时候推出后，最近达到 30 亿美元年化收入——认为稿件没有写明这个数字是在用异常高的单日数据做年化。也有人看完更长片段后认为，财务官并没有隐瞒，而是明确说明这只是一天、短期内并不指望能持续；另有评论指这条帖子只截了约二十秒，完整语境里她既讲了全年的运行速率，也单独讲了网络星期一多出来的那一部分。在未能核对完整影像之前，本文只转述帖文本身与评论区对片段的分歧，不把尚未核对的细节当成既定事实。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "deathanatos",
+     "stance": "背景",
+     "zh": "有人找到他认为对应的《华尔街日报》报道，引述其中「ChatGPT 广告业务……最近达到 30 亿美元年化收入」的写法，并指出视频片段里的关键语境被稿件漏掉了：这个数字是用一个异常高的单日数据年化出来的。",
+     "en": "we're annualizing that number off a single outlier of a day",
+     "hn": "https://news.ycombinator.com/item?id=50784782",
+     "id": 50784782,
+     "replies": 17
+    },
+    {
+     "user": "thenewnewguy",
+     "stance": "辩护",
+     "zh": "有人说自己并不偏爱 OpenAI，但看完整段后觉得这番话并不离谱：财务官并没有遮掩，而是明确说明这只是一天，短期内并不指望保持同样水平。帖子的标题容易让人以为公司在用「30 亿」这个数字主动骗人，他想知道是不是还漏了什么背景。",
+     "en": "She's not trying to hide it and specifically disclaims it's only one day and they don't expect it to be consistent in the short term.",
+     "hn": "https://news.ycombinator.com/item?id=50784673",
+     "id": 50784673,
+     "replies": 44
+    },
+    {
+     "user": "coro_1",
+     "stance": "补全",
+     "zh": "有人认为这条帖子是断章取义，只放了二十秒。他贴出更长的视频位置，并说财务官先解释了全年的运行速率，再单独讲网络星期一多出来的那一部分。",
+     "en": "That X post cherry picks, they posted twenty seconds.",
+     "hn": "https://news.ycombinator.com/item?id=50788682",
+     "id": 50788682,
+     "replies": 0
+    }
+   ],
+   "kicker": "要闻 · 商业"
+  },
+  {
+   "id": 50787332,
+   "title": "CBS：商务部调查人员称卢特尼克等人干预英伟达芯片出口调查，部分线索改送联邦调查局",
+   "title_en": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "hn": "https://news.ycombinator.com/item?id=50787332",
+   "points": 358,
+   "comments": 212,
+   "summary": [
+    "CBS News 在 12 月 3 日报道：多名知情人士称，商务部调查人员在查英伟达芯片对华出口相关可疑交易时，因商务部长霍华德·卢特尼克等人的干预而感到挫败，遂把部分调查转到联邦调查局。四名熟悉执法部门的人士说，去年数十起涉及英伟达芯片对华转移的调查几乎停摆。一名前官员形容「案子在商务部内部死掉了」，并说他们「没有被赋予把执法推进到法律所允许的最充分程度的权力」。卢特尼克发言人对 CBS 表示，任何关于他干预案件的指控都「完全不实」。英伟达方面当时未回应置评请求。",
+    "知情人士称，把调查送交联邦调查局是不寻常的一步；其中一些线索后来发展成追查据称价值数十亿美元被走私英伟达芯片的案件。消息还称，卢特尼克与主管工业与安全局（BIS）的副部长杰弗里·凯斯勒经常阻挠对涉嫌向中国售芯的外国实体的审查；有知情人士说，涉及英伟达芯片与第三方公司的调查「有五六十起」，在与英伟达高管（包括总法律顾问 Tim Teter 和首席执行官黄仁勋）反复会面后被「砍掉」，并称 Teter 与凯斯勒一天要交谈多次。报道还提到，执法人员曾被劝阻不要深查英伟达的重要客户，包括新加坡公司 Megaspeed（纪录显示其采购了至多 130 亿美元的英伟达服务器）；另有一起对超微电脑（Super Micro）的出口执法调查，后来司法部指控该公司联合创始人走私 25 亿美元英伟达芯片，对方否认指控。黄仁勋在国会听证的开场陈述中否认知晓任何出口管制违规。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "thinker34",
+     "stance": "提醒",
+     "zh": "有人请读者先注意：The New Republic 在媒体偏见评级里被标为强烈左翼的宣传型网站，劝人在抄起干草叉之前先自己判断。",
+     "en": "newrepublic.com is a strong left wing propaganda website",
+     "hn": "https://news.ycombinator.com/item?id=50788827",
+     "id": 50788827,
+     "replies": 3
+    },
+    {
+     "user": "gkoberger",
+     "stance": "批评",
+     "zh": "有人认为政府已被利益绑架：经济账面数字尚可，特朗普方面又能从中直接获益（包括持有英伟达股票）。他看不到这件事如何收场，并指出一边渲染对中国的恐惧，一边却靠在离中国不远的地方造芯、再经中间商卖回去来撑住经济，这种做法自相矛盾。",
+     "en": "We have a compromised government.",
+     "hn": "https://news.ycombinator.com/item?id=50787958",
+     "id": 50787958,
+     "replies": 19
+    },
+    {
+     "user": "masc4masc",
+     "stance": "来源",
+     "zh": "有人不满帖子链到 The New Republic，认为原始报道更好，并给出 CBS News 的同一事件稿件链接。",
+     "en": "The original source is much better",
+     "hn": "https://news.ycombinator.com/item?id=50788963",
+     "id": 50788963,
+     "replies": 3
+    }
+   ],
+   "kicker": "要闻 · 政商"
+  },
+  {
+   "id": 50761662,
+   "title": "毛巾里的猫头鹰：野生动物康复师用布把猫头鹰裹起来称重、治疗和喂食",
+   "title_en": "Owls in Towels",
+   "url": "https://owlsintowels.org/",
+   "hn": "https://news.ycombinator.com/item?id=50761662",
+   "points": 594,
+   "comments": 57,
+   "summary": [
+    "网站 Owls in Towels 收集了大量「毛巾猫头鹰」照片。首页说明写道：野生动物康复师常常用布把猫头鹰裹起来，以便称重、治疗和喂食；否则它们会扑腾不已（get in a flap）。结果就是大量带有 #owlsintowels 标签的照片。页面以一张张被毛巾卷成「寿司卷」「墨西哥卷饼」或看起来像《办公室》里 Ron Swanson、像楚巴卡的猫头鹰为主，标题包括「愤怒寿司卷」「长卷饼真的很长」「管状怒气」等，并链到各只鸟的救治说明，例如断翅的锯鸮、台湾的山鵂鶹、瑞典的鬼鸮 Pärlan，以及「如何包裹猫头鹰」的教程。",
+    "这个几乎没有广告、也没有复杂导航的站点在首页得到了近 600 个点赞。评论区有人说，它让人想起早期互联网：一个网站就是它名字所说的那样，没有为变现而设下的机关。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "aizk",
+     "stance": "赞叹",
+     "zh": "有人写道：一个网站完完全全就是它名字所说的那样，这里面有一种真正的美。",
+     "en": "There's real beauty in a website that is exactly what it says it is.",
+     "hn": "https://news.ycombinator.com/item?id=50780327",
+     "id": 50780327,
+     "replies": 3
+    },
+    {
+     "user": "jameslk",
+     "stance": "联想",
+     "zh": "有人觉得雪鸮被裹在毛巾里尤其好笑：他几乎等着它说出一句「O rly?」——早期互联网那些动物梗已经把这层联想烧进脑子里了。",
+     "en": "I'm expecting it to say \"O rly?\"",
+     "hn": "https://news.ycombinator.com/item?id=50780481",
+     "id": 50780481,
+     "replies": 0
+    },
+    {
+     "user": "wvh",
+     "stance": "评价",
+     "zh": "有人把它看作一个清楚的例子：有些东西并不为变现而优化，也没有暗藏机关，却因此让人感到安慰和美。",
+     "en": "A clear example of the soothing beauty of something that is not optimised and booby-trapped for monetisation.",
+     "hn": "https://news.ycombinator.com/item?id=50783187",
+     "id": 50783187,
+     "replies": 0
+    }
+   ],
+   "kicker": "趣味 · 动物"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50783703,
+     "title": "「大模型界面的坏味道」：一份本想丢给智能体的备忘录，成了头版讨论帖",
+     "title_en": "LLM UI smells and how to avoid them",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "hn": "https://news.ycombinator.com/item?id=50783703",
+     "points": 645,
+     "comments": 271,
+     "summary": [
+      "一份由用户 birep 发布的 GitHub Gist《LLM UI Smells & How to Avoid Them》把电影里「没有动机的运镜」比作大模型生成的界面：为视差而视差的滚动、发光紫球、玻璃拟态模糊，以及多余的等宽字体「眉题」。作者认为，视觉装饰只应用来帮助用户定向、传达状态、降低认知摩擦；若不能说明状态变化或引导高优先级操作，就应删掉。文中把根因归为三类：模型会收敛到 2019–2024 年间 Tailwind、Dribbble 教程里最常见的统计均值（紫色渐变、圆角卡片、Inter 字体、三列特性栅格）；人类反馈往往奖励「一眼看上去很费功夫」的炫技；以及提示词里的实现细节会泄漏到面向用户的文案里，例如把「在浏览器里本地处理」写成页眉口号。",
+      "「坏味道」清单包括：每个标题上的等宽眉题和「SYSTEM STATUS: OPTIMAL」之类战术家具；把构建工具或架构约束写进界面；无故闪烁的 ACTIVE、LIVE、VERIFIED 徽章；以及未经请求的靛紫色和极光色块。作者在评论区现身说，这份文档本来只是用来丢给智能体、纠正它刚生成的「稀泥界面」，引用那句电影课上的话也只是他当时用大写字母记下的教授口头禅；他并没有把稿子投到 HN，看到它出现在首页时觉得很窘，也不希望被人当成一篇面向公众的正式文章来读。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "taylorfinley",
+       "stance": "作者",
+       "zh": "作者本人现身说：他并没有把这份文档投到 HN，也从未打算让它出现在首页。这本来只是一份丢给智能体、纠正「稀泥界面」的 Gist，开头那句电影课引言也只是他用大写字母记下的教授口头禅。看到它出现在首页，他很窘，不希望被人当成一篇面向公众的正式文章来读。",
+       "en": "I didn't submit this to HN and never intended it to be shared on the front page.",
+       "hn": "https://news.ycombinator.com/item?id=50785228",
+       "id": 50785228,
+       "replies": 13
+      },
+      {
+       "user": "sunrunner",
+       "stance": "原则",
+       "zh": "有人觉得「界面的华彩只为定向、传达状态、降低摩擦」才是关键，而这一点常常被误解。在他看来，理想的使用体验恰恰相反：用户应当很少「体验」到界面本身；一旦你开始有意识地感受界面，多半是它挡在了路上。",
+       "en": "If I'm consciously experiencing the interface, it's probably in the way.",
+       "hn": "https://news.ycombinator.com/item?id=50784052",
+       "id": 50784052,
+       "replies": 97
+      },
+      {
+       "user": "brookst",
+       "stance": "补充",
+       "zh": "有人会把这篇文章链给大模型当反面教材，但认为它漏掉了自己最烦的一点：用标题或副标题去解释一眼就能看懂的事情，甚至解释界面并没有在做的事。例如在一张已按收入降序排列的表上方写「按收入排序的产品组合」。",
+       "en": "the article missed the single biggest annoyance I have with AI UI: captions and subheads that explain the obvious",
+       "hn": "https://news.ycombinator.com/item?id=50784119",
+       "id": 50784119,
+       "replies": 5
+      }
+     ],
+     "kicker": "AI · 设计"
+    },
+    {
+     "id": 50783316,
+     "title": "「本地模型现在已经够用了」：作者因 Qwen3.8-27B 几乎停用 Claude 订阅",
+     "title_en": "Local models are good enough now",
+     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+     "hn": "https://news.ycombinator.com/item?id=50783316",
+     "points": 495,
+     "comments": 402,
+     "summary": [
+      "Alec Potluri 在 12 月 6 日的博文里写道，几个月前 Qwen3.8-27B 发布后，他几乎不再使用自己的 Claude 订阅——因为这是第一款开源权重模型，在他的问题域里几乎能解决他遇到的所有任务。文章不是写给拒绝使用大模型的人，而是写给大量使用大模型、却不太在意算力由谁提供的人。他后来在自己的私有基准上认为 Inkling 2 Mini 是一款「够用」的美国模型；撰稿期间阿里巴巴又发布了一款小规模混合专家模型，初步基准已超过前两者的「够用」门槛，但他尚未严格测试，文中不纳入。",
+      "他认为「够用」的小模型应能在 24GB 显卡上以量化形式运行，支持图像输入，并能放下 8 比特量化的 KV 缓存以覆盖超过 20 万 token。他引用文献称，一般量化到 4 比特以下智力损失才会明显加大，但 Inkling 2 Mini 的模型卡声称 3 比特量化损失也有限。24GB 卡在他购买时大约是 1000 美元档（他举了 RX 7900 XTX 的性价比），不一定能买到英伟达卡，但 AMD 或英特尔卡可以；若已有游戏电脑并愿意暂时牺牲游戏，不必上工作站卡或一排加速卡。他提醒不要期待托管服务那样的实时速度和数十个并行会话，并认为托管商有动机推销「必须同时跑许多智能体」的工作流。应对办法是给智能体做调度，让它们排队使用同一块 GPU。文章的结论是：搞清楚本地推理如何嵌入自己的用法，是对「有朝一日用不起托管模型」的对冲；一边相信大模型会吞掉世界，一边却不评估如何掌控自己的算力，是自相矛盾的。补记中他说明，自己的问题域主要是基础设施的部署与配置，别人的场景可能完全不同。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Aurornis",
+       "stance": "泼冷水",
+       "zh": "有人提醒：如果你读完就想买硬件跑本地大模型，要知道作者的体验并不普遍。Qwen3.8 27B 以这个体量已经令人印象深刻，但在他手里平均只和 Haiku 来回拉锯；若你日常用的是 Sonnet 或 Opus，现在还不到取消 Claude 订阅的时候。",
+       "en": "this person’s experience is not normal",
+       "hn": "https://news.ycombinator.com/item?id=50784891",
+       "id": 50784891,
+       "replies": 68
+      },
+      {
+       "user": "andai",
+       "stance": "对照",
+       "zh": "有人翻出半年前一篇「现在跑本地模型已经不错了」的讨论，当时作者把转折点定在 Gemma 4 26B A4B。按 Epoch 的 ECI 分数，Opus 4.5 是 152，Qwen 3.8 27B 是 153，至少在基准上，较小的本地模型已经来到当年有人说「可以信任」的 Opus 4.5 水平，他觉得这很惊人。",
+       "en": "smallish local models are at Opus 4.5 level now",
+       "hn": "https://news.ycombinator.com/item?id=50784896",
+       "id": 50784896,
+       "replies": 22
+      },
+      {
+       "user": "PaulKeeble",
+       "stance": "账目",
+       "zh": "有人认为，在硬件市场过热的当下，本地部署的经济账还算不平：云的价格在降、硬件价格在涨，需要多年、每天大量使用才可能回本。若已有 16GB 以上的显卡，玩最新的 Qwen 还是值得的；对隐私需求明确的人，本地仍是几乎唯一的选择。",
+       "en": "The economics of local don't really work out yet, not while the hardware market is overheated.",
+       "hn": "https://news.ycombinator.com/item?id=50784695",
+       "id": 50784695,
+       "replies": 25
+      }
+     ],
+     "kicker": "AI · 本地模型"
+    },
+    {
+     "id": 50779419,
+     "title": "智能体记忆的「痛苦教训」：在事件日志上做搜索，比专门的记忆系统更站得住",
+     "title_en": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "hn": "https://news.ycombinator.com/item?id=50779419",
+     "points": 554,
+     "comments": 172,
+     "summary": [
+      "Hatchery 的长文借用理查德·萨顿的「痛苦教训」讨论智能体记忆：通用的搜索与学习，往往胜过塞进人类领域知识的专用系统。作者把记忆定义为「来自过去、能降低未来不确定性的信息」。他们的发现是：让智能体对自己的事件日志跑 SQL 查询和全文检索，在主要记忆基准上能打平或超过专门的记忆系统，并随模型能力一起变强。文章认为，记忆系统在压缩时会丢掉对任务有用的信息；而在事件日志上做智能体搜索，是把压缩推迟到查询时再做。",
+      "文中按编码、巩固、检索三条线索，把 Compaction、Mastra、Mem0、Supermemory、Codex、Letta / Claude 以及原始日志等方案分成开环与闭环。例如 Mem0 在写入时把每轮蒸馏成原子事实并做向量检索；Codex 在空闲时把过去会话异步总结成 markdown，并保留指向原始记录的索引；Letta 和 Claude 则用 shell 与文件工具做闭环更新，并在空闲时「做梦」式巩固。他们提出的设计是在不可变事件日志之上建立分层派生视图：L0 为上下文缓存（零跳），L1 为索引（一跳），L2 为事件日志，目的是尽量提高在过去事件中搜索的认识价值。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "gradienthiker",
+       "stance": "作者",
+       "zh": "文章作者现身说，没想到会引起这么大反响，似乎只是把许多人已经隐约感觉到的事情说清楚了。若按原则让模型对任何查询都去翻事件日志、再用上下文学习重建世界模型，模型其实很擅长，只是太浪费、不实用，所以他们才提出 L0 / L1 / L2 这套折中。",
+       "en": "seems like it articulated what people were already latently feeling",
+       "hn": "https://news.ycombinator.com/item?id=50782371",
+       "id": 50782371,
+       "replies": 17
+      },
+      {
+       "user": "vintermann",
+       "stance": "原则",
+       "zh": "有人把它概括成一条更具体的原则：不到万不得已，不要丢掉信息。他在机器学习里多年如此行事：做光学字符识别前不要先把图像二值化或锐化；不要把主成分分析的输出再喂给学习系统；也不要先把输入聚合成摘要——好的系统若真需要这些变换，自己就能做。",
+       "en": "Don't throw away information until you absolutely have to.",
+       "hn": "https://news.ycombinator.com/item?id=50782226",
+       "id": 50782226,
+       "replies": 2
+      },
+      {
+       "user": "mr_roboto",
+       "stance": "体验",
+       "zh": "有人觉得 Claude 内置记忆很糟糕，自己只留一条规则：不许存记忆。做大项目时，它会记下大量本可即时推断的内容，一次会话注入 50KB 记忆。他试过 claude-mem 也不满意，现在更愿做「上下文纯粹主义者」：尽量少注入，需要时再让智能体临时去查。",
+       "en": "I've become a context purist, prefer absolutely minimal context injection",
+       "hn": "https://news.ycombinator.com/item?id=50779783",
+       "id": 50779783,
+       "replies": 39
+      }
+     ],
+     "kicker": "AI · 智能体"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50780836,
+     "title": "微软发布 MAI Transcribe 2.5，称其代表语音识别的新前沿",
+     "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
+     "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+     "hn": "https://news.ycombinator.com/item?id=50780836",
+     "points": 404,
+     "comments": 121
+    },
+    {
+     "id": 50778976,
+     "title": "有人给 Claude 一台 100 美元的无人机和一组指令，记录实验过程",
+     "title_en": "I gave Claude a $100 drone and some instructions",
+     "url": "https://oleksgorpynich.com/blog/claude-drone",
+     "hn": "https://news.ycombinator.com/item?id=50778976",
+     "points": 318,
+     "comments": 120
+    },
+    {
+     "id": 50755200,
+     "title": "斯坦福讲座：高德纳谈 Claude 与《计算机程序设计艺术》",
+     "title_en": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+     "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+     "hn": "https://news.ycombinator.com/item?id=50755200",
+     "points": 220,
+     "comments": 82
+    },
+    {
+     "id": 50779417,
+     "title": "Claude Coke：智能体会不会在暗网上买可卡因？",
+     "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+     "url": "https://ghollbeck.github.io/claude-coke-blog/",
+     "hn": "https://news.ycombinator.com/item?id=50779417",
+     "points": 126,
+     "comments": 83
+    },
+    {
+     "id": 50780294,
+     "title": "Plato's Key：一次旋转加全局缩放，就能让大模型使用他人的表征",
+     "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+     "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+     "hn": "https://news.ycombinator.com/item?id=50780294",
+     "points": 109,
+     "comments": 35
+    },
+    {
+     "id": 50778581,
+     "title": "论文评估「无声指令覆盖」：模型在什么情况下会把系统指令置于用户之上",
+     "title_en": "“I know better than you”: Evaluating silent instruction overrides",
+     "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+     "hn": "https://news.ycombinator.com/item?id=50778581",
+     "points": 73,
+     "comments": 55
+    },
+    {
+     "id": 50785466,
+     "title": "Gemini API 支持在对话中途更新系统指令",
+     "title_en": "Mid-conversation system instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "hn": "https://news.ycombinator.com/item?id=50785466",
+     "points": 83,
+     "comments": 26
+    },
+    {
+     "id": 50788769,
+     "title": "有用户称 Claude 现在会消耗用户自己的代币，为 Anthropic 准备缺陷报告",
+     "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "hn": "https://news.ycombinator.com/item?id=50788769",
+     "points": 60,
+     "comments": 17
+    },
+    {
+     "id": 50787125,
+     "title": "运营大模型蜜罐网络的经验总结",
+     "title_en": "Learnings from running an LLM honeypot network",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "hn": "https://news.ycombinator.com/item?id=50787125",
+     "points": 60,
+     "comments": 11
+    },
+    {
+     "id": 50780803,
+     "title": "「是时候用人工智能替换管理者了吗？」",
+     "title_en": "Time to Replace the Managers with AI?",
+     "url": "https://openexecutive.ai",
+     "hn": "https://news.ycombinator.com/item?id=50780803",
+     "points": 48,
+     "comments": 63
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 3195,
+    "comments": 1458,
+    "top_points": {
+     "id": 50783703,
+     "title": "「大模型界面的坏味道」：一份本想丢给智能体的备忘录，成了头版讨论帖",
+     "value": 645
+    },
+    "top_comments": {
+     "id": 50783316,
+     "title": "「本地模型现在已经够用了」：作者因 Qwen3.8-27B 几乎停用 Claude 订阅",
+     "value": 402
+    },
+    "top_brief": {
+     "id": 50780836,
+     "title": "微软发布 MAI Transcribe 2.5，称其代表语音识别的新前沿",
+     "value": 404
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Software Development",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50781297,
+     "title": "OpenSSH 加入复合 ML-DSA 87 / ECDSA P-384 签名，默认尚未启用",
+     "title_en": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+     "hn": "https://news.ycombinator.com/item?id=50781297",
+     "points": 405,
+     "comments": 156,
+     "summary": [
+      "Damien Miller（djm）在 2026 年 12 月 5 日把一组改动合入 OpenSSH portable：新增对复合签名算法 ML-DSA 87 与 ECDSA P-384 的支持，算法名基于 draft-ietf-sshm-composite-sigs-01，写作 ssh-mldsa87-p384，并带有对应的证书类型 ssh-mldsa87-p384-cert。提交说明写明「尚未默认启用」，并有 markus 的 ok。这是在近期围绕椭圆曲线安全性的讨论中，OpenSSH 方面又一次可见的后量子混合进展——P-384 也正是多年来被建议用来替代 256 比特曲线的规格。",
+      "改动涉及 ssh-keygen、ssh、sshd 以及新增的 ssh-mldsa-ecdsa 实现等文件。评论区有人提到，这两类原语已得到苹果安全隔区支持，因而可以配合硬件防导出使用；也有人链接到 Yubico 正在进行的后量子密码测试计划，其中同样加入了 ML-DSA。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dannyw",
+       "stance": "评价",
+       "zh": "有人认为复合的 MLDSA87_P384 非常好。他想，也许有一天会弄清，为何国家安全局（以及因此而来的国家标准与技术研究院）长期那么反对混合／复合方案；但至少就眼下而言，已经没有多少好抱怨的了。",
+       "en": "Composite MLDSA87_P384 is excellent.",
+       "hn": "https://news.ycombinator.com/item?id=50781719",
+       "id": 50781719,
+       "replies": 4
+      },
+      {
+       "user": "jchook",
+       "stance": "谨慎",
+       "zh": "有人提醒，历史上对匆忙推向台前的加密技术保持怀疑是有先例的，并举了 SIMON、SPECK 和 Dual_EC_DRBG 为例。",
+       "en": "There is a strong historical precedent for distrusting hastily foisted encryption technology.",
+       "hn": "https://news.ycombinator.com/item?id=50781756",
+       "id": 50781756,
+       "replies": 59
+      },
+      {
+       "user": "alexboehm",
+       "stance": "硬件",
+       "zh": "有人指出，这些原语的一个好处是它们都已得到苹果安全隔区支持，因而可以配合硬件防导出使用；用 Swift 只需几行，或者等到 Secretive 4.1 提供支持。",
+       "en": "they're both supported in Apple's secure enclave",
+       "hn": "https://news.ycombinator.com/item?id=50781509",
+       "id": 50781509,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 密码学"
+    },
+    {
+     "id": 50777765,
+     "title": "密码学传言更具体了：有人猜测椭圆曲线安全强度从 N/2 降到 N/3，RSA 不变",
+     "title_en": "Cryptography rumors are getting more specific",
+     "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+     "hn": "https://news.ycombinator.com/item?id=50777765",
+     "points": 265,
+     "comments": 158,
+     "summary": [
+      "数学家 John D. Cook 在 12 月 5 日写道：过去两周，关于密码学进展的传言越来越具体——最初是含糊的「加密被攻破」，随后是「RSA 和椭圆曲线都被攻破」，现在变成一个更具体、也更可信的说法。他听到的猜测是：一种新算法把 N 比特椭圆曲线密钥的安全强度从 N/2 比特降到 N/3 比特，而 RSA 方面没有变化。按此，目前常用的 256 比特椭圆曲线将从被认为的 128 比特安全降到约 85 比特。他强调，密码学家口中的「被攻破」往往只表示安全强度不如原先以为的那么高，并不等于存在轻松的攻击。",
+      "文章称，85 比特仍然很高：完整穷举大约相当于把一个湖里的水烧开，能源成本的粗略估计在 1000 万美元到 10 亿美元之间，中位数可能约 1 亿美元。他引用比特币安全研究者 Justin Drake 的帖子：持有资产低于 1000 万美元的人目前不必采取行动，也不要落入诈骗，小钱包是安全的。Cook 认为这个 1000 万美元的门槛，可能与「攻击比特币所用椭圆曲线签名的成本高于 1000 万美元」一类判断相近。他并提到，国家安全局多年来已建议改用 P-384；若 N/2 降为 N/3 的传言属实，384 比特密钥将重新提供大约 128 比特安全，恰是 256 比特密钥一度被认为达到的水平。也有传言称他们可能已知道这类攻击约十年。这篇博文是对前一日 Anthropic 与 OpenAI 联合声明的跟进讨论，并没有公布新的可验证攻击细节。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cottonseed",
+       "stance": "反驳",
+       "zh": "有人引用 Justin Drake「资产低于 1000 万美元目前不必行动、小钱包是安全的」这句话后反驳：如果大钱包不安全，小钱包同样不安全。",
+       "en": "If large wallets are not safe, small ones aren't either.",
+       "hn": "https://news.ycombinator.com/item?id=50778534",
+       "id": 50778534,
+       "replies": 76
+      },
+      {
+       "user": "dathinab",
+       "stance": "推测",
+       "zh": "有人个人猜测：256 比特椭圆曲线（原 128 比特安全级）大概会被降到约 80 比特而不是 85 比特，而且可能伴随很高的预计算或巨大状态，因而在非常昂贵的国家行为体攻击之外并不太实用；但仍可能被改进。所以才有「对公众尚非眼前威胁」的说法——对公众可能将来会成为威胁，对「非公众」（例如军方）则可能已经是威胁。",
+       "en": "my personal guess is 256bit key ECC (security level 128bit) is reduced to around ~80bit (not 85bit!)",
+       "hn": "https://news.ycombinator.com/item?id=50780221",
+       "id": 50780221,
+       "replies": 0
+      },
+      {
+       "user": "echoangle",
+       "stance": "提问",
+       "zh": "有人想不通：为什么密钥长度总是卡在「刚好被认为安全」的边缘，而不是直接上 1024 比特一劳永逸？加密解密速度对密钥长度有多敏感？椭圆曲线通常只在会话开始时协商对称密钥，就算变慢，影响的也只是新建连接，而不是网上的每一份数据包，对吗？",
+       "en": "Why not just use a 1024 bit key and be done with it?",
+       "hn": "https://news.ycombinator.com/item?id=50779685",
+       "id": 50779685,
+       "replies": 25
+      }
+     ],
+     "kicker": "开发 · 密码学"
+    },
+    {
+     "id": 50779630,
+     "title": "Nugget Linux：在原装 4MB 内存的 Macintosh Plus 上跑主线 Linux 7.3",
+     "title_en": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+     "url": "https://github.com/ActionRetro/nugget-linux",
+     "hn": "https://news.ycombinator.com/item?id=50779630",
+     "points": 184,
+     "comments": 50,
+     "summary": [
+      "GitHub 项目 nugget-linux（ActionRetro）展示：在一台原装 Macintosh Plus 上运行主线 Linux——处理器是 7.83MHz 的 68000，没有内存管理单元，内存只有 4MB，从 800K 软盘启动，带有 shell、网络和一个小型桌面。桌面名为 Nugget Advanced Desktop System（NADS），基于 Nano-X（Microwindows），窗口管理器和文件管理器是为 Plus 写的，外观混杂了 Mac、Lisa 和 NeXT 的风格，并用上了 Plus ROM 自带的 Chicago 字体和光标。应用包括类 Finder 的文件管理器（可读写 Mac HFS 软盘）、终端、文本编辑器 NugEdit、计算器、系统监视器 NugMon，以及网络和设置等。",
+      "启动方式可以是一张软盘进入 BusyBox shell（无网络），或两张软盘获得带网络的完整桌面——带网络的内核对单张软盘来说太大。网络可用 Asante EN/SC SCSI 以太网卡，或在打印机口上用 SLIP。内核改动包括 Mac Plus 平台支持，以及软盘（IWM）、串口、SCSI 以太网、键盘、鼠标和帧缓冲驱动；68000 移植起点是 Colin Maykish 的 Mackerel-08，所用内核提交为 Linux 7.3.5。双盘镜像里还带有使用 FrogFind 的浏览器 FrogSurf。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "wasabinator",
+       "stance": "保留",
+       "zh": "有人很喜欢 ActionRetro 的频道，但很难再为「X 跑在 Y 上」这类项目感到兴奋，因为他觉得它们现在都带着「氛围编程」的味道。",
+       "en": "find it hard to get excited about X runs on Y initiatives when they are all vibes",
+       "hn": "https://news.ycombinator.com/item?id=50780255",
+       "id": 50780255,
+       "replies": 27
+      },
+      {
+       "user": "relistan",
+       "stance": "肯定",
+       "zh": "有人很喜欢这类东西：人工智能让一些从前几乎做不成的有趣改机能被做出来。它们未必有用，却是一种新的创造性表达——人们终于把那些疯狂而好玩、过去建不起来的想法做出来了，并且享受这个过程。",
+       "en": "AI is letting people do a fun hack that wouldn’t have been feasible before.",
+       "hn": "https://news.ycombinator.com/item?id=50782121",
+       "id": 50782121,
+       "replies": 1
+      },
+      {
+       "user": "peter_d_sherman",
+       "stance": "赞叹",
+       "zh": "有人专门称赞 Nano-X：它能在一台只有 4MB（是兆字节，不是吉字节）的老电脑上运行，本身就是工程上的成就，对这个项目来说是极好的选择。",
+       "en": "The fact that Nano-X runs on a 4 MB ancient computer",
+       "hn": "https://news.ycombinator.com/item?id=50783747",
+       "id": 50783747,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 复古"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50781605,
+     "title": "Minisign 2 发布：更新这款极简签名工具",
+     "title_en": "Minisign 2 Is Here",
+     "url": "https://00f.net/2026/12/04/minisign2/",
+     "hn": "https://news.ycombinator.com/item?id=50781605",
+     "points": 202,
+     "comments": 21
+    },
+    {
+     "id": 50787024,
+     "title": "「SQLite 的最后一次由人类发布的版本」",
+     "title_en": "The Last Human Release of SQLite",
+     "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+     "hn": "https://news.ycombinator.com/item?id=50787024",
+     "points": 50,
+     "comments": 5
+    },
+    {
+     "id": 50779126,
+     "title": "Secret Elliptic Curveballs：椭圆曲线相关的又一篇技术随笔",
+     "title_en": "Secret Elliptic Curveballs",
+     "url": "https://www.netmeister.org/blog/curveballs.html",
+     "hn": "https://news.ycombinator.com/item?id=50779126",
+     "points": 63,
+     "comments": 20
+    },
+    {
+     "id": 50787397,
+     "title": "路透社：国家安全局正在考虑限制人工智能辅助的密码学研究",
+     "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "hn": "https://news.ycombinator.com/item?id=50787397",
+     "points": 53,
+     "comments": 60
+    },
+    {
+     "id": 50781441,
+     "title": "WordPress 插件 WP Rocket 漏洞 CVE-2026-125812 已出现在野利用",
+     "title_en": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+     "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+     "hn": "https://news.ycombinator.com/item?id=50781441",
+     "points": 47,
+     "comments": 30
+    },
+    {
+     "id": 50780464,
+     "title": "Practical Quantum Safe Bitcoin：为比特币探索实用的抗量子方案",
+     "title_en": "Practical Quantum Safe Bitcoin",
+     "url": "https://github.com/EspressoSystems/PQSB",
+     "hn": "https://news.ycombinator.com/item?id=50780464",
+     "points": 48,
+     "comments": 42
+    },
+    {
+     "id": 50743840,
+     "title": "在 PostgreSQL 里处理日期与时间查询",
+     "title_en": "Handling dates and times in SQL queries with PostgreSQL",
+     "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+     "hn": "https://news.ycombinator.com/item?id=50743840",
+     "points": 44,
+     "comments": 43
+    },
+    {
+     "id": 50736888,
+     "title": "「最近灭过变体吗？」：谈变异测试",
+     "title_en": "Killed Any Mutants Lately?",
+     "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+     "hn": "https://news.ycombinator.com/item?id=50736888",
+     "points": 38,
+     "comments": 19
+    },
+    {
+     "id": 50788025,
+     "title": "联发科 MT7601U USB 无线网卡的开源固件",
+     "title_en": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "url": "https://github.com/matu6968/open-mt7601u-fw",
+     "hn": "https://news.ycombinator.com/item?id=50788025",
+     "points": 50,
+     "comments": 5
+    },
+    {
+     "id": 50784033,
+     "title": "Show HN：Rootbar，在 macOS Dock 上方按项目整理窗口的工具条",
+     "title_en": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+     "url": "https://rootbar.app/",
+     "hn": "https://news.ycombinator.com/item?id=50784033",
+     "points": 31,
+     "comments": 20
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1480,
+    "comments": 629,
+    "top_points": {
+     "id": 50781297,
+     "title": "OpenSSH 加入复合 ML-DSA 87 / ECDSA P-384 签名，默认尚未启用",
+     "value": 405
+    },
+    "top_comments": {
+     "id": 50777765,
+     "title": "密码学传言更具体了：有人猜测椭圆曲线安全强度从 N/2 降到 N/3，RSA 不变",
+     "value": 158
+    },
+    "top_brief": {
+     "id": 50781605,
+     "title": "Minisign 2 发布：更新这款极简签名工具",
+     "value": 202
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50780204,
+     "title": "盖亚发布第四批主要数据：十一年巡天的一半观测，绘制约二十亿颗恒星的银河地图",
+     "title_en": "Gaia unveils two-billion-star map of our galaxy and beyond",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+     "hn": "https://news.ycombinator.com/item?id=50780204",
+     "points": 332,
+     "comments": 122,
+     "summary": [
+      "欧洲空间局在 12 月 2 日宣布，银河测绘卫星盖亚（Gaia）放出任务十一年寿命中一半观测构成的「金矿」：第四批数据发布（Data Release 4）是该任务的首个主要数据发布，此前十年间多次中间发布虽已改变对银河系的认识，但仍只是预告。这批数据在 66 个月内采集，包含超过 400TB 新信息，约 1.5 万亿次观测，对象是银河系及更远处的 28 亿颗恒星和其他天体。科学主任 Carole Mundell 说，这实现了欧空局及其成员国几十年前构想盖亚时的愿景，也将对天文学产生深远影响。",
+      "在休眠黑洞方面，盖亚此前只发现过 3 颗恒星级休眠黑洞，新数据又增加 23 颗，质量都超过五倍太阳；其中包括迄今发现的最重休眠黑洞（约 37 倍太阳质量），以及已知离地球最近的一颗（仍属安全距离，约 650 光年），其伴星是一颗白矮星。因为休眠黑洞不吞噬周围物质，很难直接看见，盖亚是通过多年高精度天体测量，捕捉伴星被看不见的伴星拉动而产生的周期性「摆动」。数据还支持对银河系温带巨行星（比木星更重）做首次较全面普查：初步清单列出数千颗可能的系外行星，其中数百颗几乎可以确认，并包括可能围绕双星运行的「塔图因」式世界，以及仍在形成中的行星系统。盖亚于 2013 年 12 月发射，巡天已在去年结束。项目科学家 Johannes Sahlmann 说，真正的科学挖掘从现在才开始。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tristanj",
+       "stance": "补充",
+       "zh": "有人指出，这批数据里包括 Gaia BH21，即目前已知离地球最近的黑洞，距离约 650 光年。",
+       "en": "the closest known black hole to Earth. It is 650 light-years away.",
+       "hn": "https://news.ycombinator.com/item?id=50781216",
+       "id": 50781216,
+       "replies": 50
+      },
+      {
+       "user": "quaintdev",
+       "stance": "提问",
+       "zh": "有人不解：我们本身就在银河系里，他们是怎么拍下整座星系的照片的？他指的是文中最后那张图。",
+       "en": "Since we are part of galaxy how can they capture photo of entire galaxy?",
+       "hn": "https://news.ycombinator.com/item?id=50781111",
+       "id": 50781111,
+       "replies": 12
+      },
+      {
+       "user": "alexpotato",
+       "stance": "意义",
+       "zh": "有人觉得现代天体物理最惊人的一点是：德雷克方程里「恒星拥有行星的比例」这个变量，本质上已经接近 100%，从而大幅提高了宇宙中别处存在生命的可能性。",
+       "en": "the \"what percentage of stars have planets\" (aka fp) variable in the Drake equation",
+       "hn": "https://news.ycombinator.com/item?id=50783736",
+       "id": 50783736,
+       "replies": 2
+      }
+     ],
+     "kicker": "科学 · 航天"
+    },
+    {
+     "id": 50722008,
+     "title": "蛇会翻筋斗：慢镜头显示侏儒苇蛇逃逸时速可达每秒 3.7 米，头部却几乎不动",
+     "title_en": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+     "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+     "hn": "https://news.ycombinator.com/item?id=50722008",
+     "points": 496,
+     "comments": 87,
+     "summary": [
+      "BBC Science Focus 报道，日本东邦大学的生物学家拍摄到东南亚热带的侏儒苇蛇（dwarf reed snake）在地面快速翻滚的多角度影像。这种看起来有些滑稽的动作，能让它们以最高约每秒 3.7 米（12.1 英尺）的速度前进，大约是最快滑行速度的四倍，并且还能保持在只有 20 厘米宽的跑道上。这是面对危险时的一种逃脱方式，但科学家此前并不清楚它们如何滚得如此快而精确。",
+      "第一作者、东邦大学的小岛阳介对杂志说，结果非常出人意料：只有通过视频分析才发现，蛇在翻滚时会稳定头部，而且是靠一套出乎意料地复杂、协调的动作来做到的。与人翻筋斗时整具身体旋转不同，苇蛇是把身体一侧贴地滚过，再把拱起的一段甩过去，然后换另一侧贴地，左右交替着地，头则抬着、朝前、相对静止，有些像芭蕾舞演员在旋转时尽量保持头部稳定，以减少对头部和感觉器官的干扰。小岛说，他自己觉得这项研究「迷人多于好笑」，但也理解有些人会觉得动作滑稽。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "matthewsinclair",
+       "stance": "梗",
+       "zh": "有人说，澳大利亚人会拿「坠熊」和「铁环蛇」来吓唬倒霉的游客：前者是会从树上砸下来的食肉考拉，后者是咬住自己尾巴、成群滚过来的毒蛇。他从没想过「铁环蛇」的故事会有真实版本，现在反而开始认真担心坠熊了。",
+       "en": "I never expected the hoopsnake story to be real.",
+       "hn": "https://news.ycombinator.com/item?id=50783021",
+       "id": 50783021,
+       "replies": 4
+      },
+      {
+       "user": "timbritt",
+       "stance": "恐惧",
+       "zh": "有人并不觉得好笑：难道只有他一个人想象到一条蛇以每秒 12 英尺的速度翻着筋斗朝自己直冲过来吗？",
+       "en": "a snake cartwheeling straight at me at 12 feet per second",
+       "hn": "https://news.ycombinator.com/item?id=50782449",
+       "id": 50782449,
+       "replies": 9
+      },
+      {
+       "user": "thih9",
+       "stance": "辨析",
+       "zh": "有人指出这其实不能叫翻筋斗，因为头一直没有旋转，文章里也写了。原则上它更接近左右交替的「行走」，当然并不相同，也许甚至更接近抽打。",
+       "en": "It's not cartwheel, the head never rotates, as the article also notes.",
+       "hn": "https://news.ycombinator.com/item?id=50782687",
+       "id": 50782687,
+       "replies": 8
+      }
+     ],
+     "kicker": "科学 · 动物"
+    },
+    {
+     "id": 50716565,
+     "title": "线粒体有多热？2018 年测得约 50°C，传热估算却认为这在细胞内不可能",
+     "title_en": "How Hot Are Mitochondria?",
+     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+     "hn": "https://news.ycombinator.com/item?id=50716565",
+     "points": 291,
+     "comments": 111,
+     "summary": [
+      "物理学家 Matthew Leighton 在 12 月 1 日的长文里讨论「线粒体有多热」。2018 年有研究组试图直接测量，得到线粒体约 50°C、细胞其余部分约 38°C 的结果。线粒体负责产能，看起来似乎说得通，但粗略的传热估算表明，活细胞内部出现这么大的温差在物理上不可能——大约差了八个数量级。这一实验与理论之间的矛盾持续至今，被称为「热线粒体悖论」。",
+      "文章回顾：线粒体直径约 1 微米，双层膜厚约 10 纳米，典型输出功率约 0.1 皮瓦，换算成功率密度约每立方米 10 万瓦，远高于太阳核心约每立方米 300 瓦的峰值（作者后来补记，太阳的功率密度其实低于许多人类能源装置，只是体量极大所以很热）。温度在平衡态有多种等价定义，但在线粒体这种远离平衡的微小系统里，「热」究竟是什么，仍是非平衡统计物理的重要开放问题。后文从温度的定义、测量方法和可能的解释展开，指出在纳米尺度、非平衡条件下，未必存在对所有自由度都成立的「同一个温度」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "amluto",
+       "stance": "提醒",
+       "zh": "有人首先想到要小心平均值：若你平均的是光谱，而更热的东西发射更强、峰值波长也不同，平均值会被加权，必须把这一点算进去。他还认为拿太阳的功率密度作比较有些好笑——太阳核心的功率密度其实和一堆好的堆肥差不多，只是体量极大；这也是建造聚变反应堆的人会觉得恼火的一点。",
+       "en": "the comparisons to the power density of the sun are silly",
+       "hn": "https://news.ycombinator.com/item?id=50785016",
+       "id": 50785016,
+       "replies": 11
+      },
+      {
+       "user": "contemporary343",
+       "stance": "类比",
+       "zh": "有人提出，发光二极管是非平衡的光发射体，由化学势／准费米能级决定的表观温度，远高于把温度计贴上去测到的温度。这种直觉同样适用于线粒体这样的非平衡化学系统。",
+       "en": "LEDs are non-equilibrium emitters of light with apparent temperatures",
+       "hn": "https://news.ycombinator.com/item?id=50785681",
+       "id": 50785681,
+       "replies": 2
+      },
+      {
+       "user": "greenbit",
+       "stance": "理解",
+       "zh": "有人的读后感是：在纳米尺度、非平衡条件下，「大家都共享同一个温度」这个概念会瓦解；不同种类的分子在同一微环境里，有效温度可能不同，进而影响能量耦合和反应速率。他说自己并没有要论证什么，只是觉得这个想法很好玩。",
+       "en": "at the nanoscale, under non equilibrium conditions, the concept of \"one temperature\" for everybody breaks down",
+       "hn": "https://news.ycombinator.com/item?id=50786288",
+       "id": 50786288,
+       "replies": 1
+      }
+     ],
+     "kicker": "科学 · 生物物理"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50728683,
+     "title": "亚历山大墓在亚历山大城沙拉特花园？一篇论文汇集考古与地形证据",
+     "title_en": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+     "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+     "hn": "https://news.ycombinator.com/item?id=50728683",
+     "points": 149,
+     "comments": 26
+    },
+    {
+     "id": 50727227,
+     "title": "双光子中视镜（Two-Photon Mesoscope）开源项目",
+     "title_en": "Two-Photon Mesoscope",
+     "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+     "hn": "https://news.ycombinator.com/item?id=50727227",
+     "points": 95,
+     "comments": 9
+    },
+    {
+     "id": 50783448,
+     "title": "安提基特拉机械田野考察记",
+     "title_en": "An Antikythera Field Trip",
+     "url": "https://analogue.press/p/an-antikythera-field-trip",
+     "hn": "https://news.ycombinator.com/item?id=50783448",
+     "points": 65,
+     "comments": 12
+    },
+    {
+     "id": 50744404,
+     "title": "蠕虫有思想吗？与生物学家 Michael Levin 的对话",
+     "title_en": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+     "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+     "hn": "https://news.ycombinator.com/item?id=50744404",
+     "points": 59,
+     "comments": 12
+    },
+    {
+     "id": 50762542,
+     "title": "它们本该死掉：雪地昆虫如何在冰点下存活",
+     "title_en": "They should be dead: how snow insects survive freezing temps",
+     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+     "hn": "https://news.ycombinator.com/item?id=50762542",
+     "points": 47,
+     "comments": 7
+    },
+    {
+     "id": 50786310,
+     "title": "日本秋田研究团队设计用来驱熊的机器狗",
+     "title_en": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+     "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+     "hn": "https://news.ycombinator.com/item?id=50786310",
+     "points": 34,
+     "comments": 42
+    },
+    {
+     "id": 50780292,
+     "title": "美国国家科学基金会推出 AccelPhD：加速从本科到博士的通道",
+     "title_en": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+     "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+     "hn": "https://news.ycombinator.com/item?id=50780292",
+     "points": 38,
+     "comments": 76
+    },
+    {
+     "id": 50765632,
+     "title": "《忙碌海狸前沿》（2020）论文",
+     "title_en": "The Busy Beaver Frontier (2020) [pdf]",
+     "url": "https://www.scottaaronson.com/papers/bb.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50765632",
+     "points": 30,
+     "comments": 4
+    },
+    {
+     "id": 50778191,
+     "title": "美洲狮猎杀现场取证：区分捕食、食腐与盗食",
+     "title_en": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+     "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+     "hn": "https://news.ycombinator.com/item?id=50778191",
+     "points": 29,
+     "comments": 6
+    },
+    {
+     "id": 50719589,
+     "title": "医院工作人员的灵巧度评估：一项前瞻性比较研究",
+     "title_en": "Dexterity assessment of hospital workers: prospective comparative study",
+     "url": "https://www.bmj.com/content/387/bmj-2024-081814",
+     "hn": "https://news.ycombinator.com/item?id=50719589",
+     "points": 13,
+     "comments": 2
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1678,
+    "comments": 516,
+    "top_points": {
+     "id": 50722008,
+     "title": "蛇会翻筋斗：慢镜头显示侏儒苇蛇逃逸时速可达每秒 3.7 米，头部却几乎不动",
+     "value": 496
+    },
+    "top_comments": {
+     "id": 50780204,
+     "title": "盖亚发布第四批主要数据：十一年巡天的一半观测，绘制约二十亿颗恒星的银河地图",
+     "value": 122
+    },
+    "top_brief": {
+     "id": 50728683,
+     "title": "亚历山大墓在亚历山大城沙拉特花园？一篇论文汇集考古与地形证据",
+     "value": 149
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50785014,
+     "title": "破解苏黎世律师事务所橱窗里的密码文：原文是奥维德《变形记》中的四时代",
+     "title_en": "Cracking the cryptogram in a Zürich law firm's window",
+     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+     "hn": "https://news.ycombinator.com/item?id=50785014",
+     "points": 388,
+     "comments": 67,
+     "summary": [
+      "Doğa Tekin 在 12 月 6 日的长文里记录自己破解苏黎世 Höschgasse 电车站旁一座办公楼橱窗里奇怪符号的过程。那栋楼属于律师事务所 Walder Wyss。符号按词分组，多有重复，还夹着标点，很像密码文（cryptogram）。面板上看起来是右对齐、从右向左，但符号是从板上镂空的三维切口，从楼内看应是常见的从左向右，因此他假设我们从街上看是镜像，第 6 扇才是开头、第 1 扇才是结尾。他把每个符号编码成「左高度、右高度、加粗竖线所在角」的代号，共有 4×4×3=48 种可能符号，再用四字母组统计和模拟退火去试语言。",
+      "先试德语不顺，最终在拉丁语上解开。第 1 扇其实是题记（colophon），大意是：受苏黎世法律专家 Silvanus 与 Albanus 之托，Ursus Beatus Ruber 取材于奥维德《变形记》第一卷，用密码文字写出传说中的世界四时代，时在公元 2015 年。Silvanus、Albanus 分别对应德语里的 Wald（森林）与 Weiss（白），也就是事务所创始人 Ernst Walder 与 Hans B. Wyss；Ruber 是「红」，指向瑞士建筑师、自称「几何工程师」的艺术家 Urs Beat Roth。其余面板是《变形记》第一卷第 89–150 行关于黄金、白银、青铜、黑铁四时代的段落，竖线表示诗行结束。解密基本准确，只有少量可能的笔误。作者也提到曾用 Claude 辅助求解。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Gehinnn",
+       "stance": "感叹",
+       "zh": "有人觉得难过：连这样的谜题，现在 ChatGPT 也能一次性解开，还附带漂亮的展示。",
+       "en": "even chat gpt can just one shot such puzzles",
+       "hn": "https://news.ycombinator.com/item?id=50785955",
+       "id": 50785955,
+       "replies": 31
+      },
+      {
+       "user": "istrice",
+       "stance": "心情",
+       "zh": "有人说，读到这种自己学生时代会一口气读完的技术博文，现在反而难过：无法分辨它是不是五分钟里用 Claude 写出来的（作者也提到用 Claude 解密码），若真是「人工智能一枪过」，他对「人花时间想清楚再写成故事」的兴趣就会少很多。",
+       "en": "I have no way to tell if this was just clauded in 5 minutes",
+       "hn": "https://news.ycombinator.com/item?id=50785796",
+       "id": 50785796,
+       "replies": 10
+      },
+      {
+       "user": "ahmedfromtunis",
+       "stance": "观察",
+       "zh": "来自发展中国家的一名读者说，他始终觉得不可思议：在较发达的经济体里，有人会为只有极少数人会注意到、更极少有人会在意的彩蛋或细节，投入如此多的精力。",
+       "en": "the level of effort some people in advanced economies would put into easter eggs",
+       "hn": "https://news.ycombinator.com/item?id=50785779",
+       "id": 50785779,
+       "replies": 6
+      }
+     ],
+     "kicker": "文化 · 谜题"
+    },
+    {
+     "id": 50716851,
+     "title": "「我突然开始在意椰子水」：作者评测 40 余款，认为未杀菌的粉红椰子水完全是另一种味道",
+     "title_en": "I randomly started caring about coconut water",
+     "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+     "hn": "https://news.ycombinator.com/item?id=50716851",
+     "points": 277,
+     "comments": 188,
+     "summary": [
+      "Nate Wooding 写道，自己 26 岁才在 Trader Joe's 发现自己喜欢椰子水：冷柜里一瓶液体是粉红色的，配料只有椰子水，喝起来芳香、略带坚果甜味，有层次。他用橙汁作比：苹果汁耐得住巴氏杀菌，橙汁的香气化合物怕热，所以鲜榨、未杀菌的更好喝；椰子水在植物学上是果汁，同样会在杀菌过程中分解。直到 2011 年，美国超市里的椰子水几乎都经过巴氏杀菌；那一年 Harmless Harvest 推出用超高压处理杀菌的「原料」椰子水，仍须冷藏。与柑橘不同，椰子需要热带湿度，在美国本土大陆不好种。",
+      "15 年后，仍只有少数大公司出售未杀菌椰子水，价格大约是普通款的两倍，营养也略好。他认为大多数人从未喝过未杀菌的椰子水；它常常因氧化而发粉，就像切开的苹果会褐变。一旦喝过粉色的，就能分辨嫩椰与老椰、泰国与越南椰子的风土差异，有的土气深沉，有的鲜明爽利，而且多半再也不想回到杀菌款。他为此做了电子表格，后来又「氛围编程」做了公开的评论与排名库，至今评了 30 个品牌、40 多款椰子水。杀菌款几乎普遍低于未杀菌款；撰稿时他的前三名是 Harmless Harvest、Nana's Farms 和开市客自有品牌 Kirkland。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "manmal",
+       "stance": "冷知识",
+       "zh": "有人补充一个冷知识：椰子水是为数不多、剂量还算可观的 queuine（喹啉）来源之一，未杀菌的更好。Queuine 对动物细胞功能必要，却只由微生物制造，因而可被视为一种类似 B 族的维生素。他列出椰子水含量为每毫升 87–530 纳克，高于小麦胚芽、番茄、牛奶和酸奶。",
+       "en": "coconut water is one of the very few relevant sources of queuine",
+       "hn": "https://news.ycombinator.com/item?id=50786289",
+       "id": 50786289,
+       "replies": 14
+      },
+      {
+       "user": "ceroxylon",
+       "stance": "专家",
+       "zh": "一位棕榈科植物学家说很喜欢这篇文章。他还记得 Harmless 引入超高压处理、自己终于能在加州喝到接近泰国南香椰体验的那个时刻。当时有不少人坚称粉色就是「坏了、氧化了」，他的回答是：「你尝过吗？」椰子品种之多，类似于芒果和牛油果，欧美日常接触到的只是其中很少一部分。",
+       "en": "As an Arecaceae botanist, I really enjoyed this.",
+       "hn": "https://news.ycombinator.com/item?id=50789213",
+       "id": 50789213,
+       "replies": 0
+      },
+      {
+       "user": "bordercontrol",
+       "stance": "鲜椰",
+       "zh": "有人多年生活在亚太，只买新鲜椰子，在社区里也因此出了名。他强调真正造成差异的是季节、树龄和品种，自己总挑肉最少的最嫩的；旱季刚开始时最甜、最香。看到作者图里一个自己住过三年的国家的包装，更觉得超市瓶装和鲜摘完全不是一回事。",
+       "en": "What really makes the difference for a coconut is the season, its age and variety.",
+       "hn": "https://news.ycombinator.com/item?id=50788418",
+       "id": 50788418,
+       "replies": 2
+      }
+     ],
+     "kicker": "文化 · 饮食"
+    },
+    {
+     "id": 50784058,
+     "title": "Mt. Gox 第四次推迟偿付期限至 2027 年 10 月，距冻结提现已超过十三年",
+     "title_en": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+     "hn": "https://news.ycombinator.com/item?id=50784058",
+     "points": 236,
+     "comments": 165,
+     "summary": [
+      "Everstrike 根据 Blockhead 等报道整理了 Mt. Gox 偿付时间线：受托人第四次把偿付期限推迟到 2027 年 10 月 31 日（通知日期为 2026 年 10 月 16 日，获法院同意），距离这家交易所在 2014 年 2 月 7 日冻结提现已超过十三年，也距离首次把比特币还给债权人超过三年。受托人要求再给一些时间，「在合理可行的范围内」付清剩余部分。链上估计，清算财产仍持有约 34,387 枚比特币，大约是开始兑付前 141,000 枚的 24%；约四分之三在兑付启动后的一年内付完，此后几乎没有再动。",
+      "2014 年 2 月 28 日公司在东京申请债权人保护，当时称约 85 万枚比特币失踪；3 月 20 日又在一只原以为空的旧格式钱包里找到约 20 万枚，后来债权人的偿付主要来自这只被遗忘的钱包和早期卖币所得现金，而不是追回的被盗币。2018 年受托人曾表示卖出的比特币已足够覆盖债权人请求；2021 年 11 月 16 日获批的重整计划改为主要用比特币和比特币现金偿付，规模据报约 90 亿美元、涉及约 2.4 万名债权人，须先在指定交易所开户。期限原为 2023 年 10 月 31 日，此后几乎每年秋天延期一次，原因是仍有债权人未完成手续、身份核验失败或转账出问题。2024 年 7 月开始兑付，当月即有超过 1.7 万人经 Bitbank、Kraken、Bitstamp 和 SBI VC Trade 收款，到 2025 年 3 月约 1.95 万人。若在 2027 年 10 月 31 日结案，全案将历时 13 年零 8 个月；而这个截止日期已经搬过四次。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bizzfuzz",
+       "stance": "亲历",
+       "zh": "有人当年只是花几百美元、在比特币 8 美元时到 Mt. Gox「玩一玩」，11 美元就卖掉一半。交易所被盗后他几乎忘了这件事，向受托人申报后，11 年过去竟拿到约 10 万美元。若不是这次黑客事件逼他等了 11 年，剩下的半仓大概在 16 美元时就会卖掉。他认为这里有一条关于耐心的投资教训。",
+       "en": "I submitted a claim to the trustee and ended up with a $100k 11 years later.",
+       "hn": "https://news.ycombinator.com/item?id=50785120",
+       "id": 50785120,
+       "replies": 105
+      },
+      {
+       "user": "lclc",
+       "stance": "纠正",
+       "zh": "有人指出文章里「十年零五个月里债权人拿着的只是无法出售、转移或使用的法律请求权」并不准确：许多年前就可以把债权卖给纽约私募 Fortress Investment Group，售价大约是面值的 10%，而 Fortress 最后付的金额，与 Mt. Gox 实际偿付给债权人的数目相当接近。",
+       "en": "One was able to sell the claim for ~10% of it's total value already many many years ago",
+       "hn": "https://news.ycombinator.com/item?id=50784885",
+       "id": 50784885,
+       "replies": 1
+      },
+      {
+       "user": "ndesaulniers",
+       "stance": "放弃",
+       "zh": "有人说自己仍不断收到英文不通的「和解」邮件。对方搭了一个网站要他上传驾照照片，随后又回称照片无法辨认——他觉得这完全没道理，照片清楚得很。到这一步，他已经放弃继续走流程。",
+       "en": "They responded that the photo was unreadable which I thought was totally nuts",
+       "hn": "https://news.ycombinator.com/item?id=50789135",
+       "id": 50789135,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 金融"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50780145,
+     "title": "Open Music Theory：一套开放的音乐理论教材",
+     "title_en": "Open Music Theory",
+     "url": "https://viva.pressbooks.pub/openmusictheory/",
+     "hn": "https://news.ycombinator.com/item?id=50780145",
+     "points": 247,
+     "comments": 89
+    },
+    {
+     "id": 50787563,
+     "title": "报道：特朗普豁免得州一座工厂的污染规则后，该厂正在排放致癌物",
+     "title_en": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+     "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+     "hn": "https://news.ycombinator.com/item?id=50787563",
+     "points": 171,
+     "comments": 85
+    },
+    {
+     "id": 50737051,
+     "title": "Xbox 称将降低在主机上开发并上架游戏的门槛",
+     "title_en": "Making It Easier to Build and Ship Games on Xbox",
+     "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+     "hn": "https://news.ycombinator.com/item?id=50737051",
+     "points": 146,
+     "comments": 66
+    },
+    {
+     "id": 50785118,
+     "title": "古登堡计划遭破坏、页面被改成链接农场后仍未恢复上线",
+     "title_en": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+     "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+     "hn": "https://news.ycombinator.com/item?id=50785118",
+     "points": 130,
+     "comments": 44
+    },
+    {
+     "id": 50785178,
+     "title": "2026 年继续使用初代 Kindle Paperwhite（第五代）的体验",
+     "title_en": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+     "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+     "hn": "https://news.ycombinator.com/item?id=50785178",
+     "points": 85,
+     "comments": 66
+    },
+    {
+     "id": 50781026,
+     "title": "纽约法院禁止 Kalshi 向 21 岁以下用户提供体育博彩",
+     "title_en": "New York court bars Kalshi from offering sports bets to users under 21",
+     "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+     "hn": "https://news.ycombinator.com/item?id=50781026",
+     "points": 71,
+     "comments": 13
+    },
+    {
+     "id": 50788058,
+     "title": "Show HN：德国恩尼格玛密码机逐步演示",
+     "title_en": "Show HN: German Enigma Machine Walkthrough",
+     "url": "https://raemond.com/enigma/",
+     "hn": "https://news.ycombinator.com/item?id=50788058",
+     "points": 63,
+     "comments": 6
+    },
+    {
+     "id": 50785446,
+     "title": "美国股市 23/5 交易制于当晚开始",
+     "title_en": "US stock market 23/5 trading begins tonight",
+     "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+     "hn": "https://news.ycombinator.com/item?id=50785446",
+     "points": 42,
+     "comments": 19
+    },
+    {
+     "id": 50785433,
+     "title": "美国房价：以美元计再创新高，扣除通胀后并非如此",
+     "title_en": "US home prices: record highs in dollars, but not after inflation",
+     "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+     "hn": "https://news.ycombinator.com/item?id=50785433",
+     "points": 37,
+     "comments": 80
+    },
+    {
+     "id": 50783541,
+     "title": "研究：TikTok 把青少年的不安全感变成算法兔子洞",
+     "title_en": "TikTok turns teenage insecurity into an algorithmic rabbit hole",
+     "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+     "hn": "https://news.ycombinator.com/item?id=50783541",
+     "points": 28,
+     "comments": 11
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1921,
+    "comments": 899,
+    "top_points": {
+     "id": 50785014,
+     "title": "破解苏黎世律师事务所橱窗里的密码文：原文是奥维德《变形记》中的四时代",
+     "value": 388
+    },
+    "top_comments": {
+     "id": 50716851,
+     "title": "「我突然开始在意椰子水」：作者评测 40 余款，认为未杀菌的粉红椰子水完全是另一种味道",
+     "value": 188
+    },
+    "top_brief": {
+     "id": 50780145,
+     "title": "Open Music Theory：一套开放的音乐理论教材",
+     "value": 247
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "aizk",
+  "id": 50780327,
+  "hn": "https://news.ycombinator.com/item?id=50780327",
+  "story_id": 50761662,
+  "story": "毛巾里的猫头鹰：野生动物康复师用布把猫头鹰裹起来称重、治疗和喂食",
+  "zh": "一个网站完完全全就是它名字所说的那样，这里面有一种真正的美。",
+  "en": "There's real beauty in a website that is exactly what it says it is."
+ },
+ "stats": {
+  "snapshot": "2026-12-07T08:12:17+08:00",
+  "front_page_count": 89,
+  "with_numbers": 89,
+  "flagged_or_dupe": 0,
+  "top_points": {
+   "id": 50784883,
+   "title": "腾讯混元：开源模型要成为数学家可靠的研究助手，Hy4 攻克一项悬置 65 年的几何问题",
+   "value": 737,
+   "comments": 279
+  },
+  "top_comments": {
+   "id": 50776982,
+   "title": "「至少还需要第三个手机操作系统」：作者从 Android 迁到 Ubuntu Touch，认为去谷歌刷机已经不够",
+   "value": 428
+  },
+  "second_comments": {
+   "id": 50783316,
+   "title": "「本地模型现在已经够用了」：作者因 Qwen3.8-27B 几乎停用 Claude 订阅",
+   "value": 402
+  },
+  "over_500": 4,
+  "over_300": 15,
+  "over_100": 30,
+  "show_hn": 5,
+  "total_points": 11999,
+  "total_comments": 5067,
+  "hottest_ratio": {
+   "id": 50776982,
+   "title": "「至少还需要第三个手机操作系统」：作者从 Android 迁到 Ubuntu Touch，认为去谷歌刷机已经不够",
+   "value": 0.97,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
