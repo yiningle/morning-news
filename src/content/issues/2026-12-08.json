@@ -1,0 +1,1302 @@
+{
+ "date": "2026-12-08",
+ "published_at": "2026-12-09T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-08",
+ "schema_version": 2,
+ "lead": {
+  "id": 50805617,
+  "title": "十年前我在 HN 求助：从毕业后住回父母家的应届生，到如今的 Staff Engineer",
+  "title_en": "Tell HN: Ten years ago I asked HN for help",
+  "url": null,
+  "hn": "https://news.ycombinator.com/item?id=50805617",
+  "points": 1404,
+  "comments": 236,
+  "summary": [
+   "这是一封「Tell HN」，帖子开头附上了 2016 年和 2018 年两个旧帖的链接。发帖人写道，十年前的今天他在 HN 发帖，因为不知道还能怎么办：三个月前他拿到软件工程学位，又住回了父母家。起初他只申请想做的领域的工作，几个月后变成什么都投。早期他有过几个 offer，是 Java 和 PHP 的维护类工作，年薪约 3 万欧元，勉强够付房租和吃饭；他拒绝了，随着拒信越积越多，又开始后悔。",
+   "他在 HN 上问该怎么办，多数人的回答差不多：先随便找份工作，再去看医生。他认真听取了前一条。投了 250 多份申请后，2018 年他回来告诉大家情况好转了：有了工作，有了自己的小住处，体重下降，开始锻炼。他说，找到工作、让生活回到正轨帮助很大，但并没有治好抑郁。直到去年，他才听从了第二条建议去寻求医疗帮助，被诊断为 ADHD 和轻度抑郁，目前都在接受治疗。他写道，自己本该早点这么做，但读了太多关于 ADHD 过度诊断的说法，便说服自己去做评估只是在找借口。",
+   "他说，对一个结局已经圆满的人好很容易；2016 年他的故事还没有好结局，人们仍然花时间写下深思熟虑的回复，有的给出实际建议，有的只是愿意倾听，还有几个人提出私下聊聊，他也接受了其中一些，这些对话留在他心里的时间比他预想的长。如今他是一名 Staff Engineer，很多时间花在招聘和指导初级开发者上。他认为初级开发者的招聘难题 2016 年就已存在，他 2018 年那帖里有人指出，很多公司没有余力培训应届生，宁可雇有四年经验的人；AI 给了公司又一个避免招聘初级开发者的理由，但这种不情愿本身并不新鲜。他不认为初级开发者不再被需要：他带的初级开发者借助 AI 工具把事情做得比他当年在那个阶段快，但也可能更快地走错方向，而发现这一点越来越成为指导工作的内容——帮他们使用工具，同时不把让他们成为好工程师的学习外包出去。他的结论是：如果你在招人且有余力，AI 是多招初级开发者的理由，而不是停止招聘的借口。",
+   "他在 2018 年的帖子里以「能善良时就善良」（be kind when you can）结尾，现在依然认同。他承认这是幸存者偏差，并非每个人的故事都像他这样；他没有公式，只知道与人交谈对他起了作用。他最后写道：如果你今晚正感到困住、担心接下来会怎样，去找个人说说吧。不一定要长篇大论，甚至不必把感受讲清楚。他十年前这么做了，人们回应了，其中一些人陪伴了他十年。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "sdoering",
+    "stance": "共鸣",
+    "zh": "有人感谢发帖人把这些说出来，尤其是在心理健康问题上寻求帮助的艰难。他讲了自己的经历：大学时每年秋天都会有 2 到 4 周的季节性「低落」，以为这很正常；2020 年他被前雇主严重燃尽，6 个月加班约 480 小时，却花了大约两年才意识到这一点；2022 年他终于找了治疗师，称这是人生中最好的决定，本该早得多。最后他回应发帖人的建议：如果你今晚正感到困住、担心接下来会怎样，去找个人说说吧。",
+    "en": "In 2022 I finally got a therapist. Best decision in my life - and should have done so way earlier.",
+    "hn": "https://news.ycombinator.com/item?id=50806405",
+    "id": 50806405,
+    "replies": 36
+   },
+   {
+    "user": "blinks44",
+    "stance": "初级",
+    "zh": "有人谈初级开发者：如果我们停止招聘初级开发者、只等着资深开发者出现，那初级开发者要怎样成长为新的资深开发者？在他看来，只雇有经验的「明星开发者」这种逻辑毫无道理。他仍然认为我们需要所有人，而当初级开发者有更有经验的同事带着时，他们学习和成长得快得多。",
+    "en": "if we stop hiring juniors and only wait for seniors, how are juniors supposed to grow into those new seniors?",
+    "hn": "https://news.ycombinator.com/item?id=50806554",
+    "id": 50806554,
+    "replies": 27
+   },
+   {
+    "user": "stephenhumphrey",
+    "stance": "时代",
+    "zh": "一位基本在 AI 变得如此庞大之前就已退休的人说，读这个故事让他当晚精神一振。他特别欣慰的是，至少此刻，这样一则私人而真挚的自述登上了首页第一；发帖人或许描述出了这个时代的精神状态。",
+    "en": "It’s particularly heartening that, at least for the moment, such a personal, heartfelt report has risen to the top of page one.",
+    "hn": "https://news.ycombinator.com/item?id=50806331",
+    "id": 50806331,
+    "replies": 3
+   }
+  ],
+  "kicker": "要闻 · 人物"
+ },
+ "side": [
+  {
+   "id": 50797973,
+   "title": "Ask HN：学习是在浪费时间吗？一个花三年做时间追踪器的人，被「25 分钟用 AI 克隆」刺痛",
+   "title_en": "Ask HN: Is learning a waste of time?",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=50797973",
+   "points": 957,
+   "comments": 851,
+   "summary": [
+    "发帖人说，过去大约三年他花了约 3100 小时，做了一个自己一直希望存在的时间追踪器。他对应用里一个小小的计时器设计很满意，于是把它分享到 Reddit。不久之后，尽管他其实只是想请人评价计时器的设计，有人在帖子里嘲笑这个应用花了他好几年，声称自己能「用 AI 克隆它」，只要 25 分钟。那人 5 分钟后带着所谓的克隆回来了；虽然它极其残缺，而发帖人从经验中知道，一个项目最后 10% 才最花时间，但这件事还是刺痛了他。",
+    "他开始想：如果 AI 以目前的速度继续发展，最终能在一天之内一次性做出整个应用（按这个速度看 5 到 10 年后的未来，这似乎并不牵强），那学这些东西还有什么意义？像他这样希望积累将来能在市场上用得上的技能的人，现在应该专注于什么？怎么知道什么不会被更聪明的计算机淘汰？他说，时间追踪器之所以花了这么久，是因为他多次做错、不得不返工重做；他学到了时区、离线处理与跨设备同步、indexedDB、多标签页状态一致、web locks 等很多很酷的技术，这些都有趣又好玩，但他也曾希望这些投入的技能能为日后的职业有所贡献。现在他不那么确定了。他喜欢学习，但也需要赚钱生活——「我是不是该开一家铲狗屎的公司之类的？」他问：当一切变化这么快，该如何知道在职业上该把时间投到哪里？"
+   ],
+   "comment_quotes": [
+    {
+     "user": "david_shaw",
+     "stance": "为己",
+     "zh": "有人说，在一个如此容易跳过学习的时代，为学习本身而学习也许正是你能做的最有价值的事。他认为，既然 AI 能大大减少日常工作中所需的批判性思考量，学术性的爱好从未像现在这样重要：如果人们上班让 Claude 替自己构建东西、分析数据、得出结论，回家后又去刷短视频，就有「批判性思考萎缩」的真实风险。所以，去学做应用、学数学、读文学经典、了解建筑或园艺吧——只是别指望在这些事上胜过 AI，你应该为你自己而学。",
+     "en": "Just don't expect to beat the AI at all these things. You should do it for you.",
+     "hn": "https://news.ycombinator.com/item?id=50802174",
+     "id": 50802174,
+     "replies": 173
+    },
+    {
+     "user": "randrews",
+     "stance": "工具",
+     "zh": "有人说，他从未后悔把某样东西的原理学到自己能达到的最基础层面。这并不直接有市场价值，他不会在简历上写「我会写链接器」，但了解事物如何运作能帮他整体上更好地解决问题。归根结底，「解决人们的问题」才是他的工作，写代码只是他用来做这份工作的工具；如果它不再是最好的工具，他就换一种方式来做。",
+     "en": "Ultimately, \"solving peoples' problems\" is my job, being able to write code is a tool I use to do that job",
+     "hn": "https://news.ycombinator.com/item?id=50800977",
+     "id": 50800977,
+     "replies": 45
+    },
+    {
+     "user": "andai",
+     "stance": "交付物",
+     "zh": "有人说自己花了三年做一个游戏，几周前测试谷歌一个用于氛围编程的新模型，它大约五分钟就做出了比他好得多的游戏，他当时得坐下来缓一缓。他认为真正该问自己的是：你当初为什么要学习？如果是为了享受，任何进步都夺不走它——汽车发明之后，学骑马仍然有趣。如果更在乎结果而非过程，也要记得过程的结果之一就是你自己：「交付物就是你！」",
+     "en": "The deliverable is you!",
+     "hn": "https://news.ycombinator.com/item?id=50801689",
+     "id": 50801689,
+     "replies": 13
+    }
+   ],
+   "kicker": "讨论 · 学习"
+  },
+  {
+   "id": 50810966,
+   "title": "谷歌发布 Nano Banana 3 图像模型：可拆图层、透明背景、按色号改色，主打「精确的创作控制」",
+   "title_en": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "hn": "https://news.ycombinator.com/item?id=50810966",
+   "points": 778,
+   "comments": 387,
+   "summary": [
+    "谷歌在博客中宣布推出 Nano Banana 3，称这是其迄今最好的图像模型，旨在让人们对自己的创作拥有更多精度和控制。它直接回应了过去一年用户最主要的反馈，带来更细粒度的控制、透明背景、可靠的角色一致性和高质量的多轮编辑：可以替换海报标题而不破坏版式，移动产品时灯光自动调整，用精确的十六进制色号给素材重新上色，或导出透明背景的干净标志。新能力包括：通过点按、涂画或文字描述，识别并分离物体的像素边界，单独编辑一个物体而场景其余部分完全不变；把一张平面图按提示拆成背景、物体和文字等图层，并补全被遮挡的部分；让任何背景透明；在 API 或 Google Flow 中请求 SVG 输出，得到可直接改写、改样式、移动文字的矢量文件。",
+    "改进方面，谷歌列举了多轮编辑一致性、跨场景的主体一致性、文字渲染与本地化、画质与放大（原生 1K、2K 输出，可选放大到 4K 和 8K）、通过多张参考图保持风格一致、借助 Gemini 的现实世界知识和网页搜索更准确地呈现具体对象等。Nano Banana 3 开始接入 Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台，并与扎哈·哈迪德建筑事务所等创作者合作。谷歌表示，每张由 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA 内容凭证。当天起在全球推出，可用于 Gemini 应用、Google 搜索、Gemini Notebook 等；订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "scottlamb",
+     "stance": "实测",
+     "zh": "有人用同一段提示词让它生成「拉链合流」（zipper merge）示意图。他说这次的图真的讲得通！以前的模型画出的是一片车祸现场：车互相撞、原地打转、冲进沟里、共用超宽车道等等。最近一次他试了 Nano Banana 2.x，结果很糟，模型还主动承认了问题，却修不好。",
+     "en": "The diagram actually made sense! Previous models produced scenes of carnage with cars running into each other, spinning in a circle, steering into the ditch, sharing giant lanes, etc.",
+     "hn": "https://news.ycombinator.com/item?id=50811205",
+     "id": 50811205,
+     "replies": 92
+    },
+    {
+     "user": "seizethecheese",
+     "stance": "投票",
+     "zh": "有人做了一个临时应用，让 HN 用户对 Nano Banana 3 和 2.1 生成的图像进行两两对比投票。提示受 simonw 的鹈鹕启发，例如「一只正在缝被子的羊驼」。到约 7000 票时，3 代的胜率仍保持在 60%；但也有很多图是 2.1 获胜，比如 3 代画了一只把球往侧面扔的猴子，方向与实际保龄球的方向不符。",
+     "en": "There are a lot of images where 2.1 is winning! In those, it looks like v3 lost because it drew something stupid",
+     "hn": "https://news.ycombinator.com/item?id=50812110",
+     "id": 50812110,
+     "replies": 39
+    },
+    {
+     "user": "AM1010101",
+     "stance": "短板",
+     "zh": "有人说，它仍然通不过自己的「绳结测试」。他试了几次，提示是「你能生成一张最常见的帆船绳结的图片吗」，并附上了结果截图。",
+     "en": "Still fails my knot test.",
+     "hn": "https://news.ycombinator.com/item?id=50812346",
+     "id": 50812346,
+     "replies": 16
+    }
+   ],
+   "kicker": "AI · 图像"
+  },
+  {
+   "id": 50807594,
+   "title": "HashiCorp CI 系统遭入侵：称暂未发现已发布版本被篡改，建议暂停自动升级",
+   "title_en": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "hn": "https://news.ycombinator.com/item?id=50807594",
+   "points": 746,
+   "comments": 325,
+   "summary": [
+    "HashiCorp 在其社区论坛发布安全公告 HCSEC-2026-64，公告日期 12 月 7 日、12 月 8 日更新。HashiCorp 说，12 月 5 日它发现涉及自身持续集成（CI）系统的恶意活动，随即展开调查并采取措施遏制；调查包括评估与软件构建、签名和分发流程相关的凭据是否被未经授权访问，以及已发布的软件版本是否受到潜在影响。根据目前完成的调查和验证工作，HashiCorp 尚未发现已发布的社区版或企业版产品被攻破的证据。",
+    "更新中列出的具体发现包括：对 Signore1 签名密钥暴露情况的调查已完成，未发现该密钥被攻破或外泄的证据；对 12 月 4 日至 8 日记录的发布签名活动的审查，未发现未经授权的成功发布签名；对涉及 main 和发布分支的公开及私有仓库提交与合并、以及相关 GitHub Actions 和工作流日志的审查，未发现已发布版本被攻破的证据；对纳入审查的 Vault 企业版和社区版发布二进制文件的完整性验证已完成，未发现完整性问题。HashiCorp 强调，这些发现只反映所检查的特定系统、凭据和软件制品，对其他可能受影响的凭据、软件版本和分发流程的评估仍在进行，接下来优先检查由 HashiCorp 维护的 Terraform provider 和 Vault 凭据引擎；上述取证评估的完成并不代表整体事件调查结束。作为预防，HashiCorp 正在限制新的软件发布。它建议用户检查相关活动日志中的可疑活动（包括与此前公布的入侵指标相关的活动），用 Terraform 依赖锁文件固定依赖，通过官方渠道（包括 Terraform Registry）获取 Terraform provider，并在调查和安全验证继续期间暂时避免自动升级 Terraform、provider 和其他 HashiCorp 软件。12 月 7 日的公告列出的入侵指标包括三个 IP 地址，以及域名 euploading[.]com 和 app.lhr[.]life。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "allanmacgregor",
+     "stance": "趋势",
+     "zh": "有人说，这开始成为一种相当一贯的趋势：几乎每隔一天，或者每周一两次，我们就会听说一次重大入侵，对象要么是大公司，要么是银行、政府机构。那么在可预见的未来，这种情况会继续下去吗？他请网络安全专家说说，我们面对的是什么局面。",
+     "en": "So this is starting to become a pretty consistent trend, almost every other day, maybe once or twice per week, we're hearing about a major hack",
+     "hn": "https://news.ycombinator.com/item?id=50808772",
+     "id": 50808772,
+     "replies": 149
+    },
+    {
+     "user": "jph",
+     "stance": "信任",
+     "zh": "有人说，多年来 HashiCorp 因安全表现出色而赢得了他极大的尊重，更不用说出事时高质量的技术披露。他祝愿 HashiCorp 尽快清理这次入侵，然后借此教育所有人。",
+     "en": "May they get this breach cleaned up quickly, then use it to educate everyone.",
+     "hn": "https://news.ycombinator.com/item?id=50807700",
+     "id": 50807700,
+     "replies": 24
+    },
+    {
+     "user": "thegwg",
+     "stance": "同源",
+     "zh": "一家名为 Gigasheet 的公司的人说，他的公司在感恩节期间也被同一攻击者入侵，看到了三个相同的入侵指标：域名 euploading[.]com 被用来创建账户，流量来自两个 IP。他还列出了攻击者创建登录所用的几个域名，提醒 HashiCorp 的人也可以查找。",
+     "en": "My company Gigasheet was also hit by the same attacker over Thanksgiving, we saw 3 of the same IOCs",
+     "hn": "https://news.ycombinator.com/item?id=50813285",
+     "id": 50813285,
+     "replies": 0
+    }
+   ],
+   "kicker": "安全 · 供应链"
+  },
+  {
+   "id": 50802204,
+   "title": "Alpöge 称与一位匿名同事「非常重度地使用 Claude」得到 ABC、Vojta 等数论猜想的证明，目前只公开了 Lean 陈述",
+   "title_en": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "hn": "https://news.ycombinator.com/item?id=50802204",
+   "points": 737,
+   "comments": 703,
+   "summary": [
+    "Levent Alpöge 在 X 上发帖说，在 GRH（广义黎曼猜想）之后几天，他和一位「暂时匿名」的同事「非常、非常重度地使用 Claude」，得到了以下结果：1. abc 猜想（数域上、一致、一阶最优、Szpiro 等）；2. 有效 Roth 定理（子空间定理等）；3. 有效 Mordell 定理（Shafarevich 等）；4. Vojta 猜想（Bombieri–Lang 等）；5. 所有混合志村簇上的有效 Zilber–Pink；6. 一个「似乎合理的」绝对 shtuka 概念候选；7. 扩展黎曼猜想的新证明，以及 Artin 猜想和 Dedekind 猜想的证明（他说自己有一条通往 motive 的黎曼猜想的路线，相信对 E/ℚ 已经成立）；8. 更远处的大量推论，例如 Skolem 问题的可判定性。他说，被寻找并最终找到的关键是「正确的定义」，找到之后一切就都准备好了；数论界一直觉得背后某处一定有这样的东西，但真正把它握在手里「可以说相当科幻」，他个人感觉像是「第一次能够与整数见面」。他表示证明很快会公开，目前放出的是一个 statements_only 压缩包，「比上次少，但里面仍有一些垃圾」。",
+    "HN 帖子正文链接到滑铁卢大学网页上的一份笔记，题为对这份档案的说明。笔记写道，档案包含 41 个文件、7,424 行 Lean 4 代码，每个文件结构相同：构造一个总叫 Statement 的命题，并以「theorem statement : Statement := sorry」结尾——sorry 是 Lean 中表示缺少证明的占位符，所以这份档案如其名称所示，只有陈述。笔记说明，作者读完了全部 41 个文件并把每个 Statement 翻译成普通记号，但没有编译这些文件，因此没有检查 Lean 是否接受它们；若干文件手工定义了经典概念（曲线的亏格、一般型簇、特殊子簇等），笔记描述了这些定义，但没有核对它们是否与标准定义一致。笔记还说，这些描述由 Claude 根据 Lean 文件写成，随后由 Codex 和 Gemini 各自独立对照 Lean 文件审核了三遍，并纳入了修正；每段说明末尾的参考文献是笔记作者加上的，不属于档案本身。笔记指出，档案中没有任何证明，也没有第 6 项对应的文件。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "sd9",
+     "stance": "工厂",
+     "zh": "有人说，证明出现的速度之快让他觉得 Alpöge 甚至没在这上面花太多时间。他原本以为 GRH 足够难，Alpöge 会在相当长一段时间里投入几乎全部脑力（当然是借助 Claude）。但现在看来，Alpöge 似乎只是拥有一台其他数学家都接触不到的「定理证明工厂」。他认为 Alpöge 很聪明，但强烈相信有几十上百位数学家能做到同样的进展。",
+     "en": "But now it really does seem like he simply has a theorem proving factory that no other mathematician has access to.",
+     "hn": "https://news.ycombinator.com/item?id=50806915",
+     "id": 50806915,
+     "replies": 159
+    },
+    {
+     "user": "macrolime",
+     "stance": "资源",
+     "zh": "有人说，有趣的是，如今一位数学家可以比任何其他数学家都高产得多，仅仅因为他的工作单位让他能用上比公众可获得的版本领先几个月的模型。",
+     "en": "simply because his workplace gives him access to models that are a few months ahead of what's accessible to the public.",
+     "hn": "https://news.ycombinator.com/item?id=50806176",
+     "id": 50806176,
+     "replies": 153
+    },
+    {
+     "user": "QuesnayJr",
+     "stance": "清单",
+     "zh": "有人说 Vojta 令人震惊。他在 GRH 之后列过一份「数论猜想巅峰」清单，Vojta 是其中之一（这些是能推出最多其他著名猜想的猜想）。清单其余各项是：大/Selberg 类黎曼猜想、等变玉河数猜想、朗兰兹纲领、Hodge/Tate/标准猜想、Schanuel 猜想和 Bateman–Horn 猜想。「所以我们完成了七分之一。」",
+     "en": "So we're 1/7th of the way there.",
+     "hn": "https://news.ycombinator.com/item?id=50802618",
+     "id": 50802618,
+     "replies": 23
+    }
+   ],
+   "kicker": "数学 · 数论"
+  },
+  {
+   "id": 50809071,
+   "title": "克努特圣诞讲座「Claude 与《计算机程序设计艺术》」：AI 勘误潮逼停 2.56 美元悬赏，随笔作者在结尾睡着了",
+   "title_en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "hn": "https://news.ycombinator.com/item?id=50809071",
+   "points": 609,
+   "comments": 456,
+   "summary": [
+    "LessWrong 用户 hiblick 的随笔（转载自 Oblomovka）记述了高德纳（Donald Knuth）一年一度的圣诞讲座，今年题为「Claude 与《计算机程序设计艺术》」。作者说讲座以克努特的经典段子开场：他逗观众猜他要讲的究竟是哪个 Claude——香农？莫奈？结果是「那个 Claude」，新的 Claude。之后是他与大语言模型相遇的时间线，一开始是可以预料的轻蔑怀疑，包括一份 2022 年他私下训斥 Stephen Wolfram 的打印件：Wolfram 寄给他一段 GPT 生成的 MMIX 程序让他调试，克努特说自己很失望，Wolfram 把时间花在这种明显的骗局上，而不是回去修正二项式系数。",
+    "作者写道，模型也吸引了克努特：他像几乎所有用 AI 的朋友一样，兴致勃勃地向观众展示自己收集的聊天机器人幻觉，比如 Gemini 坚称找到了一本克努特知道从未完成的书的西班牙语版。克努特长期以来为书中报告的每个错误支付 2.56 美元的支票，发现一个罕见错误并拿到这笔报酬，曾是少数计算机系学生的荣誉徽章。但大约从今年 5 月起，他收到的邮件越来越多：一封附了 17 个错误，另一封 91 个，然后超过两百个，他不得不暂停悬赏，好让自己能做点修订旧作以外的事。随后，AI 发来的报告里不仅有错误，还主动附上了他在各章末尾留下的「未来研究」问题的答案；克努特在网站上不断增加的勘误压缩包旁加了一个「BREAKING NEWS」栏目。",
+    "作者承认，听着克努特深入这些往来信件的细节，他开始打瞌睡。他印象中听到克努特说，一个代理在他的某个证明里找到了一个更根本的新错误；克努特写信给少数可能理解其含义的学者，其中一位回信给出了一个（有点不优雅但）能挽救论证的修补，并告诉克努特这是他的代理提出的——「Don 和他的同行们，成了他们机器人的往来秘书。」作者醒来时克努特已经讲完，直播转为私密，要等斯坦福在临近年底时复制过来公开。作者在 LessWrong 的评论中说明，他确实在接近结尾时睡着了，醒来面对的是黑屏；他也说，据他与其他到场者交流，他们觉得克努特的情绪更乐观一些，他本人也不觉得克努特特别难过，但确实有点苦乐参半。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "noname123",
+     "stance": "类比",
+     "zh": "有人说，他很好奇程序员在此前几次分水岭时期是什么感受：(a) C 编译器取代汇编，(b) Visual Basic/PASCAL/Java 取代 C++，(c) Web 2.0 的 LAMP 语言取代桌面编程。他也看到 20 世纪文学、音乐和艺术作为经济活动的衰落，但它们消亡的同时，也作为小众手艺重生了。他希望人类编程能超越 CRUD，回到 YC、Marc Andreessen、Sam Altman 之前的样子。",
+     "en": "I'm hoping human based coding can evolve beyond CRUD now and go back to how it was before YC, Marc Andresson, Sam Altman...",
+     "hn": "https://news.ycombinator.com/item?id=50810276",
+     "id": 50810276,
+     "replies": 110
+    },
+    {
+     "user": "w10-1",
+     "stance": "秘书",
+     "zh": "有人引用文中「Don 和他的同行们，成了他们机器人的往来秘书」一句，说这令人谦卑，却比以往任何时候都更重要。即使在 AI 之前，地位越高就越少「动手」；作为专家或领导者，你负责确保一大堆其他活动真正符合集体项目的不变量、约束和目标。AI 之后我们的未来，取决于个人能否继续以正直来领导。",
+     "en": "Our future after AI depends on whether individuals can continue to lead with integrity.",
+     "hn": "https://news.ycombinator.com/item?id=50815185",
+     "id": 50815185,
+     "replies": 1
+    },
+    {
+     "user": "ilaksh",
+     "stance": "假设",
+     "zh": "有人假设我们接近人类编程的终点，甚至接近各类人类智力努力总体上对进步不再那么重要的时刻，然后问：会不会有一个恰到好处的 AI 水平和类型，既能帮我们解决大部分问题，又不会消灭我们？他说，如果最好的结果是巨大而奢华的「人类动物园」，他个人也愿意接受，但显然我们希望更好。",
+     "en": "I would personally take it if the best we could get was giant luxury People Zoos.",
+     "hn": "https://news.ycombinator.com/item?id=50809857",
+     "id": 50809857,
+     "replies": 25
+    }
+   ],
+   "kicker": "AI · 人物"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50796504,
+     "title": "Ask HN：AI「技能」无关紧要吗？发帖人认为领域知识和模型能力几乎决定了产出质量",
+     "title_en": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50796504",
+     "points": 477,
+     "comments": 430,
+     "summary": [
+      "发帖人说，上个月公司里有几次分享会，大家谈各自用于不同目的的 AI 工作流。他越来越认为，AI 技能无关紧要，或者说根本不存在。他认为，用户的领域知识和模型的能力几乎完全决定了工作质量——前提是确实可能完全不会用 AI 工具（比如没有提供基本上下文）。但 wiki、图数据库、项目管理框架、skills 等，并不能真正左右最终产出。他也说明，这并不是说工作流完全不重要，但工作流在某种程度上是个人化的，取决于人们喜欢怎样工作、需要大量重复哪些任务等，它们无法把产出质量推到超出「用户领域知识加模型能力」所能达到的水平。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cbfrench",
+       "stance": "领域",
+       "zh": "一位圣公会牧师说，他完全在科技圈之外，但过去十天一直在用 AI 为他们礼拜中使用的弥撒书做一个在线版本。他在 JS 编程或网页设计/架构方面几乎没有技术能力，但这个项目需要了解礼仪如何运作、如何权衡不同的礼仪权威等，这些经验是他能带来的。在这个案例中，他对礼仪的领域知识远远超过了他实现项目的技术知识。",
+       "en": "In this case, of course, my domain knowledge of the liturgy has far outweighed my minimal technical knowledge of how to implement the project.",
+       "hn": "https://news.ycombinator.com/item?id=50800717",
+       "id": 50800717,
+       "replies": 170
+      },
+      {
+       "user": "discodancer",
+       "stance": "架构",
+       "zh": "有人讲了公司 CFO 用 Claude 花 9 个月做财务应用的经历：业务逻辑无可挑剔，测试比代码行数多 10 倍，但架构不存在——需要 2 到 3 张数据库表的功能用了 30 张，加密了数据却把密钥和密文放在同一处。他认为，除了上下文和缓存如何工作、压缩为什么会遗忘等少数基础之外，并不存在所谓「AI 技能」；但不懂技术的领域专家产出的代码会远逊于懂计算机系统设计与架构的领域专家，速度也慢得多。",
+       "en": "I do think that a non-technical domain expert will produce vastly inferior code and will be much much slower than a domain expert who understands computer system design and architecture.",
+       "hn": "https://news.ycombinator.com/item?id=50800663",
+       "id": 50800663,
+       "replies": 10
+      },
+      {
+       "user": "mywittyname",
+       "stance": "差别",
+       "zh": "一位创业公司员工说，公司每个人都能完整使用 Claude Code，非技术人员和开发者能交付的东西质量差别巨大。业务人员的原型往往把所有东西都塞进前端代码，一开始加载大量数据，真正用起来就很吃力。不过这些原型很好用：技术团队可以给他们一个 API 去玩，他们就能迭代想法、展示给客户。所以他认为，使用 AI 和用 AI 做工程之间确实有差别。",
+       "en": "So yes, I think there's definitely a difference between using AI and engineering with it.",
+       "hn": "https://news.ycombinator.com/item?id=50800532",
+       "id": 50800532,
+       "replies": 5
+      }
+     ],
+     "kicker": "AI · 工作流"
+    },
+    {
+     "id": 50806994,
+     "title": "「本地 LLM 开发时代来了？」作者用 Qwen4 35B 对比 Copilot 自动模型：能替代，但要多花时间写清需求",
+     "title_en": "Local LLM development is here?",
+     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+     "hn": "https://news.ycombinator.com/item?id=50806994",
+     "points": 219,
+     "comments": 247,
+     "summary": [
+      "作者 Mikael 在博客开头写道，如今每个开发者的梦想都是抛开 Claude 和 Copilot，在自己的本地机器上运行大语言模型，理由包括隐私、成本（他认为 token 被大量补贴，价格注定会让所有人吃不消）等。12 月 4 日 Qwen 新版本发布，他试用了 Qwen4 35B A3B（350 亿参数，每次提示激活 30 亿参数）。他平时在 VS Code 中用 Copilot 的「auto」模式，由 Copilot 替他选模型并给他 10% 折扣，每月约 200 美元；他说更贵的模型并没有改善他最终结果的速度或质量，于是反过来问：更便宜的本地模型能否提供同样的质量和速度？",
+      "他拿工作中一个需要前后端开发的任务做基准：按他目前的流程估计 1 到 2 小时，不用生成式 AI 要 6 到 8 小时。规划阶段，Qwen4 用了 4 分钟 30 秒，Copilot auto（为他解析到 GPT Terra 6.1）用了 5 分钟，Qwen4 的计划几乎和 GPT 一样好，只是漏掉了一些安全部分。实现阶段，Qwen4 用了 89 分钟、需要 10 次纠正，GPT 用了 58 分钟、需要 4 次纠正；作者说 Qwen4 生成回复并不慢，而是更需要纠正，因为它不擅长「填补」他需求中的空白。之后他用 Copilot Review 检查两边结果，GPT 的代码 0 个问题，Qwen4 的代码 2 个问题，都与安全有关，原因是 Qwen4 在最初的计划里没有包含这些安全检查。他也注明，Copilot Review 底层用的是 GPT，可能有偏差。",
+      "成本方面，GPT 方案花了 202 个积分，约合 2 美元；本地运行的 Qwen4 当然「免费」——「请忽略我那台 6000 美元的笔记本」。结论是：在他的工作流中，他完全可以用 Qwen4 替代前沿模型，但需要花更多时间完善需求，确保实现前 Qwen4 拿到所有需要的信息。他的建议是：用 GPT 做规划，用 Qwen4 做实现。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jascha_eng",
+       "stance": "反对",
+       "zh": "有人说，他每次尝试本地模型，能力都远不及前沿模型，而他的雇主并不在乎他每月多花几百美元。理由很简单：如果模型出错，即使在上线前被发现，修复也要额外花时间，而他的时薪远远高于任何 token 成本。他认为小模型很适合自动化，但对开发工作完全没意义，除非预算极其紧张、宁愿用时间而不是钱来付账。",
+       "en": "Smaller models are great for automation but for development work it's completely pointless imo.",
+       "hn": "https://news.ycombinator.com/item?id=50807306",
+       "id": 50807306,
+       "replies": 54
+      },
+      {
+       "user": "pmontra",
+       "stance": "成本",
+       "zh": "有人引用作者那句「本地运行的 Qwen4 当然免费——请忽略我那台 6000 美元的笔记本」，说他从没碰到过自己 18 欧元 Claude Pro 套餐的上限，却一直在用它开发。假设明天笔记本坏了要花 3000 到 4000 欧元买新的，到 6000 的差价仍相当于约 100 个月的 Claude，也就是 8 年。「本地 LLM 的成本仍然太高。」",
+       "en": "The extra money to 6k is still about 100 months of Claude. It's 8 years. Local LLMs still cost too much.",
+       "hn": "https://news.ycombinator.com/item?id=50813525",
+       "id": 50813525,
+       "replies": 14
+      },
+      {
+       "user": "JamesLeonis",
+       "stance": "边缘",
+       "zh": "有人说过去两年一直在用本地模型，也用旧硬件，只因为它们就在身边。今年早些时候的 Qwen3.X 系列，尤其是 4-bit 量化的 35B 和 27B，是一个转折点，让他能在 10 年前的硬件上可靠地为小众语言生成不错的代码。他说边缘有大量低功耗、大内存却「闲置」的计算机，比如他抽屉里的 Pixel 7 有 8GB 内存、Pixel 9 有 16GB 内存，这类低功耗系统非常适合较小的、长时间运行的代理。",
+       "en": "Low power systems like these are perfect for smaller long running agents.",
+       "hn": "https://news.ycombinator.com/item?id=50810460",
+       "id": 50810460,
+       "replies": 26
+      }
+     ],
+     "kicker": "AI · 本地模型"
+    },
+    {
+     "id": 50810899,
+     "title": "OpenRouter《2026 年 AI 现状》：一年 3.13 千万亿 token，代理发出 79% 的 token，开放权重占 token 七成多",
+     "title_en": "State of AI, 2026",
+     "url": "https://openrouter.ai/state-of-ai/2026",
+     "hn": "https://news.ycombinator.com/item?id=50810899",
+     "points": 274,
+     "comments": 107,
+     "summary": [
+      "OpenRouter 发布年度报告《State of AI, 2026》，覆盖 2025 年 12 月至 2026 年 11 月的 3.13 千万亿（quadrillion）token 和 2090 亿次请求。报告说，2025 年 12 月 1 日那一周，OpenRouter 处理了 5.4 万亿 token；2026 年 11 月最后一个完整周达到 250 万亿 token；自 9 月 28 日以来的每个完整周，平台处理的 token 都超过了 2024 年 12 月至 2025 年 11 月整年的量。报告认为，真正自主的代理的出现是首要因素：2026 年初，平台上人类使用的 token 总量被代理超过；到 11 月，代理类 API key 发出了 79% 的 token，2025 年 12 月这一比例为 19%。10 月，平均一次代理请求携带 86,200 个 token，而被归类为人类的 API key 约为 3,500 个，相差约 24 倍。",
+      "第二个扩张因素是开放权重模型变得够用。11 月 9 日那一周，开放权重模型处理了 73% 的 token（11 月 23 日那一周为 78%），而 2025 年 12 月 1 日那一周为 31%；但由于开放权重和闭源模型之间的价格差异，token 上的 surge 并没有带来支出上的类似翻转，闭源模型仍拿走 OpenRouter 上每一美元支出的近四分之三。从 1 月初到 11 月下旬，付费 token 增长 52 倍，付费支出增长 8.4 倍，平均每 token 价格下降 84%；但自 10 月初以来，每周支出没有跟上 token 用量的增长。编程方面，报告称 Claude 在 52 周中有 44 周领先编程支出，但领先者的份额在缩小：1 月中旬 Opus 4.5 占编程支出的 74%，到 11 月 23 日那一周，领先的 Gemini 4 Neon 只占 17%。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "keeda",
+       "stance": "口径",
+       "zh": "有人提醒一个重要背景：OpenRouter 只是整体 AI 市场的一个小窗口，整个市场的 token 量要高一个数量级。按原文，OpenRouter 峰值约每周 250 万亿 token，而据 tokensperday.com，全球整体约每天 490 万亿 token。在他看来，全球大部分流量仍流经 Anthropic 和 OpenAI，外推结论时要记住这一点。",
+       "en": "Important context: OpenRouter is just a small window on the overall AI market.",
+       "hn": "https://news.ycombinator.com/item?id=50813561",
+       "id": 50813561,
+       "replies": 7
+      },
+      {
+       "user": "ddxv",
+       "stance": "支出",
+       "zh": "有人引用报告中「11 月 57% 的企业使用的 token 多于 6 月，但近三分之一的企业支出下降」，说其他追踪 Anthropic 和 OpenAI 闭源模型的来源（如 Ramp AI 指数）似乎也是如此：token 量上升，但支出持平或略降。他还说报告强调模型切换越来越快，他自己在 OpenRouter 上的使用也是如此。",
+       "en": "The volume of tokens has gone up, but the volume of spend has stayed flat or gone down slightly.",
+       "hn": "https://news.ycombinator.com/item?id=50811850",
+       "id": 50811850,
+       "replies": 10
+      },
+      {
+       "user": "jephs",
+       "stance": "惊叹",
+       "zh": "有人感叹：天哪，明年我们有望看到模型写出的语言，超过人类有史以来写过的全部语言。",
+       "en": "next year we're on pace for models to write more language than humans have ever written in the entirety of human history.",
+       "hn": "https://news.ycombinator.com/item?id=50812628",
+       "id": 50812628,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 行业报告"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50813095,
+     "title": "Niantic Spatial 发布面向物理 AI 的基础模型 Vega",
+     "title_en": "Vega",
+     "url": "https://www.nianticspatial.com/blog/vega",
+     "hn": "https://news.ycombinator.com/item?id=50813095",
+     "points": 247,
+     "comments": 57
+    },
+    {
+     "id": 50811663,
+     "title": "GitHub 推出 Copilot Fusion",
+     "title_en": "Copilot Fusion",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "hn": "https://news.ycombinator.com/item?id=50811663",
+     "points": 143,
+     "comments": 93
+    },
+    {
+     "id": 50805459,
+     "title": "Jeveration：冻结的视觉语言模型，把 512 像素图像作为一次决策生成",
+     "title_en": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+     "url": "https://carol-lyh.github.io/Jeveration/",
+     "hn": "https://news.ycombinator.com/item?id=50805459",
+     "points": 156,
+     "comments": 25
+    },
+    {
+     "id": 50813672,
+     "title": "「加密的呐喊」：限制 LLM 用于密码学研究是坏事",
+     "title_en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "hn": "https://news.ycombinator.com/item?id=50813672",
+     "points": 142,
+     "comments": 49
+    },
+    {
+     "id": 50811208,
+     "title": "Anthropic 更新使用政策，加入针对密码分析的网络安全防护",
+     "title_en": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "hn": "https://news.ycombinator.com/item?id=50811208",
+     "points": 100,
+     "comments": 55
+    },
+    {
+     "id": 50814500,
+     "title": "推文：Anthropic 禁止使用 Claude 进行密码学研究",
+     "title_en": "Anthropic bans cryptography research using Claude",
+     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+     "hn": "https://news.ycombinator.com/item?id=50814500",
+     "points": 27,
+     "comments": 9
+    },
+    {
+     "id": 50802529,
+     "title": "AI 循环融资图谱：AI 有泡沫吗？",
+     "title_en": "AI circular financing, mapped: is there an AI bubble?",
+     "url": "https://ai-circular-economy.com/",
+     "hn": "https://news.ycombinator.com/item?id=50802529",
+     "points": 58,
+     "comments": 89
+    },
+    {
+     "id": 50813038,
+     "title": "我为什么担心超人的 AI 说服能力",
+     "title_en": "Why I worry about superhuman AI persuasion",
+     "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+     "hn": "https://news.ycombinator.com/item?id=50813038",
+     "points": 43,
+     "comments": 68
+    },
+    {
+     "id": 50770858,
+     "title": "Qwen 4 是循环架构？",
+     "title_en": "Qwen 4 Is Looped?",
+     "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+     "hn": "https://news.ycombinator.com/item?id=50770858",
+     "points": 57,
+     "comments": 33
+    },
+    {
+     "id": 50809981,
+     "title": "Muse Ember 1.1：推进智能与效率的前沿",
+     "title_en": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+     "url": "https://research.meta.ai/blog/muse-ember-1-1",
+     "hn": "https://news.ycombinator.com/item?id=50809981",
+     "points": 45,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1988,
+    "comments": 1265,
+    "top_points": {
+     "id": 50796504,
+     "title": "Ask HN：AI「技能」无关紧要吗？发帖人认为领域知识和模型能力几乎决定了产出质量",
+     "value": 477
+    },
+    "top_comments": {
+     "id": 50796504,
+     "title": "Ask HN：AI「技能」无关紧要吗？发帖人认为领域知识和模型能力几乎决定了产出质量",
+     "value": 430
+    },
+    "top_brief": {
+     "id": 50813095,
+     "title": "Niantic Spatial 发布面向物理 AI 的基础模型 Vega",
+     "value": 247
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Software Development",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50803168,
+     "title": "研究者称在 Zoom 自研视频编解码器中发现零日远程代码执行漏洞，报告被关闭、至今未修复",
+     "title_en": "Finding a zero-day RCE in Zoom's custom video codec",
+     "url": "https://mrbruh.com/zoom/",
+     "hn": "https://news.ycombinator.com/item?id=50803168",
+     "points": 315,
+     "comments": 57,
+     "summary": [
+      "作者 mrbruh 在文章开头写道：他发现了一个至今仍未修补的 Zoom 零日远程代码执行漏洞。他说自己最近读到 A Security 的一篇文章，对方用 AI 在 24 小时内找到了一个 Zoom 零日远程代码执行漏洞，他觉得如果由人类做同样的事并计时比较会很有趣。他连续四天从早上 8 点干到次日凌晨 2 点左右，估计总共花了 60 到 70 小时。Linux 版 Zoom 二进制文件超过 300MB，在 IDA Pro 中加载花了 3 个多小时，找到 50 万个函数；他转而提取 Windows、macOS 和 Android 版，发现它们都是模块化的，Zoom 自家的二进制和库在 148 个文件中导出了共 7 万个函数名。其中一个文件 zlt.dll 导出了多个与 Decoder 和 Encoder 相关的引用，他判断这是 Zoom 用 C++ 编写的自定义 H.264 视频编解码实现。",
+      "作者描述了一个帧缓冲区大小的处理问题：SPS 帧被硬编码为 5120 字节的缓冲区，而其他帧的缓冲区大小设为上一个 SPS 帧所指定宽高的 2 倍乘积，他认为攻击者可以由此触发缓冲区溢出。他坦言二进制利用是他最大的弱点，于是借助一个中国的大语言模型来制作概念验证，以便向 Zoom 报告；在本地，这个概念验证能稳定执行 shellcode。但他无法在真实会议中远程触发：这条路径需要启用「可伸缩视频编码」（SVC），而是否启用由 Zoom 服务器按客户端决定；他前后花了大约两周仍未成功。",
+      "按文章披露时间线，他 8 月 14 日开始研究，8 月 17 日发现缓冲区溢出，8 月 18 日报告给 Zoom；10 月 5 日 Zoom 回复称客户端不存在溢出问题，概念验证通过钩子直接调用编码接口、绕过了编码前的流检查，并以「Informative - Closed」关闭报告。作者认为这无关紧要，因为真正的攻击者可以绕过或禁用任何客户端侧的检查；他确认接收端没有他漏掉的检查。之后 Zoom 又一个月没有回复，他表示将公开写出来，Zoom 在 48 小时内回复说他的文章需要获得批准。作者说，即使接收和解析视频帧时存在检查（他说并没有），在视频解码器里留下缓冲区溢出也是糟糕的做法；截至撰文时，该漏洞仍存在于 Android、Linux、macOS 和 Windows 的最新版 Zoom 中。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "logical_person",
+       "stance": "质疑",
+       "zh": "有人质疑：难道没有一条评论指出这篇「氛围编程」出来的帖子有多处技术上讲不通？他认为这显然是 Zoom 无视作者的原因，而且很可能存在上游检查，使攻击面无法触及。他说，证明攻击面确实可以远程触及是安全研究者自己的工作，不是漏洞赏金提供方的事；他还质疑覆盖虚表跳转到 shellcode 的说法——Zoom 不会把视频帧存放在标记为可执行的内存里，每个现代系统都有 NX。",
+       "en": "It's not the bug bounty provider's job to do your job as a security researcher, you have to prove attack surface is actually remotely reachable.",
+       "hn": "https://news.ycombinator.com/item?id=50813551",
+       "id": 50813551,
+       "replies": 0
+      },
+      {
+       "user": "spkm",
+       "stance": "调侃",
+       "zh": "有人只留了一句：这可能是他们的「编解码器时刻」（codec moment）！",
+       "en": "Could be their codec moment!",
+       "hn": "https://news.ycombinator.com/item?id=50810403",
+       "id": 50810403,
+       "replies": 0
+      },
+      {
+       "user": "albert_e",
+       "stance": "旧账",
+       "zh": "有人讲了一件事：一个不是管理员的用户曾在他的电脑上参加了一次 Zoom 通话，结果 Zoom 安装了一个每小时运行一次以检查更新的计划任务，即使该用户没有登录也会运行。后来另一个登录账户要用这台电脑参加在线监考考试，因为监考软件发现有未授权程序在运行而被中途踢出，他费了很大劲并借助 AI 才找到罪魁祸首并禁用它。",
+       "en": "Absolute lack of any care or respect to users.",
+       "hn": "https://news.ycombinator.com/item?id=50804974",
+       "id": 50804974,
+       "replies": 18
+      }
+     ],
+     "kicker": "安全 · 漏洞披露"
+    },
+    {
+     "id": 50799160,
+     "title": "Show HN：在 3 美元的微软旧 T 恤背面发现一个失效网址，他把它注册了下来",
+     "title_en": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+     "url": "https://defyallchallenges.com/",
+     "hn": "https://news.ycombinator.com/item?id=50799160",
+     "points": 519,
+     "comments": 105,
+     "summary": [
+      "网站 defyallchallenges.com 的介绍写道：一件微软 T 恤一直把人带到一个已不存在的网站，这就是这个网站如何变成「我的」。2007 年，微软推出 www.defyallchallenges.com，这是一个 Visual Studio 广告活动，用电子游戏来演绎开发者面临的挑战，这个地址被印在了会议 T 恤的背面，还在《第二人生》（Second Life）中的 Visual Studio Island 发布会上客串出现。活动结束后域名过期，地址落入旧营销网址的虚空。",
+      "多年后，这件 T 恤出现在一家旧货店的衣架上，售价 3 美元。作者自称是 2010 年前科技 T 恤的爱好者，于是把它买回了家。出于好奇，他输入了背面的地址，什么也没加载出来；没人拥有它，于是他注册了。他开玩笑说，如果这是 LinkedIn，他会把它写成一篇帖子：一家市值数万亿美元的公司在他还没拥有这个网站之前，就为它做了周边。T 恤承诺一个关于「挑战一切挑战」的网站，却从没说是哪些挑战；第一个挑战原来是让这个页面加载出来。作者说，如果你的抽屉里还留着这样一件 T 恤，它背面的地址又可以用了。页面注明与微软没有关联，访问统计使用 Cloudflare Web Analytics，不用 cookie。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "varun_ch",
+       "stance": "滚动",
+       "zh": "有人说，他通常不喜欢网站接管滚动，但这个网站做得非常好。他认为原因是它尊重惯性滚动，文字仍然正常滚动，所以不那么突兀。他希望每个网站都这样做。",
+       "en": "I normally don't like it when websites take over scrolling, but this website does it so well.",
+       "hn": "https://news.ycombinator.com/item?id=50802492",
+       "id": 50802492,
+       "replies": 22
+      },
+      {
+       "user": "mv4",
+       "stance": "对照",
+       "zh": "有人决定去查另一个微软旧域名，那是微软当年大肆嘲讽谷歌时用的 scroogled.com，结果发现微软仍然拥有它，会跳转到 microsoft.com。",
+       "en": "Turns out they still own it.",
+       "hn": "https://news.ycombinator.com/item?id=50802857",
+       "id": 50802857,
+       "replies": 7
+      },
+      {
+       "user": "privacyishuman",
+       "stance": "细节",
+       "zh": "有人夸网站做得很好，同时提出一个针对 Android Chromium 用户的修复：按网站提示点按飞机等元素时，整个屏幕会闪一下蓝色高亮，这是默认行为，但可以在 CSS 中加入 `html { -webkit-tap-highlight-color: transparent; }` 来修复。",
+       "en": "tapping stuff, like the plane, as suggested by the site, flashes the whole screen with a blue highlight.",
+       "hn": "https://news.ycombinator.com/item?id=50803669",
+       "id": 50803669,
+       "replies": 1
+      }
+     ],
+     "kicker": "Show HN · 域名"
+    },
+    {
+     "id": 50810194,
+     "title": "LibreOffice 下载量和捐赠笔数创纪录：9 至 11 月下载同比增长 61.6%，捐赠笔数同比增长 71.4%",
+     "title_en": "Record number of downloads and donations for LibreOffice",
+     "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+     "hn": "https://news.ycombinator.com/item?id=50810194",
+     "points": 317,
+     "comments": 81,
+     "summary": [
+      "文档基金会（The Document Foundation）的博客说，LibreOffice 26.8 的发布标志着项目的一个转折点。多年来下载量和捐赠一直缓慢而稳定地增长，这一次出现了在某些方面出人意料、但在另一些方面又与全球地缘政治格局引发的对开源软件、开放标准和数字主权日益增长的兴趣完全一致的激增。文章把这归因于「四十年的错误」——这些错误让西方世界的数字基础设施完全掌握在少数美国公司手中——一下子全部暴露出来，越来越多的人意识到，可以通过走向基金会近三十年来一直倡导的方向来纠正这些错误选择。文章也说，如果没有开发者、质量保证、用户体验、文档和本地化志愿者的工作，这些数字当然不可能实现；LibreOffice 是发布语言版本最多的桌面软件，不少于 120 种。",
+      "数字方面：下载量在 7、8 月已接近每月 400 万次，9 月轻松超过 450 万次，10 月和 11 月超过 550 万次、接近 600 万次，过去六个月平均每周超过 100 万次下载。按比例，下载量环比（2026 年 9 至 11 月对比 6 至 8 月）增长 45.6%，同比（对比 2025 年 9 至 11 月）增长 61.6%。捐赠在 8 月 LibreOffice 26.8 发布后开始上升，9 月超过 1.8 万笔，10 月超过 2 万笔，11 月超过 2.2 万笔；这里指的是交易笔数而非金额。捐赠笔数环比增长 35.8%，同比增长 71.4%。文章说，照这个速度，基金会正迅速接近一个非常重要的里程碑，很可能在 2027 年 2 月达到。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "aurareturn",
+       "stance": "代理",
+       "zh": "有人说，他最近下载 LibreOffice，是因为他的 AI 编程代理非常擅长用它来处理他需要的文档。他问：有没有人考虑过，下载量的增长来自 AI 代理的使用？",
+       "en": "Has anyone considered that the bump in downloads is from AI agent use?",
+       "hn": "https://news.ycombinator.com/item?id=50810829",
+       "id": 50810829,
+       "replies": 20
+      },
+      {
+       "user": "rcr-anti",
+       "stance": "无界面",
+       "zh": "有人说，从图形界面上看不出来，但 LibreOffice 可以无界面（headless）使用，非常适合代理在不需要图形界面或桌面的情况下构建和编辑文档。他相当确定，Claude Desktop 和 OpenAI 的桌面应用在某个时候曾用它来处理文档。",
+       "en": "Very good for agents building and editing documents without needing a gui/desktop.",
+       "hn": "https://news.ycombinator.com/item?id=50810954",
+       "id": 50810954,
+       "replies": 2
+      },
+      {
+       "user": "teekert",
+       "stance": "替代",
+       "zh": "一位从 StarOffice（经由 OpenOffice）时代就开始使用 LibreOffice 的人说，在进出微软统治的环境时，EuroOffice（OnlyOffice 的一个分支）相当好用，对习惯 MS Office 的人也熟悉得多。他补充说，无意贬低 LibreOffice 这一成绩，「水涨船高」。",
+       "en": "Sorry, don't mean to sh*t on this nice LibreOffice achievement! A rising tide lifts all boats!",
+       "hn": "https://news.ycombinator.com/item?id=50811136",
+       "id": 50811136,
+       "replies": 0
+      }
+     ],
+     "kicker": "开源 · 办公软件"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50809372,
+     "title": "Cloudflare R2 2027 年存储调价：标准存储从每 GB·月 0.015 美元涨到 0.0185 美元",
+     "title_en": "Updates to R2 Pricing in 2027",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+     "hn": "https://news.ycombinator.com/item?id=50809372",
+     "points": 193,
+     "comments": 98
+    },
+    {
+     "id": 50773985,
+     "title": "Chrome 预渲染很奇怪",
+     "title_en": "Chrome Prerendering Is Weird",
+     "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+     "hn": "https://news.ycombinator.com/item?id=50773985",
+     "points": 127,
+     "comments": 48
+    },
+    {
+     "id": 50729107,
+     "title": "「系统设置」及其最后一公里问题",
+     "title_en": "System Settings and its last mile problem",
+     "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+     "hn": "https://news.ycombinator.com/item?id=50729107",
+     "points": 107,
+     "comments": 55
+    },
+    {
+     "id": 50783076,
+     "title": "512 字节的诺基亚作曲器",
+     "title_en": "Nokia Composer in 512 Bytes",
+     "url": "https://zserge.com/posts/nokia/",
+     "hn": "https://news.ycombinator.com/item?id=50783076",
+     "points": 92,
+     "comments": 28
+    },
+    {
+     "id": 50782864,
+     "title": "Show HN：Clx 0.6——Lua 原生编译器通过 Lua 5.5.1 测试套件",
+     "title_en": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50782864",
+     "points": 87,
+     "comments": 28
+    },
+    {
+     "id": 50803342,
+     "title": "Show HN：Postbird——适用于 Mac、Linux 和 Windows 的轻量 Postgres 图形界面",
+     "title_en": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+     "url": "https://postbirdapp.com/",
+     "hn": "https://news.ycombinator.com/item?id=50803342",
+     "points": 75,
+     "comments": 19
+    },
+    {
+     "id": 50778436,
+     "title": "不要相信单次读取：用多数表决修复 40 年前的 Apple II 软盘",
+     "title_en": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+     "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+     "hn": "https://news.ycombinator.com/item?id=50778436",
+     "points": 69,
+     "comments": 31
+    },
+    {
+     "id": 50745221,
+     "title": "在笔记本上解决 10 亿并发连接（C1B）问题",
+     "title_en": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+     "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+     "hn": "https://news.ycombinator.com/item?id=50745221",
+     "points": 84,
+     "comments": 19
+    },
+    {
+     "id": 50814270,
+     "title": "NemesIIS：微软 IIS 和 ASP.NET 中的认证前远程代码执行",
+     "title_en": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+     "url": "https://www.slcyber.io/research/nemesiis",
+     "hn": "https://news.ycombinator.com/item?id=50814270",
+     "points": 44,
+     "comments": 8
+    },
+    {
+     "id": 50807868,
+     "title": "Ask HN：你个人的信息安全设置是怎样的？",
+     "title_en": "Ask HN: What is your personal infosec setup?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50807868",
+     "points": 38,
+     "comments": 26
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2067,
+    "comments": 603,
+    "top_points": {
+     "id": 50799160,
+     "title": "Show HN：在 3 美元的微软旧 T 恤背面发现一个失效网址，他把它注册了下来",
+     "value": 519
+    },
+    "top_comments": {
+     "id": 50799160,
+     "title": "Show HN：在 3 美元的微软旧 T 恤背面发现一个失效网址，他把它注册了下来",
+     "value": 105
+    },
+    "top_brief": {
+     "id": 50809372,
+     "title": "Cloudflare R2 2027 年存储调价：标准存储从每 GB·月 0.015 美元涨到 0.0185 美元",
+     "value": 193
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Math",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50810265,
+     "title": "哥伦比亚大学数学家 Peter Woit：纯数学研究已经撞上「奇点」，但外界收到的只是 X 上语焉不详的帖子和大量 Lean 代码",
+     "title_en": "The Singularity",
+     "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+     "hn": "https://news.ycombinator.com/item?id=50810265",
+     "points": 119,
+     "comments": 249,
+     "summary": [
+      "物理学家、哥伦比亚大学数学家 Peter Woit 在博客「Not Even Wrong」上写道，我们已经看到了一系列声称的证明：11 月 20 日 Levent Alpöge 的黎曼猜想证明，上周五晚上 OpenAI 的光滑庞加莱（这里是一个否证），周日晚上一位匿名来源的奇点解消，以及昨晚一长串数论中的重大问题（又是 Alpöge）。他引述了 Alpöge 关于「找到了正确的定义」的那段话，但说不幸的是，他看不到任何形式的那个定义。",
+      "Woit 说，几十年来我们一直听说「奇点」将要到来，在他看来，对于纯数学研究这个非常狭窄的领域，我们现在已经撞上了它，并正在弄清它是什么样子；这个领域在奇点之后会是什么样，仍然难以想象。不幸的是，眼下的样子主要是倾倒出大量人类无法阅读的 Lean 代码，所以几乎所有人都只能等待那些拥有最好 AI 代理的人从中产出人类可读的东西。他说，他认为没有人预料到的是，超级智能在实践中向世界输出信息的方式，是 X 上的 cryptic 帖子，周围是一片巨大的垃圾海洋；他希望找到真正有信息量的「金块」的人能在这里分享，他会毫不留情地删掉在他看来不可靠或垃圾的内容。他还说，希望利用由此腾出的时间完成手头的论文，赶在奇点冲击基础理论物理之前。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "zawaideh",
+       "stance": "辨析",
+       "zh": "有人说，这里应用的是一种受约束的随机搜索算法：代理不像人类那样会累，可以在问题空间中暴力搜索，直到满足约束。这和奇点不是一回事。它是一件大事，是科学开展方式的一场革命。我们终于在语言上得到了计算器、早期计算机早期计算机之于算术的东西。",
+       "en": "This is not the same as the singularity. It is a huge deal, and is a revolution in how science can be conducted.",
+       "hn": "https://news.ycombinator.com/item?id=50811474",
+       "id": 50811474,
+       "replies": 17
+      },
+      {
+       "user": "zabriel_goss",
+       "stance": "事后",
+       "zh": "有人说，生活中很少有明确的里程碑：毕业、婚礼都在某一天某一刻庆祝，但我们是在某个特定时刻意识到自己不再爱一个伴侣吗？如果设想有一个特定时刻标志着奇点、那个奇点，那也只会是事后才知道。也许更好的说法是，我们正处于奇点的季节或时代，其间有渐进的变化、增长的冲刺和不断移动的标杆。",
+       "en": "if we imagine there is a particular moment that marks a singularity, THE singularity, it will only be in hindsight.",
+       "hn": "https://news.ycombinator.com/item?id=50810671",
+       "id": 50810671,
+       "replies": 28
+      },
+      {
+       "user": "x3haloed",
+       "stance": "先知",
+       "zh": "有人回应 Woit 那句「没人预料到超级智能输出信息的方式是 X 上语焉不详的帖子」，说这既好笑又吓人，但如果去掉「X」，这件事其实被大量预测过，尽管不是主流说法。失去理解周遭变化世界的能力，是技术奇点的核心隐含后果之一。有意思的是，我们现在已经到了机器从人类机构手中接过这一前沿的地步——在任何一个人理解之前就产生新知识。",
+       "en": "producing new knowledge before a single human has understood it.",
+       "hn": "https://news.ycombinator.com/item?id=50811250",
+       "id": 50811250,
+       "replies": 12
+      }
+     ],
+     "kicker": "数学 · 奇点"
+    },
+    {
+     "id": 50802424,
+     "title": "David Bessis《超越定理经济》：小行星已经撞上，数学作为一门学科面临生存危机，但作为人类事业才刚刚开始",
+     "title_en": "Beyond the Theorem Economy",
+     "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+     "hn": "https://news.ycombinator.com/item?id=50802424",
+     "points": 116,
+     "comments": 41,
+     "summary": [
+      "数学家、科普作者 David Bessis 回顾了 11 月 18 日他在巴黎高等师范学院（ENS）以「定理经济的衰落」为主题的研讨讲座。他说自己当时很紧张，并不是要告诉大家游戏结束了——他并不这么认为，但「某种东西」结束了，某种巨大的东西，而且不会回来；对在场的一百来人来说，这是关乎生存的消息。他提到自己 4 月的文章曾设想一个「核情景」：一年后，一家 AI 实验室组建秘密精英团队，投入数十亿美元算力攻克黎曼猜想，拿出一份 200 万行的 Lean 证明。重读时他觉得这已不再是核情景，而是他的新基准。他为讲座准备了一个 X 投票：763 名投票者中，40% 预计 2027 年底前会出现 AI 证明，另有 24% 预计 2031 年底前。讲座两天后的 11 月 20 日，Levent Alpöge 宣布了他提出的 AI 辅助黎曼猜想证明。",
+      "讲座围绕六个主张组织：三个关于数学本质的一般论点，和三个「对未来的押注」。论点包括「2300 年来我们对数学的认识是错的」、「数学是人类这一物种的核心认知基础设施」、「数学的声望经济早在 AI 来扰乱之前就已失调」。他把这些按对听众是好消息、坏消息还是好坏参半来着色，说这种混合反映了他对定理经济衰落的矛盾态度——他既视之为一场一级灾难，也视之为近乎奇迹。他列出了几个自认为不会发生的情景，其中包括「素食数学」模式（数学家靠用「老办法」证明定理获得报酬）和「数学像象棋」模式（数学变成一项竞技运动）。",
+      "他的基本信念包括：纯数学的定理没有市场需求——这听起来是坏消息，却是乐观的理由，因为纯数学在没有任何真正需求的情况下存活至今；我们不会停止教授数学；人工数学是可能的，而且会不同于人类数学；数学本身长期以来就是一项「超人」事业；人类的好奇心不会消失；人类作为社会性物种的本性不会消失。他借用 Thurston 的话：数学的产物是清晰和理解，而不是定理本身。结尾他说，Alpöge 的宣布应当令人松一口气，它可能是疗愈阶段的起点：「小行星已经撞上，没有人死，我们正在向自己提出大量新问题。」至于现在是否还是考虑数学职业的好时机，他说情况一团糟，而且可能更糟，但在不确定的时代，思想上的真诚也许是最有价值的指引。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jlev1",
+       "stance": "推荐",
+       "zh": "一位自称数学家的人说，Bessis 此前的文章《定理经济的衰落》在数学圈被广泛分享。在数学动荡的这个时期，他认为 Bessis 是少数不添油加醋、也不歇斯底里（无论是挺 AI 还是反 AI 方向）的人之一，而是很好地说出了许多数学家的想法和珍视之物，以及原因，同时不回避这个职业面临的难题。",
+       "en": "I find Bessis one of the few people who doesn’t embellish and isn’t histrionic",
+       "hn": "https://news.ycombinator.com/item?id=50621444",
+       "id": 50621444,
+       "replies": 3
+      },
+      {
+       "user": "AnotherGoodName",
+       "stance": "延伸",
+       "zh": "有人说，文章触及了这一点，他有一个相关的想法：如果 AI 越来越多地在其他领域这样做，随着 AI 进步、大实验室实际上像对数学那样接管一个领域，我们是不是都得去某家大实验室工作？",
+       "en": "do we all have to work for one of the big labs?",
+       "hn": "https://news.ycombinator.com/item?id=50802816",
+       "id": 50802816,
+       "replies": 11
+      },
+      {
+       "user": "bayarearefugee",
+       "stance": "波及",
+       "zh": "有人说，这是对现状的很好总结，也给出了一些对未来的可能展望（当然没人真正知道未来会怎样）。这一切并不限于数学：每个认知领域都将迎来自己版本的广泛生存危机，仿佛一夜之间，世界就在从业者脚下不可否认地发生了移动。而我们在社会层面，对未来几年接踵而至的「小行星撞击」式生存危机毫无准备。",
+       "en": "Every cognitive field is going to have their own version of this sort of widespread existential crisis",
+       "hn": "https://news.ycombinator.com/item?id=50802593",
+       "id": 50802593,
+       "replies": 0
+      }
+     ],
+     "kicker": "数学 · 随笔"
+    },
+    {
+     "id": 50814491,
+     "title": "爱荷华叠氮化铅引爆之后：Derek Lowe 梳理独立监测数据，下风向未检出铅",
+     "title_en": "After the Lead Detonation in Iowa",
+     "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+     "hn": "https://news.ycombinator.com/item?id=50814491",
+     "points": 237,
+     "comments": 134,
+     "summary": [
+      "Derek Lowe 在 Science 的博客中写道，既然现在有了关于爱荷华叠氮化铅引爆的一些独立数据，可以再看看这个话题。他说，美国环保署（EPA）此前已表示，在爆炸后的空气或水样中都没有看到铅含量升高，并且由于土壤样本也为阴性，该机构认定这次爆炸不是一次「铅沉降事件」。他也高兴地看到爱荷华大学独立监测工作的报告，其结果与 EPA 一致。",
+      "大学在爆炸点和其下风向设置了 14 个位置，试图捕捉爆炸抛出的碎屑羽流中的任何残留物。分析方法包括对土壤样本做 X 射线荧光分析，对爆炸后沉降的粉尘样本做电子显微镜观察，对作为粉尘采样器部署的有机玻璃方块做表面擦拭并用 ICP-MS 分析，以及对不同位置培养皿采样器中的沉降粉尘做 ICP-MS 分析。所有沉降粉尘方法的结果都低于铅的检出限，就 ICP-MS 而言，至少比住宅除铅决策所用的表面铅标准限值低 100 倍；土壤样本的 XRF 分析显示铅含量等于或低于引爆前的背景水平。爱荷华大学研究者的结论是，没有可检测到的含铅羽流到达他们的采样站。",
+      "他们在陆军弹药厂边界内没有监测站，但那里的土壤早已因数十年的弹药生产而被铅、铍和其他不受欢迎的物质污染。而在工厂边界上以及下风向 5、10、15 和 20 英里处，即使以非常灵敏的检出水平，也没有铅沉降。Lowe 说，基于目前看到的情况，他要祝贺陆军的引爆团队，他们似乎确实如愿控制住了铅污染；爆炸点本身需要清理，但整个设施本就在最终关闭后走向成为重大清理场地。大学还表示，相信 EPA 使用了测量空气中铅的最佳可用方法，没有理由怀疑其向公众公布的结果。Lowe 说，一些分析仍在进行，例如爆炸后连续数小时抽取空气的滤膜，但根据目前所见，如果有什么显现出来他会感到惊讶。他重申，我们本不必走到不得不引爆一大堆叠氮化铅的地步，但既然局面已经形成，他认为引爆确实是唯一的出路；他很高兴事情处理得这么好，「但我们别再来一次了，好吗？」"
+     ],
+     "comment_quotes": [
+      {
+       "user": "kadonoishi",
+       "stance": "换算",
+       "zh": "有人做了一番换算：9700 磅叠氮化铅按原子量计算约含 6900 磅铅，约 313 万克；按含铅航空汽油 100LL 每加仑约 2.1 克铅、美国每天使用约 41 万到 48 万加仑计算，这些铅相当于活塞式飞机 3.1 到 3.6 天向环境释放的铅。结论是，引爆这些旧炸药释放的铅，大约相当于航空业三四天释放的量。",
+       "en": "So the lead released to the environment by exploding this old explosive is about as much as aviation releases in three or four days.",
+       "hn": "https://news.ycombinator.com/item?id=50816507",
+       "id": 50816507,
+       "replies": 4
+      },
+      {
+       "user": "ryanschaefer",
+       "stance": "传播",
+       "zh": "有人说，如果能做一项后续研究，看看这件事如何如此迅速地在舆论中传播开来，会很有意思。他说并不是说一定程度的怀疑不合理，但他看到有人被一些 AI 生成的地图骗了，那些地图描绘的羽流会把铅一直带到五大湖或东海岸。",
+       "en": "some of the AI generated maps I saw people falling for depicted the plume would carry lead all the way to the Great Lakes or east coast…",
+       "hn": "https://news.ycombinator.com/item?id=50814788",
+       "id": 50814788,
+       "replies": 75
+      }
+     ],
+     "kicker": "环境 · 化学"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50780079,
+     "title": "首次拍到鮟鱇鱼把猎物吸进长满牙齿的嘴",
+     "title_en": "First footage of an anglerfish sucking prey into its toothed maw",
+     "url": "https://www.cbc.ca/lite/story/9.7447059",
+     "hn": "https://news.ycombinator.com/item?id=50780079",
+     "points": 126,
+     "comments": 28
+    },
+    {
+     "id": 50803387,
+     "title": "Neural Deformable Optimizer：用于布料模拟的学习型迭代求解器",
+     "title_en": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+     "url": "https://zhoujingyu.com/nedo/",
+     "hn": "https://news.ycombinator.com/item?id=50803387",
+     "points": 167,
+     "comments": 22
+    },
+    {
+     "id": 50810109,
+     "title": "等离子体物理在聚变能源方向的进展",
+     "title_en": "Plasma physics progress towards fusion energy",
+     "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+     "hn": "https://news.ycombinator.com/item?id=50810109",
+     "points": 113,
+     "comments": 91
+    },
+    {
+     "id": 50773291,
+     "title": "R 语言分析维基百科浏览量：统计学条目四年流失超过一半读者",
+     "title_en": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+     "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+     "hn": "https://news.ycombinator.com/item?id=50773291",
+     "points": 102,
+     "comments": 92
+    },
+    {
+     "id": 50807506,
+     "title": "Show HN：一只大蓝闪蝶的高斯泼溅",
+     "title_en": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+     "url": "https://superspl.at/scene/5a0f9818",
+     "hn": "https://news.ycombinator.com/item?id=50807506",
+     "points": 160,
+     "comments": 27
+    },
+    {
+     "id": 50802312,
+     "title": "来做一个特雷门琴",
+     "title_en": "Let's Make a Theremin",
+     "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+     "hn": "https://news.ycombinator.com/item?id=50802312",
+     "points": 89,
+     "comments": 28
+    },
+    {
+     "id": 50779353,
+     "title": "重新利用暗光纤，对城市野生动物进行高分辨率监测（2025）",
+     "title_en": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+     "url": "https://www.nature.com/articles/s43247-025-02904-y",
+     "hn": "https://news.ycombinator.com/item?id=50779353",
+     "points": 84,
+     "comments": 15
+    },
+    {
+     "id": 50773150,
+     "title": "大型制药公司为什么放弃了抗生素？",
+     "title_en": "Why did big pharmaceutical companies abandon antibiotics?",
+     "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+     "hn": "https://news.ycombinator.com/item?id=50773150",
+     "points": 69,
+     "comments": 53
+    },
+    {
+     "id": 50728495,
+     "title": "没有新作物",
+     "title_en": "No New Crops",
+     "url": "https://ambrook.com/offrange/perspective/no-new-crops",
+     "hn": "https://news.ycombinator.com/item?id=50728495",
+     "points": 51,
+     "comments": 22
+    },
+    {
+     "id": 50802686,
+     "title": "用纯 TypeScript 类型构建定理证明器，并用它证明黎曼猜想",
+     "title_en": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+     "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+     "hn": "https://news.ycombinator.com/item?id=50802686",
+     "points": 85,
+     "comments": 33
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1518,
+    "comments": 835,
+    "top_points": {
+     "id": 50814491,
+     "title": "爱荷华叠氮化铅引爆之后：Derek Lowe 梳理独立监测数据，下风向未检出铅",
+     "value": 237
+    },
+    "top_comments": {
+     "id": 50810265,
+     "title": "哥伦比亚大学数学家 Peter Woit：纯数学研究已经撞上「奇点」，但外界收到的只是 X 上语焉不详的帖子和大量 Lean 代码",
+     "value": 249
+    },
+    "top_brief": {
+     "id": 50803387,
+     "title": "Neural Deformable Optimizer：用于布料模拟的学习型迭代求解器",
+     "value": 167
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50808749,
+     "title": "Ask HN：我燃尽了——对 AI 带来的一切同样兴奋，却是整个职业生涯最疲惫的时候",
+     "title_en": "Ask HN: I'm burned out",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50808749",
+     "points": 586,
+     "comments": 314,
+     "summary": [
+      "发帖人说，他不认为自己是唯一一个，至少他不想这样认为：他对 AI、代理式编程和前沿模型让我们能做的一切同样感到兴奋，但与此同时，他不觉得自己在整个职业生涯中有过这么燃尽的时候。他感觉跟不上：要做的事情太多，变化太多，想探索和完成的想法太多。注意力感觉分散得不可思议，同时他又觉得自己创造东西的能力提高了。",
+      "他能更容易地把想法变成现实，但要把这些想法送到人们面前、获得任何关注、获得分发，感觉比以往任何时候都难。所以他说，不知道，感觉毫无意义：如果没人想要，如果没人真正注意，因为每个人都已经被涌来的大量东西——好的和坏的——彻底饱和了，那我能创造出惊人的软件解决方案、解决问题，又有什么意义？他问大家是怎么应对的，有没有什么策略、有没有在做不同的事，以及有没有人能理解他所说的。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "retrac98",
+       "stance": "边界",
+       "zh": "有人说自己大约六年前经历过相当严重的燃尽。真正帮助他的是学会把工作装进一个盒子里，不仅是花在上面的时间，还包括他让工作塑造自己身份的程度。他注意到很多开发者，尤其是现在工作受到 AI 威胁时，把工作和编程能力与「自己是一个成功的人」危险地纠缠在一起，结果只是越来越不健康地拼命工作，以维持自我形象。他的解决办法是认识到工作只是他的一小部分，做软件产品只是他众多技能之一。",
+       "en": "What really helped me was learning to keep my work in a box.",
+       "hn": "https://news.ycombinator.com/item?id=50811007",
+       "id": 50811007,
+       "replies": 65
+      },
+      {
+       "user": "strictnein",
+       "stance": "错觉",
+       "zh": "有人说自己最近也处于类似的状态。要记住的一点是，尤其是在 HN 这样的网站上，并不存在一大群人一头扎进所有这些事情：只有一小群对某个话题感兴趣的 HN 访客深入其中，而每个话题的人都不同，其余的人只是在评论。在 HN 之外，那些表现得好像跟上了所有事情的人，其实并没有，他们只是在读标题、分享链接。",
+       "en": "the people who are acting like they're keeping up with it all simply aren't. They're reading headlines and sharing links.",
+       "hn": "https://news.ycombinator.com/item?id=50816594",
+       "id": 50816594,
+       "replies": 0
+      },
+      {
+       "user": "choxi",
+       "stance": "机制",
+       "zh": "有人说，燃尽是努力与回报的函数：投入大量努力却得到很少或没有回报，以至于身体学会了停止付出努力，在动物心理学中这叫习得性无助。唯一的解决办法是减少投入的努力，或把它转向更可能获得回报的任务；最好的办法是休一个长假，或者把时间花在自己能从中获得价值的项目上，因为回报几乎是有保证的。",
+       "en": "Burnout is a function of effort and reward",
+       "hn": "https://news.ycombinator.com/item?id=50812114",
+       "id": 50812114,
+       "replies": 6
+      }
+     ],
+     "kicker": "讨论 · 职业"
+    },
+    {
+     "id": 50810882,
+     "title": "「欧盟正从后门偷渡聊天管控」：泄露草案拟允许无需法院令、对所有用户的消息发出检测令",
+     "title_en": "The EU is sneaking Chat Control through the backdoor",
+     "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+     "hn": "https://news.ycombinator.com/item?id=50810882",
+     "points": 610,
+     "comments": 263,
+     "summary": [
+      "Thomas Fazi 的文章（UnHerd 此前发表版本的稍长版本）说，数十万欧盟公民签署了反对请愿，数百名科学家和网络安全专家签署了反对公开信，成员国曾试图阻止，欧洲议会本身也试图把它扔出窗外，但布鲁塞尔真正的掌权者——欧盟委员会和理事会——仍然不为所动，一心要把「聊天管控」（Chat Control）永久写进法律。这项有争议的法规为服务商提供了欧盟 ePrivacy 规则的豁免，允许它们自愿扫描某些通信（不包括端到端加密的通信），表面上是为了检测儿童性虐待材料；它于 2021 年以所谓临时（过渡）方式首次通过，之后多次延期。",
+      "文章说，根据欧盟理事会爱尔兰轮值主席国近期发给各国代表团的一份简报，欧盟似乎决心让聊天管控永久化，而且可能更具侵入性。根据一份泄露的协议草案，议会报告员、西班牙保守派（欧洲人民党）的 Javier Zarzalejos 和爱尔兰轮值主席国希望赋予一个「独立行政机构」权利，让它可以自行、无需法院令，在某服务商的部分服务曾被用于儿童性虐待时，对所有用户的私人消息发出「检测令」。作者说，这相当于允许警察仅仅因为有人把邮政服务用于非法目的，就拆开每一封纸质信件。端到端加密仍被排除在外，但泄露的提案并未排除客户端扫描，即在消息加密前在设备上检查。文章援引前欧洲议会议员、数字权利活动人士 Patrick Breyer 的总结：「他们向我们兜售安全，交付的却是一台全面监控机器」，并说 2023 年理事会自己的法律服务分析也得出结论，针对一项服务所有用户的检测令将构成不加区分的监控。而这正是议会在 2023 年授权中拒绝的，该授权只允许在有司法令的情况下针对特定对象进行检测。",
+      "文章说，据一份机密的德国外交电报，这一立场并不为欧洲议会各政治团体的影子报告员所认同；作为回应，爱尔兰轮值主席国据称建议把谈判提升到「更高」的政治层面，即越过谈判者的头顶；主席国否认这一点，但会议记录另有说法。文章还回顾了 7 月的一幕：几个月前议会否决了又一次聊天管控延期，但在夏季休会前不久，欧洲议会议长 Roberta Metsola 单方面用一项紧急程序重新开启了这一议题，该程序要求绝对多数票才能否决延期，因此尽管多数议员投了反对票，延期仍然通过；德国议员 Fabio De Masi 因此称聊天管控为「立法僵尸」。文章说，根据瑞士联邦警察的估计，机器标记的内容中约 80% 甚至不违法；而 600 多名欧洲顶尖网络安全和隐私学者在一封公开信中警告，这建立的是用于普遍监控的永久基础设施，容易发生功能蔓延。文章最后说，下一步是 12 月 8 日理事会、委员会和议会举行的可能是最后一次的三方会谈。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "nickslaughter02",
+       "stance": "进展",
+       "zh": "有人贴出几分钟前的最新消息：不要以为我们反对聊天管控的斗争不起作用，大家继续施压。引述的内容是：关于聊天管控 2.0 的第七次三方会谈刚刚结束，没有达成协议，欧洲议会和理事会仍然相距甚远，议会中所有党团都守住了红线。",
+       "en": "The 7th trilogue on #chatcontrol 2.0 just ended without agreement. EP and Council still miles apart.",
+       "hn": "https://news.ycombinator.com/item?id=50813783",
+       "id": 50813783,
+       "replies": 27
+      },
+      {
+       "user": "Hnrobert42",
+       "stance": "追问",
+       "zh": "有人说，每隔几个月，HN 上就会出现另一篇关于聊天管控通过又一种机制被引入的帖子。他诚恳地问：哪一方正在赢？",
+       "en": "Honest question, which side is winning?",
+       "hn": "https://news.ycombinator.com/item?id=50811643",
+       "id": 50811643,
+       "replies": 110
+      },
+      {
+       "user": "jmward01",
+       "stance": "棘轮",
+       "zh": "有人说，这是一个棘轮。棘轮是社会系统的根本缺陷，因为它们只朝一个方向缓慢推进，不断积累压力，直到猛烈崩坏。",
+       "en": "This is a ratchet.",
+       "hn": "https://news.ycombinator.com/item?id=50813412",
+       "id": 50813412,
+       "replies": 3
+      }
+     ],
+     "kicker": "政策 · 隐私"
+    },
+    {
+     "id": 50812001,
+     "title": "研究者统计：黄仁勋出席的参院听证会上，23 名发言参议员中 19 人与 120 万美元「Anthropic 相关」政治捐款有关",
+     "title_en": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+     "hn": "https://news.ycombinator.com/item?id=50812001",
+     "points": 538,
+     "comments": 279,
+     "summary": [
+      "IBTimes UK 报道，独立研究者 Kevin Bass 发现，12 月 3 日在与英伟达首席执行官黄仁勋的听证会上发言的 23 名参议院银行委员会成员中，有 19 人与总计 1,205,740 美元（92.8 万英镑）的「Anthropic 相关」政治捐款有关联。Bass 说，他将美国联邦选举委员会（FEC）的竞选财务记录与联邦游说披露进行了比对，把这些捐款归属于把 Anthropic 列为雇主的人、该公司的政治行动委员会 AnthroPAC，以及其联邦游说披露中列出的游说者；他说几乎所有捐款都发生在过去 12 个月内。",
+      "按 Bass 12 月 3 日的细分，1,100,940 美元来自 Anthropic 员工，3 万美元来自 AnthroPAC，74,800 美元来自公司申报文件中列出的游说者。报道指出，员工和游说者的捐款是个人捐款，不是 Anthropic 的直接付款；FEC 申报中包含捐款人自行填写的雇主信息，但这些条目并不能证明 Anthropic 资助或指示了他们的捐款。FEC 记录标明的是收到每笔捐款的政治委员会，而不是给参议员本人的付款；这些数字并不表明参议员个人收到了这些钱，也不表明 Anthropic 支付了全部金额。Bass 列出的没有记录到 Anthropic 相关捐款的四名委员是 Elizabeth Warren、Thom Tillis、Mike Crapo 和 John Kennedy。",
+      "报道说，参议员 Andy Kim 在听证会上提到 Anthropic，询问黄仁勋关于有人用欺诈账户提取 Claude 能力的指控，他引用了通过约 2.4 万个他称为欺诈账户、与 Claude 进行的超过 1.6 亿次交流；黄仁勋说他不熟悉这些指控，并回答「这些问题大概该问 Anthropic」。报道指出 Kim 的数字与 Anthropic 公布的说法不同：2026 年 2 月，Anthropic 说它发现通过约 2.4 万个欺诈账户进行的超过 1600 万次交流。报道还说，Anthropic 公开支持对先进芯片和半导体制造设备实施严格出口管制。这些记录并不能证明参议员代表 Anthropic 行事，也不能证明这些捐款影响了他们的提问。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "leptons",
+       "stance": "质疑",
+       "zh": "有人说，「Anthropic 相关捐款」很可能只是意味着 Anthropic 的员工给他们捐了款，而不是 Anthropic 对这些参议员握有某种权力。他认为这似乎是一次煽情的报道尝试，意在挑起争议、博取点击。",
+       "en": "this likely just means employees of Anthropic donated to them, not that Anthropic is holding some kind of power over these Senators.",
+       "hn": "https://news.ycombinator.com/item?id=50812227",
+       "id": 50812227,
+       "replies": 9
+      },
+      {
+       "user": "jusonchan81",
+       "stance": "动机",
+       "zh": "有人问：Anthropic 在这里图什么？英伟达不是他们芯片的主要供应商吗？",
+       "en": "What’s the angle for Anthropic here? Isn’t Nvidia a major supplier for their chips?",
+       "hn": "https://news.ycombinator.com/item?id=50812178",
+       "id": 50812178,
+       "replies": 107
+      },
+      {
+       "user": "hisfraudulency",
+       "stance": "量级",
+       "zh": "有人说，除了大家已经在说的，120 万美元在这里几乎不算什么。",
+       "en": "In addition to what everyone else is saying, $1.2M is barely anything here.",
+       "hn": "https://news.ycombinator.com/item?id=50812218",
+       "id": 50812218,
+       "replies": 42
+      }
+     ],
+     "kicker": "政治 · 科技"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50803268,
+     "title": "Allstate CEO：持续一周多的大规模技术故障是「必要的」，而且是「有意为之」",
+     "title_en": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+     "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+     "hn": "https://news.ycombinator.com/item?id=50803268",
+     "points": 347,
+     "comments": 223
+    },
+    {
+     "id": 50811152,
+     "title": "漫画家、《蝙蝠侠：黑暗骑士归来》作者 Frank Miller 去世，享年 69 岁",
+     "title_en": "Frank Miller has died",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+     "hn": "https://news.ycombinator.com/item?id=50811152",
+     "points": 225,
+     "comments": 89
+    },
+    {
+     "id": 50807349,
+     "title": "以泄露政府机密闻名的《战争雷霆》论坛即将关闭",
+     "title_en": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+     "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+     "hn": "https://news.ycombinator.com/item?id=50807349",
+     "points": 296,
+     "comments": 5
+    },
+    {
+     "id": 50767286,
+     "title": "真实赛道对赛车游戏来说正变得太贵",
+     "title_en": "Real Tracks Are Becoming Too Expensive for Racing Games",
+     "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+     "hn": "https://news.ycombinator.com/item?id=50767286",
+     "points": 145,
+     "comments": 259
+    },
+    {
+     "id": 50810573,
+     "title": "人生有七个秘密，但我一次只能记住一个",
+     "title_en": "Life has seven secrets but I can only remember one at a time",
+     "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+     "hn": "https://news.ycombinator.com/item?id=50810573",
+     "points": 174,
+     "comments": 60
+    },
+    {
+     "id": 50804628,
+     "title": "新一代自学者",
+     "title_en": "The New Autodidacts",
+     "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+     "hn": "https://news.ycombinator.com/item?id=50804628",
+     "points": 93,
+     "comments": 48
+    },
+    {
+     "id": 50814242,
+     "title": "OnlyFans 创作者到底在卖什么？",
+     "title_en": "What are OnlyFans creators really selling?",
+     "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+     "hn": "https://news.ycombinator.com/item?id=50814242",
+     "points": 46,
+     "comments": 77
+    },
+    {
+     "id": 50809692,
+     "title": "Anthropic 支付创纪录的 11 亿英镑和解金的首笔款项",
+     "title_en": "Anthropic makes first payment in record £1.1B settlement",
+     "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+     "hn": "https://news.ycombinator.com/item?id=50809692",
+     "points": 142,
+     "comments": 95
+    },
+    {
+     "id": 50809429,
+     "title": "澳大利亚邮政遭黑客攻击，500 万客户数据被访问",
+     "title_en": "Australia Post hacked, data of 5M customers accessed",
+     "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+     "hn": "https://news.ycombinator.com/item?id=50809429",
+     "points": 152,
+     "comments": 76
+    },
+    {
+     "id": 50807583,
+     "title": "英伟达法务负责人在走私案客户审查问题上与公司划清界限",
+     "title_en": "Nvidia legal chief distances himself from customer vetting over smuggling",
+     "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+     "hn": "https://news.ycombinator.com/item?id=50807583",
+     "points": 91,
+     "comments": 98
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 3445,
+    "comments": 1886,
+    "top_points": {
+     "id": 50810882,
+     "title": "「欧盟正从后门偷渡聊天管控」：泄露草案拟允许无需法院令、对所有用户的消息发出检测令",
+     "value": 610
+    },
+    "top_comments": {
+     "id": 50808749,
+     "title": "Ask HN：我燃尽了——对 AI 带来的一切同样兴奋，却是整个职业生涯最疲惫的时候",
+     "value": 314
+    },
+    "top_brief": {
+     "id": 50803268,
+     "title": "Allstate CEO：持续一周多的大规模技术故障是「必要的」，而且是「有意为之」",
+     "value": 347
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "andai",
+  "id": 50801689,
+  "hn": "https://news.ycombinator.com/item?id=50801689",
+  "story_id": 50797973,
+  "story": "Ask HN：学习是在浪费时间吗？一个花三年做时间追踪器的人，被「25 分钟用 AI 克隆」刺痛",
+  "zh": "最终，工作做完了，但你还能留住你自己。",
+  "en": "Eventually, the work is done, but you get to keep yourself."
+ },
+ "stats": {
+  "snapshot": "2026-12-09T08:12:33+08:00",
+  "front_page_count": 90,
+  "with_numbers": 90,
+  "flagged_or_dupe": 0,
+  "top_points": {
+   "id": 50805617,
+   "title": "十年前我在 HN 求助：从毕业后住回父母家的应届生，到如今的 Staff Engineer",
+   "value": 1404,
+   "comments": 236
+  },
+  "top_comments": {
+   "id": 50797973,
+   "title": "Ask HN：学习是在浪费时间吗？一个花三年做时间追踪器的人，被「25 分钟用 AI 克隆」刺痛",
+   "value": 851
+  },
+  "second_comments": {
+   "id": 50802204,
+   "title": "Alpöge 称与一位匿名同事「非常重度地使用 Claude」得到 ABC、Vojta 等数论猜想的证明，目前只公开了 Lean 陈述",
+   "value": 703
+  },
+  "over_500": 10,
+  "over_300": 14,
+  "over_100": 39,
+  "show_hn": 9,
+  "total_points": 15592,
+  "total_comments": 8337,
+  "hottest_ratio": {
+   "id": 50810265,
+   "title": "哥伦比亚大学数学家 Peter Woit：纯数学研究已经撞上「奇点」，但外界收到的只是 X 上语焉不详的帖子和大量 Lean 代码",
+   "value": 2.09,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
