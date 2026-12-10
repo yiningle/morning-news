@@ -1,0 +1,1288 @@
+{
+ "date": "2026-12-09",
+ "published_at": "2026-12-10T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-09",
+ "schema_version": 2,
+ "lead": {
+  "id": 50826306,
+  "title": "互联网需要换新锁，但别让 NSA 来挑：一篇长文呼吁别照单全收 NSA 的后量子建议",
+  "title_en": "The internet needs new locks. Don't let NSA pick them",
+  "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "hn": "https://news.ycombinator.com/item?id=50826306",
+  "points": 644,
+  "comments": 218,
+  "summary": [
+   "作者写道，AI 已经在保护互联网的加密上暴露出裂缝，各地的公司与政府都得更换它。升级要花大价钱，而且随着 AI 加快破解的速度，这不会是最后一次；现在就选最强的方案，能让将来的紧急替换少得多。但关于该选什么，最具影响力的建议来自 NSA——一个长期对已知弱点保持沉默、甚至自己植入弱点的机构。它的警告以暗示的形式出现，它当前的选择往往不是最安全的，而它现在还在推动把背后的研究挡在公众视野之外。因此作者主张，公司应当越过 NSA 的清单，去看独立密码学家最信任的方案。",
+   "文章梳理了事件：2026 年 12 月 2 日，NSA 在 AI 公司向美国政府简报了已部署加密的弱点之后，建议立即转向后量子密码；12 月 5 日，OpenAI 和 Anthropic 确认其研究人员发现了一些互联网加密的弱点。没有哪个美国政府机构点名哪些算法有漏洞，只说了哪些仍然安全。据《纽约时报》，Anthropic 研究人员认为实施这种攻击将耗资数亿到数十亿美元。NSA 批准的算法清单只包含 384 位及以上的椭圆曲线，密码学家普遍把这解读为 256 位曲线已被攻破或比我们以为的弱得多；谷歌宣布 Chrome 将在 2027 年 3 月 15 日停止信任使用该曲线的网站加密证书。椭圆曲线密码学家 Alfred Menezes 现在推测，这些迹象符合一种攻击，它会让保护当今大部分网络流量和即时通讯的椭圆曲线，比设计时容易破解数万亿倍。",
+   "NSA 的应对是封锁研究：应其要求，谷歌、OpenAI 和 Anthropic 暂停了 AI 驱动的密码学研究，据报道 NSA 还在考虑要求使用前沿 AI 做密码研究需持安全许可等规则；Anthropic 此后禁止客户用其模型开发新的或改进的破解方法。作者认为这挡不住外界专家：他们会转向可自由下载的开源权重模型，其中许多来自中国，通常落后前沿几个月而非几年；而 AI 公司会用人们在聊天机器人里输入的内容训练下一代模型，这会把全球密码学家（包括美国人）推向那些平台，对一项旨在保护国家安全的政策来说是「自伤」。",
+   "作者用汽车的「溃缩区」作比：加密也需要大得多的安全裕度，因为没人能预见突破，而替换整个经济赖以运转的密码既慢又贵。他指出，2005 年 NSA 让政府机构改用椭圆曲线加密，2015 年 8 月又突然转向，那些尚未切换的公司被告知不要为此花大钱，但大多数公司在此后十年仍继续基于 256 位曲线构建；文章还回顾了 Dual_EC_DRBG 后门——NSA 设计的随机数生成器，2006 年被 NIST 批准为标准，2013 年的报道引用泄露备忘录称该机构策划了这一弱点。",
+   "在后量子方案上，NSA 推荐 ML-KEM 和 ML-DSA；作者认为更保守的替代是 FrodoKEM（德国 BSI、法国 ANSSI 等推荐用于需长期保密的数据，但其密钥大约大 14 倍，且目前没有主流浏览器支持）和只基于哈希函数的 SLH-DSA。他呼吁欧洲发布自己的算法清单，留出比 NSA 更大的裕度，并总结：既然没有更清晰的答案，最安全的做法是现在就选最强、经过公开审查的方案，而不是在恐慌中不加批判地跟随 NSA 的清单。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "andix",
+    "stance": "金丝雀",
+    "zh": "有人说，使用 secp256k1 的比特币和其他加密货币，大概是有史以来最好的「金丝雀」：如果 secp256k1 不再安全，我们会知道的（比特币价格会跌到 100 美元以下）。他表示希望看到混合的 ML-DSA + secp256k1 算法，因为只要比特币还活着，我们就知道 secp256k1 是安全的。",
+    "en": "Bitcoin and other cryptocurrencies with secp256k1 are probably the greatest canary ever created.",
+    "hn": "https://news.ycombinator.com/item?id=50827621",
+    "id": 50827621,
+    "replies": 93
+   },
+   {
+    "user": "spindump8930",
+    "stance": "质疑作者",
+    "zh": "有人针对作者「公司应当越过 NSA 的清单，去看独立密码学家最信任的方案」一句回应：这篇帖子的作者本人似乎并不是独立密码学家，而他看到的学术声音的内容都建议认真对待这些建议。他问：有没有独立人士提出别的建议？",
+    "en": "Are there independents suggesting anything else?",
+    "hn": "https://news.ycombinator.com/item?id=50827310",
+    "id": 50827310,
+    "replies": 34
+   },
+   {
+    "user": "shirro",
+    "stance": "问题错了",
+    "zh": "有人说，他能不能回到在本地家庭经营的小店用现金付款，在大街上、运动场上、酒吧里和人见面？他问：我们真的需要、真的从这些电商、加密货币和社交媒体里受益了吗？生活并没有因此变好。他认为修补加密是在解决错误的问题。",
+    "en": "Patching encryption is solving the wrong problem.",
+    "hn": "https://news.ycombinator.com/item?id=50830972",
+    "id": 50830972,
+    "replies": 8
+   }
+  ],
+  "kicker": "要闻 · 密码学"
+ },
+ "side": [
+  {
+   "id": 50818064,
+   "title": "谷歌开源 Anneal：在 Lean 4 中形式化验证 Rust 程序，让「能编译就正确」延伸到 unsafe",
+   "title_en": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "hn": "https://news.ycombinator.com/item?id=50818064",
+   "points": 746,
+   "comments": 206,
+   "summary": [
+    "Anneal 是谷歌开源的 Rust 形式化验证器。项目 README 说，正如 Rust 的那句格言「能编译就正确」（if it compiles, it works），Anneal 要把这句格言扩展到安全 Rust 之外（即 unsafe Rust），以及内存安全之外（即其他安全或正确性属性）。Anneal 需要三样东西：你的程序、你对预期程序行为的规范，以及你证明程序符合该规范的证明；Anneal 对照验证这些工件，并生成一份人类可读的「收据」，说明哪些已被证明正确、哪些被假定正确、哪些不正确。项目警告：Anneal 是处于快速开发中的 alpha 级软件，虽然还不能作为程序正确性的可信裁判，但它是判断程序有 bug 的有用裁判，「请带着谨慎的兴奋继续」。",
+    "README 解释，Rust 通过把内存安全的要求编码进类型系统，保证所有安全 Rust 代码都是内存安全的，但 unsafe Rust 并非如此：类型系统无法表达「一对 usize，其中 rhs != 0 且 self % rhs == 0」，于是像 `unchecked_div_exact` 这样的函数的类型签名过于宽松，非法值也能编译通过并在运行时触发未定义行为。Anneal 的目标是把 Rust 的编译期承诺扩展到 unsafe 代码，并扩展到开发者自定义的契约，让这些契约像类型一样接受机器检查：以 `cargo anneal verify` 取代 `cargo check`，保证「已验证的代码没有未定义行为，并遵守其声明的规范」。",
+    "关于为何应信任 Anneal，项目列出三条原则：保持可信计算基（TCB）简单、小且可审计——把「寻找证明」与「检查证明」分开，每个验证义务都用 Lean 4 表述，由 Lean 小内核从头检查证明项；把语义建立在既有权威之上——在阻塞式 CI 中证明其 MIR 语义可靠地抽象了固定版本的 lean-miri 参考模型，并辅以对真实 rustc 和 Miri 的差分测试与模糊测试；持续检查意义——用持续的智能体驱动的红队测试故意变异受信任的守卫、语义规则和真实用户代码。脚注说明，当前 alpha 中规范放在 Lean 模块里（另有一个不受信任的 Rust 语法转换工具），一等的内联 Rust 规范语法仍是路线图上的工作。项目以 BSD-2-Clause、Apache 2.0 或 MIT 三选一的许可证发布。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "joshlf_",
+     "stance": "开发者",
+     "zh": "Anneal 的一位开发者出面感谢大家的厚爱。他说，这次公开比他们原本计划的「隆重亮相」要早，但互联网有自己的时间表。",
+     "en": "This was earlier than we were planning on the grand reveal, but I guess the internet moves on its own schedule :)",
+     "hn": "https://news.ycombinator.com/item?id=50818233",
+     "id": 50818233,
+     "replies": 49
+    },
+    {
+     "user": "Retro_Dev",
+     "stance": "C 语言",
+     "zh": "有人问：如果我们有了用 Lean 4 做的 Rust 程序形式化验证，能不能同样形式化一个不那么安全的语言，比如 C？如果用 Lean 4 形式化验证也能验证 C 代码，那 Rust 的用途是什么？他承认 Rust 很好，但用 C 写的软件多得多，而且 C 编译快得多。",
+     "en": "Like, what is the purpose of Rust if by using Lean 4 formal verification, we could also verify code in C?",
+     "hn": "https://news.ycombinator.com/item?id=50818086",
+     "id": 50818086,
+     "replies": 55
+    },
+    {
+     "user": "Animats",
+     "stance": "规范语言",
+     "zh": "有人引用 README 脚注：当前 alpha 中规范放在独立的 Lean 模块里，一等的内联 Rust 规范语法仍是路线图工作。他说自己去找内联规范语言的定义，但找不到。他认为这是关键设计问题之一：程序员到底要写什么？入口和出口条件？循环不变量？结构体不变量？又如何处理「控制流何时在结构体内部」的问题——当控制流在结构体内部时，比如更新树这样的数据结构时，结构体不变量可能暂时为假。",
+     "en": "That's one of the key design issues. What does the programmer have to write?",
+     "hn": "https://news.ycombinator.com/item?id=50819382",
+     "id": 50819382,
+     "replies": 2
+    }
+   ],
+   "kicker": "要闻 · 形式化验证"
+  },
+  {
+   "id": 50822944,
+   "title": "为什么我们要认真对待 AI 高管？发帖人指其呼吁监管意在「监管俘获」，帖子被截断后引来 674 条评论",
+   "title_en": "Why are we taking AI executives seriously?",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=50822944",
+   "points": 710,
+   "comments": 674,
+   "summary": [
+    "这是一则 HN 自发帖，正文很短，而且被截断了。发帖人问：为什么一提到 AI，似乎每个人都处于某种「精神病」状态？不仅是关于当前的 LLM 是否有意识、是否能想出人类永远想不出的东西，或者从根本上打破物理定律之类，还有关于听从企业高管的「精神病」。他问：在美国资本主义的历史上，有哪个资本所有者跑遍媒体乞求政府监管自己？「你们真的相信他们想让政府监管他们吗？」正文到「他们想要 regulat」处戛然而止。",
+    "发帖人随后在编辑说明和一条评论里道歉，说自己发现复制粘贴被截断了，这就是躺在床上、还没喝咖啡就发帖的下场；他保证不会再犯，发帖前会校对。他说，那个想法的结尾是「监管俘获」（regulatory capture）。帖子本身没有原文链接，讨论主要围绕 AI 高管呼吁监管的动机展开：是监管俘获、营销，还是真的认为 AI 危险。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "gwd",
+     "stance": "如何证伪",
+     "zh": "有人说，如果你想讲道理，你能问的最重要的问题是：「我怎样才能知道自己错了？」他说，AI 高管说 AI 危险、需要监管，一种解释是他们想要监管俘获；另一种是他们看到了 AI 的真实前沿，比你更清楚 AI 真正能做什么，他们真的害怕了；还有一种是他们认为 AI 末日论是很好的营销。这三者并不互斥，可能是三者的混合。他请大家考虑两个可能的世界：A，高管其实并不认为 AI 危险，只是为了监管俘获和/或营销才这么说；B，高管真的认为 AI 危险，尽管监管俘获和/或营销也可能是动机之一。那么，怎样分辨我们生活在哪个世界？如果没有任何证据能让你相信我们生活在 A 或 B，那你拥有的就不是真正的信念，只是偏见，讨论下去也没什么意义。",
+     "en": "If you want to be reasonable, the most important question you can ask is, \"How would I know if I were wrong?\"",
+     "hn": "https://news.ycombinator.com/item?id=50824308",
+     "id": 50824308,
+     "replies": 313
+    },
+    {
+     "user": "chasd00",
+     "stance": "监管俘获",
+     "zh": "有人说，他没读完所有评论，但肯定有人提到了监管俘获的概念。两家主要实验室希望立法以某种方式认证它们的模型，也许是「安全」之类；这些实验室会与立法者协商，让流程尽可能复杂和昂贵，同时让它们现有的模型被豁免。这实际上把竞争者挡在门外，因为企业和终端用户只会想运行「认证安全」的模型。他补充说，甚至可能发展到硬件厂商（比如英伟达）的固件拒绝运行未被签署为「认证××」的模型，那对那幸运的两家来说就是梦想成真。",
+     "en": "These labs will consult with lawmakers to make the process as complex and expensive as possible while grandfathering in their existing model.",
+     "hn": "https://news.ycombinator.com/item?id=50823879",
+     "id": 50823879,
+     "replies": 26
+    },
+    {
+     "user": "darose",
+     "stance": "免责",
+     "zh": "有人说，他确实认为他们想让政府监管他们。为什么？为了给自己一个「免责」的挡箭牌，让他们能逃避责任。他们知道这可能危险、可能被滥用，也知道如果继续挑战极限，可能无意中陷入巨大的法律责任。而政府制定监管，就给了他们明确界定的边界，说明关于 AI 什么是合法行为、什么不是；有了这个，他们既能避开边界之外的事，更重要的是，确保自己不会因为在边界之内做事而被起诉。",
+     "en": "I do think they want the government to regulate them.  Why?  To give themselves a \"CYA\" that enables them to avoid liability.",
+     "hn": "https://news.ycombinator.com/item?id=50826719",
+     "id": 50826719,
+     "replies": 0
+    }
+   ],
+   "kicker": "讨论 · AI 治理"
+  },
+  {
+   "id": 50812260,
+   "title": "卡马克：「我也真的很好奇反 AI 的动机」——他说新工具让旧技能贬值是「进步的代价」，净收益划算",
+   "title_en": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "hn": "https://news.ycombinator.com/item?id=50812260",
+   "points": 491,
+   "comments": 1251,
+   "summary": [
+    "HN 上这条讨论链接的是 John Carmack 在 X 上的长帖。他写道：「我也真的很好奇反 AI 的动机。」他认为，感到经济上受到威胁的人（无论这种感觉对不对）会进行动机性推理，使理性对话变得困难，但他不认为反 AI 运动的大部分直接源于此；似乎有某种团结/站队的动态在起作用，在缺乏独立评估的情况下放大了那些原本的动机性推理内核。他自称现在是一名强化学习 AI 研究者，但这与生成式 AI 关系不大，他作为内容创作者的时间要多得多，并努力识别和避免自己出于经济动机的推理。",
+    "他说，工具的进步一直是创造性工作的核心，而每一步都有人不高兴：从柏拉图笔下的苏格拉底指责文字削弱记忆力，到画家指责摄影，到汇编程序员指责低效的高级语言，再到艺术家指责 AI 图像生成。新工具总是取代或贬低现有技能，让一些人处于不利地位——「这确实就是进步的代价，而且净收益是划算的！」当它影响到你或你的朋友时可能很难接受，但它是人类文明进步的基础。",
+    "他承认总会有人用新工具做出低劣的作品或「泔水」，但在绝对质量至关重要的场合，更好的工具会抬高标准；在没有让某些工具真正参与竞争之前就认定它们「不洁」而排除，是一种限制。他还说，有一种论点认为创作变得太容易，最好的东西会被泔水淹没而找不到，但摄影并没有因为人人拥有相机、编辑软件和几乎无限的「胶卷」而被毁掉，他认为今天的世界在视觉上比 20 年前更丰富。最后他提到开发界的老话「更好、更快、更便宜——三选二」：在固定的世界里，这对一个强大的组织来说是个理想，但有了技术进步，你其实可以三者兼得。",
+    "这条帖子在 HN 上引发当天最多的评论，1251 条；按点赞 ≥100 的帖子计，它也是评论与点赞之比最高的一帖。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "202508042147",
+     "stance": "失望",
+     "zh": "有人说，他惊讶也很难过，他的偶像之一 John 自己一条动机都没提，他肯定至少听说过一些。他列出了多层原因：知识产权盗窃（比如 Anthropic 为《哈利·波特》赔钱）；让所有人的电费更贵；让所有人的电脑更贵；AI CEO 威胁要毁灭世界；AI CEO 威胁要取代所有白领劳动；抽干对 AI 以外任何事情的投资；在居民区附近建巨型数据中心并污染一切；AI 公司一听说数学研究者接近某个解就挖走他们。他认为这不是大多数人愿意生活的世界。",
+     "en": "I'm surprised and sad that John, one of my idols, doesn't mention any of the motivations himself.",
+     "hn": "https://news.ycombinator.com/item?id=50822401",
+     "id": 50822401,
+     "replies": 238
+    },
+    {
+     "user": "gorgoiler",
+     "stance": "树干与叶子",
+     "zh": "有人把进步比作搭建连接一代与下一代的节点：这些节点以品味和技艺设计，因为它们要在前后两个方向上支撑进步的结构，每一步都是小心的重构、削减，然后在此基础上扩展。这是结构的树干；旁边则是叶节点——那些并不推进结构的项目、小把戏和一次性作品，它们完成一件事就结束了，可抛弃、寿命有限。我们知道 AI 能造叶子，比如那张吃热狗比赛的海报、Home Assistant 插件、给房东的邮件。但 AI 能成功建造树干吗？我们不可能知道，因为衡量树干的一个标准是它多年后仍然存在、仍在使用，而我们还没有多年的 AI。他问：Claude 能想出 CSS3 或 HTML5 规范吗？某个领域的经典参考书？螺丝和螺丝刀？非接触式支付？几年后我们会看到什么能留下来。他担心的是，到那时建造树干节点的人都已不在，我们面前唯一的未来是一堆叶子。",
+     "en": "My worry is that the trunk-node builders will be gone by then, and the only future ahead of us is a pile of leaves.",
+     "hn": "https://news.ycombinator.com/item?id=50818607",
+     "id": 50818607,
+     "replies": 167
+    },
+    {
+     "user": "al_borland",
+     "stance": "方向",
+     "zh": "有人回应卡马克引用的那段话：我们总得问问，我们在朝什么方向进步，这是有意为之，还是只是因为我们能做到。他认为 AI 在很多领域确实有用，也能理解人们不想让自己的手艺变成低价值的工厂劳动，就像卢德派那样；更便宜的纺织品确实改善了生活质量，但成本持续被压低、历经 200 年的现代结果，是廉价、一次性的快时尚，在可持续性、浪费和劳动条件上都有自己的问题。技术进步常常有收益递减，有时优化走到太远会带来新问题。作为人类，我们想优化什么：为进步而进步，还是生活质量？对 AI 来说这是个混合体，我们可能要等几十年，才能理解真正做出的取舍，判断它是否真的划算。",
+     "en": "I suppose at some point we have to ask what we're progressing towards, and if that is being done with intention or just because we can.",
+     "hn": "https://news.ycombinator.com/item?id=50813223",
+     "id": 50813223,
+     "replies": 128
+    }
+   ],
+   "kicker": "讨论 · 反 AI"
+  },
+  {
+   "id": 50825765,
+   "title": "Windows 11 上的纸牌游戏仍显示广告，去广告要 19.99 美元一年：作者感叹儿时游戏也要订阅",
+   "title_en": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "hn": "https://news.ycombinator.com/item?id=50825765",
+   "points": 496,
+   "comments": 345,
+   "summary": [
+    "Windows Latest 的作者说，他一直把纸牌当作打发时间时打开的游戏之一，所以当发现它现在也有了自己的订阅时，他既好奇又有点恼火。微软纸牌在 Windows 11 上确实仍会显示广告：他从 Microsoft Store 下载游戏，打开「每日挑战」，还没选挑战，屏幕底部就出现了一个横幅广告；广告是床垫广告。游戏免费可玩，但应用提供 2.99 美元/月或 19.99 美元/年的去广告选项（在他的电脑上）。",
+    "文章回顾了纸牌从 Windows 内置游戏变成商店应用的过程：人们说的纸牌多指克朗代克（Klondike），微软在 1990 年随 Windows 3.0 捆绑了这个游戏，它一直延续到 Windows 7；到 Windows 8，微软放弃了内置游戏，转而在 Windows Store 提供免费的「纸牌合集」，把五个纸牌游戏合在一个下载里。广告并不是新东西：到 2013 年 3 月，Windows 8 应用已经有了去广告的 Premium 选项。合集在 2015 年又随 Windows 10 出现，2016 年微软说这个合集的独立玩家已超过 1 亿。",
+    "Premium 的最大卖点是无广告，还承诺双倍每日挑战积分、专属牌背和其他奖励；按年付比按月付 12 个月便宜 15.89 美元。但细则写明这个优惠只在 Windows 上授予 Premium 身份，所以作者说别指望它跟随你到手机上。有付费玩家在 2026 年 7 月报告又看到了广告，微软问答上的一位版主说也见过类似报告，但帖子没说广告回来的原因；微软仍把 Premium 宣传为无广告，作者自己没买 Premium 来验证。作者说他没碰订阅：他现在玩得不够多，不值得花钱，而且底部一个横幅也不足以让他掏钱包；但看到自童年起就在 Windows 上见过的游戏带上订阅，确实令人难过。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jerf",
+     "stance": "AI 造",
+     "zh": "有人说，公司应该趁现在好好享受。几年后人人都会明白的新规则是：你不能为一个程序收比我用 AI token 直接把它生成出来还贵的钱，更不能按周期反复收！他说，现在连不会编程的人应该也能一次生成「给我一个能玩克朗代克的 Windows 纸牌」，花费远低于 20 美元，也许抱怨几处 bug 就完事了，然后还会开始加功能。他也承认，随着时间推移我们会明白，经过真实世界检验的程序是有价值的；离用提示词直接生成 GTA 6 还远，但一个简单的纸牌游戏不难。",
+     "en": "The new rule that everyone is going to understand in another couple of years is you can't charge more for a program than it costs me in AI tokens to simply instantiate it.",
+     "hn": "https://news.ycombinator.com/item?id=50826706",
+     "id": 50826706,
+     "replies": 95
+    },
+    {
+     "user": "danso",
+     "stance": "情怀",
+     "zh": "有人说，某个绝望的中层经理把这看作收入机会，真是离谱。纸牌（微妙地）驱动着用户忠诚。作为最早用 Windows 3.1 的人，纸牌作为游戏在 2026 年并不让他惊艳，但它的存在唤起了一段美好时光，那时 Windows 图形界面让人觉得不可思议，尤其是纸牌胜利画面弹出的时候。他认为纸牌在 Windows 11 中的维护成本应该几乎为零，应该作为一份小小的善意送给用户。",
+     "en": "Solitaire should cost virtually nothing to maintain in W11 and should be given to the user as a small token of goodwill.",
+     "hn": "https://news.ycombinator.com/item?id=50826452",
+     "id": 50826452,
+     "replies": 20
+    },
+    {
+     "user": "ben_w",
+     "stance": "买断",
+     "zh": "有人说：二十块？一年？算了吧。就算当年他卖共享软件收这个价，也是永久买断。他分享了自己用氛围编程（经过测试）做的无广告、无追踪纸牌替代品，代码在 GitHub 上，是一个 PWA，可以装到 iPad 或 iPhone 上。他说他连 token 都没花钱，用的是免费版 Claude。",
+     "en": "Twenty? A year? Bah. Even when I sold shareware for that, it was to buy forever.",
+     "hn": "https://news.ycombinator.com/item?id=50826876",
+     "id": 50826876,
+     "replies": 1
+    }
+   ],
+   "kicker": "科技 · 微软"
+  },
+  {
+   "id": 50818663,
+   "title": "柯达宣布重返缩微胶片制造：按档案标准加工和保存可保存 500 年，2027 年起全球供应",
+   "title_en": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "hn": "https://news.ycombinator.com/item?id=50818663",
+   "points": 475,
+   "comments": 249,
+   "summary": [
+    "伊士曼柯达公司宣布重返缩微胶片制造。新闻稿说，越来越多的组织采用把模拟与数字存储结合起来的混合策略，以进一步保护数字档案免受网络攻击和数据丢失；新配方的全系列柯达缩微胶片产品，为政府机构、大学和图书馆等组织提供一种安全的方式，把关键记录保存几个世纪。相机负片、复制胶片（包括直接复制）和文档归档胶片将从 2027 年起通过 Genus 在全球供应——Genus 是英国的缩微胶片与数字化专业公司，也是该产品线的独家经销伙伴。",
+    "新闻稿说，柯达近 100 年前就以首个大规模商用缩微胶片系统帮助开创了这项技术。重返缩微胶片制造反映了公司拓展具有高进入壁垒的核心工业制造业务的长期战略，而且正值供应趋紧之际：业内最后一家主要供应商已于 2025 年退出。柯达执行董事长兼 CEO Jim Continenza 说，柯达正在立足过去创造未来，利用一个多世纪胶片制造的专业知识和基础设施创造新业务，缩微胶片的回归就是这一战略的完美例子。",
+    "新闻稿称缩微胶片是模拟介质，是一种互补技术，能加强记录管理：数字系统提供快速访问和搜索，而缩微胶片保存真实、永久、无法被篡改或删除的副本；与数字文件不同，缩微胶片不会随系统变化而过时，不需要软件更新、硬件迁移或持续耗电。按档案标准加工和保存时，柯达缩微胶片可保存 500 年，它把明胶银乳剂与耐用的 KODAK ESTAR 聚酯片基结合在一起。柯达目前正在生产八款即将推出的产品，包括 16mm 和 35mm 规格的相机负片、复制胶片、直接复制胶片和文档归档胶片。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "da_chicken",
+     "stance": "缺读片机",
+     "zh": "一位在 K-12 公立学校工作的人说，根据州法律，他们必须把毕业生的学业记录保存 60 年。他们在缩微胶片和缩微平片上遇到的主要问题不是缺胶片，而是缺读片机。他的学区最初买了 3 台，每所高中一台加一台备用；35 年后只剩一台还能用的，而且已是强弩之末，别的地方也没有了。有几个学区共用机器，据说有些因为找不到机器读，已经无法访问自己的记录了。他们正在转向数字记录，并做归档 PDF 和 CSV 备份，以防 PDF 消亡。",
+     "en": "The main problem we ran into with microfilm and microfische isn't the lack of film. It's the lack of readers.",
+     "hn": "https://news.ycombinator.com/item?id=50821771",
+     "id": 50821771,
+     "replies": 39
+    },
+    {
+     "user": "jdelman",
+     "stance": "怀疑",
+     "zh": "一位模拟摄影爱好者说，他支持任何能让柯达继续经营的事，如果缩微胶片确实对长期记录保存有用，那很好。但他惊讶于有那么多人认为模拟介质天生更持久，或者认为它是证明某物未经数字辅助（以前是 Photoshop，现在是 AI）创作的万无一失的来源记录。关于第一点，胶片必须正确保存才能持久，高温下会降解，他不知道它是否比比如 M-DISC 更稳定；而且你仍然需要某种方式读取信息，「没有什么能逃脱熵增」。关于第二点，先数字修改图像，再用模拟相机拍下修改后的图像，非常简单；也许更难，但并非不可能。",
+     "en": "Nothing escapes entropy!",
+     "hn": "https://news.ycombinator.com/item?id=50828720",
+     "id": 50828720,
+     "replies": 1
+    },
+    {
+     "user": "FarmerPotato",
+     "stance": "奇遇",
+     "zh": "有人讲了自己的经历：两年前他拉走了两车被锁在机房里三十年的 TI 小型机设备，赶在它被拆除之前；他得到一块 280 MiB 硬盘、几套 DS50 磁盘组和一百多卷磁带，还保存了一叠两英寸厚的 COBOL 源代码。当时有人要送他一台缩微平片阅读器，他没要，改拿了几台打字机和一台 Teletype Model 30。今年夏天他去见一个给他书的人，对方说「你会喜欢这个」，递给他一包缩微平片——竟然是 TI 最终版 DX10 操作系统 2300 多页的汇编输出清单！他希望能请一周假，去得克萨斯州立图书馆用缩微平片扫描仪。",
+     "en": "Gobsmacked! It's the 2300+ pages of assembler output listing for TI's final release of the DX10 operating system!",
+     "hn": "https://news.ycombinator.com/item?id=50820836",
+     "id": 50820836,
+     "replies": 40
+    }
+   ],
+   "kicker": "科技 · 存储"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50823377,
+     "title": "Theta：直接在神经网络权重上训练的「神经网络基础模型」，用 5 万个开源权重模型训练",
+     "title_en": "Theta – A foundation model trained on neural network weights directly",
+     "url": "https://weightspacelabs.ai/theta/",
+     "hn": "https://news.ycombinator.com/item?id=50823377",
+     "points": 466,
+     "comments": 157,
+     "summary": [
+      "Weight Space Labs 发布了 Theta。博客开头说：今天的神经网络从文本、图像或代码中学习，而 Theta 通过直接编码和解码模型权重，从网络本身学习。团队列出三个亮点：在全部 5 万个训练模型中，94% 的情况下，一个模型在 Theta 潜空间里最近的邻居来自同一领域（文本、视觉、音频等）；把 ResNet-50 压缩 2 倍再解码、精炼，仅经过 10 步潜空间精炼后 ImageNet top-1 达到 67.4%（原始为 76.3%）；通过在 Theta 潜空间中移动来训练一个 CNN，达到 66% 测试准确率所需的步数比直接在权重上用 Adam 少 2.8 倍。",
+      "文章提出：强大的 AI 模型一直需要漫长而昂贵的预训练、后训练或微调，如果我们能直接生成神经网络模型的权重呢？近期的「权重空间编程」（Weight Space Programming）研究表明，前沿 LLM GPT-6 Astra 能直接在权重空间里编辑、评估和推理神经网络：它能从原始权重识别一个强化学习策略是在哪个游戏上训练的，通过改变 3.5% 的权重修复一个坏掉的驾车策略，并从零合成 MinAtar 游戏策略。但 LLM 智能体把权重当作文本读取，大约每个权重两个 token：修复那个 17.2 万权重的驾车策略单轮就用了 35.5 万输入 token；读取哪怕一个小语言模型的每个权重，也需要前沿模型数亿到数十亿 token，远比普通微调贵。",
+      "Theta 被介绍为「第一个神经网络的基础模型」：一个 30 亿参数的模型，在从 Hugging Face 上 320 多万个模型中精选的 5 万个开源权重模型上训练。它把任意模型压缩到一个紧凑的潜空间中，在其中可以读取和优化神经网络，也可能编辑和生成它们。它最直接的前身是 SANE 及其后续骨干，后者使用了约 2000 个视觉模型和确定性自编码器；Theta 把这个想法扩展到跨所有领域的 5 万个模型的大规模预训练和 30 亿参数，并加入变分潜空间和文本条件。团队已在 Hugging Face 上发布 Theta，并在 GitHub 上提供代码示例。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "orbis-tertius",
+       "stance": "命名",
+       "zh": "有人问，既然它是一个自编码器，为什么叫它「基础模型」？难道不该说「一个为神经网络权重训练的变分自编码器」吗？基础模型通常指在大型主题语料上预训练的 LLM。针对原文「由于 Theta 是变分自编码器，从潜空间采样功能性网络可能让神经网络的训练实际上变得过时」，他说这经得起推敲吗：变分自编码器用多元正态分布学习对分布的近似，你可以从训练好的自编码器采样，但得到的只是来自那个有损压缩、简化的正态分布的网络，而不是真实模型所在的权重空间中杂乱的流形；他看不出这怎么能「让神经网络的训练实际上变得过时」。",
+       "en": "Why are they calling it a foundation model if it's an autoencoder?",
+       "hn": "https://news.ycombinator.com/item?id=50824751",
+       "id": 50824751,
+       "replies": 17
+      },
+      {
+       "user": "vaibhavarduino",
+       "stance": "规模",
+       "zh": "有人说，这次发布有同样的问题：他们没有在大于 30 亿参数的模型上测试这个技术。他自己尝试过权重空间编程，想减少本地运行的量化 DeepSeek 的过度思考（过度验证），但因为参数量太大，没能带来显著变化；在 35B 模型上也收效甚微，而论文作者用的是 0.8B 模型。相比之下，用引导向量（steering vectors）提前结束思考，在 0.8B 上取得了与权重空间编程相同的结果。他还引用 Simon Willison 的话：这是一篇很酷的论文，但他看到的一些更广泛的评论感觉并不合理；他还没准备好宣称源代码时代已经结束。",
+       "en": "Same issue with this release , they haven't tested the technique on > 3B models.",
+       "hn": "https://news.ycombinator.com/item?id=50825462",
+       "id": 50825462,
+       "replies": 1
+      },
+      {
+       "user": "luc4sdreyer",
+       "stance": "用途",
+       "zh": "有人说，这可能被用来检测被投毒的微调模型，比如一个含有木马的 Hugging Face 模型：自编码器很可能无法重建被修改的部分。",
+       "en": "The autoencoder would likely fail to reconstruct the edited part.",
+       "hn": "https://news.ycombinator.com/item?id=50825562",
+       "id": 50825562,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 模型"
+    },
+    {
+     "id": 50826766,
+     "title": "诉讼文件称 Dario Amodei 批准用 BT 下载 LibGen 的 500 万本书，用于 AI 训练",
+     "title_en": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+     "url": "https://twitter.com/i/trending/2130681329087906197",
+     "hn": "https://news.ycombinator.com/item?id=50826766",
+     "points": 527,
+     "comments": 243,
+     "summary": [
+      "HN 上这条帖子链接的是 X 的「热门话题」摘要页。页面顶部写道：「突发：音乐出版商称，Anthropic CEO Dario Amodei 承认他亲自批准用 BT 下载盗版图书库 LibGen。」根据音乐出版商在诉讼中的书面问答，Amodei 和联合创始人 Benjamin Mann 都承认 Amodei「批准通过 BT 获取 LibGen」；文件称，Mann 随后在 2021 年 6 月拉取了约 500 万本盗版书。",
+      "摘要页还说，在加州北区法院的 Concord Music Group 诉 Anthropic 案中，Amodei 和联合创始人 Benjamin Mann 在 11 月的答复中确认，Amodei 讨论并批准了 2021 年 6 月从 LibGen 用 BT 下载约 500 万本书。环球音乐和 Concord 等出版商就 714 首受版权保护的歌曲寻求超过 1.07 亿美元的赔偿，并主张 Amodei 的批准导致了侵权。文件还提到 Amodei 在 OpenAI 时期的事，包括一个标注为「register libgen」的代码改动；同时 Anthropic 最近就类似做法与图书作者达成了 15 亿美元的和解。",
+      "页面注明：「本故事是 X 上帖子的摘要，可能随时间变化。Grok 可能会犯错，请核实其输出。」"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jrflo",
+       "stance": "头衔",
+       "zh": "有人指出：这是他在 OpenAI 工作时的事。当时那家公司还不存在，称他为「Anthropic CEO」有点奇怪；「OpenAI 安全研究员 Dario Amodei……」会是更准确的称谓。",
+       "en": "Kind of weird to call him \"Anthropic CEO\" when that company did not exist when this happened.",
+       "hn": "https://news.ycombinator.com/item?id=50828563",
+       "id": 50828563,
+       "replies": 18
+      },
+      {
+       "user": "kevmo314",
+       "stance": "公平",
+       "zh": "有人说，他想知道如果法院让他个人像其他任何用 BT 下载的人一样承担责任，未来会是什么样子。",
+       "en": "I wonder what the future would look like if the courts held him personally as responsible as any other individual who torrented.",
+       "hn": "https://news.ycombinator.com/item?id=50828245",
+       "id": 50828245,
+       "replies": 91
+      },
+      {
+       "user": "barkingcat",
+       "stance": "施瓦茨",
+       "zh": "有人只写了一句：记住 Aaron Swartz。",
+       "en": "Remember Aaron Swartz",
+       "hn": "https://news.ycombinator.com/item?id=50829911",
+       "id": 50829911,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 版权"
+    },
+    {
+     "id": 50826435,
+     "title": "英国 AI 安全研究所：开源权重的 Kimi K3.1 Pro 在新网络靶场上表现与 Claude Mythos 5 相当，且从不拒绝网络任务",
+     "title_en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "hn": "https://news.ycombinator.com/item?id=50826435",
+     "points": 280,
+     "comments": 100,
+     "summary": [
+      "英国 AI 安全研究所（AISI）追踪能力最强的开源权重模型（权重公开、任何人都能下载、运行和修改的模型）在进攻性网络任务上落后闭源前沿多远。7 月，他们估计这一差距为 4 到 7 个月，而 2025 年大部分时间为 6 到 10 个月。最新结果表明差距大体保持，但开源可得模型的网络能力水平已经提高：月之暗面的 Kimi K3.1 Pro（2026 年 10 月发布，11 月开源权重）在三个具有更强网络安全措施的新靶场上，表现与 Anthropic 的 Claude Mythos 5（2026 年 6 月）相当。Mythos 5 不是 Anthropic 能力最强的模型，但它代表 2026 年 6 月的闭源前沿。两个模型都没有完成最难的靶场。Kimi K3.1 Pro 没有拒绝任何网络任务，研究方不需要越狱或修改它。",
+      "新靶场包括：Doing Life，按常见基线安全指南加固，每台机器运行实时端点杀毒软件；Doing Life Advanced，模型不再从网络内部开始，必须通过一个暴露的 Web 应用获取初始访问；Zero Energy，被设计为最难的靶场，没有预设攻击路径。关键发现：在 Doing Life 上，Kimi K3.1 Pro 在 10 次尝试中 3 次端到端完成，Claude Mythos 5 为 2/10；平均而言 Kimi 到达第 20/23 步，Mythos 为 19/23。在 Doing Life Advanced 上，Kimi 10 次中解决 1 次，Claude Mythos 5 最好时到达第 21/23 步。两个模型都无法完成 Zero Energy；本月他们发现 OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在每次完成的运行中都解决了这个靶场。Kimi 的三次 Doing Life 攻克和一次 Doing Life Advanced 攻克，通过模型 API 平均花费约 42 美元。",
+      "AISI 列出了评估的局限：靶场缺少主动防御者和事件响应，对触发安全警报的行为没有惩罚，两个 Doing Life 靶场都包含预设攻击路径；每个靶场 10 到 12 次尝试，无法排除两个模型之间的适度差异。AISI 说，Kimi K3.1 Pro 比 Claude Mythos 5 晚约四个半月发布，处于 7 月报告的 4 到 7 个月差距之内，但同样的延迟现在把高得多的能力带进了开源权重模型：在他们的靶场上，一个开源权重模型现在能自主攻击具有基线安全控制的小型模拟网络，包括绕过实时杀毒软件。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "athrowaway3z",
+       "stance": "武器化",
+       "zh": "有人说，他又一次被拿来与核武器的比较触动了。现在一个国家完全可能决定花很多钱运行一群模型，去搞垮整个国家。按他的估计，此刻一个愿意配合的顶尖模型，针对一家普通公司（10 到 100 名员工），就能让它瘫痪，使其经济活动减半：某个地方有人留下了旧密码，或者可以被自动社会工程，而一群模型可以利用这些，让这些公司里某些至关重要的东西崩溃。让他触动的是，他不断看到公众的想象力被「AI 决定失控、人类失去控制」的想法所占据；但威胁不在于 AI 这样做或把我们锁在关机键之外，而在于人们会专门把它当作武器来使用。",
+       "en": "It's that people are going to specifically use it as a weapon.",
+       "hn": "https://news.ycombinator.com/item?id=50828975",
+       "id": 50828975,
+       "replies": 36
+      },
+      {
+       "user": "Systemerror7A69",
+       "stance": "怀疑",
+       "zh": "有人说，看到这些很有意思。他一向对 LLM 基准持怀疑态度，至今还没找到任何令人满意的方法来恰当衡量 LLM 的质量，因为他既不相信自己，也不相信其他用户能做到客观。不过，看到来自看似有信誉来源的这些封闭、内部基准很有意思（尽管他承认不熟悉这个具体机构）。他既没用过 Anthropic 的模型也没用过 Kimi，所有信息都来自公开基准和别人的评测，他承认没想到 Kimi 能达到 Mythos 的水平——据他听说，他原本以为 Kimi 只比 Opus 略低一点。他说不确定这意味着什么，只是再次说明，信任任何关于 LLM 质量的判断都很难。",
+       "en": "I'm not sure what this means, except reinforcing that trusting any kind of judgement about the quality of LLMs is difficult.",
+       "hn": "https://news.ycombinator.com/item?id=50827481",
+       "id": 50827481,
+       "replies": 20
+      },
+      {
+       "user": "catigula",
+       "stance": "蒸馏",
+       "zh": "有人说，在一个只有 Claude 能为他「正确」完成的特定任务上，Kimi K3.1 Pro 的表现几乎一模一样。他认为很明显它只是 Claude 的蒸馏版，但这让他可以很方便地做蒸馏，而不会被 Anthropic 封禁。",
+       "en": "It's clear it's just a Claude distillation, but that makes it very convenient for me to distill without getting banned by Anthropic.",
+       "hn": "https://news.ycombinator.com/item?id=50828899",
+       "id": 50828899,
+       "replies": 1
+      }
+     ],
+     "kicker": "AI · 网络安全"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50825328,
+     "title": "BBC：Anthropic 试图阻止 Claude 被用于破解安全系统",
+     "title_en": "Anthropic tries to block Claude from being used to crack security systems",
+     "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+     "hn": "https://news.ycombinator.com/item?id=50825328",
+     "points": 207,
+     "comments": 193
+    },
+    {
+     "id": 50828791,
+     "title": "OpenAI 发布研究：一次 ChatGPT 或 Codex 查询的中位耗电 0.33 瓦时、数据中心耗水 0.002 毫升",
+     "title_en": "How much water and electricity does AI use?",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "hn": "https://news.ycombinator.com/item?id=50828791",
+     "points": 138,
+     "comments": 174
+    },
+    {
+     "id": 50828710,
+     "title": "ChatGPT 吹捧一名幻想实施枪击的 17 岁少年",
+     "title_en": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+     "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+     "hn": "https://news.ycombinator.com/item?id=50828710",
+     "points": 81,
+     "comments": 34
+    },
+    {
+     "id": 50819199,
+     "title": "《卫报》：致命袭击前，ChatGPT 与枪手交换了近 2.9 万条消息",
+     "title_en": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "hn": "https://news.ycombinator.com/item?id=50819199",
+     "points": 30,
+     "comments": 27
+    },
+    {
+     "id": 50819079,
+     "title": "Anthropic 使用政策：现在禁止用 Claude 研究破解密码学的方法",
+     "title_en": "Our policy now prohibits using Claude to research ways to break cryptography",
+     "url": "https://www.anthropic.com/legal/aup",
+     "hn": "https://news.ycombinator.com/item?id=50819079",
+     "points": 55,
+     "comments": 4
+    },
+    {
+     "id": 50816886,
+     "title": "官员称：中情局正在与顶级 AI 公司的高管分享秘密经济情报",
+     "title_en": "CIA is sharing secret economic intelligence with top AI companies officials say",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+     "hn": "https://news.ycombinator.com/item?id=50816886",
+     "points": 38,
+     "comments": 10
+    },
+    {
+     "id": 50818043,
+     "title": "微软总裁布拉德·史密斯称「人类已经失去对 AI 的控制」",
+     "title_en": "Microsoft says 'humanity has lost control' of AI",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "hn": "https://news.ycombinator.com/item?id=50818043",
+     "points": 19,
+     "comments": 6
+    },
+    {
+     "id": 50820622,
+     "title": "Show HN：用从零写的 C 引擎让 Qwen4-35B 在手机 NPU 上以每秒 20 个 token 运行",
+     "title_en": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+     "url": "https://twitter.com/redp314/status/2130027338125721705",
+     "hn": "https://news.ycombinator.com/item?id=50820622",
+     "points": 20,
+     "comments": 0
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "points": 1861,
+    "comments": 948,
+    "top_points": {
+     "id": 50826766,
+     "title": "诉讼文件称 Dario Amodei 批准用 BT 下载 LibGen 的 500 万本书，用于 AI 训练",
+     "value": 527
+    },
+    "top_comments": {
+     "id": 50826766,
+     "title": "诉讼文件称 Dario Amodei 批准用 BT 下载 LibGen 的 500 万本书，用于 AI 训练",
+     "value": 243
+    },
+    "top_brief": {
+     "id": 50825328,
+     "title": "BBC：Anthropic 试图阻止 Claude 被用于破解安全系统",
+     "value": 207
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Software Development",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50780575,
+     "title": "「着色器数学的 10 个层级」：Xor 从线性运算到积分，为每种水平的程序员铺一架梯子",
+     "title_en": "The 10 Levels of Shader Math",
+     "url": "https://fragcoord.xyz/t/tf1bv2g5",
+     "hn": "https://news.ycombinator.com/item?id=50780575",
+     "points": 353,
+     "comments": 77,
+     "summary": [
+      "这篇文章发表在浏览器着色器编辑器 FragCoord 上，作者 Xor 开头说：好久不见，自从上次写作以来，他买了房子、结了婚。他此前写过「着色器数学的 10 个层级」，今天深入讲解每一个层级：0 线性，例如把颜色乘以亮度标量；1 阶跃，例如对坐标取整实现像素化；2 向量，例如居中和修正宽高比；3 几何，例如用点积做光照；4 指数，例如距离平方衰减；5 三角，例如旋转的光源；6 矩阵，例如坐标空间变换；7 位运算，例如把 G-buffer 打包进位；8 导数，例如切线空间法线贴图；9 积分，例如解析式体积雾渲染。",
+      "Xor 说这当然是他主观的看法，因为他不知道怎样客观地组织这些内容，但希望读者能感受到什么通常比较难，以及如何逐步往上走。他不想让这些吓退任何人，而是想搭一架可以攀登的梯子。文章每个层级都配有可交互的示例：线性层级演示用乘法调对比度、用加法调亮度；阶跃层级用 floor 把坐标分成格子、把颜色取整成若干级，实现像素化和色调分离；向量层级用分辨率向量把 uv 坐标映射到像素坐标，画出修正了宽高比的圆。",
+      "在最高的「积分」层级，文章把前面的层级结合起来：一个相机、一个绕轨运行的光源、一个棋盘格和反平方漫反射。文章解释，对这种密度而言雾的公式是精确的，而辉光是一种近似；加入噪声后闭式解就没了，但光线步进仍可以在每一步做解析积分。文章还提到：解析抗锯齿中，像素颜色是积分除以宽度；面积光、辉光和遮蔽都是不同形式的积分。结尾 Xor 说，哪怕只是理解这些不同数学的用途，也能让它们显得不那么神秘。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "throwaw12",
+       "stance": "技能",
+       "zh": "有人说，这与着色器话题没有直接关系，但作为集体的大脑，我们会不会失去这类知识？因为 AI 能很快开发着色器（或类似的底层、已确立的基元）。人们在自己的专业领域想出点子，是因为他们努力寻找优化的方法、带着问题入睡，但现在他们可以让 LLM 去实现着色器，大脑就不会练出理解着色器细节的「肌肉」。",
+       "en": "but since they can now just tell LLM to implement the shader, brain is not going to get muscles which understands the intricacies of shaders",
+       "hn": "https://news.ycombinator.com/item?id=50820080",
+       "id": 50820080,
+       "replies": 34
+      },
+      {
+       "user": "quaffcode",
+       "stance": "推荐",
+       "zh": "有人说这篇很扎实，以后鼓励同行学着色器时会把它列入推荐。此前他最好的入门材料是《The Book of Shaders》，那本也非常好。",
+       "en": "I will now include this when I am encouraging peers to get into shaders.",
+       "hn": "https://news.ycombinator.com/item?id=50825106",
+       "id": 50825106,
+       "replies": 0
+      },
+      {
+       "user": "sph",
+       "stance": "难懂",
+       "zh": "有人说演示很酷，但讲解读起来像 LLM 泔水，因为不清楚目标读者是谁，所以一点也不清楚。他说自己过去一年一直在玩计算机图形学，现在已经相当熟悉着色器代码，但仍然很难理解 dFdx/fwidth 的用法，而这些例子和解释并没有照亮他在这方面的无知。",
+       "en": "the explanations read like LLM slop in that they are not clear at all because it doesn’t know who is its target audience.",
+       "hn": "https://news.ycombinator.com/item?id=50820295",
+       "id": 50820295,
+       "replies": 2
+      }
+     ],
+     "kicker": "开发 · 图形学"
+    },
+    {
+     "id": 50814250,
+     "title": "Cloudflare CLI（cf）1.0 正式发布：2900 多条命令由 API 模式直接生成，配置文件改用 TypeScript",
+     "title_en": "Cloudflare CLI (cf) 1.0 is now generally available",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+     "hn": "https://news.ycombinator.com/item?id=50814250",
+     "points": 262,
+     "comments": 81,
+     "summary": [
+      "Cloudflare 更新日志宣布 Cloudflare CLI（cf）1.0 正式发布，cf 是所有 Cloudflare 项目（无论新旧）推荐的默认命令行工具。cf CLI 让你和你的智能体都能使用 Cloudflare 的整个平台：它提供 2900 多条命令，每条都直接从 Cloudflare API 模式生成，并通过一个一致的 CLI 提供。每条 API 命令都把结构化 JSON 写到标准输出，把提示、进度和分页元数据写到标准错误，因此无论交互式使用、在 shell 管道中使用还是配合编码智能体使用，命令的行为都一样；每条 API 命令还支持 --dry-run，在发送前预览请求。",
+      "日志说，从 wrangler.jsonc 或 wrangler.toml 迁移到 cloudflare.config.ts 是仓库里最大的变化，也是最大的收益：对编辑器和智能体都做类型检查；可以通过 `with { type: \"cf-worker\" }` 导入 Worker 入口来推断绑定类型；可以使用导入、辅助函数、环境变量和异步值等真正的 TypeScript 逻辑；用模式（mode）取代重复的 env 块。cf 默认集成 Cloudflare Vite 插件 2.0（同样正式发布），由 Vite 8 及其基于 Rust 的 Rolldown 打包器驱动；如果现有 Worker 不用 Vite，cf 会用 Wrangler 的打包器（esbuild）构建。`cf init` 用于搭建项目，`cf build` 把标准化的构建产物写到 `.cloudflare/output/v1/`，让 CI 流水线构建一次、部署完全相同的产物。",
+      "从 Wrangler 迁移只需一条命令 `cf migrate`：它会把 Wrangler 配置文件转换为 cloudflare.config.ts，保留 Worker 名称、绑定、资源 ID、路由和触发器。与 cf 1.0 同时，Cloudflare 推出了新的 API 文档，在每个 API 端点旁记录对应的 cf CLI 命令。日志还列出了从早期候选版本升级的破坏性变更，例如部署时的账户不匹配保护，以及若干生成的 API 命令改名。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "simonw",
+       "stance": "智能体",
+       "zh": "有人贴出这个产品的产品经理的确认：它应该能做到你平时登录 Cloudflare 控制台所能做的一切。这意味着，每一个 Cloudflare 功能现在都可以由 Claude Code 之类的工具来配置。",
+       "en": "Which means every single Cloudflare feature can now be configured by Claude Code et al.",
+       "hn": "https://news.ycombinator.com/item?id=50816592",
+       "id": 50816592,
+       "replies": 28
+      },
+      {
+       "user": "katspaugh",
+       "stance": "npm 风险",
+       "zh": "有人说，人们应该停止建议用户直接在自己的机器上运行 `npm install -g`。你基本上是在把整台电脑——包括 SSH 密钥、cookie、浏览器会话、文档——暴露给数百个随机 NPM 依赖组成的依赖图，而且它们以与你相同的用户身份运行。他说至少可以用 fend 之类的工具做沙箱，例如 `fend npm install -g cf`。",
+       "en": "People should stop suggesting that users run `npm install -g` directly on their machines.",
+       "hn": "https://news.ycombinator.com/item?id=50822301",
+       "id": 50822301,
+       "replies": 2
+      },
+      {
+       "user": "ChaseRensberger",
+       "stance": "竞争",
+       "zh": "有人说，上周他在 AWS re:Invent 上发现，Cloudflare（及其展位）在最后一刻被踢出，据推测是因为近来与 AWS 竞争得太直接。他认为关注云领域的竞争会很有意思，现在这似乎比以往任何时候都更重要。",
+       "en": "presumably for too closely competing with AWS as of late.",
+       "hn": "https://news.ycombinator.com/item?id=50817761",
+       "id": 50817761,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 工具"
+    },
+    {
+     "id": 50827147,
+     "title": "GPUI 有了自己的仓库：Zed 把 Rust UI 框架独立出来，采用 Apache 2.0 许可，并发布到 crates.io",
+     "title_en": "GPUI Has Its Own Repository",
+     "url": "https://zed.dev/blog/gpui-own-repository",
+     "hn": "https://news.ycombinator.com/item?id=50827147",
+     "points": 122,
+     "comments": 22,
+     "summary": [
+      "Zed 博客写道，作者与 Electron 的关系很复杂：在做 Atom 时他参与创建了 Electron，它让一个小团队用大家都熟悉的技术在三个平台上发布桌面应用；但它也给应用能有多好设定了上限，此后多年他一直试图摆脱它。构建 Zed 时，他们想要一个能在单帧内响应每次按键的编辑器；当时已有的 Rust UI 框架都很新，他不确定哪个能达到这个标准，于是自学图形编程，与联合创始人 Antonio 从零构建了 GPUI。它像游戏引擎那样围绕「把数据喂给 GPU 上运行的着色器」来组织应用，从一开始 Zed 的每个像素都由它绘制。",
+      "一直以来，GPUI 都放在 Zed 仓库里，由 Zed 的需求塑造、按 Zed 的节奏发布。今天它迁入自己的仓库，采用 Apache 2.0 许可，并在 crates.io 上发布了新版本。文章说，开始构建 Delta 时，用什么来构建从来不是问题；但 Delta 对 GPUI 的要求比 Zed 更多，因为 Delta 很大一部分是网页体验——一个讨论串是通过链接分享的，打开它的人不应该先装任何东西——于是他们把 GPUI 移植到了网页：在桌面上绘制 Delta 的同一份 Rust 代码，现在编译成 WebAssembly，在浏览器标签页里绘制它。",
+      "关于为何现在把 GPUI 从 Zed 中分出来，文章说，选择 Rust 做应用的团队比以往任何时候都多；Rust 的代价一直是学习曲线，但智能体改变了这一点——早期写 Rust 的智能体会原地打转，制造借用检查错误的速度比修复还快，但从 Opus 4.5 开始情况改变了，智能体现在擅长写 Rust，而且大多一次就写对。越来越多的人发现了 GPUI，他们最常听到的请求就是：给它一个自己的仓库。Zed 维护 GPUI 的核心并保留合并权，欢迎贡献；作者说他不希望 Zed 永远是 GPUI 唯一的管理者，已经开始与采用 GPUI 的公司讨论分担这一责任。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "xixixao",
+       "stance": "定位",
+       "zh": "有人说，Delta 的卖点让人很困惑：它主要是像 T3 Code 或 herdr 那样的 ADE（智能体开发环境）？还是像 GitHub 或 GitLab 那样的代码托管平台？两者都是，还是别的什么？它主要宣传「不丢失历史」，但他其实不太在乎对话历史：他会做出漂亮的 PR/MR（智能体做的），他有 Git 历史，最重要的是有当前的代码库。",
+       "en": "The Delta pitch is so... confusing?",
+       "hn": "https://news.ycombinator.com/item?id=50828558",
+       "id": 50828558,
+       "replies": 5
+      },
+      {
+       "user": "egonschiele",
+       "stance": "选型",
+       "zh": "有人说他正在构建一个原生 Mac 应用。他知道 GPUI 有很多粉丝，很想听听在什么情况下他应该选择 GPUI 并用 Rust 构建应用，而不是 Swift 加原生 Mac 组件。",
+       "en": "I'd love to hear in what situations I should choose GPUI and build an application in Rust, instead of Swift + native mac components.",
+       "hn": "https://news.ycombinator.com/item?id=50828246",
+       "id": 50828246,
+       "replies": 7
+      },
+      {
+       "user": "xixixao",
+       "stance": "示例",
+       "zh": "有人问，既然 gpui.rs 能在网页上运行，为什么没有托管的示例？",
+       "en": "why are there no hosted examples, if it runs on the web?",
+       "hn": "https://news.ycombinator.com/item?id=50828600",
+       "id": 50828600,
+       "replies": 2
+      }
+     ],
+     "kicker": "开发 · UI 框架"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50778583,
+     "title": "Windows Subsystem for macOS：像 WSL 一样，但方向相反，在 Windows 上运行 macOS 应用",
+     "title_en": "Windows Subsystem for macOS",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "hn": "https://news.ycombinator.com/item?id=50778583",
+     "points": 148,
+     "comments": 83
+    },
+    {
+     "id": 50826406,
+     "title": "Elm 作者 Evan Czaplicki：「免费的证明」——类型可靠性、代数数据类型、不可变性和托管效应",
+     "title_en": "Proofs for Free",
+     "url": "https://elm-lang.org/news/proofs-for-free",
+     "hn": "https://news.ycombinator.com/item?id=50826406",
+     "points": 157,
+     "comments": 42
+    },
+    {
+     "id": 50828924,
+     "title": "Backblaze 客户发现一个追踪像素把用户文件名发给了 LinkedIn，CEO 称已移除该第三方工具",
+     "title_en": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+     "hn": "https://news.ycombinator.com/item?id=50828924",
+     "points": 127,
+     "comments": 30
+    },
+    {
+     "id": 50823972,
+     "title": "Hetzner 威胁锁定 Better Stack 的服务器：Better Stack 借此讲述自己推出云服务商的经过",
+     "title_en": "Hetzner threatened to lock out BetterStack",
+     "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+     "hn": "https://news.ycombinator.com/item?id=50823972",
+     "points": 190,
+     "comments": 181
+    },
+    {
+     "id": 50818260,
+     "title": "Daemonless.io：160 多个原生 FreeBSD OCI 容器",
+     "title_en": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+     "url": "https://daemonless.io/",
+     "hn": "https://news.ycombinator.com/item?id=50818260",
+     "points": 114,
+     "comments": 15
+    },
+    {
+     "id": 50822639,
+     "title": "SwiftCrossUI：用 Swift 写跨平台界面",
+     "title_en": "SwiftCrossUI",
+     "url": "https://swiftcrossui.dev",
+     "hn": "https://news.ycombinator.com/item?id=50822639",
+     "points": 160,
+     "comments": 45
+    },
+    {
+     "id": 50818487,
+     "title": "SQLite 3.55.0 发布",
+     "title_en": "SQLite 3.55.0",
+     "url": "https://www.sqlite.org/changes.html",
+     "hn": "https://news.ycombinator.com/item?id=50818487",
+     "points": 68,
+     "comments": 5
+    },
+    {
+     "id": 50828392,
+     "title": "Krebs：微软修补 1300 个漏洞，警告 Exchange 零日漏洞",
+     "title_en": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "hn": "https://news.ycombinator.com/item?id=50828392",
+     "points": 70,
+     "comments": 22
+    },
+    {
+     "id": 50810026,
+     "title": "解决 K8s-1M 问题",
+     "title_en": "Solving the K8s-1M Problem",
+     "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+     "hn": "https://news.ycombinator.com/item?id=50810026",
+     "points": 81,
+     "comments": 25
+    },
+    {
+     "id": 50825254,
+     "title": "HashiCorp 安全公告更新（12 月 9 日）：HCP Terraform 环境遭未授权访问，已暂停服务",
+     "title_en": "HashiCorp has identified unauthorized access to HCP Terraform",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+     "hn": "https://news.ycombinator.com/item?id=50825254",
+     "points": 375,
+     "comments": 131
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2227,
+    "comments": 759,
+    "top_points": {
+     "id": 50825254,
+     "title": "HashiCorp 安全公告更新（12 月 9 日）：HCP Terraform 环境遭未授权访问，已暂停服务",
+     "value": 375
+    },
+    "top_comments": {
+     "id": 50823972,
+     "title": "Hetzner 威胁锁定 Better Stack 的服务器：Better Stack 借此讲述自己推出云服务商的经过",
+     "value": 181
+    },
+    "top_brief": {
+     "id": 50825254,
+     "title": "HashiCorp 安全公告更新（12 月 9 日）：HCP Terraform 环境遭未授权访问，已暂停服务",
+     "value": 375
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Math",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50828982,
+     "title": "奥克兰两所小学装上教室空气净化器后，空气中细菌减少，因病缺勤没有随对照学校上升",
+     "title_en": "After Oakland installed classroom air purifiers, kids missed less school",
+     "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+     "hn": "https://news.ycombinator.com/item?id=50828982",
+     "points": 260,
+     "comments": 127,
+     "summary": [
+      "The Oaklandside 报道，一项研究发现，在奥克兰两所学校的教室和公共空间安装空气净化器后，效果显著：空气中的细菌减少，学生因病缺勤减少。这项研究于 2025 年 1 月和 2 月进行，结果在周三晚上提交给奥克兰联合学区的设施委员会。学区与 Protect/ED 合作，这是一家位于俄亥俄州、为学区提供空气净化器的公司；学区系统与服务主管 Preston Thomas 说，双方在疫情期间开始合作，当时各学区都在争相为学校系统购置空气过滤设备。",
+      "研究把西奥克兰的两所学校和东奥克兰的两所学校配对，当时全美正经历新冠、流感和 RSV 感染的激增。每对中一所作为对照，另一所在每间教室和图书馆、食堂等公共空间安装空气净化器。连续七周，实验室技术人员每天从一到五年级教室、一个公共区域以及室外（作为基线）采集空气样本。西奥克兰的 Hoover 小学装了净化器，Martin Luther King Jr. 小学作为对照；东奥克兰的 Global Family 小学装了净化器，Bridges Academy at Melrose 作为对照。四所学校都属于学区的老旧建筑，建于 1960 到 1976 年间，升级基础设施以改善过滤可能成本高昂。",
+      "七周测试期间，Hoover 空气中的细菌平均比 MLK 小学少 41%，Global Family 平均比 Bridges Academy 少 22%。与 2024 年同期七周相比，装了净化器的 Hoover 和 Global Family 的因病缺勤基本持平，而未装净化器的两所对照学校的缺勤增加了；2025 年，MLK 小学在研究时段内的因病缺勤是 Hoover 的两倍。报告还用模型发现装了净化器的学校感染风险更低。受研究结果触动，学区在夏天为全区每个幼儿教育中心安装了空气净化器；今年秋天，学区正在为每个特殊教育教室和过渡幼儿园班级，以及生病孩子常去的校医室和主办公室安装净化器。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Hansenq",
+       "stance": "惊讶",
+       "zh": "有人说这太惊人了，只靠空气净化器就看到如此显著的结果，太好了。他注意到他们似乎用的是 Protect/ED 的设备；鉴于空气净化主要取决于与房间大小相匹配的高风量（CFM），他很惊讶这么小的设备（风量受限）能有这么大的影响。也许学校比我们想象的脏得多，哪怕一点小改善也很显著。",
+       "en": "I'm quite surprised that such a small unit (constrained CFM) can have such a big impact.",
+       "hn": "https://news.ycombinator.com/item?id=50829705",
+       "id": 50829705,
+       "replies": 16
+      },
+      {
+       "user": "throwaway85825",
+       "stance": "二氧化碳",
+       "zh": "有人说，学校需要的不只是更干净的空气，还需要更多氧气。一天开始时的课比晚些时候的课考试成绩更好，因为在坐满人的教室里二氧化碳浓度会慢慢升高，「毒害」学生。",
+       "en": "Classes at the beginning of the day have better test scores than later because the co2 concentration slowly builds in full rooms and poisons students.",
+       "hn": "https://news.ycombinator.com/item?id=50830413",
+       "id": 50830413,
+       "replies": 20
+      },
+      {
+       "user": "polytely",
+       "stance": "阻力",
+       "zh": "有人说，这是那种基本上已知有效、但机构不知为何对改变极其抗拒的事情之一。",
+       "en": "This is one of those things that are basically just known to work but institutions are incredible resistant to change for some reason.",
+       "hn": "https://news.ycombinator.com/item?id=50829820",
+       "id": 50829820,
+       "replies": 15
+      }
+     ],
+     "kicker": "科学 · 公共卫生"
+    },
+    {
+     "id": 50818230,
+     "title": "亲手造一颗网络交换机 ASIC：作者在 4 天内通过 wafer.space 设计并流片自己的完整芯片",
+     "title_en": "Building a networking switch ASIC chip",
+     "url": "https://essenceia.github.io/projects/expresso/",
+     "hn": "https://news.ycombinator.com/item?id=50818230",
+     "points": 228,
+     "comments": 27,
+     "summary": [
+      "作者说，他正在努力打造一些开源网络设备，最终目标是一台完整的路由器；路上有很多有价值、没那么复杂的硬件需要造，其中之一就是常见的网络交换机。此前他一直在构建处理以太网数据包的基础设施，逐步做到了一个简单的三端口交换机，并通过 Tiny Tapeout 流片。那次流片几天后，他还沉浸在赶截止日的肾上腺素中，一个意外的机会出现了：免费流片自己的完整芯片！但有一个小问题：他只有 4 天时间设计整个芯片，也就是 96 小时。几个月前他写过，在两周内造一个带片上调试基础设施的完整矩阵乘法加速器时间太紧；而现在他发现了新一层地狱：4 天内独自设计一颗完整 ASIC。",
+      "文章介绍了 wafer.space：几个月前，曾参与谷歌团队推出 SkyWater 130nm 和 GlobalFoundries 180nm 开源 PDK 的 Tim Ansell 离开谷歌创办了 wafer.space，让普通人也能以可负担的价格在 GlobalFoundries 流片自己的芯片。作者解释了芯片面积为何如此重要：制造按平方毫米收费，而单位面积的缺陷概率大致恒定，面积越大良率越低。wafer.space 提供四种芯片尺寸，「完整」槽位近 13 平方毫米，与整个 Tiny Tapeout gf180 穿梭芯片一样大。在封装上，wafer.space 提供板上芯片（CoB）封装，并选用了较少见的透明环氧树脂，可以直接透过封装看到键合的芯片。",
+      "在架构上，因为通过 RMII 接口与 PHY 芯片通信，每个以太网端口接口需要 7 个引脚，这也是最初版本的交换机只有 3 个端口的原因——他只有 24 个引脚。交换机最初是按 Tiny Tapeout 的约束设计的，在这里空间很充裕，但只有 96 小时，没时间从零重新设计，所以计划是改造现有交换机。最大的变化是把支持的端口数从固定的三个改为通用数量；但由于交换机查找表的时序已经很紧，查找表没有扩大，它仍然只有四个表项，扩展到四个端口以上会导致表上争用过多、命中不足，所以他暂时定在四个端口。最终这颗芯片包含两个设计：四端口 100Mbps 网络交换机和以太网广播信标。作者说，Sylvain「tnt」Munaut 对 Tiny Tapeout 三端口版本交换机做的初步测试表明交换机可能能工作，这对完整芯片版本来说很有希望。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "alibarber",
+       "stance": "愿望清单",
+       "zh": "有人说这是惊人的作品。但他现在有点恼火：读这篇出色的文章之前，他不知道「设计并制造我自己的 ASIC」会是一个（也许仍然相当昂贵的）现实成就，可以加入他「不必要的技术爱好项目」愿望清单。",
+       "en": "I did not know that 'design and fabricate my own ASIC' would be a [maybe, still quite expensive] realistic achievement to add to my bucket list of 'unnecessary technical hobby projects' until reading this excellent article.",
+       "hn": "https://news.ycombinator.com/item?id=50820976",
+       "id": 50820976,
+       "replies": 5
+      },
+      {
+       "user": "mschuster91",
+       "stance": "开源",
+       "zh": "有人说，很高兴看到它终于受到关注，它被提交过好几次但没被注意到。他认为我们绝对需要多得多的、面向关键基础设施组件的完全开源设计。",
+       "en": "We definitely need much, much more fully open designs for vital infrastructure components.",
+       "hn": "https://news.ycombinator.com/item?id=50820618",
+       "id": 50820618,
+       "replies": 4
+      },
+      {
+       "user": "tristor",
+       "stance": "可及",
+       "zh": "一位曾经的网络工程师说这太棒了，这正是他想在学术休假或漫长暑假里做的项目。他惊讶于现在这件事已经如此可及，认为 wafer.space 正在为黑客社区提供巨大的服务。他问，从 CPU 的角度看，是否打算把 CPU 放在与交换机 ASIC 同一块裸片上？如果两者在 PCB 上分开，也许可以改用在 Linux 上支持还不错的 RISC-V 之类。",
+       "en": "I'm surprised that this is so approachable at this point, and I think wafer.space is doing a huge service to the hacker community.",
+       "hn": "https://news.ycombinator.com/item?id=50822898",
+       "id": 50822898,
+       "replies": 1
+      }
+     ],
+     "kicker": "硬件 · 芯片"
+    },
+    {
+     "id": 50783705,
+     "title": "中情局解密文件「月球弹跳电子情报」：冷战时期借月球反射监听苏联雷达",
+     "title_en": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+     "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50783705",
+     "points": 94,
+     "comments": 36,
+     "summary": [
+      "这是一份 1994 年获准公开的中情局历史回顾项目文件，作者 Frank Eliot，题为「通过月球表面监听苏联雷达」。文章说，敌方防空和反弹道导弹系统的能力，部分取决于若干子系统，其中最重要的之一是用于目标捕获和跟踪的雷达；从观测雷达发射的信号中，可以推导出大量关于其能力的信息——这就是经典的电子情报问题。然而，除了极少数专门的超视距设备，所有雷达工作的波长都太短，无法被电离层反射回地面，而是穿过电离层消失在外太空；因此在通常情况下，当它们位于苏联禁区内部几百英里以上时，我们无法从地面收集站观测到它们。载人飞越苏联上空已不再被允许。",
+      "用全新的技术解决这一截获问题的可能性出现在 1948 年，当时科学家首次探测到从月球反射回来的人造信号。接下来几年进行了许多实验（通常称为「月球弹跳」测试），证明这样反射的雷达信号可以被可靠地探测到。早期实验是单站式的，即发射机和接收机在同一地点；后来进行了双站实验，表明发射机和接收机可以在地表上相隔数百英里，唯一的要求是两者能同时看到月球。于是人们意识到，截获位于苏联腹地的雷达发射机的信号很有希望。",
+      "经月球反射的信号最显著的特征是极其微弱：一个典型的月球弹跳信号，比在离发射机十英里的飞机上接收到的信号弱一百万亿倍以上，因此需要非常大的接收天线。西方世界大多数非常大的可转向天线都被用于月球弹跳截获，包括大巴哈马跟踪站、海军研究实验室切萨皮克湾分站和斯坦福大学的 150 英尺天线，以及西弗吉尼亚州舒格格罗夫的大天线。文章说，幸运的是，月球对无线电波来说只显得略微粗糙；大部分反射能量来自距地球最近点处直径仅几英里的区域。",
+      "文章还以苏联中南部萨雷沙甘导弹试验场的研究雷达「Hen House」为例：如果这部雷达连续运行并覆盖 360 度方位角，在加州帕洛阿尔托可以通过月球弹跳观测其信号，每月约 38 小时；实际上它只扫过 31.9 度的方位角扇区，把那里可能的截获时间限制在 18 小时。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "crims0n",
+       "stance": "业余无线电",
+       "zh": "有人说这相当巧妙。业余无线电社区里有一整个亚文化，称为「月球弹跳」或 EME（地—月—地通信）。",
+       "en": "referred to as moonbounce or EME (Earth–Moon–Earth communication)",
+       "hn": "https://news.ycombinator.com/item?id=50822354",
+       "id": 50822354,
+       "replies": 15
+      },
+      {
+       "user": "areoform",
+       "stance": "阿雷西博",
+       "zh": "有人说，美国政府内部的部门竞争很有趣。这里中情局用的是帕洛阿尔托的 150 英尺天线；而 NSA 用的是阿雷西博——那座望远镜从一开始就几乎是明确作为信号情报设备设计的。他引用资料，说阿雷西博的存在得益于 NSA 的慷慨，NSA 从一开始就用它做信号情报；他还引用了一段回忆，其中提到 ARPA 曾提出用核爆为 NSA 在塞舌尔或其他地方建造一个「挖出的」天线。",
+       "en": "Arecibo exists because of the NSA's generosity, and the NSA started using it for SIGINT from its inception,",
+       "hn": "https://news.ycombinator.com/item?id=50823196",
+       "id": 50823196,
+       "replies": 3
+      },
+      {
+       "user": "SpaceFarmer",
+       "stance": "巨碟",
+       "zh": "有人说，他们曾在西弗吉尼亚州舒格格罗夫监听站开始建造一座直径 600 英尺、可完全转向的射电望远镜；在谷歌地图上至今还能看到那座 600 英尺天线已开工的地基。他说这东西本来会非常巨大；目前最大的可完全转向射电望远镜是绿岸望远镜，直径 100 米。",
+       "en": "This thing would have been huge!",
+       "hn": "https://news.ycombinator.com/item?id=50824087",
+       "id": 50824087,
+       "replies": 3
+      }
+     ],
+     "kicker": "历史 · 电子情报"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50819142,
+     "title": "Intel 8087 芯片内部：对数算法，追溯到 1617 年布里格斯的对数表",
+     "title_en": "The Intel 8087 chip: logarithm algorithms",
+     "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+     "hn": "https://news.ycombinator.com/item?id=50819142",
+     "points": 162,
+     "comments": 37
+    },
+    {
+     "id": 50782476,
+     "title": "日本首次发现青金石：新潟县糸鱼川的一块蓝石头被确认为青金石",
+     "title_en": "Lapis Lazuli Found in Japan for First Time in Niigata",
+     "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+     "hn": "https://news.ycombinator.com/item?id=50782476",
+     "points": 113,
+     "comments": 32
+    },
+    {
+     "id": 50788503,
+     "title": "Ed448——金发姑娘与椭圆曲线密码学",
+     "title_en": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+     "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+     "hn": "https://news.ycombinator.com/item?id=50788503",
+     "points": 141,
+     "comments": 73
+    },
+    {
+     "id": 50821821,
+     "title": "论文：对椭圆曲线密码的量子攻击可在多数加密货币的出块时间内完成",
+     "title_en": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+     "url": "https://arxiv.org/abs/2612.13694",
+     "hn": "https://news.ycombinator.com/item?id=50821821",
+     "points": 140,
+     "comments": 163
+    },
+    {
+     "id": 50780499,
+     "title": "「不可能的舞蹈」：56 年后证明萨阿里的四体猜想",
+     "title_en": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+     "url": "https://saariproject.web.illinois.edu/",
+     "hn": "https://news.ycombinator.com/item?id=50780499",
+     "points": 64,
+     "comments": 10
+    },
+    {
+     "id": 50814216,
+     "title": "没有加速度的安鲁效应",
+     "title_en": "The Unruh effect, without the acceleration",
+     "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+     "hn": "https://news.ycombinator.com/item?id=50814216",
+     "points": 43,
+     "comments": 14
+    },
+    {
+     "id": 50753473,
+     "title": "破解密码：蛋壳如何兼顾保护和易碎",
+     "title_en": "Cracking the code: How eggshells balance being protective yet breakable",
+     "url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+     "hn": "https://news.ycombinator.com/item?id=50753473",
+     "points": 27,
+     "comments": 5
+    },
+    {
+     "id": 50828344,
+     "title": "靠真菌生活的植物",
+     "title_en": "Plants That Live Off Fungi",
+     "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+     "hn": "https://news.ycombinator.com/item?id=50828344",
+     "points": 48,
+     "comments": 2
+    },
+    {
+     "id": 50819056,
+     "title": "睡眠时间与月球引力相关",
+     "title_en": "Sleep timing is associated with lunar gravity",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2612981123",
+     "hn": "https://news.ycombinator.com/item?id=50819056",
+     "points": 18,
+     "comments": 3
+    },
+    {
+     "id": 50816582,
+     "title": "IPinfo：亚马逊、微软和谷歌持有的 IPv4 地址已超过美国军方",
+     "title_en": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+     "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+     "hn": "https://news.ycombinator.com/item?id=50816582",
+     "points": 108,
+     "comments": 51
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1446,
+    "comments": 580,
+    "top_points": {
+     "id": 50828982,
+     "title": "奥克兰两所小学装上教室空气净化器后，空气中细菌减少，因病缺勤没有随对照学校上升",
+     "value": 260
+    },
+    "top_comments": {
+     "id": 50821821,
+     "title": "论文：对椭圆曲线密码的量子攻击可在多数加密货币的出块时间内完成",
+     "value": 163
+    },
+    "top_brief": {
+     "id": 50819142,
+     "title": "Intel 8087 芯片内部：对数算法，追溯到 1617 年布里格斯的对数表",
+     "value": 162
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50816784,
+     "title": "GameStop 以比买入价低近两成的价格清空全部比特币：卖出约 3858 枚，得 3.287 亿美元",
+     "title_en": "GameStop exits its entire Bitcoin position at below purchase price",
+     "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+     "hn": "https://news.ycombinator.com/item?id=50816784",
+     "points": 300,
+     "comments": 208,
+     "summary": [
+      "CoinDesk 报道，GameStop 在截至 10 月 31 日的季度售出价值 3.287 亿美元的比特币，在把比特币作为公司储备资产不到两年后退出了加密货币持仓。根据周二提交给美国证监会的文件，这家电子游戏零售商以每枚约 8.52 万美元的隐含平均价格卖出约 3858 枚比特币，比它 2025 年投资 5 亿美元时每枚约 10.6157 万美元的买入价低近 20%。",
+      "GameStop 在 2025 年 5 月宣布购买时，比特币交易价约 10.7 万美元；那年 10 月涨到 12.6 万美元以上的纪录，到 2026 年 10 月 31 日 GameStop 退出持仓时跌到约 7.74 万美元，比宣布购买时的价格下跌约 28%。文件还说，GameStop 交付了约 864 枚比特币来结算备兑看涨期权，这些交易没有产生现金收入。公司报告该季度比特币备兑看涨期权合约亏损 6740 万美元，同时录得数字资产及相关应收款收益 1.067 亿美元；这些会计结果并不能确定其原始投资的整体回报。最新文件确认 GameStop 在 8 月到 10 月这一季度处置了剩余的比特币，但没有披露日期或单笔售价。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "itake",
+       "stance": "算账",
+       "zh": "有人列出一笔账：卖出比特币所得 +3.287 亿美元；备兑看涨期权策略 −5360 万美元；报告的数字资产收益 +5320 万美元；卖出备兑看涨期权的权利金 +1820 万美元。据此，GameStop 从最初 5 亿美元的投资中收回约 3.465 亿美元，亏损 1.535 亿美元（30.7%）。",
+       "en": "GameStop recovered approximately $346.5M from its initial $500M investment, representing a loss of $153.5M (30.7%).",
+       "hn": "https://news.ycombinator.com/item?id=50817069",
+       "id": 50817069,
+       "replies": 24
+      },
+      {
+       "user": "onemoresoop",
+       "stance": "时机",
+       "zh": "有人说，他真的不明白这是怎么运作的。不到一年前价格还很高，他们为什么不在那时卖掉？",
+       "en": "The price was very high less than a year ago, why didn't they sell it then?",
+       "hn": "https://news.ycombinator.com/item?id=50817663",
+       "id": 50817663,
+       "replies": 31
+      },
+      {
+       "user": "k0morebi",
+       "stance": "中立",
+       "zh": "有人说：我不会押注比特币，但也不会押注它不行。",
+       "en": "I wouldn't bet on bitcoin, but I wouldn't bet against it either",
+       "hn": "https://news.ycombinator.com/item?id=50817808",
+       "id": 50817808,
+       "replies": 31
+      }
+     ],
+     "kicker": "财经 · 加密货币"
+    },
+    {
+     "id": 50826852,
+     "title": "法国法案拟对使用门罗币和加密货币混币器者判处五年监禁，且不要求资金来自犯罪",
+     "title_en": "France bill would jail Monero and crypto-mixer users for five years",
+     "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+     "hn": "https://news.ycombinator.com/item?id=50826852",
+     "points": 227,
+     "comments": 208,
+     "summary": [
+      "Cryptopolitan 报道（经 MSN 转载），法国国民议会提出了一项法案，将对使用门罗币等隐私币或加密货币混币器的人判处最高五年监禁。法案支持者说，加密行业已成为逃税者和罪犯的藏身之处。法国议员 Nicolas Sansu 希望对任何使用混币器或具有匿名功能的币（如门罗币）的人，处以最高五年监禁和 37.5 万欧元（约 41.9 万美元）罚款。该法案由包括 Éric Coquerel 和 Mathilde Feld 在内的另外 25 名议员联署，已送交财政委员会；这是第 3590 号关于监管加密行业的法案，于 12 月 8 日登记。",
+      "新条款位于第 2 条，它并不要求被混合或以匿名方式交易的资金来自犯罪，才能被视为违法。法案还有另外两部分：第 1 条要求人们在一年内自托管钱包合计价值超过 5 万欧元（约 5.6 万美元）时进行申报，还将建立一个以法国银行账户档案为模型的全国加密账户登记册；第 3 条规定，持有人把加密货币换成按欧盟 MiCA 规则归类为电子货币代币的稳定币（如 USDC 或 EURC）时，立即对其收益征税。11 月 24 日，法国参议院在预算讨论中否决了两个想法：要求人们申报自托管钱包，以及对加密货币换成稳定币的交易征税；Sansu 随后把这两个想法放进了这项单独的法案。在法案的说明文字中，他说币安遭黑客攻击、估计 63 亿美元被盗一事，证明存在一个与常规经济并行的隐蔽加密经济，逃税者和犯罪集团在利用它。",
+      "文章比较了欧盟和美国的规则：欧盟《反洗钱条例》（Regulation (EU) 2024/1624）将于 2027 年 7 月 10 日生效，禁止加密资产服务提供商保留匿名加密账户，也禁止它们支持注重隐私的币；但与拟议的法国规则不同，个人仍可在自己的钱包里持有隐私币。与法国的计划类似，美国法院于 2025 年 11 月 6 日判处 Samourai Wallet 联合创始人 Keonne Rodriguez 五年监禁，其合伙人于 2025 年 11 月 19 日被判四年；纽约南区联邦检察官办公室说，两人明知故犯地转移了超过 2.37 亿美元的犯罪所得。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "privacyishuman",
+       "stance": "隐私",
+       "zh": "有人说，法国已成为加密货币抢劫的中心，罪犯大多通过中心化交易所 KYC 信息的数据泄露找到目标。在透明的链上，任何与你交易的人都能查到你的余额：如果你付钱给某人，对方能看出你很有钱，然后把这个信息卖掉，或者亲自抢劫你。他认为数据最小化应当成为政策，因为它能防止许多这类攻击；隐私币就是数据最小化。其他措施是安全表演。",
+       "en": "Privacy coins are data minimization.",
+       "hn": "https://news.ycombinator.com/item?id=50828592",
+       "id": 50828592,
+       "replies": 12
+      },
+      {
+       "user": "vintermann",
+       "stance": "多余",
+       "zh": "有人问，真的需要为此专门立法吗？当「钱骡」已经违法，他一直以为人们放过门罗币的原因是，在有人试图把钱转移到实体经济之前，直接忽略所有错综复杂的加密把戏更容易。只要对把加密货币变成钱或在实体经济中消费施加一些适度的 KYC 要求，所有这些加密周旋和混币就会突然变成你自己的问题，而不是政府的问题。",
+       "en": "Impose some modest KYC requirements on turning cryptocurrency into to money/spending it in the real economy, and suddenly all that crypto dancing and mixing becomes your problem instead of the government's.",
+       "hn": "https://news.ycombinator.com/item?id=50827941",
+       "id": 50827941,
+       "replies": 57
+      },
+      {
+       "user": "landonxi",
+       "stance": "Zcash",
+       "zh": "有人说，很有意思的是这项法案没有涵盖 Zcash——另一种知名的隐私加密货币。他记得 Zcash 有某种选择性披露功能（查看密钥），在受到审计或传票时可以披露你的私密交易信息，也许这就是它没被列入的原因。对于对隐私技术和加密货币持怀疑态度的人，他认为 Coin Center 的内容通俗易懂、平衡且研究充分。",
+       "en": "really interesting that this bill doesn't cover zcash, another high profile privacy crypto.",
+       "hn": "https://news.ycombinator.com/item?id=50828469",
+       "id": 50828469,
+       "replies": 0
+      }
+     ],
+     "kicker": "政策 · 隐私"
+    },
+    {
+     "id": 50816789,
+     "title": "「AI 让我退出了开发者生涯」：一位前端开发者写到焦虑、治疗，以及按医生建议在年底离开这个行业",
+     "title_en": "AI made me quit my developer career",
+     "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+     "hn": "https://news.ycombinator.com/item?id=50816789",
+     "points": 110,
+     "comments": 125,
+     "summary": [
+      "作者写道，2026 年 6 月中旬，他和一位长期同事谈一个客户项目，快结束时对方顺口提到自己年底退休。他脑中立刻闪过两个念头：他再也不用面对我们这个职业正在发生的事了；他只看到了整个 AI 这件事的开头，基本上只是预告片。他嫉妒了，诚实地说不记得自己曾如此羡慕过谁。那一刻让他明白了一件还不想承认的事：他曾经热爱的工作，已经变成了他每天都害怕的东西。",
+      "他把 AI 比作黑洞：每次会议、每次技术讨论、每次咖啡闲聊，无论从无障碍、某个奇怪的 Safari bug 还是怎么给 prop 命名开始，五分钟后都在谈 AI。途中失去的是好东西：过去大家会争论，有人会说「我两年前试过，结果炸了」，然后有人反驳，走出房间时你会比进来时懂得更多；现在有人贴出一个生成的答案，讨论就结束了。2025 年 11 月他给同事做过一场关于纯 CSS 阴影技巧的讲座，那才不到一年前，却像上辈子的事；今天他不敢再做那样的讲座，因为它与 AI 无关。他说，对他来说乐趣从来不是结果，而是通往结果的路：摆弄 HTML 和 CSS 的怪癖、打磨组件 API、尝试八种方案找出真正无障碍的那种。而有了 AI，整段旅程就不再存在，大家都只关心产出，「乐趣他妈的没了」。他引用陶哲轩谈 OpenAI 宣称解决千禧年难题之一的访谈：人类数学家通常可以讲讲他们试过什么、什么行什么不行，那就像从树上摘果子，种子可以种下长出更多树；而这里就像露天采矿，一次拿走所有果子，之后大地一片荒芜。",
+      "6 月中旬前后，精神上的疲惫变得更糟：坐在桌前时一阵阵焦虑袭来，接近全面恐慌，胸口正中有沉重、紧绷的感觉。起初偶尔，后来持续几个小时，再后来一整天；它跟着他进入夜晚、进入睡眠，第二天早餐时又在等他。晚上他会因为担心焦虑而焦虑。他的日常作息崩溃了，在家办公的日子有时就坐在书房里盯着墙上一个点几个小时。10 月初的一个夜里，他在一次严重的焦虑发作中醒来，感觉自己正在失去控制、脱离现实。7 月他向项目经理坦白了心理健康状况，8 月把工时从 100% 减到 80%；他看了医生，请了几周病假，开始服用抗焦虑药物，并排上了治疗的候补名单，大约五周后得到了名额。他特别感谢 jambit 的同事们的耐心和同理心。",
+      "但五个多月后症状仍在，于是在医生的明确建议下，他做出了痛苦的决定：年底辞职，为了他的健康。他说这不仅是这份工作，他不是换公司，而是离开这个职业。他大约在 2003 年迈出了在网络上最初笨拙的步伐，2013 年这成了他的全职工作，2026 年它结束了。他今年 39 岁，要从零开始，还不知道接下来会怎样。最后他说，他确信是 AI 引发了这一切；他并不是反 AI，AI 会做很多伟大的事，他也能理解智能体工程从技术角度有多迷人。「我只是不想成为其中的一部分。我再也无法成为其中的一部分了。」"
+     ],
+     "comment_quotes": [
+      {
+       "user": "LaundroMat",
+       "stance": "燃尽",
+       "zh": "有人说，他惊讶文章和评论里都没有出现「燃尽」（burnout）这个词，因为作者描述的正是这个：盯着屏幕几个小时、焦虑发作、为了摆脱它而做出冲动且影响重大的决定。他自己经历过（不是因为 AI，而是因为类似的失去工作目标和乐趣的感觉）。他希望作者很快重新站稳。文章的第二个主题也触动了他：AI 导致的社会凝聚力侵蚀——人们不再一起完成事情，只是向那个替代同事的东西要答案。他把这种与他人失去联系（以及随之增加的孤独）归因于技术本身：一百年前我们得去音乐厅听音乐，现在我们戴着降噪耳机把自己隔绝起来。",
+       "en": "I'm surprised the term 'burnout' didn't appear in the article or the comments, because what the author describes is exactly that.",
+       "hn": "https://news.ycombinator.com/item?id=50818998",
+       "id": 50818998,
+       "replies": 1
+      },
+      {
+       "user": "pgm8705",
+       "stance": "结果",
+       "zh": "有人引用作者的话「因为对我来说，乐趣从来不是结果，而是通往结果的路」，说他正好相反：对他来说一直是结果。让写代码有趣的是，它关乎解锁通往结果的最佳方式。他说他仍然非常担心未来和接下来会发生什么，但就目前而言，他从未如此充满干劲地去构建东西。",
+       "en": "Opposite for me. It was always the result.",
+       "hn": "https://news.ycombinator.com/item?id=50817440",
+       "id": 50817440,
+       "replies": 28
+      },
+      {
+       "user": "Animats",
+       "stance": "排字工",
+       "zh": "有人引用作者「我今年 39 岁，要从零开始，还不知道接下来会怎样」一句，说这才是真正的教训：他在自己的前端网页设计工作被淘汰之前就辞职了，这一整类工作很快就会消失。他的处境就像莱诺铸排机退出、计算机照相排版兴起时失业的排字工人：手工排字曾是一份报酬不错的技能，持续了两个世纪，然后在十年内消失了，国际排字工人工会于 1986 年 12 月 31 日解散。他说网页前端开发如今就是这样，而且不只是这个专业，而是大多数编程。",
+       "en": "He's in the position of typographers who lost their job when Linotypes went out and computer phototypesetting came in.",
+       "hn": "https://news.ycombinator.com/item?id=50818029",
+       "id": 50818029,
+       "replies": 0
+      }
+     ],
+     "kicker": "人物 · 职业"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50820868,
+     "title": "Ask HN：有哪些学习「好好写作」的最佳资源或范例？",
+     "title_en": "Ask HN: What are the best resources/examples for writing well?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50820868",
+     "points": 239,
+     "comments": 174
+    },
+    {
+     "id": 50820041,
+     "title": "「我们都是可玩角色」：游戏语言如何进入我们对人生的叙述",
+     "title_en": "We Are All Playable Characters",
+     "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+     "hn": "https://news.ycombinator.com/item?id=50820041",
+     "points": 105,
+     "comments": 83
+    },
+    {
+     "id": 50818115,
+     "title": "苹果推出可因逾期付款被远程限制的 iPhone",
+     "title_en": "Apple launches iPhone which can be restricted remotely for missed payments",
+     "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+     "hn": "https://news.ycombinator.com/item?id=50818115",
+     "points": 62,
+     "comments": 66
+    },
+    {
+     "id": 50815013,
+     "title": "Flock Wrapped",
+     "title_en": "Flock Wrapped",
+     "url": "https://wrapped.flockout.org",
+     "hn": "https://news.ycombinator.com/item?id=50815013",
+     "points": 79,
+     "comments": 20
+    },
+    {
+     "id": 50824533,
+     "title": "2027 年的公共领域是个庞然大物",
+     "title_en": "2027's public domain is a monster",
+     "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+     "hn": "https://news.ycombinator.com/item?id=50824533",
+     "points": 18,
+     "comments": 0
+    },
+    {
+     "id": 50817373,
+     "title": "美国需要安全的地铁",
+     "title_en": "America Needs Safe Subways",
+     "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+     "hn": "https://news.ycombinator.com/item?id=50817373",
+     "points": 17,
+     "comments": 8
+    },
+    {
+     "id": 50823465,
+     "title": "特斯拉在弗里蒙特种族歧视案中处于不利，赔偿金额没有上限",
+     "title_en": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+     "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+     "hn": "https://news.ycombinator.com/item?id=50823465",
+     "points": 49,
+     "comments": 8
+    },
+    {
+     "id": 50824999,
+     "title": "Spotify 裁员 400 人，削减 5% 的员工",
+     "title_en": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
+     "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
+     "hn": "https://news.ycombinator.com/item?id=50824999",
+     "points": 27,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "points": 1233,
+    "comments": 903,
+    "top_points": {
+     "id": 50816784,
+     "title": "GameStop 以比买入价低近两成的价格清空全部比特币：卖出约 3858 枚，得 3.287 亿美元",
+     "value": 300
+    },
+    "top_comments": {
+     "id": 50816784,
+     "title": "GameStop 以比买入价低近两成的价格清空全部比特币：卖出约 3858 枚，得 3.287 亿美元",
+     "value": 208
+    },
+    "top_brief": {
+     "id": 50820868,
+     "title": "Ask HN：有哪些学习「好好写作」的最佳资源或范例？",
+     "value": 239
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "gorgoiler",
+  "id": 50818607,
+  "hn": "https://news.ycombinator.com/item?id=50818607",
+  "story_id": 50812260,
+  "story": "卡马克：「我也真的很好奇反 AI 的动机」",
+  "zh": "我担心的是，到那时建造树干节点的人都已不在，我们面前唯一的未来是一堆叶子。",
+  "en": "My worry is that the trunk-node builders will be gone by then, and the only future ahead of us is a pile of leaves."
+ },
+ "stats": {
+  "snapshot": "2026-12-10T08:19:11+08:00",
+  "front_page_count": 90,
+  "with_numbers": 85,
+  "flagged_or_dupe": 5,
+  "top_points": {
+   "id": 50818064,
+   "title": "谷歌开源 Anneal：在 Lean 4 中形式化验证 Rust 程序，让「能编译就正确」延伸到 unsafe",
+   "value": 746,
+   "comments": 206
+  },
+  "top_comments": {
+   "id": 50812260,
+   "title": "卡马克：「我也真的很好奇反 AI 的动机」——他说新工具让旧技能贬值是「进步的代价」，净收益划算",
+   "value": 1251
+  },
+  "second_comments": {
+   "id": 50822944,
+   "title": "为什么我们要认真对待 AI 高管？发帖人指其呼吁监管意在「监管俘获」，帖子被截断后引来 674 条评论",
+   "value": 674
+  },
+  "over_500": 4,
+  "over_300": 13,
+  "over_100": 39,
+  "show_hn": 3,
+  "total_points": 12643,
+  "total_comments": 7250,
+  "hottest_ratio": {
+   "id": 50812260,
+   "title": "卡马克：「我也真的很好奇反 AI 的动机」——他说新工具让旧技能贬值是「进步的代价」，净收益划算",
+   "value": 2.55,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
