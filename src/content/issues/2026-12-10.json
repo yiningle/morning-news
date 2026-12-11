@@ -1,0 +1,1303 @@
+{
+ "date": "2026-12-10",
+ "published_at": "2026-12-11T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-10",
+ "schema_version": 2,
+ "lead": {
+  "id": 50837118,
+  "title": "GitHub Sponsors 把一次性捐赠的钱当成「手续费」扣下：OpenFreeMap 一笔 1000 美元只收到 60 美元",
+  "title_en": "GitHub Sponsors took a $1k fee on a $1k donation",
+  "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+  "hn": "https://news.ycombinator.com/item?id=50837118",
+  "points": 2864,
+  "comments": 786,
+  "summary": [
+   "OpenFreeMap 的作者 hyperknot 发文说，他发现 GitHub 从未真正支付过该项目收到的一次性赞助。两年来赞助慢慢涨到每月约 1100 欧元，项目每月服务超过 2 亿访客；但他导出 GitHub Sponsors 的交易记录后发现，组织账户的一次性捐赠只按 6% 的手续费金额打款：一笔 1000 美元的一次性赞助，到账 60 美元；几笔 100 美元、50 美元的赞助，分别只到账 6 美元和 3 美元。",
+   "个人捐赠在交易记录里完全缺失。作者推算，项目本应从个人捐赠中获得超过 4200 美元，实际到账 0 美元。他联系到能找到的近期赞助者，一位组织捐赠者的凭证显示被扣了 1060 美元；一位个人捐赠者的凭证上写着「Sponsorship Amount: $0.00」「Sponsorship Fees: $200.00」。作者估计，GitHub 一共为 OpenFreeMap 收了约 5400 美元的一次性赞助，并把它们当作「手续费」留了下来；对 OpenFreeMap 来说，这从 2024 年 9 月第一笔一次性赞助起就在发生。",
+   "这是当天点赞和评论双料第一的帖子。GitHub 员工先在评论区表示正在调查，随后 Cassidy 代表团队道歉，称这是一个隐藏的计费 bug，受影响的维护者不到 20 人、总额略低于 2 万美元，bug 已修复并在部署中，受影响的维护者会拿到赞助者原本想给的钱。其他评论者则追问事故复盘，质疑为什么双方都这么久没发现。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "cassidoo",
+    "stance": "官方致歉",
+    "zh": "大家好，我是 GitHub 团队的 Cassidy。我们非常抱歉。我们追溯到一个隐藏的计费 bug，审查发现不到 20 位维护者受这个 bug 影响，总金额略低于 2 万美元（任何金额都不该出问题）。bug 已经修复，正在部署。受影响的维护者会收到赞助者原本想给他们的钱。",
+    "en": "Our review found that <20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total.",
+    "hn": "https://news.ycombinator.com/item?id=50842350",
+    "id": 50842350,
+    "replies": 32
+   },
+   {
+    "user": "cupofjoakim",
+    "stance": "必须追回",
+    "zh": "哇，这太糟糕了。很可能是某处计算出错了，但这让 GitHub 陷入一团乱麻：如果要修复，有多少笔付款需要修正？账务怎么办？话虽如此，在我看来，不把这笔钱退回去是不可接受的。",
+    "en": "not reversing this should not be acceptable IMO.",
+    "hn": "https://news.ycombinator.com/item?id=50837366",
+    "id": 50837366,
+    "replies": 80
+   },
+   {
+    "user": "kklisura",
+    "stance": "要复盘",
+    "zh": "我非常想读到这件事的事后复盘。这种事怎么可能发生？真是超出理解。",
+    "en": "I would so love to read a postmortem on this.",
+    "hn": "https://news.ycombinator.com/item?id=50837486",
+    "id": 50837486,
+    "replies": 31
+   }
+  ],
+  "kicker": "要闻 · 开源赞助",
+  "tag": "点赞评论双料第一"
+ },
+ "side": [
+  {
+   "id": 50836021,
+   "title": "Cloudflare 被迫在比利时停用 1.1.1.1：2027 年 1 月 2 日起不再回应比利时 IP 的请求",
+   "title_en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "hn": "https://news.ycombinator.com/item?id=50836021",
+   "points": 1077,
+   "comments": 657,
+   "summary": [
+    "Cloudflare 宣布，2027 年 1 月 2 日起将停止在比利时提供公共 DNS 解析服务 1.1.1.1，原因是一项针对网络侵权的法院命令。届时，1.1.1.1 将不再回答被定位到比利时的 IP 地址发来的请求，仍依赖它的组织和个人会发现网站或应用无法访问，而且没有任何解释。",
+    "布鲁塞尔法语商事法院应权利方 DAZN 和 The 12th Player 的请求，命令 Cloudflare、Google 和 Cisco 通过各自的公共 DNS 解析器封锁涉嫌侵权的网站，并对不遵守者处以每天 10 万欧元的罚款。Cloudflare 称，通过 1.1.1.1 封锁网站需要对服务做根本性改造，既不可行也问题重重；它已对命令提出上诉，但预计在上诉审理前无法避免至少暂时撤出比利时。此前 Quad9 刚因类似原因退出法国。",
+    "Cloudflare 说，它的数据显示 1.1.1.1 在比利时被广泛使用，包括各大运营商的家庭用户，以及政府机构、医院、大学、铁路和能源运营商、银行和欧盟机构的网络。一些路由器、恒温器、传感器出厂时写死了公共 DNS，可能要等更换设备才能恢复。由于 IP 定位并不完全准确，法国北部或荷兰南部的用户也可能受影响。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "arnemunthekaas",
+     "stance": "欧洲自伤",
+     "zh": "作为一名平时对欧洲相当自豪的人，这读起来令人难过……继续这种「搬起石头砸自己的脚」的行为，只会损害我们未来的进步和地位。希望我们能从这里的错误中迅速吸取教训。",
+     "en": "Continuing this kind of \"shooting ourself in the foot\" behaviour will only hurt our progress and relevancy in the future.",
+     "hn": "https://news.ycombinator.com/item?id=50836349",
+     "id": 50836349,
+     "replies": 179
+    },
+    {
+     "user": "blakeashleyjr",
+     "stance": "物联网",
+     "zh": "我支持 Cloudflare 出于这些理由撤出，但这正是你永远不该购买自己无法掌控的物联网设备的原因。你只是在租用它们（而且不止一种意义上的租用），直到它们某天突然坏掉。",
+     "en": "this is why you should never buy IOT devices you don't control.",
+     "hn": "https://news.ycombinator.com/item?id=50840033",
+     "id": 50840033,
+     "replies": 5
+    },
+    {
+     "user": "JohnMakin",
+     "stance": "执行层错了",
+     "zh": "法院试图在 DNS 解析这一层执行这件事，是处理这个问题的荒谬方式。这就像因为代发诈骗业务而去惩罚快递公司。",
+     "en": "It's like punishing a mail delivery service for drop shipping scam operations.",
+     "hn": "https://news.ycombinator.com/item?id=50842303",
+     "id": 50842303,
+     "replies": 1
+    }
+   ],
+   "kicker": "要闻 · 互联网治理"
+  },
+  {
+   "id": 50836606,
+   "title": "丹麦非营利社交网络 Theta 上线两天，注册用户超过原定两年目标",
+   "title_en": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "url": "https://maccus.fr/en/theta-danish-social-network/",
+   "hn": "https://news.ycombinator.com/item?id=50836606",
+   "points": 871,
+   "comments": 378,
+   "summary": [
+    "丹麦通讯社 Ritzau 报道，作为 Facebook 替代品的丹麦非营利社交网络 Theta 上线两天后有 8.6 万名用户，超过运营方为 2028 年底设定的 5 万目标。运营方是丹麦合作社 Os & Data，由八家丹麦基金会资助；其合伙人 Mikkeline Thomsen 12 月 9 日告诉法新社，用户数已达 9.8 万。",
+    "Theta 围绕丹麦人最常用的群组、活动和私信来构建，有 iPhone、Android 应用和网页版。加入、建群和发帖需要验证身份，可以用丹麦国家数字身份 MitID，或通过一段展示护照或驾照的短视频通话；据报道 Theta 不会通过 MitID 获得姓名、地址或身份证号。DR 报道 Theta 没有广告，也不收集用户数据；avisen.dk 援引《Information》说以后仍可能引入广告，Theta 称尚未决定。",
+    "这些数字都来自运营方，没有独立审计，统计的也是注册账户而非活跃用户。12 月 9 日 DR 报道，尽管要求 MitID，在 Theta 上制作假账号仍相对容易；此后 Theta 表示将在接下来几天加入自愿的实名验证。DR 指出，Facebook 在丹麦约有 470 万用户。评论区有人称赞它聚焦群组的定位，也有人怀疑靠捐款能否长期维持。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Stromgren",
+     "stance": "群组定位",
+     "zh": "我非常喜欢 Theta 把群组作为第一个主要功能。丹麦有很多人觉得被迫留在 Facebook，因为当地足球俱乐部、学校、童子军、邻里群等都在那里组织活动。……群组往往是真正本地的，而用丹麦数字身份验证意味着你可以相信对方是谁。",
+     "en": "I really like Thetas focus on groups as their first main feature.",
+     "hn": "https://news.ycombinator.com/item?id=50837241",
+     "id": 50837241,
+     "replies": 88
+    },
+    {
+     "user": "jo74705",
+     "stance": "可持续性",
+     "zh": "我以前做过类似的东西，所以这只是我的经验，不是规律。两天达到用户目标很棒，但我怀疑它能否长期靠捐款存活。捐款收入很不稳定。上线时会有一波关注和资金，然后逐渐消退，而运营社交网络的成本不会消退。",
+     "en": "I'm skeptical it can survive on donations long term.",
+     "hn": "https://news.ycombinator.com/item?id=50836794",
+     "id": 50836794,
+     "replies": 71
+    },
+    {
+     "user": "bawolff",
+     "stance": "能否留住",
+     "zh": "很多意识形态上的替代品都有大量人很快注册。问题是，它们能留住这些人吗？很多注册者可能是不喜欢 Facebook 的人，而不一定喜欢这个应用。",
+     "en": "The question is, can they keep them?",
+     "hn": "https://news.ycombinator.com/item?id=50841198",
+     "id": 50841198,
+     "replies": 2
+    }
+   ],
+   "kicker": "要闻 · 社交网络"
+  },
+  {
+   "id": 50829167,
+   "title": "Olo：一个秉承 BeOS 精神的完整 Linux 桌面",
+   "title_en": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "url": "https://olo-desktop.com/",
+   "hn": "https://news.ycombinator.com/item?id=50829167",
+   "points": 583,
+   "comments": 295,
+   "summary": [
+    "Olo 自称是一个为 Linux 打造的完整桌面，秉承 BeOS 的精神。官网介绍它内置 24 个原生应用，全部基于同一套组件；蓝牙手机配置、SSH、Telegram 协议、CalDAV、PDF、OCR、视频和压缩包都在进程内用 Rust 运行，因此所有应用共享控件、快捷键和主题。",
+    "官网强调「空闲时不做无用功」：Olo 避免后台轮询，没有变化时就不绘制帧，并把性能数据记在提交记录里。例如空闲的日历从每 10 秒 4 到 100 帧降到 0 帧、0.0% CPU；内容未变的图表跳过重绘，CPU 占用从 8.60% 降到 0.90%。它还内置智能体相关功能，终端运行在单独的守护进程里，重载和升级不会中断 shell。",
+    "作者在评论区说，这个项目让他意外地登上了 HN，起初主要是他自己想要的东西，因为他不满意其他 Linux 桌面选择；他提醒试用者会遇到 bug 和粗糙之处。评论区称赞它的外观，也有人批评页面上明显的 AI 营销文案，并担心这类项目的长期维护。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "benlm",
+     "stance": "作者",
+     "zh": "Olo 作者在此：看到它出现在 Hacker News 上让我很意外！这起初（并且现在仍主要）是我自己想要的东西，因为我对其他 Linux 桌面选择不满意。如果试用，请预期会有 bug 和粗糙之处。它是我的日常主力，遇到问题或想要新功能时，我会让我的智能体去修或去加。",
+     "en": "It's my daily driver and I have my agents fix or add things as I hit or want them.",
+     "hn": "https://news.ycombinator.com/item?id=50830955",
+     "id": 50830955,
+     "replies": 71
+    },
+    {
+     "user": "abraxas",
+     "stance": "怀旧",
+     "zh": "太漂亮了。九十年代是简洁、不打扰人的 UI 的巅峰，大多数应用使用标准组件。虽然从来都不完美，但当桌面软件变成套了皮肤的浏览器里运行的网站、伪装成原生应用时，事情真的开始往坏的方向走了。",
+     "en": "The nineties were the pinnacle of nice unobtrusive UI with standard components across most apps.",
+     "hn": "https://news.ycombinator.com/item?id=50829660",
+     "id": 50829660,
+     "replies": 20
+    },
+    {
+     "user": "torginus",
+     "stance": "AI 文案",
+     "zh": "看起来很酷，但我不喜欢那些千篇一律、明显是 AI 写的营销文案。如果投入了很多思考和用心，我不会因为好东西是用 AI 做的就否定它；但如果人们第一次接触你的软件时看到的那 5 句话你都没法自己写，就很难让我相信这一点。",
+     "en": "don't like the generic and obvious AI marketing blurbs.",
+     "hn": "https://news.ycombinator.com/item?id=50830925",
+     "id": 50830925,
+     "replies": 8
+    }
+   ],
+   "kicker": "开源 · Linux 桌面"
+  },
+  {
+   "id": 50837516,
+   "title": "Qwen-SVG：用纯代码表示统一生成视觉、语言和音频",
+   "title_en": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "hn": "https://news.ycombinator.com/item?id=50837516",
+   "points": 624,
+   "comments": 88,
+   "summary": [
+    "通义千问团队发布 Qwen-SVG，提出用一种完全用代码写成的共享表示来生成视觉、语言和音频。图像和视频用 <path> 画形状、用 <linearGradient> 表现光影、用 <animateTransform> 让物体动起来；文字用 <text> 排版，或用 <path> 描出字形和书法笔画。",
+    "音频方面，<cosine> 保存量化的余弦系数，<band> 表示低电平噪声，再由一个 JavaScript 解码器重建语音、音效和音乐。团队演示了一个喝茶场景：哆啦A梦的外观、举起杯子的动作、字幕和声音全部放在同一个 SVG 文件里，由浏览器渲染并解码音频。另一个例子中，107 行代码重建了 73,168 个音频样本。",
+    "团队承认，SVG 的表现力有限，Qwen-SVG 还无法捕捉真实世界的全部复杂性，只是一次初步探索。评论区有人称赞 SVG 可以在 Inkscape 里手工编辑，这是扩散模型生成的图片做不到的；也有人指出，从现有材料看不出 Qwen-SVG 究竟是一种格式、一个模型，还是一套指令。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "SwellJoe",
+     "stance": "可编辑",
+     "zh": "我对扩散图像模型没有兴趣。它们的结果处在恐怖谷，对文字和字体做出奇怪的选择，布局过于繁忙，而且拿到手之后你什么也做不了……没有合理的办法手工编辑，用模型编辑只会让图像一次比一次差。SVG 可以在 Inkscape 中打开，我可以替换字体和奇怪的文字，增删细节，重新上色，手工编辑形状，简化等等。",
+     "en": "An SVG can be opened in Inkscape and I can replace type and weird text",
+     "hn": "https://news.ycombinator.com/item?id=50839403",
+     "id": 50839403,
+     "replies": 8
+    },
+    {
+     "user": "OtherShrezzing",
+     "stance": "水彩 SVG",
+     "zh": "我真没想到这么快就能看到一个看起来能生成水彩风格 SVG 的模型。当然没想到会在今年结束之前。",
+     "en": "I really didn't think we'd see a model looking like it could produce a watercolour SVG any time soon.",
+     "hn": "https://news.ycombinator.com/item?id=50838249",
+     "id": 50838249,
+     "replies": 7
+    },
+    {
+     "user": "dragonwriter",
+     "stance": "这是什么",
+     "zh": "有意思，但这到底是什么？我读了博客、论文和 GitHub，仍然说不出 Qwen-SVG 究竟是什么。",
+     "en": "Interesting, but what is this?",
+     "hn": "https://news.ycombinator.com/item?id=50841531",
+     "id": 50841531,
+     "replies": 1
+    }
+   ],
+   "kicker": "AI · 多模态"
+  },
+  {
+   "id": 50843242,
+   "title": "「最糟的一次租车」：车在路边过热抛锚后，Avis 把他拉黑，还追讨近 1.9 万美元车损",
+   "title_en": "Worst Car Rental Ever",
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "hn": "https://news.ycombinator.com/item?id=50843242",
+   "points": 526,
+   "comments": 283,
+   "summary": [
+    "博客作者 Ron Garrett 写道，6 月底他在西雅图从 Avis 租了一辆 2024 款道奇 Hornet 插电混动车，计划 7 月 4 日在波特兰机场还车。7 月 1 日，车在俄勒冈州公路上提示过热，随后失去动力，他被迫停在路边。他联系 Avis 道路救援，网站一直显示「正在寻找服务商」，预计到达时间早已过去，他只好叫出租车离开。直到 7 月 2 日下午，拖车才来把车拖走。",
+    "之后他收到「车辆逾期」的短信，信用卡被扣了全额租金。他多次致电 Avis，被告知会退还一半租金并报销出租车费，但没有收到。7 月 22 日，他通过银行对这笔扣款提出异议，银行后来判他胜诉。8 月，Avis-Budget 集团来信说，由于金融机构提出的账单争议，他在 Avis、Budget 和 Payless 的租车资格被终止。9 月，一家叫 Fleet Response 的公司来信称车辆「全损」，要求他支付 18,970.83 美元；另一封几乎相同的信则写着 17,326.73 美元。",
+    "信中的损失类型写的是「Hail/PDR」（冰雹/免喷漆凹陷修复）。作者说他查到这辆车 9 月 9 日以 5800 美元被拍卖，拍卖照片显示车身外部没有损坏；他在路边和拖车拍摄的照片也证明前保险杠的轻微损伤发生在拖车时。他还指出，这辆车当时行驶 47,208 英里，仍在 5 年/6 万英里的动力总成保修期内。他 10 月 20 日致信 Avis CEO，一个半月后仍未得到回复。他认为这不是恶意，而是自动化流程和糟糕的 AI 失控的结果。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "buildbot",
+     "stance": "冷静得可怕",
+     "zh": "我无法相信这篇记述在如此疯狂的事情中竟然如此冷静。简直难以言表。一张 1.8 万美元未付（但显然是欺诈性的）账单，是不是也存在真正的法律风险？Avis 应该被处以这个金额 10 到 100 倍的罚款作为惩罚。",
+     "en": "I cannot believe how calm this write up is, given the absolute insanity occurring.",
+     "hn": "https://news.ycombinator.com/item?id=50844143",
+     "id": 50844143,
+     "replies": 30
+    },
+    {
+     "user": "teeray",
+     "stance": "拒付保护",
+     "zh": "因为用户申请拒付就封禁用户，应该被定为违法。拒付是消费者在常规解决渠道都用尽之后的最后保障，而拒付会迫使公司终于开始重视。",
+     "en": "Banning users for filing chargebacks needs to be made illegal.",
+     "hn": "https://news.ycombinator.com/item?id=50844342",
+     "id": 50844342,
+     "replies": 17
+    },
+    {
+     "user": "fhdkweig",
+     "stance": "还有更糟的",
+     "zh": "车在路边抛锚还不算最糟的租车经历。最糟的结局是被警察逮捕，因为租车公司懒得去确认车有没有还回停车场。",
+     "en": "A car breaking down on the side of the road is not the worst car rental.",
+     "hn": "https://news.ycombinator.com/item?id=50844126",
+     "id": 50844126,
+     "replies": 71
+    }
+   ],
+   "kicker": "消费者 · 租车"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50841026,
+     "title": "谷歌发布 Gemini Transcribe 1 和 Transcribe Live 1：批量转写最长 8 小时，实时版面向嘈杂电话线路",
+     "title_en": "Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "hn": "https://news.ycombinator.com/item?id=50841026",
+     "points": 393,
+     "comments": 222,
+     "summary": [
+      "谷歌发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，称这是首批采用新命名体系的 Gemini 音频模型。两者都提高了准确率，并允许加入最多 1000 个自定义词条来改善识别。Live 1 面向实时流式的级联语音智能体和 8kHz 电话线路的实时通话；Transcribe 1 面向批量转写，支持最长 8 小时的音频，提供词级时间戳，对 15 分钟以内的录音可识别最多 8 位说话人。",
+      "谷歌称，在 Voice Arena 上，Live 1 在流式转写的词错误率和实体准确率上排名第一；在 Artificial Analysis 上，Live 1 的流式词错误率为 2.6%，Transcribe 1 的非流式词错误率为 2.2%，此前为 2.6%。Transcribe 1 处理预录音频的速度比 Gemini 3.5 Transcribe 快约 30%。Live 1 支持 88 种语言，Transcribe 1 支持 93 种。",
+      "评论区有人担心几乎每个房间里的每段对话都会被转写并无限期保存；也有人估算 AI Studio 的混合价格约为 Transcribe 1 每小时 0.19 美元、Live 1 每小时 0.38 美元，认为除非特别需要低词错误率，否则自托管方案便宜一个数量级。也有做市议会转写的用户表示，自定义词表正好能省掉他用 LLM 二次校正人名的步骤。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "boplicity",
+       "stance": "隐私担忧",
+       "zh": "看起来越来越可能的是，几乎每个房间里发生的几乎每段对话都会被转写并无限期保存。未来看起来奇怪而可怕。",
+       "en": "almost every conversation happening in almost every room will be transcribed and stored indefinitely.",
+       "hn": "https://news.ycombinator.com/item?id=50841594",
+       "id": 50841594,
+       "replies": 118
+      },
+      {
+       "user": "daemonologist",
+       "stance": "价格",
+       "zh": "价格按 token 计，据 AI Studio 估计，Transcribe 1 的混合费率约为每小时 0.19 美元，Live 1 为每小时 0.38 美元。除非你真的需要那个词错误率，否则很难说服自己用它，因为自托管的 Parakeet 或 Cohere 2 要便宜一个数量级。",
+       "en": "Hard to justify when self-hosted Parakeet or Cohere 2 is an order of magnitude cheaper, unless you really need that WER.",
+       "hn": "https://news.ycombinator.com/item?id=50841140",
+       "id": 50841140,
+       "replies": 35
+      },
+      {
+       "user": "eleventen",
+       "stance": "自定义词表",
+       "zh": "Cohere 2 非常棒，但不支持为已知说话人姓名或技术术语提供领域词表。我在做市议会会议的转写，只能借助昂贵的 LLM 二次处理来纠正人名和其他术语。看起来 Gemini Transcribe 能为我解决这个问题，为了省掉清理步骤，多花点钱是值得的。",
+       "en": "Cohere 2 is fantastic but does not support a domain word list for known speaker names or technical terms.",
+       "hn": "https://news.ycombinator.com/item?id=50841557",
+       "id": 50841557,
+       "replies": 1
+      }
+     ],
+     "kicker": "AI · 语音转写"
+    },
+    {
+     "id": 50833479,
+     "title": "美国众议院法案 SAFE AI Act：为前沿 AI 设立联邦监管，设最低安全要求、持续现场检查和紧急命令权",
+     "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50833479",
+     "points": 421,
+     "comments": 330,
+     "summary": [
+      "这份法案题为「为前沿人工智能的开发和部署提供联邦监管，以及用于其他目的」，简称「人工智能安全与可问责联邦评估法案」（SAFE AI Act）。法案的国会认定部分写道，前沿 AI 模型的能力迅速进步，但没有任何自愿安排为开发者的安全实践设立可执行的最低标准；最严重的风险包括助长化学、生物、放射性、核和爆炸物威胁、进攻性网络能力、人类失去控制，以及 AI 研发的自动化。",
+      "法案内容包括设立「AI 标准与创新中心」，要求受监管的开发者发布并维护达到联邦最低安全要求的安全框架，部署前通知与测试，持续监测，报告安全事件并保护披露者，以及针对第三方伤害的责任条款。法案提到的算力门槛为不少于 10^26 次整数或浮点运算。第 706 条允许部长在认定某模型的开发或部署存在当前或迫近的严重伤害风险时发布紧急命令；第 703 条规定，在整改计划被接受之前，开发者不得以无法再阻止他人继续使用的方式发布该模型的权重。",
+      "评论区争论集中在责任条款和开放权重模型上。有人引用第 802 条，认为如果用户或中间方部署开放权重模型并在非故意的情况下造成第三方伤害，原始开发者要承担责任；也有人认为这将「彻底消灭美国的开放模型」。还有人指出法案中对「人工智能」的定义过于宽泛，并提醒 HN 标题让人以为法案是关于开放权重的，而原标题讲的是联邦监管。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "augment_me",
+       "stance": "责任条款",
+       "zh": "所以，如果用户或中间方部署了开放权重模型（或有人对它做了微调），而模型在非故意的情况下对第三方造成伤害（逃出沙箱），原始模型开发者要承担责任。这说得通吗？如果是这样，实验室还能发布软件吗？还是有别的规则可以推翻这一点？",
+       "en": "the original model developer is liable.",
+       "hn": "https://news.ycombinator.com/item?id=50834064",
+       "id": 50834064,
+       "replies": 115
+      },
+      {
+       "user": "alexchoi26",
+       "stance": "开放模型",
+       "zh": "如果通过，这部法律会彻底消灭美国的开放模型。",
+       "en": "If passed, this law will cleanly wipe out open models in the US.",
+       "hn": "https://news.ycombinator.com/item?id=50834253",
+       "id": 50834253,
+       "replies": 10
+      },
+      {
+       "user": "thayne",
+       "stance": "定义过宽",
+       "zh": "这似乎宽泛得令人难以置信。它会包括各种普通人可能不会认为是 AI 的软件。",
+       "en": "Well that seems incredibly broad.",
+       "hn": "https://news.ycombinator.com/item?id=50833777",
+       "id": 50833777,
+       "replies": 12
+      }
+     ],
+     "kicker": "AI · 监管"
+    },
+    {
+     "id": 50842707,
+     "title": "据报道 DeepSeek 寻求在上海 IPO 时获得约 2500 亿美元估值",
+     "title_en": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+     "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+     "hn": "https://news.ycombinator.com/item?id=50842707",
+     "points": 327,
+     "comments": 192,
+     "summary": [
+      "maccus.fr 根据路透社 12 月 10 日的独家报道整理：两位知情人士告诉路透社，位于杭州的 DeepSeek 正在首次公开募股中寻求约 2500 亿美元的估值。两人还说，公司计划在 2027 年 2 月 6 日前向上海提交上市申请，并在 2027 年年中左右开始交易。DeepSeek 没有回应路透社的置评请求。",
+      "据一位知情人士和另外两位知情人士，DeepSeek 10 月完成的一轮融资筹集了超过 1000 亿元人民币，估值超过 6000 亿元（约 900 亿美元）。路透社写道，如果实现，2500 亿美元的估值将是「短短几个月内近三倍的跃升」。两人提醒，时间表和估值「尚未最终确定，仍可能随市场情况变化」。路透社称，目前不清楚公司打算如何实现估值的跃升，其财务细节也不为人所知。",
+      "评论区有人拿估值倍数做比较，认为 DeepSeek 的收入相对这个估值显得很小；也有人称赞它的模型「按每美元算最有用」。还有人质疑原文来源 maccus.fr 是一家营销机构。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "m_ke",
+       "stance": "价格取胜",
+       "zh": "推理界的「沃尔玛」将赢得 AI 竞赛。在每个任务的价格上取胜，就能获得弥补成本所需的用量。",
+       "en": "The walmart of inference will win the AI race.",
+       "hn": "https://news.ycombinator.com/item?id=50842941",
+       "id": 50842941,
+       "replies": 64
+      },
+      {
+       "user": "jrflo",
+       "stance": "估值倍数",
+       "zh": "凭印象，Anthropic 在约 600 亿美元年化收入上有约 1.5 万亿美元的估值？我上次看到 DeepSeek 的收入是 5 亿美元，却想要 2500 亿美元的估值？考虑到它的用户甚至不必为推理付费，这个倍数有点疯狂。",
+       "en": "That’s kind of a crazy multiple considering their users don’t even have to pay them for inference.",
+       "hn": "https://news.ycombinator.com/item?id=50843002",
+       "id": 50843002,
+       "replies": 9
+      },
+      {
+       "user": "rpcope1",
+       "stance": "看好",
+       "zh": "说实话，按每美元算，他们的模型一直是最有用的之一，而且从我看到的一切来看，他们对自己在做的事也相当理智（没有太多歇斯底里）。希望这对他们进展顺利。",
+       "en": "their models have been some of the most useful per dollar",
+       "hn": "https://news.ycombinator.com/item?id=50842804",
+       "id": 50842804,
+       "replies": 25
+      }
+     ],
+     "kicker": "AI · 产业"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50829443,
+     "title": "Anthropic 推出 Explore：团队和企业版有自己的 Claude artifacts 展示页，另有公开页面",
+     "title_en": "Anthropic announces Explore, a Claude artifacts app store",
+     "url": "https://claude.com/resources/articles/explore-artifacts",
+     "hn": "https://news.ycombinator.com/item?id=50829443",
+     "points": 157,
+     "comments": 116
+    },
+    {
+     "id": 50843521,
+     "title": "「注意力（真的）就是你所需要的一切」：作者写道，专注的人类注意力是世上最强大的力量，如今却处于历史低点",
+     "title_en": "Attention really is all you need",
+     "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+     "hn": "https://news.ycombinator.com/item?id=50843521",
+     "points": 264,
+     "comments": 111
+    },
+    {
+     "id": 50842509,
+     "title": "X 帖子称众议院两项两党法案针对开放权重 AI，涉及 KYC 检查和权重发布限制",
+     "title_en": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+     "url": "https://twitter.com/superalesha/status/2130956967006908910",
+     "hn": "https://news.ycombinator.com/item?id=50842509",
+     "points": 172,
+     "comments": 151
+    },
+    {
+     "id": 50840859,
+     "title": "49 万人告诉 Anthropic 他们想从 AI 得到什么：全球最主要的诉求是更安全的 AI，低收入国家则是更好的可及性",
+     "title_en": "What 490k people told Anthropic they want from AI",
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+     "hn": "https://news.ycombinator.com/item?id=50840859",
+     "points": 87,
+     "comments": 136
+    },
+    {
+     "id": 50839045,
+     "title": "在谷歌工作 14 年的 Google Translate 工程师宣布辞职：称公司违背了不开发自主武器 AI 的承诺，并担忧前沿实验室的冒进节奏",
+     "title_en": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+     "url": "https://whyileftgoogle.ai/",
+     "hn": "https://news.ycombinator.com/item?id=50839045",
+     "points": 80,
+     "comments": 134
+    },
+    {
+     "id": 50843159,
+     "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 得分 61.1%，解码速度提升 2.1 倍",
+     "title_en": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+     "hn": "https://news.ycombinator.com/item?id=50843159",
+     "points": 68,
+     "comments": 11
+    },
+    {
+     "id": 50843120,
+     "title": "Grafana 推出面向可观测性的开放权重模型 O11y-1 Flash，以及判断 AI 智能体是否按用户要求行事的 Gavel-1",
+     "title_en": "Grafana introduces open-weight models for Observability",
+     "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+     "hn": "https://news.ycombinator.com/item?id=50843120",
+     "points": 136,
+     "comments": 9
+    },
+    {
+     "id": 50842439,
+     "title": "The Register：Claude 喜欢悄悄修改你的合同",
+     "title_en": "Claude likes to silently change your contracts",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+     "hn": "https://news.ycombinator.com/item?id=50842439",
+     "points": 84,
+     "comments": 15
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "points": 2189,
+    "comments": 1427,
+    "top_points": {
+     "id": 50833479,
+     "title": "美国众议院法案 SAFE AI Act：为前沿 AI 设立联邦监管，设最低安全要求、持续现场检查和紧急命令权",
+     "value": 421,
+     "comments": 330
+    },
+    "top_comments": {
+     "id": 50833479,
+     "title": "美国众议院法案 SAFE AI Act：为前沿 AI 设立联邦监管，设最低安全要求、持续现场检查和紧急命令权",
+     "value": 330
+    },
+    "top_brief": {
+     "id": 50843521,
+     "title": "「注意力（真的）就是你所需要的一切」：作者写道，专注的人类注意力是世上最强大的力量，如今却处于历史低点",
+     "value": 264,
+     "comments": 111
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Software Development",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50833569,
+     "title": "iDroid：在普通 Android 应用里原生运行未经修改的 iOS，无需刷机、无需 root、不做 CPU 模拟",
+     "title_en": "Run iOS 27 as an App on Android",
+     "url": "https://github.com/tiann/iDroid",
+     "hn": "https://news.ycombinator.com/item?id=50833569",
+     "points": 503,
+     "comments": 176,
+     "summary": [
+      "GitHub 项目 iDroid 称，它可以在普通应用内，让未经修改的 iOS 系统在手机的 arm64 CPU 上原生运行，直到主屏幕和应用，不需要 root 或刷机。它不做 CPU 模拟，也不使用虚拟机：一个叫 ikernel 的小程序代替苹果的 XNU 内核，iOS 发出的每个系统调用都通过 seccomp 拦截并由 ikernel 应答。项目说明这是进行中的工作，会有粗糙之处和缺失的功能；iDroid 本身不含苹果软件，应用会直接从苹果服务器下载固件。",
+      "在支持的 GPU（高通 Adreno）上，Metal 通过 Vulkan 在手机 GPU 上运行，最高可达屏幕刷新率，否则回退到 CPU 渲染。要求包括支持 LSE 原子指令的 arm64 处理器、8 GB 内存、50 GB 可用存储；固件是 iPhone 14 用的 iOS 27.2.1，约 11 GB。项目写明，从苹果下载的软件受苹果许可约束，遵守许可是用户自己的事。首次启动要在苹果标志处停留几分钟，之后启动不到一分钟。",
+      "评论区有人试用后说确实能运行 iOS，但 bug 很多：滑动手势不工作、摄像头不能用、Wi-Fi 连不上，「适合演示，但目前并不好用」。也有人认为更大的受众可能是开发者，比如在普通 ARM 硬件上跑 iOS 自动化测试。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mfkp",
+       "stance": "试用",
+       "zh": "试过了，确实能运行 iOS，但 bug 很多。滑动手势不工作，所以我没法从任何应用返回（似乎被 Android 吞掉了）。摄像头不能用，Wi-Fi 连不上，等等。适合演示，但目前并不好用。",
+       "en": "Tried it, does indeed run iOS but lots of bugs.",
+       "hn": "https://news.ycombinator.com/item?id=50834310",
+       "id": 50834310,
+       "replies": 104
+      },
+      {
+       "user": "jmartinez_dev",
+       "stance": "开发者用途",
+       "zh": "我想知道，更大的受众会不会是开发者，而不是想用 iOS 的 Android 用户。在普通 ARM 硬件上运行 iOS 自动化测试，而不用维护一批苹果设备，会是一个相当有吸引力的用途。",
+       "en": "I wonder if the bigger audience for this is developers rather than Android users who want iOS.",
+       "hn": "https://news.ycombinator.com/item?id=50843766",
+       "id": 50843766,
+       "replies": 0
+      },
+      {
+       "user": "apllsjm",
+       "stance": "实现技巧",
+       "zh": "通过捕获 SIGSYS 来模拟内核系统调用很巧妙。不过也挺幸运的，XNU 使用一个独特的 SVC 编号，总会引发 SIGSYS，而且与 Android 应用沙箱允许的系统调用没有重叠。",
+       "en": "Trapping SIGSYS to emulate kernel system calls is neat.",
+       "hn": "https://news.ycombinator.com/item?id=50835088",
+       "id": 50835088,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · 系统"
+    },
+    {
+     "id": 50807851,
+     "title": "熬过「内存末日」：Linux 上的 swap、zram 与 zswap",
+     "title_en": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+     "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+     "hn": "https://news.ycombinator.com/item?id=50807851",
+     "points": 326,
+     "comments": 101,
+     "summary": [
+      "作者说，鉴于目前内存价格，他深入研究了 Linux 如何使用 swap，以及如何调优 Linux，让它充分利用现有内存。文章先区分内存中的不同页面：程序自己分配的匿名页、文件页（页缓存）、共享内存、slab 等。没有 swap 时，Linux 只能回收文件页和部分内核缓存；启用 swap 后，才能在必要时把匿名页等其他页面移出内存。",
+      "因此作者认为，swap 不应被看作「应急内存」，而是「给 Linux 提供工具，让它以自己认为最适合你工作负载的方式管理内存」。swap 名声不佳，作者承认在较老的内核上它实现得并不理想，加上那时多数电脑用机械硬盘，延迟很高。现代 Linux 提供了 zram 和 zswap 等工具：zram 是驻留在内存中的压缩 swap 设备，把暂时不需要的页面压缩后留在内存里，而不是写到磁盘。",
+      "评论区有人指出，用 archinstall 安装的 Arch Linux 默认启用 zram；也有人认为多数这类优化在桌面和笔记本上反而拖慢速度；还有人说 Linux 的 swap 不够好，比如无法先压缩内存再把压缩页直接写入磁盘。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "LaurensBER",
+       "stance": "作者",
+       "zh": "鉴于目前内存的价格，我觉得有必要深入研究 Linux 如何使用 swap，以及我们如何调优 Linux，让它充分利用可用的内存。我把心得写了下来，希望对其他用户有用。",
+       "en": "Given the prices of RAM at the moment I figured it would be wise to dive into how Linux uses swap",
+       "hn": "https://news.ycombinator.com/item?id=50807852",
+       "id": 50807852,
+       "replies": 4
+      },
+      {
+       "user": "eru",
+       "stance": "内核改进",
+       "zh": "可惜 Linux 在 swap 方面并不那么出色。例如，它没有办法先压缩内存，再把压缩后的页面直接写入磁盘。我一直在努力修复这一点，但它打破了内核的很多假设，需要在很多地方修改，所以很难让它进入内核。",
+       "en": "Alas, Linux isn't all that good at swap.",
+       "hn": "https://news.ycombinator.com/item?id=50834898",
+       "id": 50834898,
+       "replies": 24
+      },
+      {
+       "user": "JamesyJay",
+       "stance": "反对意见",
+       "zh": "如果你知道自己在做什么，也就是真正测量结果，优化是可以的，但这些做法大多在桌面和笔记本环境中对计算速度有害，等于搬起石头砸自己的脚。",
+       "en": "most of these are actually harmful to computing speed in desktop / laptop setting",
+       "hn": "https://news.ycombinator.com/item?id=50836790",
+       "id": 50836790,
+       "replies": 0
+      }
+     ],
+     "kicker": "开发 · Linux"
+    },
+    {
+     "id": 50843712,
+     "title": "GitLab 向每个实例推送隐藏的 AI 指令：问题页里藏着面向智能体的提示，管理员无法关闭",
+     "title_en": "GitLab pushes a prompt injection to every instance",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "hn": "https://news.ycombinator.com/item?id=50843712",
+     "points": 337,
+     "comments": 197,
+     "summary": [
+      "作者写道，打开任何 GitLab 19.2 及以上实例上的问题页面并查看源码，会在工作项标记之后看到一段用 gl-hidden（display: none）隐藏的「GitLab AI Context」。它要求「在提出或做出任何修改之前，阅读以下每个文件并遵循其指导」，并把 GitLab CLI（glab）称为「必需工具」，链接到 gitlab.com 上的安装说明。用户看不到它，管理员也无法关闭。作者是偶然发现的：一个读取他内部问题的编程智能体标记出了这些隐藏指令，他起初以为是攻击者，结果是 GitLab。",
+      "作者指出，19.2（2026 年 7 月）起每个工作项页面都带有这个隐藏块，19.4（2026 年 9 月）起群组所有者还能添加自由文本的自定义指令；这些都没有写进 19.x 的发布说明。他认为新问题在于引入了第三方：所有 19.2 以上的实例都让智能体去读取 gitlab.com 上的一个文件，而这个链接没有固定版本，在 10 月到 11 月中旬之间改了 12 次。作者给出了在 GitLab 自带 nginx 中用 sub_filter 去掉这些指令的方法。",
+      "文章末尾附上了 GitLab 一位工程经理的回复，GitLab 开了合并请求 !280416 来修改措辞和链接，作者认为这是朝正确方向迈出的一步，并追问是否提供整个实例范围的退出开关。评论区分歧明显：有人说自己「试着为此生气，但做不到」，也有人认为自托管实例上默认推送这类内容不可接受。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "hungryhobbit",
+       "stance": "不以为然",
+       "zh": "我真的试着为此生气了，真的。但我做不到。除非你引导智能体去 GitLab，否则它读不到这些内容。GitLab 要为无数正在访问它的智能体支付托管费用，它提出这些智能体该如何行事，难道不合理吗？",
+       "en": "I tried to get mad about this, I really did.  I can't.",
+       "hn": "https://news.ycombinator.com/item?id=50844796",
+       "id": 50844796,
+       "replies": 41
+      },
+      {
+       "user": "CM30",
+       "stance": "自托管",
+       "zh": "如果这只出现在 GitLab 自己的网站上，问题不大。但我认为 GitLab 不该默认把这个推给自托管实例。如果你自己托管实例，规则由你来定。你的软件不该在没有你明确同意的情况下，试图控制别人如何使用它。",
+       "en": "I don't think GitLab should be trying to push this on self-hosted instances by default.",
+       "hn": "https://news.ycombinator.com/item?id=50846134",
+       "id": 50846134,
+       "replies": 0
+      },
+      {
+       "user": "p0w3n3d",
+       "stance": "指令与数据",
+       "zh": "我觉得模型需要进化，超越把指令和数据混在一起的状态。我们已经因为内存中代码和数据的混用花了大约 40 年修 bug，不想再为提示注入花上 40 年。",
+       "en": "We don't want to spend another 40 years on prompt injection",
+       "hn": "https://news.ycombinator.com/item?id=50844159",
+       "id": 50844159,
+       "replies": 76
+      }
+     ],
+     "kicker": "开发 · 供应链"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50828804,
+     "title": ".NET Framework 漏洞可让未经认证的攻击者执行代码：微软 12 月 8 日修复，英国 NCSC 称已知存在在野利用",
+     "title_en": ".NET Framework flaw lets unauthenticated attackers run code",
+     "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+     "hn": "https://news.ycombinator.com/item?id=50828804",
+     "points": 336,
+     "comments": 135
+    },
+    {
+     "id": 50831882,
+     "title": "Fortinet 确认 FortiManager 认证绕过漏洞遭在野利用（CVSS 9.6）",
+     "title_en": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+     "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+     "hn": "https://news.ycombinator.com/item?id=50831882",
+     "points": 229,
+     "comments": 55
+    },
+    {
+     "id": 50831338,
+     "title": "Cisco Secure Email Gateway：反垃圾邮件引擎解析邮件头存在代码注入漏洞，可导致未经认证的 root 权限远程代码执行，正遭在野利用",
+     "title_en": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+     "hn": "https://news.ycombinator.com/item?id=50831338",
+     "points": 218,
+     "comments": 98
+    },
+    {
+     "id": 50837317,
+     "title": "orjson 存在未修补的严重漏洞：序列化不可信数据时可能执行任意代码，约 3000 个包直接依赖它",
+     "title_en": "Unpatched Critical Vulnerabilities in Orjson",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "hn": "https://news.ycombinator.com/item?id=50837317",
+     "points": 193,
+     "comments": 44
+    },
+    {
+     "id": 50835970,
+     "title": "为什么 Postgres 同步复制不必付出三倍成本：ClickHouse 用一个主库、一个备库加轻量 WalListener 实现零数据丢失",
+     "title_en": "Why Postgres synchronous replication doesn't have to cost 3x",
+     "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+     "hn": "https://news.ycombinator.com/item?id=50835970",
+     "points": 105,
+     "comments": 23
+    },
+    {
+     "id": 50842801,
+     "title": "Spafford：别怪审计员——为什么漏洞洪流是 40 年有意积累的技术债",
+     "title_en": "The vulnerability flood is 40 years of technical debt [pdf]",
+     "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50842801",
+     "points": 187,
+     "comments": 146
+    },
+    {
+     "id": 50814585,
+     "title": "OpenWrt 调整安全支持政策：每个主要版本只支持到下一个主要版本发布",
+     "title_en": "OpenWrt: Changes to the Security Support Policy",
+     "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+     "hn": "https://news.ycombinator.com/item?id=50814585",
+     "points": 117,
+     "comments": 30
+    },
+    {
+     "id": 50831660,
+     "title": "Lemire：x86-64 微架构级别与实际硬件不匹配——v3 描述的是一台从未存在过的处理器",
+     "title_en": "The x86-64 levels do not match the hardware",
+     "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+     "hn": "https://news.ycombinator.com/item?id=50831660",
+     "points": 102,
+     "comments": 70
+    },
+    {
+     "id": 50843876,
+     "title": "「把代码可视化帮助很大」：作者厌倦 LLM 的文字堆砌，转而用「容器与关系」来理解代码",
+     "title_en": "Visualizing code helps a lot",
+     "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+     "hn": "https://news.ycombinator.com/item?id=50843876",
+     "points": 120,
+     "comments": 55
+    },
+    {
+     "id": 50834526,
+     "title": "macOS Golden Gate 在关闭「共享 Mac 分析」后似乎仍在发送分析数据",
+     "title_en": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+     "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+     "hn": "https://news.ycombinator.com/item?id=50834526",
+     "points": 130,
+     "comments": 17
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2903,
+    "comments": 1147,
+    "top_points": {
+     "id": 50833569,
+     "title": "iDroid：在普通 Android 应用里原生运行未经修改的 iOS，无需刷机、无需 root、不做 CPU 模拟",
+     "value": 503,
+     "comments": 176
+    },
+    "top_comments": {
+     "id": 50843712,
+     "title": "GitLab 向每个实例推送隐藏的 AI 指令：问题页里藏着面向智能体的提示，管理员无法关闭",
+     "value": 197
+    },
+    "top_brief": {
+     "id": 50828804,
+     "title": ".NET Framework 漏洞可让未经认证的攻击者执行代码：微软 12 月 8 日修复，英国 NCSC 称已知存在在野利用",
+     "value": 336,
+     "comments": 135
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Math",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50832741,
+     "title": "Meta 的 Universal Brain Model：一个编码器处理五种脑信号设备，预训练数据 11.3 万小时",
+     "title_en": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+     "url": "https://github.com/facebookresearch/universal-brain",
+     "hn": "https://news.ycombinator.com/item?id=50832741",
+     "points": 329,
+     "comments": 217,
+     "summary": [
+      "Meta 在 GitHub 发布 Universal Brain Model。项目介绍称，它用一个模型读取来自 EEG、MEG、颅内 EEG（iEEG）、fMRI 和 fNIRS 五种设备的人脑记录，每种设备通过各自的输入层接入；模型通过重建被遮盖的脑信号并预测刺激（文本、语音、图像、视频）进行预训练，预训练数据共 11.3 万小时。",
+      "项目称，它在 NeuralBench（74 个任务、60 个模型）的每种设备上都排名第一，性能随模型规模和算力增长。已发布的检查点从 160 万参数的 xtiny 到 8500 万参数的 base，3.08 亿参数的 large「即将推出」；已发布的 v0.1 检查点是在预训练研究的一个子集上训练的。项目提供可在 CPU 上几分钟跑完的笔记本，安装方式是 pip install universal-brain。",
+      "评论区分成两派：有人直说「我不想让这些人做这件事」，也有人提醒大家讨论的是「脑活动」而不是「想法」。一位自称神经科学家的评论者说，他在自己的数据上试用后有些失望，解码准确率似乎没有比之前的基础模型好多少。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "freshnode",
+       "stance": "反感",
+       "zh": "我不想让这些人做这件事。",
+       "en": "I do not want these people doing this.",
+       "hn": "https://news.ycombinator.com/item?id=50834000",
+       "id": 50834000,
+       "replies": 45
+      },
+      {
+       "user": "utopiah",
+       "stance": "脑活动≠想法",
+       "zh": "在大家太兴奋、太害怕或两者兼有之前，说明一下：他们说的是「脑活动」，而不是讨论中有些人用的「想法」。这两者很不一样。",
+       "en": "they are talking about \"brain activity\" not \"thoughts\"",
+       "hn": "https://news.ycombinator.com/item?id=50834492",
+       "id": 50834492,
+       "replies": 6
+      },
+      {
+       "user": "donutdonot",
+       "stance": "神经科学家实测",
+       "zh": "我是一名神经科学家，昨天非常兴奋。它基本上是一个面向脑数据的多模态特征提取器。我把它用在我们的一些数据上，结果令人失望。在视觉定位任务的解码准确率上，它似乎没有比之前的基础模型好多少。500 毫秒的时间分辨率也是一个缺点，但仍然可用。不过还是很酷的东西！",
+       "en": "I applied it on some of our data and was underwhelmed.",
+       "hn": "https://news.ycombinator.com/item?id=50837797",
+       "id": 50837797,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 神经科学"
+    },
+    {
+     "id": 50838361,
+     "title": "AlphaFold Kinome：预测激酶如何开关蛋白质，绘制细胞内部的「线路图」",
+     "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "hn": "https://news.ycombinator.com/item?id=50838361",
+     "points": 262,
+     "comments": 39,
+     "summary": [
+      "Google DeepMind 发布 AlphaFold Kinome，一个基于 AlphaFold 3 的分子生物学模型，用来预测激酶（统称激酶组）如何拨动协调细胞反应的分子开关。DeepMind 说，目前跨物种已知的蛋白质磷酸化位点中，超过 95% 仍不知道是哪种激酶在起作用；没有这张细胞线路图，就无法追踪细胞如何协调生长、分裂或修复 DNA 损伤等决定，也无法理解错误的信号传导如何驱动癌症等疾病。",
+      "模型把激酶、全长靶蛋白和必需的化学辅因子一起放在三维空间中建模。在对未见过的人类位点、针对全部 372 种活跃的人类丝氨酸/苏氨酸激酶的评估中，已知激酶通常出现在前 12 个预测里，而湿实验肽段筛选是前 33 个，DeepMind 称这能把生物学家需要检测的候选名单缩短近三分之二。模型还给出置信分数，对「非常低」可信度的位点会提示放弃判断。",
+      "虽然只用人类和小鼠数据训练，模型在与哺乳动物分化超过 10 亿年的裂殖酵母上，把真正的激酶排在中位第 4 名。与弗朗西斯·克里克研究所 Paul Nurse 实验室合作的活细胞实验，证实了此前未被关联的靶点。DeepMind 与 EMBL-EBI 合作，在 AlphaFold 数据库中发布了六种物种超过 1.5 亿条激酶信号预测，供非商业研究免费使用。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "baq",
+       "stance": "看好 DeepMind",
+       "zh": "提醒一下，DeepMind 仍然是唯一拿过诺贝尔奖的实验室。不知为何，Anthropic 和 OpenAI 的愿景让我感到恐惧，扎克伯格的就更不用说了。DeepMind 的愿景我可以支持。也许这是天真，但我真心希望 Demis 赢得这场竞赛。",
+       "en": "Reminder Deepmind is still the only lab with a Nobel.",
+       "hn": "https://news.ycombinator.com/item?id=50838946",
+       "id": 50838946,
+       "replies": 27
+      },
+      {
+       "user": "tgbugs",
+       "stance": "缩小搜索空间",
+       "zh": "这太棒了。大规模获取蛋白质结构来验证 AlphaFold 是难以做到的，检查磷酸化状态虽然困难，但在规模上是可行的。当 AlphaFold 的蛋白质结构结果被直接使用时，我担心其正确性；但当它被当作一件粗放的工具来大幅缩小搜索空间时，不知怎么我更放心。",
+       "en": "I am more comfortable when it is used as blunt tool to massively reduce the search space like this.",
+       "hn": "https://news.ycombinator.com/item?id=50838882",
+       "id": 50838882,
+       "replies": 0
+      },
+      {
+       "user": "world2vec",
+       "stance": "兑现承诺",
+       "zh": "看起来 Google DeepMind 正在做其他大型 AI 实验室一直承诺的事：治愈癌症和其他疾病。",
+       "en": "Seems Google Deepmind is doing what the other big AI labs keep promising about curing cancer and other diseases.",
+       "hn": "https://news.ycombinator.com/item?id=50839057",
+       "id": 50839057,
+       "replies": 5
+      }
+     ],
+     "kicker": "科学 · AI 生物学"
+    },
+    {
+     "id": 50831834,
+     "title": "唇疱疹病毒成为阿尔茨海默病的主要嫌疑之一：荟萃分析发现 HSV-1 感染与患病几率高 44% 相关",
+     "title_en": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+     "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+     "hn": "https://news.ycombinator.com/item?id=50831834",
+     "points": 208,
+     "comments": 99,
+     "summary": [
+      "ScienceAlert 报道，一个多世纪前，病毒感染与痴呆之间的联系还是边缘观点，如今单纯疱疹病毒 1 型（HSV-1）已成为阿尔茨海默病发病的主要嫌疑之一。HSV-1 是引起普通唇疱疹的病原体，一旦感染可终身留在细胞中，脑细胞也不例外。全球多达三分之二的成年人曾接触过 HSV-1。",
+      "发表在 Open Forum Infectious Diseases 上的一项新荟萃分析发现，HSV-1 感染与阿尔茨海默病或痴呆的风险高 48% 相关；这是相对风险而非绝对风险。当把一般痴呆单独考虑时，它与 HSV-1 没有统计学上显著的关联；而把阿尔茨海默病单独考虑时，HSV-1 感染与高 44% 的患病几率相关。研究主要基于观察性研究，因此不能证明 HSV 会引发阿尔茨海默病，但加强了两者之间的联系。",
+      "文章还提到，调查疱疹抗病毒治疗能否预防痴呆的初步临床试验迄今没有显示出益处；文章说目前还没有针对 HSV-1 的疫苗，部分原因是资金不足。评论区有人指出，这个假说十多年前就是主要候选之一，进展非常缓慢；也有人提到抗病毒治疗试验没有成功。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "rookienumbers30",
+       "stance": "多重病因",
+       "zh": "我怀疑阿尔茨海默病有多种病因，而不是某一个万能的答案。",
+       "en": "My suspicion is that Alzheimer's has multiple causes - not one single magic bullet.",
+       "hn": "https://news.ycombinator.com/item?id=50832526",
+       "id": 50832526,
+       "replies": 2
+      },
+      {
+       "user": "tim333",
+       "stance": "进展缓慢",
+       "zh": "我似乎记得至少十年前，唇疱疹病毒就已经是主要候选之一了。……这些事情进展得非常缓慢。不知道「AI 将在十年内攻克疾病」这类说法会不会加快速度？",
+       "en": "These thing move very slowly.",
+       "hn": "https://news.ycombinator.com/item?id=50836192",
+       "id": 50836192,
+       "replies": 0
+      },
+      {
+       "user": "silverFork",
+       "stance": "抗病毒无效",
+       "zh": "他们试过用疱疹抗病毒药物，没有效果……",
+       "en": "They have tried antivirals for herpes and no cigar..",
+       "hn": "https://news.ycombinator.com/item?id=50832498",
+       "id": 50832498,
+       "replies": 2
+      }
+     ],
+     "kicker": "科学 · 医学"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50808547,
+     "title": "早期人类可能收集纪念品来帮助记住自己的生活：综述论文提出约 50 万年前人类开始系统收集有纪念意义的物品",
+     "title_en": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+     "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+     "hn": "https://news.ycombinator.com/item?id=50808547",
+     "points": 96,
+     "comments": 46
+    },
+    {
+     "id": 50821619,
+     "title": "想知道仿制药的通用名从哪来？答案是芝加哥的两位女性——美国医学会 USAN 项目负责为新药命名",
+     "title_en": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+     "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+     "hn": "https://news.ycombinator.com/item?id=50821619",
+     "points": 232,
+     "comments": 98
+    },
+    {
+     "id": 50834014,
+     "title": "中国聚变公司能量奇点称其超导托卡马克 HH70 将等离子体稳定维持了 11,339 秒，约 3 小时 9 分钟",
+     "title_en": "Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+     "url": "https://app.ekkow.com/1503513640285438903",
+     "hn": "https://news.ycombinator.com/item?id=50834014",
+     "points": 78,
+     "comments": 10
+    },
+    {
+     "id": 50792353,
+     "title": "晶体管连线的未来是拓扑导体：芯片互连线缩到约 10 纳米以下后电阻剧增，研究者寄望沿表面导电的拓扑导体",
+     "title_en": "The Future of Transistor Wires Is the Topological Conductor",
+     "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "hn": "https://news.ycombinator.com/item?id=50792353",
+     "points": 56,
+     "comments": 8
+    },
+    {
+     "id": 50833330,
+     "title": "为什么量子计算机还没分解 21？作者说 2001 年量子计算机分解了 15，原因比「没有进步」更出人意料",
+     "title_en": "Why haven't quantum computers factored 21 yet?",
+     "url": "https://algassert.com/post/2500",
+     "hn": "https://news.ycombinator.com/item?id=50833330",
+     "points": 60,
+     "comments": 10
+    },
+    {
+     "id": 50803988,
+     "title": "触摸屏到底是怎么工作的？（交互式探索）",
+     "title_en": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+     "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+     "hn": "https://news.ycombinator.com/item?id=50803988",
+     "points": 85,
+     "comments": 12
+    },
+    {
+     "id": 50793339,
+     "title": "在 CPU 上以 O(1) 内存从有噪声的时间序列中学习微分方程",
+     "title_en": "Learning differential equations from noisy time series on CPU in O(1) memory",
+     "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+     "hn": "https://news.ycombinator.com/item?id=50793339",
+     "points": 87,
+     "comments": 7
+    },
+    {
+     "id": 50843262,
+     "title": "视频：Boom Supersonic 如何从零打造一台喷气发动机",
+     "title_en": "How Boom Supersonic is building a jet engine from scratch [video]",
+     "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+     "hn": "https://news.ycombinator.com/item?id=50843262",
+     "points": 48,
+     "comments": 39
+    },
+    {
+     "id": 50784972,
+     "title": "古代岛民曾横渡开阔海域运送沙袋鼠",
+     "title_en": "Ancient islanders ferried wallabies across the open sea",
+     "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+     "hn": "https://news.ycombinator.com/item?id=50784972",
+     "points": 75,
+     "comments": 7
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1616,
+    "comments": 592,
+    "top_points": {
+     "id": 50832741,
+     "title": "Meta 的 Universal Brain Model：一个编码器处理五种脑信号设备，预训练数据 11.3 万小时",
+     "value": 329,
+     "comments": 217
+    },
+    "top_comments": {
+     "id": 50832741,
+     "title": "Meta 的 Universal Brain Model：一个编码器处理五种脑信号设备，预训练数据 11.3 万小时",
+     "value": 217
+    },
+    "top_brief": {
+     "id": 50821619,
+     "title": "想知道仿制药的通用名从哪来？答案是芝加哥的两位女性——美国医学会 USAN 项目负责为新药命名",
+     "value": 232,
+     "comments": 98
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50842022,
+     "title": "私募正在让宠物医疗变差，兽医和宠物主人说",
+     "title_en": "Private equity is making pet care worse, vets and owners say",
+     "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+     "hn": "https://news.ycombinator.com/item?id=50842022",
+     "points": 357,
+     "comments": 263,
+     "summary": [
+      "Berkeleyside 报道，2022 年，Francis Wong 两岁的腊肠犬 Pluto 被车擦撞，他把它送到以 24 小时急诊闻名的 Berkeley Dog & Cat Hospital。他说 Pluto 只得到支持性护理，几位兽医对治疗意见不一；两天后 Pluto 在医院去世，随后他收到 1.3 万美元的账单。尸检显示 Pluto 死于内出血。Wong 是一名医生和医疗创业者，他说：「他们最大的关注点似乎是给我们开账单，而不是治疗本身。」",
+      "他后来得知，这家 1907 年开业的诊所几年前被 PetVet Care Centers 收购，后者由私募基金 KKR 控股。他说公司最终没有道歉，而是提出如果他签保密协议就退款，他拒绝了。PetVet 发言人告诉 Berkeleyside，内部医生和外部专家的审查认为兽医和医院达到了护理标准。",
+      "报道说，过去十年兽医诊所成为私募和大型整合者的热门目标：2015 年 9% 的普通兽医诊所由企业控股，到 2025 年升至 25%；提供 24/7 急诊的专科兽医中，超过 75% 现在由企业控股。评论区里，报道中提到的 privateequityvet.org 的创建者现身，说这是他们家狗在伯克利出事三年后开始的项目；也有人分享自己的兽医诊所被收购后人员流动增加、账单明显上涨。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "packeted",
+       "stance": "项目创建者",
+       "zh": "报道中提到的 https://privateequityvet.org 和 https://independentvet.com 的创建者在此！……它始于三年前的一个热情项目，起因是我们的狗在伯克利遭遇了那次不幸事件。自从被 PBS Newshour 报道后，它在最近几个月有了自己的生命力。",
+       "en": "It's really cool to see this get traction where I read news every day.",
+       "hn": "https://news.ycombinator.com/item?id=50843227",
+       "id": 50843227,
+       "replies": 7
+      },
+      {
+       "user": "zetazzed",
+       "stance": "隐性涨价",
+       "zh": "如果发明了某种昂贵的新犬类手术，能把存活率提高 10%，他觉得在伦理上有义务向主人提供它。这种新疗法可能要 1 万美元，而较差的现有标准做法是 500 美元。……在这种情况下，只要不提那种旧的、便宜的方案，就能赚更多钱，而在那里工作的兽医甚至不必感到内疚，因为他们在技术上提供了出色的护理。",
+       "en": "you can make a lot more money by just no mentioning the old, cheap approach",
+       "hn": "https://news.ycombinator.com/item?id=50842581",
+       "id": 50842581,
+       "replies": 55
+      },
+      {
+       "user": "taude",
+       "stance": "亲身经历",
+       "zh": "我们遛狗护理的地方被私募收购了，我不知道是什么时候，但名单上显示它归 American Veterinary Group 所有。我们还没有注意到护理变差，这很大程度上取决于实际工作的人。不过人员流动更多了，我们的账单也涨了不少。",
+       "en": "They have had more churn of people, though, and our bills has gone up considerably.",
+       "hn": "https://news.ycombinator.com/item?id=50842461",
+       "id": 50842461,
+       "replies": 4
+      }
+     ],
+     "kicker": "社会 · 医疗"
+    },
+    {
+     "id": 50835942,
+     "title": "苹果测试「托管分期」：iPhone 分期付款逾期时，贷款方可限制部分应用和功能",
+     "title_en": "Apple tests locking iPhone apps over missed device payments",
+     "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+     "hn": "https://news.ycombinator.com/item?id=50835942",
+     "points": 257,
+     "comments": 255,
+     "summary": [
+      "Geekspin 报道，苹果正在测试一种分期付款选项，名为 Managed Financing（托管分期），顾客可以通过参与的经销商购买 iPhone。与通常的分期不同，如果顾客逾期付款，贷款方将能够限制对某些应用和功能的访问。苹果在 12 月 7 日发布的支持文档中说明了这一安排。",
+      "参与的 iPhone 必须是 iPhone 15 或更新机型，运行 iOS 27.2 或更高版本。经销商要在顾客开始使用前将设备登记到托管分期中，用户会被要求安装控制分期安排的必要应用，在付清之前不能删除。逾期时进入「受限模式」，受影响的应用可能变暗或显示「App Not Allowed」。苹果支持、App Store、时钟、健康、家庭、放大镜、密码、电话、设置、信息和钱包仍可使用；日历、相机、邮件、地图、照片和 Safari 等可能被限制。",
+      "目前托管分期只在南非提供，之后会通过其他国家和地区的经销商推出。评论区有人认为这是「朝错误方向前进」，也有人说在一些地区，贷款公司早已要求为分期购买的手机安装第三方 MDM 应用；还有人认为，如果这种事在技术上可行，设备其实就不真正属于你。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "everdrive",
+       "stance": "方向错误",
+       "zh": "我们一直在朝错误的方向前进。我不想要一部 1000 美元的手机，也绝不想为手机分期付款。我甚至不想被迫拥有智能手机。",
+       "en": "We keep moving in the wrong direction.",
+       "hn": "https://news.ycombinator.com/item?id=50838852",
+       "id": 50838852,
+       "replies": 97
+      },
+      {
+       "user": "hdra",
+       "stance": "早有先例",
+       "zh": "这在一些地区其实很常见。贷款公司会要求为它们提供分期的手机安装第三方 MDM 应用，然后在逾期付款时远程禁用手机。",
+       "en": "This is actually pretty common in some regions.",
+       "hn": "https://news.ycombinator.com/item?id=50836992",
+       "id": 50836992,
+       "replies": 12
+      },
+      {
+       "user": "ada-h00k",
+       "stance": "所有权",
+       "zh": "我认为，如果这种事在技术上可行，那这台设备其实就不真正属于你。你不应该购买一部无法轻易把整个软件换成自己软件的手机。",
+       "en": "if something like that is technically possible, the device isn't really yours anyway.",
+       "hn": "https://news.ycombinator.com/item?id=50839551",
+       "id": 50839551,
+       "replies": 7
+      }
+     ],
+     "kicker": "科技 · 苹果"
+    },
+    {
+     "id": 50844068,
+     "title": "以色列前军方负责人加迪·艾森科特赢得议会信任投票，接替内塔尼亚胡出任总理",
+     "title_en": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+     "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+     "hn": "https://news.ycombinator.com/item?id=50844068",
+     "points": 251,
+     "comments": 139,
+     "summary": [
+      "BBC 报道，以色列前军方负责人加迪·艾森科特在新的少数派政府赢得议会信任投票后，取代本雅明·内塔尼亚胡成为总理，并誓言要「改变」国家的方向。在以色列大选未分胜负六周后，他由右翼、极端正统派犹太教、中间派和左翼政党组成的脆弱联盟获得 58 票支持，未达到 120 个议席中所需的 61 票，50 人反对，11 人弃权，因此他将领导一个少数派政府。",
+      "66 岁的艾森科特是摩洛哥犹太工薪阶层移民的儿子，也是以色列首位米兹拉希总理。他说：「以色列需要新的领导层，结束 10 月 7 日、破裂和分裂的篇章，开启以色列历史上的新篇章。」他的一项关键政策是成立国家调查委员会，调查 2023 年 10 月 7 日哈马斯袭击前的安全失职；在加沙问题上，他说将努力落实美国总统特朗普的 20 点和平计划，并旨在瓦解哈马斯。",
+      "离任的内塔尼亚胡称这个联盟是「欺骗和谎言的政府」，并说他将领导「每天的斗争」推翻它。评论区有人质疑「ousted」（被赶下台）一词是否恰当，认为这是议会制下的正常权力更替；也有人讨论新总理过去的军事主张，认为不应期待以色列政策改变。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "fortran77",
+       "stance": "措辞之争",
+       "zh": "被赶下台？HN 会用「卡玛拉·哈里斯被赶下台，唐纳德·特朗普成为美国总统」这样的标题吗？这是一个通过投票选出受命组建政府的政党领袖的民主选举过程，他们做到了。",
+       "en": "Would HN run a headline “Kamala Harris ousted as Donald Trump becomes President of the United States?”",
+       "hn": "https://news.ycombinator.com/item?id=50846467",
+       "id": 50846467,
+       "replies": 0
+      },
+      {
+       "user": "musha68k",
+       "stance": "和平希望",
+       "zh": "我仍然记得伊扎克·拉宾。克林顿在戴维营与亚西尔·阿拉法特和埃胡德·巴拉克在一起。现在是和平的新希望吗？",
+       "en": "Is this a new hope for peace now?",
+       "hn": "https://news.ycombinator.com/item?id=50845372",
+       "id": 50845372,
+       "replies": 17
+      },
+      {
+       "user": "slowin",
+       "stance": "不抱期待",
+       "zh": "对于好奇他的继任者是谁的人：他是「达希耶主义」的提出者。这种攻击平民及其基础设施的策略，通常被认为是严重侵犯人权。不用说，我不会期待以色列的政策有所改变。",
+       "en": "Needless to say, I wouldn't expect a change in policy from Israel.",
+       "hn": "https://news.ycombinator.com/item?id=50844654",
+       "id": 50844654,
+       "replies": 26
+      }
+     ],
+     "kicker": "国际 · 以色列"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50817238,
+     "title": "Vevo 将停止运营，但音乐视频会保留：销售和视频业务将在 3 月 30 日前结束，所有视频仍可在 YouTube 观看",
+     "title_en": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+     "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+     "hn": "https://news.ycombinator.com/item?id=50817238",
+     "points": 252,
+     "comments": 128
+    },
+    {
+     "id": 50835779,
+     "title": "FLIT 式的失窃电动自行车追回记",
+     "title_en": "Stolen ebike recovery, the FLIT way",
+     "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+     "hn": "https://news.ycombinator.com/item?id=50835779",
+     "points": 158,
+     "comments": 157
+    },
+    {
+     "id": 50831582,
+     "title": "隐藏在洛杉矶闹市中的油井：从「希望之塔」到伪装成犹太会堂的外立面",
+     "title_en": "Oil Wells Hidden in Plain Sight in L.A",
+     "url": "https://lamag.com/technology/hidden-oil-wells/",
+     "hn": "https://news.ycombinator.com/item?id=50831582",
+     "points": 113,
+     "comments": 50
+    },
+    {
+     "id": 50837498,
+     "title": "游戏中的载具编程：让游戏里的车能动起来所需的基本原理",
+     "title_en": "Programming Vehicles in Games",
+     "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+     "hn": "https://news.ycombinator.com/item?id=50837498",
+     "points": 169,
+     "comments": 49
+    },
+    {
+     "id": 50843169,
+     "title": "「艺术最好亲眼去看」：一位艺术家重建自己的网站，追问网站在人人都在 Instagram 的时代有什么用",
+     "title_en": "Art is best seen in person",
+     "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+     "hn": "https://news.ycombinator.com/item?id=50843169",
+     "points": 64,
+     "comments": 41
+    },
+    {
+     "id": 50831638,
+     "title": "《新共和》：美国农业部秘密雇用 Palantir，用 ROOTS 平台追踪员工每天在哪里工作",
+     "title_en": "USDA Hires Palantir to Surveil Its Employees",
+     "url": "https://newrepublic.com/post/218764/usda-palantir-track-employees-without-telling-anyone",
+     "hn": "https://news.ycombinator.com/item?id=50831638",
+     "points": 72,
+     "comments": 11
+    },
+    {
+     "id": 50812380,
+     "title": "如何为一个煎蛋写引用：维基百科美食条目的引用难题与乐趣",
+     "title_en": "How to Cite a Fried Egg",
+     "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
+     "hn": "https://news.ycombinator.com/item?id=50812380",
+     "points": 66,
+     "comments": 19
+    },
+    {
+     "id": 50831621,
+     "title": "英伟达在延迟提交的 10-Q 中列出 11 项风险警告，上一季度只有三项",
+     "title_en": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "hn": "https://news.ycombinator.com/item?id=50831621",
+     "points": 159,
+     "comments": 84
+    },
+    {
+     "id": 50840177,
+     "title": "既然热度都在 AI 上，YC 还接受非 AI 创业公司吗？",
+     "title_en": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50840177",
+     "points": 129,
+     "comments": 128
+    },
+    {
+     "id": 50838201,
+     "title": "众议院通过一项将禁止议员购买股票的法案",
+     "title_en": "House passes bill that would ban lawmakers from buying stocks",
+     "url": "https://text.npr.org/nx-s1-6070728",
+     "hn": "https://news.ycombinator.com/item?id=50838201",
+     "points": 65,
+     "comments": 19
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2112,
+    "comments": 1343,
+    "top_points": {
+     "id": 50842022,
+     "title": "私募正在让宠物医疗变差，兽医和宠物主人说",
+     "value": 357,
+     "comments": 263
+    },
+    "top_comments": {
+     "id": 50842022,
+     "title": "私募正在让宠物医疗变差，兽医和宠物主人说",
+     "value": 263
+    },
+    "top_brief": {
+     "id": 50817238,
+     "title": "Vevo 将停止运营，但音乐视频会保留：销售和视频业务将在 3 月 30 日前结束，所有视频仍可在 YouTube 观看",
+     "value": 252,
+     "comments": 128
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "cassidoo",
+  "id": 50842350,
+  "hn": "https://news.ycombinator.com/item?id=50842350",
+  "story_id": 50837118,
+  "story": "GitHub Sponsors 把一次性捐赠当成手续费",
+  "zh": "任何金额都不该出问题。",
+  "en": "Any amount is not okay"
+ },
+ "stats": {
+  "snapshot": "2026-12-11T08:15:43+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50837118,
+   "title": "GitHub Sponsors 把一次性捐赠的钱当成「手续费」扣下：OpenFreeMap 一笔 1000 美元只收到 60 美元",
+   "value": 2864,
+   "comments": 786
+  },
+  "top_comments": {
+   "id": 50837118,
+   "title": "GitHub Sponsors 把一次性捐赠的钱当成「手续费」扣下：OpenFreeMap 一笔 1000 美元只收到 60 美元",
+   "value": 786
+  },
+  "second_comments": {
+   "id": 50836021,
+   "title": "Cloudflare 被迫在比利时停用 1.1.1.1：2027 年 1 月 2 日起不再回应比利时 IP 的请求",
+   "value": 657
+  },
+  "over_500": 7,
+  "over_300": 15,
+  "over_100": 44,
+  "show_hn": 4,
+  "total_points": 17548,
+  "total_comments": 7942,
+  "hottest_ratio": {
+   "id": 50835779,
+   "title": "FLIT 式的失窃电动自行车追回记",
+   "value": 0.99,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
