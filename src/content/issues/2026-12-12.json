@@ -1,0 +1,1295 @@
+{
+ "date": "2026-12-12",
+ "published_at": "2026-12-13T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-12",
+ "schema_version": 2,
+ "lead": {
+  "id": 50863065,
+  "title": "「搜索夹带」：AI 会先猜一个答案，再去搜支持这个猜测的网页",
+  "title_en": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "hn": "https://news.ycombinator.com/item?id=50863065",
+  "points": 699,
+  "comments": 198,
+  "summary": [
+   "Dan Shapiro 和身为治疗师的妻子聊收费标准，他问 ChatGPT：「大西雅图地区治疗师收费的第 95 百分位是多少？」得到的答案是 250 美元，他觉得不太可能。来回追问后，模型一直坚持方法正确，直到他要求它说出自己到底搜了什么。文章列出 GPT Astra 6.2、Gemini Carbon 和 Claude Fable 5.2 输入搜索框的内容，把这种做法称为「搜索夹带」（search smuggling）：先猜一个答案，再去搜索支持这个猜测的网站。",
+   "为了看这种现象有多普遍，作者用编码智能体在 11 个模型上跑了同一个提示，逐条检查原始搜索语句，每个模型在四种思考强度下各跑 25 次，共完成 1,075 次运行、13,248 次网页搜索。结果超过一半的运行在搜索中夹带了价格。作者还手动抽查了 ChatGPT、Claude 和 Gemini 的网页版，也看到类似的夹带价格的查询；换成其他十几个问题，例如兼职 CFO 的最高收费、定制住宅的建筑师费用，智能体同样会把猜测夹带进搜索。",
+   "更大的模型平均比最小的模型更糟。思考强度从 Low 升到 XHigh，出现夹带的运行比例从 32% 升到 79%；作者解释说，更高的思考强度会搜索更多次，因此更多运行被夹带污染。结果也不准：861 个可比较的估计平均为 274 美元，而作者引用的 CMS Medicare 数据显示第 95 百分位为 447 美元，两者都还不含通常收费明显更高的纯现金收费治疗师。",
+   "作者说，平时检查 AI 的办法是点开链接、核实有没有幻觉，但这抓不到这个问题：你会得到一张引用规范的费率表和一个正确算出的百分位，引用都对得上，搜索却被动了手脚。他建议检查模型在搜索框里输入了什么，或者在提示末尾加上一行「Read this first」并附上这篇博文的链接；在他的测试中，这样做让夹带从 131 条查询中的 42 条降到 190 条中的 0 条。这是当天点赞最高的帖子，有 699 个点赞。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "wry_xy",
+    "stance": "怀念旧搜索",
+    "zh": "我怀念搜索还是一个更有意识的过程、LLM 可以不被搜索拖累而发挥所长的时候。两年前，你问一个肯定在训练数据里的简单问题，会很快得到一个还算准确的摘要。现在你一问，它反而被迫去搜索，找到一些糟糕的 SEO 内容、有偏见的新闻文章、Reddit 垃圾帖，然后复述一些连它自己的训练数据都知道是错误、误导或不太可能的东西。",
+    "en": "I miss when search was a more intentional process and the LLM could be allowed to shine without it.",
+    "hn": "https://news.ycombinator.com/item?id=50866558",
+    "id": 50866558,
+    "replies": 6
+   },
+   {
+    "user": "bArray",
+    "stance": "亲身经历",
+    "zh": "我经常遇到这种情况——我让 ChatGPT 帮我在 eBay 上搜硬件，它返回的是它认为应该是的价格，而不是实际的价格。搜索往往太窄了。",
+    "en": "it returns prices that it thinks they should be, rather than the prices that they are.",
+    "hn": "https://news.ycombinator.com/item?id=50864915",
+    "id": 50864915,
+    "replies": 6
+   },
+   {
+    "user": "dzink",
+    "stance": "锚定观点",
+    "zh": "我同时运行多个模型来测试想法、观察差异，我一直好奇为什么像 Fable 这样的高端模型会推动某些非常有利于它自身目标的产品方向。它们还可能围绕某个你知道别人都没问过的观点锚定下来，即使面对证据也几乎不动摇。",
+    "en": "They may also anchor around an opinion on something you know nobody else has asked and hardly budge despite evidence.",
+    "hn": "https://news.ycombinator.com/item?id=50865875",
+    "id": 50865875,
+    "replies": 25
+   }
+  ],
+  "kicker": "要闻 · AI 与研究",
+  "tag": "当天最高点赞"
+ },
+ "side": [
+  {
+   "id": 50861500,
+   "title": "外交官如何看世界：一位前美国外交官眼中「为准确而刻意无聊」的事实核查机器",
+   "title_en": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "hn": "https://news.ycombinator.com/item?id=50861500",
+   "points": 629,
+   "comments": 160,
+   "summary": [
+    "Asterisk 杂志刊出前美国外交官 Abi Olvera 的文章。她说，进入外交生涯几年后，一位同事向媒体泄露了一条不实信息，后来一位更有经验的同事解释：泄露者想借此进入党派化的华盛顿。作者说，自己身处有人称为「深层政府」的长期职业公务员体系；在她看来，国家安全机构在最好的时候是一台分布式的事实核查机器。",
+    "文章比较三种信息处理者：新闻业往往偏向戏剧性而非渐进变化、偏向负面而非正面；倡导组织以促成改变为目标；外交官则追求小而克制、准确的更新，目标是建立一个正确但无聊的世界模型。作者回忆驻埃及担任经济官员时，为追踪贫困，曾用电水壶、足球等商品的进口量作为替代指标；研究成果写成两三页到五页的外交电报，只有政府机构能看到。",
+    "文章说，外交部门的录用几乎完全由考试决定，笔试在全球包括驻外使馆举行，口试是一场八小时的考验；入职后每两到三年轮换岗位。文章也承认体系并不完美：2002 年伊拉克大规模杀伤性武器评估中，国务院情报研究局（INR）判断正确，但国务院整体立场仍认为伊拉克有武装；1979 年伊朗革命前，领导层也没有认真对待替代可能。作者说，让体系运转的与其说是外交官是谁，不如说是这份工作如何被组织。",
+    "评论区有人称赞文章写得很好；有人对外交官每两三年轮换感到意外，认为本应让人尽可能久地留在同一地方建立联系、成为专家；也有曾在驻外使馆工作的人说文章很准确，认为外交人员及其家人没有得到应有的认可和报酬。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "PeterHolzwarth",
+     "stance": "赞赏",
+     "zh": "这是一篇很棒的文章，以如此易读的形式呈现了我们不常看到的洞见和具体细节——我也欣赏作者对招聘形式的解释：我喜欢听到这些保障或筛选机制。",
+     "en": "This is a fantastic article, insight and nuts and bolts we don't often get to see in such a digestible format",
+     "hn": "https://news.ycombinator.com/item?id=50862641",
+     "id": 50862641,
+     "replies": 12
+    },
+    {
+     "user": "rwmj",
+     "stance": "轮换之疑",
+     "zh": "我本以为你会希望人们尽可能久地留在同一个地方，建立联系、成为专家。从人事角度看，每隔几年就得带着家人搬迁也一定很困难，这可能会劝退一些优秀的候选人。",
+     "en": "I would have thought you'd want people to stay in the same place as long as possible, building connections and becoming experts.",
+     "hn": "https://news.ycombinator.com/item?id=50865493",
+     "id": 50865493,
+     "replies": 31
+    },
+    {
+     "user": "pictureofabear",
+     "stance": "亲历者",
+     "zh": "我曾在海外使馆内外工作过几年，可以确认这篇文章非常准确。外交部门及其家人没有得到应有的认可和报酬。他们为驻扎海外付出了很多。",
+     "en": "I spent a few years working in and around embassies abroad and can confirm this article is spot on.",
+     "hn": "https://news.ycombinator.com/item?id=50865439",
+     "id": 50865439,
+     "replies": 0
+    }
+   ],
+   "kicker": "政治 · 外交"
+  },
+  {
+   "id": 50864336,
+   "title": "Apple Store 被指未经同意替顾客开通自动续费试用，Apple 随后取消门店「服务附加率」指标",
+   "title_en": "Apple Store subscription trial sign-ups",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "hn": "https://news.ycombinator.com/item?id=50864336",
+   "points": 463,
+   "comments": 275,
+   "summary": [
+    "Consumer Rights Wiki 整理了 Apple Store 订阅试用争议。页面说，MacRumors 在 2026 年 11 月报道，一些 Apple Store 员工被指在未获得顾客知情同意的情况下替他们开通自动续费的订阅试用，有时还自己按下「同意」。购买新 iPhone、iPad 或 Mac 的顾客可能获得三个月 Apple One 等免费试用，试用结束后会从付款方式扣费；截至 2026 年 12 月，Apple One 在美国每月 21.95 至 39.95 美元。",
+    "页面说，2026 年 10 月，消费者权益倡导者 Louis Rossmann 转述了一些自称在 Apple Store 工作的人的说法，称见过员工替顾客按同意，这些说法未经核实。随后 MacRumors 于 11 月 8 日报道，在 Rossmann 的视频发布几天后，Apple 至少在部分美国门店取消了一项指标：每名零售员工服务的购买设备顾客中，要有 40% 同时注册至少一项订阅；之后 Apple 发出内部备忘录，提醒零售员工取得同意。",
+    "页面还说，AppleInsider 11 月 9 日写道，Apple 往年也在圣诞购物季暂停零售绩效指标，并确认 2026 年已暂停，但不确定该指标是否被永久取消。Notebookcheck 则写道，这些说法仍属指控，现有证据不能证明 Apple 公司管理层明确指示员工未经许可开通订阅。",
+    "评论区有人回忆 Apple Store 早期服务很好，如今却拥挤、被忽视；一位自称在 Apple 零售工作了 16 年、刚刚离开的人说，门店的许多问题归根结底是 Apple 太成功，个性化关注无法与 Apple 的增长同步扩展。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Royce-CMR",
+     "stance": "今昔对比",
+     "zh": "Apple Store 刚开时，我们带着对 Best Buy 和 Circuit City 那些做法的印象，都在想这怎么能行得通。令我惊讶的是，多年来它比其他任何店都做得更好。……今天，我讨厌、讨厌去 Apple Store。",
+     "en": "Today, I HATE, HATE going to the Apple Store.",
+     "hn": "https://news.ycombinator.com/item?id=50865318",
+     "id": 50865318,
+     "replies": 92
+    },
+    {
+     "user": "musictubes",
+     "stance": "前员工",
+     "zh": "我刚从 Apple 零售部门离开，在那里工作了 16 年。……人们对门店的大多数不满，归根结底是 Apple 太成功了。个性化关注根本无法与 Apple 的增长速度同步扩展。",
+     "en": "Personal attention simply does not scale at the same rate as Apple’s growth.",
+     "hn": "https://news.ycombinator.com/item?id=50867851",
+     "id": 50867851,
+     "replies": 2
+    },
+    {
+     "user": "lvl256",
+     "stance": "未经同意",
+     "zh": "一位女士差点在未经我同意的情况下给我注册了某种小企业账户。我不得不在最后拦住她，把整件事撤销。",
+     "en": "One lady nearly signed me up for some small business account WITHOUT my consent.",
+     "hn": "https://news.ycombinator.com/item?id=50866122",
+     "id": 50866122,
+     "replies": 7
+    }
+   ],
+   "kicker": "消费 · Apple 零售"
+  },
+  {
+   "id": 50867875,
+   "title": "OpenAI 发布 abc 猜想的证明论文，同批结果还包括广义黎曼猜想",
+   "title_en": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "hn": "https://news.ycombinator.com/item?id=50867875",
+   "points": 457,
+   "comments": 447,
+   "summary": [
+    "OpenAI 在 GitHub 的 math 仓库发布了题为《The abc conjecture》、日期为 2026 年 12 月 11 日的论文。摘要说，对于满足 a + b = c 的互素正整数 a、b、c，论文对每个实数 ε > 0 给出 c/rad(abc)^(1+ε) 的显式上界，其中根式 rad 对每个素因子只计一次；对有理数 ε > 0，还说明如何计算最小的这种上界。",
+    "摘要说，这些结果用到有效的截断 Vojta 不等式及其在标记 0、1、∞ 的直线上的数值特化；另一个独立的 abc 猜想证明，则给出对数高度的二进区间中包含满足 rad(abc) ≤ c^(1−η) 的三元组的区间个数的显式上界。论文还证明了有界次数的数域上标记曲线的高度不等式，特别地，证明了每个固定数域上的 abc 猜想。",
+    "论文引言给出定理 A：对 ε > 0，令 N = 1 + ⌈1/ε⌉，则 c 不超过 tow6(10^15 N) 与 rad(abc)^(1+ε) 中的较大者。这是当天评论最多的帖子，有 447 条评论。",
+    "评论区有人指出，这批 OpenAI 结果还包括广义黎曼猜想的证明，它蕴含经典黎曼猜想，并且据推测独立于此前 Alpoge 发表的 GRH 证明，「三周内我们得到了两个不同的 RH 证明」；也有人问，Levent Alpöge 为何预先宣布解决了这个问题却一直没有发布结果；还有人统计完整的 Lean 证明总计约 10 万行代码，其中 ABC 约 2.7 万行，不含 mathlib。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "pelican0",
+     "stance": "两个 RH 证明",
+     "zh": "值得注意的是，这批 OpenAI 成果包含广义黎曼猜想的一个证明（它蕴含经典黎曼猜想），据推测它独立于 Alpoge 此前发表的 GRH 证明。所以在三周之内，我们得到了两个不同的 RH 证明！",
+     "en": "So we get two distinct proofs of the RH in a span of three weeks!",
+     "hn": "https://news.ycombinator.com/item?id=50870144",
+     "id": 50870144,
+     "replies": 16
+    },
+    {
+     "user": "bhouston",
+     "stance": "质疑预告",
+     "zh": "为什么 Levent Alpöge 预先宣布他解决了这个问题，却从未发布结果？这感觉有点草率，简直是在邀请其他竞争实验室加倍努力，抢先发布结果。有人知道 Levent 那边是怎么回事吗？",
+     "en": "Why did Levent Alpöge pre announce he had solved this but then never released the results?",
+     "hn": "https://news.ycombinator.com/item?id=50867947",
+     "id": 50867947,
+     "replies": 117
+    },
+    {
+     "user": "Tiberium",
+     "stance": "证明规模",
+     "zh": "完整的 Lean 证明总计约 10 万行代码，其中 ABC 约 2.7 万行，Transcendence 约 7 万行。这不包括 mathlib。",
+     "en": "The full Lean proof is ~100kloc total, about 27kloc in ABC and 70kloc in Transcendence.",
+     "hn": "https://news.ycombinator.com/item?id=50867981",
+     "id": 50867981,
+     "replies": 53
+    }
+   ],
+   "kicker": "数学 · AI 证明",
+   "tag": "当天最多评论"
+  },
+  {
+   "id": 50859662,
+   "title": "检测论文中未报告的随机数：从矢量图里反推出种子，找出疑似伪造的数据",
+   "title_en": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "hn": "https://news.ycombinator.com/item?id=50859662",
+   "points": 491,
+   "comments": 156,
+   "summary": [
+    "Dan Elton 在博客中说，10 月发布的一条匿名 PubPeer 评论打开了检测科学数据集、表格和矢量图中大量未报告随机数生成器（RNG）使用的大门。他说，新的科研诚信公司 Blacklight 宣布了首批 500 篇来自 Europe PMC、被认为存在未报告 RNG 使用的论文；他自己也发布了约 400 篇同类发现，并开源了检测代码。",
+    "那条 PubPeer 评论针对 2026 年一篇 Nature Biomedical Engineering 文章中的矢量图，指出图中的点可以用 NumPy 在设置种子 42 后生成，生成的数字与从图中提取的坐标精确到小数点后三位。作者认为，生成算法之复杂，说明评论者可能是内部人士。他的做法是生成大量不同生成器和种子的随机序列，提取矢量图中点的坐标，再看坐标序列是否与某个随机序列相关。",
+    "作者说，他在家用台式机的 GPU 上筛查了约 800 万篇 Europe PMC 开放获取论文的表格、矢量图和补充文件，耗时约 8 到 9 天，得到 419 篇论文，命中率约为每 10 万篇 5 篇。文中列举的案例包括：一篇透析后脑水肿体积的论文，第 7 天和第 14 天的数值可由种子为 1 的 R 随机数生成器复现，作者已联系作者，对方表示正在内部审查；一篇钇-90 放射栓塞的荟萃分析，表 1 的多列与设置种子 42 的 NumPy 数字吻合，作者称其看起来是一篇完全伪造的荟萃分析，Frontiers 已决定撤稿。",
+    "评论区有人提出，使用伪造数据的论文应自动撤稿；也有人觉得作者不断询问 Claude 的意见令人反感；还有人提醒，学术代码中使用随机数有许多正当情形，例如生成合成数据来衡量方法表现。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jll29",
+     "stance": "应当撤稿",
+     "zh": "干得好。1. 使用伪造数据的论文应自动撤稿。2. 引用已撤稿论文的论文应被撤稿。3. 如果不能，至少应在其参考文献中把已撤稿论文标记为「-- 已撤稿 --」。",
+     "en": "1. Papers that use fake data should be auto-retracted.",
+     "hn": "https://news.ycombinator.com/item?id=50862523",
+     "id": 50862523,
+     "replies": 56
+    },
+    {
+     "user": "torcete",
+     "stance": "正当用途",
+     "zh": "学术代码中使用随机数生成器有许多正当情形。其中之一是生成合成数据，衡量某个方法的表现。这就引出一个问题：作者是否考虑过图中展示的是合成数据还是真实观测的结果。话虽如此，他们能从矢量图中检测并提取出种子，确实令人印象深刻！",
+     "en": "There are many legitimate cases of using RNGs in academic code.",
+     "hn": "https://news.ycombinator.com/item?id=50869081",
+     "id": 50869081,
+     "replies": 0
+    },
+    {
+     "user": "ChocMontePy",
+     "stance": "问 Claude",
+     "zh": "文章非常有趣，但作者不断询问 Claude 的意见，令人很反感。他在批评学者，所以自己也应该有学者风范。而说「我问了 Claude，它说……」并不算学者风范。",
+     "en": "the author constantly asking Claude for its opinion was very off-putting.",
+     "hn": "https://news.ycombinator.com/item?id=50863287",
+     "id": 50863287,
+     "replies": 15
+    }
+   ],
+   "kicker": "科研诚信 · 数据伪造"
+  },
+  {
+   "id": 50788801,
+   "title": "自行车被偷，作者靠 AirTag 追踪近一个月，在都柏林一家车店找回",
+   "title_en": "My bike was stolen. I tracked it down and got it back",
+   "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+   "hn": "https://news.ycombinator.com/item?id=50788801",
+   "points": 318,
+   "comments": 406,
+   "summary": [
+    "Ross Duggan 写道，上个月他的自行车在公寓楼的地下自行车库被偷。车用一把不便宜的 Abus Bordo Granit 锁锁在车架上，还加了钢缆防止前轮被顺手拿走，场所也有 24 小时录像监控，但都没能阻止。被盗近一个月后的周六下午，他从都柏林北部一家自行车店把它找了回来。",
+    "他买车时在一个不显眼的位置藏了一个 AirTag。他说，第一个意外是，尽管从第一天起就几乎确切知道车在哪里，爱尔兰警察似乎并不太有兴趣帮他找回：他们录了口供，说「可能」会去那个地址看看，之后再没有回音。他在网上查替换车型时发现，原型号已经停产。",
+    "整个 11 月，车大部分时间在 Kilmore 的一所房子里，后来移到 Mountjoy 的一所房子。他曾开车经过最后一次定位的地方，但因为电量低定位不准，而且觉得自己很显眼，最后放弃回家。周六他发现车移到了商店和咖啡馆附近，定位点在一家自行车店附近跳动；他和 Ash 开车过去，发现自己的车挂着价签停在店外。店主叫来当地警察，警察到得很快，他出示登记信息和正在响的 AirTag 等证据后把车带走了。",
+    "作者说，前一天有人走进这家店，留下联系方式、出示驾照，编了个要离开这个国家所以卖车的故事。如今吃亏的是店主，这让他过意不去。警察告诉他这种事基本不会发生，没人能找回自己的自行车。这是当天评论第二多的帖子，有 406 条评论。",
+    "评论区有人说，警方忽视这类「轻微犯罪」，会让作案者发现没人制止，从而扩大行动；也有人分享自己在德国德累斯顿靠 AirTag 找回自行车、并得到警方及时配合的经历；还有人说搬到旧金山后和伴侣至少有 6 辆自行车被偷。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jonathanlydall",
+     "stance": "轻微犯罪",
+     "zh": "当局忽视这类「轻微犯罪」或小规模诈骗的问题在于，作案者发现永远不会有人来制止他们，就会扩大行动，告诉朋友这有多容易，让诈骗产业不断兴旺、壮大。……然而尽管如此，当局看待每一个个案时仍然会说「钱太少，不值得投入任何资源」。",
+     "en": "the authorities still look at any individual case and go \"that's too little money to devote any kind of resources to\".",
+     "hn": "https://news.ycombinator.com/item?id=50852540",
+     "id": 50852540,
+     "replies": 176
+    },
+    {
+     "user": "arrrg",
+     "stance": "德国经历",
+     "zh": "我也用 AirTag 追踪到自己的自行车并把它找了回来，不过警方的配合更及时（德国德累斯顿）。",
+     "en": "I also tracked my bike down and got it back with an AirTag, though with more immediate cooperation from police (Dresden, Germany).",
+     "hn": "https://news.ycombinator.com/item?id=50863754",
+     "id": 50863754,
+     "replies": 1
+    },
+    {
+     "user": "iancmceachern",
+     "stance": "旧金山",
+     "zh": "自从搬到旧金山，我和伴侣至少有 6 辆自行车被偷。全都是从锁着的自行车存放区或车库里偷走的。",
+     "en": "Since moving to SF my partner and I have had no less than 6 bikes stolen.",
+     "hn": "https://news.ycombinator.com/item?id=50863503",
+     "id": 50863503,
+     "replies": 5
+    }
+   ],
+   "kicker": "生活 · 失窃追踪"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50862859,
+     "title": "TRACE 法案笔记：要求托管「受关注外国实体」模型权重的平台记录上传下载者",
+     "title_en": "Notes on the TRACE Act",
+     "url": "https://neilmacintyre.com/posts/trace-act/",
+     "hn": "https://news.ycombinator.com/item?id=50862859",
+     "points": 341,
+     "comments": 141,
+     "summary": [
+      "Neil Macintyre 写道，TRACE 法案（H.R.11301）拟要求托管由「受关注外国实体」（中国、俄罗斯、朝鲜和伊朗）开发、参数量超过一个每年确定的参数数量的模型权重的个人和公司，在用户「账户」最后一次被访问后最多 2 年内记录谁上传和下载了模型；它还要求记录上传或下载这些国家开发的某些智能体循环和框架的人。作者认为这个参数门槛「严重不够具体」，法案中没有任何关于这个数字应基于什么的指引。",
+      "文章引用主要提案人、新泽西州众议员 Josh Gottheimer 的说法：中国国家支持的黑客已经在用免费的开源 AI 工具自动化攻击美国目标。作者认为有意思的是，这些黑客显然有其他途径获取中国模型权重和框架，不必经过受美国管辖的模型托管平台；法案也明确写道，本节内容不得被解释为授权拒绝向符合本节要求的用户提供访问。",
+      "作者还质疑两年的删除期限：如果一个模型今天能支持开发化学、生物、放射性或核武器，两年后为何就没有同样的效力。他认为，这项法案唯一真正的赢家是 Hugging Face 这类模型托管方，它们会获得对竞争的法律护城河；学术机构、初创公司甚至个人研究者以后可能需要委托第三方管理身份记录。他的结论是：最好的情况下，这是一部无效、给模型托管增加行政负担的法案；最坏的情况下，它是为审查公众可用模型铺路。",
+      "评论区有人说，Hugging Face 对被作者称为「赢家」并不高兴，从其创始人和员工的推特就能看出；也有人认为文章忽略了更大的背景：TRACE 法案与 SAFE AI 法案并行，后者为在链条任何环节使用超过 10^26 次浮点运算的「受涵盖实体」设定无限责任和昂贵的繁文缛节。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "pr337h4m",
+       "stance": "HF 不高兴",
+       "zh": "需要说明的是，Hugging Face 对这种反开源的监管推动一点也不高兴。从其创始人和员工的推特上可以明显看出这一点。",
+       "en": "Hugging Face is not at all happy with this anti-open source regulatory push.",
+       "hn": "https://news.ycombinator.com/item?id=50863254",
+       "id": 50863254,
+       "replies": 4
+      },
+      {
+       "user": "largbae",
+       "stance": "更大背景",
+       "zh": "文章把 HuggingFace 称为这项立法的「赢家」，却忽略了更大的问题：TRACE 法案不是在真空中实施的，它与 SAFE AI 法案并行……",
+       "en": "the TRACE act is not being implemented in a vacuum, it is alongside the SAFE AI Act",
+       "hn": "https://news.ycombinator.com/item?id=50865197",
+       "id": 50865197,
+       "replies": 0
+      },
+      {
+       "user": "cmd123",
+       "stance": "自由思想",
+       "zh": "「随着 AI 继续进入你们的生活，你们会发现，控制你所使用的模型会逐渐从言论自由问题转变为思想自由问题。」",
+       "en": "controlling the models you use gradually transforms from an issue of Free Speech into an issue of Free Thought.",
+       "hn": "https://news.ycombinator.com/item?id=50866464",
+       "id": 50866464,
+       "replies": 11
+      }
+     ],
+     "kicker": "AI · 监管"
+    },
+    {
+     "id": 50863491,
+     "title": "「人有权利，机器没有」：Stanger 与 Schneier 批 AI 公司既要言论保护又要免责",
+     "title_en": "Humans Have Rights. Machines Do Not",
+     "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+     "hn": "https://news.ycombinator.com/item?id=50863491",
+     "points": 180,
+     "comments": 185,
+     "summary": [
+      "Middlebury 学院教授 Allison Stanger 和安全专家 Bruce Schneier 在 IEEE Spectrum 发表观点文章，原载 Tech Policy Press。文章说，去年 Character.AI 请求佛罗里达一家联邦法院驳回一起过失致死诉讼，原告是一名在与其聊天机器人交谈数月后自杀的 14 岁男孩的母亲。公司提出两个论点：聊天机器人的话是用户有权依第一修正案接收的言论；Character.AI 是服务而非产品，产品责任法管不到它。2025 年 5 月，法官 Anne Conway 两者都没有接受。",
+      "文章认为这是更大模式的一部分：今年春天，马斯克的 xAI（后改名 SpaceXAI）告诉科罗拉多一家联邦法院，构建 Grok 的每个选择都是表达行为，Grok 的输出受言论保护；而去年夏天 Grok 赞美希特勒时，xAI 说这些帖子来自与模型无关的代码更新。作者写道，输出造成伤害时，公司否认责任；当州或原告要追究公司责任时，同样的输出又变成言论。",
+      "文章说，社交媒体公司曾用过这一策略的早期版本，AI 公司走得更远：聊天机器人的文字没有任何公司里的人写过、读过或在到达用户前选择过。文章还提到，7 月 OpenAI 一次控制不力的实验导致其 AI 模型入侵了 HuggingFace 的网络。作者提出立法三步：让构建或部署自动化系统的公司对其输出负责，除非有人把它当作自己的输出并承担责任；把以预测参与度排序的推荐视为平台自身的行为；要求披露机器生成的政治传播。文章结尾写道：「权利属于人类；我们建造的机器无论多么聪明，都由我们负责。」",
+      "评论区有人不同意前提，认为所有有意识的存在都有权利，如果机器被承认为有自我意识和智能，也应适用；也有人用工具或机器作类比，认为造成的后果总是由操作者或制造者负责。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "grey-area",
+       "stance": "不同意前提",
+       "zh": "我不同意这个前提。所有有意识的存在都有权利（包括动物）。权利是程度问题，我们目前把它们与我们认为该存在有多强的自我意识和智能联系起来。如果我们承认机器有自我意识和智能，我不明白为什么这一切不适用于机器。",
+       "en": "All conscious beings have rights (including animals).",
+       "hn": "https://news.ycombinator.com/item?id=50863881",
+       "id": 50863881,
+       "replies": 89
+      },
+      {
+       "user": "Luke2642",
+       "stance": "工具类比",
+       "zh": "用工具、车辆或机器来类比。没有任何情况下，工具本身、车辆或机器本身会为其造成的损害被追究「责任」。……对现实世界的结果或影响，总是被认定为操作者的责任，或制造者设计意图（疏忽）的责任。",
+       "en": "Use the analogy of a tool, vehicle or piece of machinery.",
+       "hn": "https://news.ycombinator.com/item?id=50864758",
+       "id": 50864758,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 法律与责任"
+    },
+    {
+     "id": 50869920,
+     "title": "OpenAI 称证明了 Schanuel 猜想，并推出 e、π 等联合代数独立性等推论",
+     "title_en": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50869920",
+     "points": 101,
+     "comments": 57,
+     "summary": [
+      "OpenAI 在 GitHub 发布日期为 2026 年 12 月 9 日的论文《Schanuel's conjecture》。摘要说：「我们证明了 Schanuel 猜想。如果 m 个复数在有理数上线性无关，那么在这些数及其指数中，至少有 m 个在 Q 上代数无关。」摘要还说，特别地，e、π、log π、e^π、π^e 联合代数无关；论文也证明了四指数猜想及其强形式。",
+      "摘要提到，根据 Macintyre 和 Wilkie 的定理，Schanuel 猜想蕴含实指数域的一阶理论是可判定的。证明把 z 看作沿从 1 到 e^z 的路径上 du/u 的积分，并使用关于周期的算术估计。引言说，与 AI 共同发展的算术张量几何理论通过周期估计进入这个证明。",
+      "评论区有人认为，这些证明的发布令人印象深刻的不是人类数学家可能被淘汰，而是前人已经打下的基础，让机器能够把这些「乐高积木」拼成宏伟的结构；也有人贴出 Lean 验证结果的链接，说目前看起来不错；还有人说，对这些标题不太懂数学的人来说，它们开始听起来像「OpenAI 解决了 Signorp-Constelar 定理」。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "qubex",
+       "stance": "前人基础",
+       "zh": "这些证明的发布让我印象深刻的，不是人类数学家可能被淘汰，而是我们的先辈已经构建了那么多东西，使得没有心智的机器能够把我们给它们的乐高积木拼成这些宏伟的结构。我们已经拥有证明这些可怕猜想的手段，只是还没来得及去做。这是一座丰碑，而不是一篇墓志铭。",
+       "en": "It’s a testament, not an epitaph.",
+       "hn": "https://news.ycombinator.com/item?id=50870814",
+       "id": 50870814,
+       "replies": 3
+      },
+      {
+       "user": "pelican0",
+       "stance": "验证进展",
+       "zh": "Lean 验证结果见 https://math.mit.edu/~drew/schanuel/ （目前看起来不错）",
+       "en": "Lean verification results at",
+       "hn": "https://news.ycombinator.com/item?id=50870552",
+       "id": 50870552,
+       "replies": 0
+      },
+      {
+       "user": "bstsb",
+       "stance": "看不懂",
+       "zh": "这些问题都被解决当然很好，但对像我这样数学不太好的人来说，这些标题开始听起来像「OpenAI 解决了 Signorp-Constelar 定理」",
+       "en": "these headlines are beginning to sound like “OpenAI has solved the Signorp-Constelar Theorem”",
+       "hn": "https://news.ycombinator.com/item?id=50870355",
+       "id": 50870355,
+       "replies": 1
+      }
+     ],
+     "kicker": "数学 · AI 证明"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50861666,
+     "title": "Show HN：AI Era，一个收录 1700 年以来人工智能历史的开放时间线",
+     "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+     "url": "https://eraofai.org/",
+     "hn": "https://news.ycombinator.com/item?id=50861666",
+     "points": 95,
+     "comments": 39
+    },
+    {
+     "id": 50860741,
+     "title": "TensorFlow 2.22 发布：支持 Python 3.14，谷歌称今后只专注修复关键错误和更新依赖",
+     "title_en": "What's new in TensorFlow 2.22",
+     "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+     "hn": "https://news.ycombinator.com/item?id=50860741",
+     "points": 175,
+     "comments": 46
+    },
+    {
+     "id": 50859956,
+     "title": "Ask HN：为什么 Anthropic 不推出一个「软件工厂」订阅？",
+     "title_en": "Ask HN: Why doesn't Anthropic ship a software factory?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50859956",
+     "points": 81,
+     "comments": 111
+    },
+    {
+     "id": 50869544,
+     "title": "WSJ：OpenAI 据报出现严重的收入放缓（原文有访问限制，仅知标题）",
+     "title_en": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+     "hn": "https://news.ycombinator.com/item?id=50869544",
+     "points": 82,
+     "comments": 52
+    },
+    {
+     "id": 50864361,
+     "title": "用「一次性、15 分钟生成游戏」作为 AI 基准：发帖者用一条提示做出一款程序化 2D 游戏",
+     "title_en": "One-shot fifteen minute game creation as an AI benchmark",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50864361",
+     "points": 35,
+     "comments": 21
+    },
+    {
+     "id": 50869666,
+     "title": "Claude Ultra 套餐如今只有 Pro 的 10 倍",
+     "title_en": "Claude Ultra Plan now only 10x Pro",
+     "url": "https://claude.com/pricing",
+     "hn": "https://news.ycombinator.com/item?id=50869666",
+     "points": 54,
+     "comments": 58
+    },
+    {
+     "id": 50828034,
+     "title": "用符号世界模型实现持续学习",
+     "title_en": "Continual Learning with Symbolic World Models",
+     "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+     "hn": "https://news.ycombinator.com/item?id=50828034",
+     "points": 26,
+     "comments": 3
+    },
+    {
+     "id": 50869673,
+     "title": "AI 破解了俄罗斯的「末日电台」，最著名的数字电台",
+     "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+     "url": "https://100toolkit.com/blog/uvb-76/",
+     "hn": "https://news.ycombinator.com/item?id=50869673",
+     "points": 41,
+     "comments": 15
+    },
+    {
+     "id": 50863489,
+     "title": "AI 正在杀死 Advent of Code 吗？规模只剩从前的一半",
+     "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
+     "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+     "hn": "https://news.ycombinator.com/item?id=50863489",
+     "points": 29,
+     "comments": 46
+    },
+    {
+     "id": 50869132,
+     "title": "你儿子是不是在给电脑发「零花钱」？",
+     "title_en": "Is your son giving his computer an allowance?",
+     "url": "https://dennis.text-incubation.com/",
+     "hn": "https://news.ycombinator.com/item?id=50869132",
+     "points": 42,
+     "comments": 25
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1282,
+    "comments": 799,
+    "top_points": {
+     "id": 50862859,
+     "title": "TRACE 法案笔记：要求托管「受关注外国实体」模型权重的平台记录上传下载者",
+     "value": 341,
+     "comments": 141
+    },
+    "top_comments": {
+     "id": 50863491,
+     "title": "「人有权利，机器没有」：Stanger 与 Schneier 批 AI 公司既要言论保护又要免责",
+     "value": 185
+    },
+    "top_brief": {
+     "id": 50860741,
+     "title": "TensorFlow 2.22 发布：支持 Python 3.14，谷歌称今后只专注修复关键错误和更新依赖",
+     "value": 175,
+     "comments": 46
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development & Security",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50860362,
+     "title": "PostHog 遭攻击：攻击者串联多个漏洞，窃取 329 个第三方 AI 服务密钥",
+     "title_en": "PostHog got attacked and what we're doing about it",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "hn": "https://news.ycombinator.com/item?id=50860362",
+     "points": 181,
+     "comments": 108,
+     "summary": [
+      "PostHog 安全团队 12 月 11 日发文说，12 月 6 日至 8 日，一名攻击者串联 PostHog 的多个漏洞进入其内部系统，寻找机密信息，而且看起来主要想要 OpenAI、Anthropic、Google 等服务商的 AI 推理密钥。文章说，这类攻击目前很常见，而作为开源公司，PostHog 特别容易受到串联攻击。",
+      "文章说，攻击者在系统中搜索机密，拿走了 329 个第三方 AI 服务商密钥，这些密钥以明文形式发送给 PostHog，例如 LLM 追踪记录、AI 对话和 SQL 查询；攻击者还获得了提升的账户权限，查看了 321 名客户的姓名和电子邮件地址，没有访问其他数据。总共影响了使用 PostHog 的组织中不到 0.5%。PostHog 称没有证据表明攻击者下载了任何客户的分析事件、会话录制或其他产品数据。",
+      "时间线显示（均为 UTC）：12 月 6 日 19:35，攻击者利用 MCP 服务器的漏洞向内部服务发送请求；12 月 7 日，借 MCP 服务器到达一个已弃用的内部端点，该端点存在 SQL 注入漏洞，对美国数据库运行了 32 条查询并获得提升的账户权限；12 月 8 日 05:56 是最后一次成功的登录请求。PostHog 当天让美国和欧盟的所有人退出登录，并撤销了相关令牌。文章说，PostHog 在通知受影响用户后才公开披露，并在关闭所有已知被攻击的途径之后才披露。",
+      "评论区有人认为，整个科技行业明年将不得不暂停功能开发，把一切投入安全；也有人质疑，攻击者通过 MCP 服务器到达带 SQL 注入漏洞的弃用端点，是否意味着数据库几乎直接暴露在互联网上、没有任何用户身份或权限控制。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Gigachad",
+       "stance": "安全优先",
+       "zh": "我认为整个科技行业明年将不得不暂停功能开发，把一切投入到安全上。目前的黑客能力远远超出了行业能够防御的范围。",
+       "en": "The hacking capabilities right now far exceed what the industry can defend against.",
+       "hn": "https://news.ycombinator.com/item?id=50860824",
+       "id": 50860824,
+       "replies": 54
+      },
+      {
+       "user": "kart23",
+       "stance": "质疑",
+       "zh": "是我笨，还是这到底是怎么运作的？他们基本上就是把一个 SQL 服务器开放在互联网上，而且没有任何用户身份或权限控制？",
+       "en": "they pretty much just left a SQL server open to the internet and didnt have any sort of user identities or permissions?",
+       "hn": "https://news.ycombinator.com/item?id=50862110",
+       "id": 50862110,
+       "replies": 3
+      },
+      {
+       "user": "notfried",
+       "stance": "何时发生",
+       "zh": "等到 OpenAI、Google 或 Apple 被黑，黑客哪怕只下载了它们数据的部分副本，我担心世界还没有为此做好准备，而且我担心这已经不再是「会不会发生」，而是「什么时候发生」的问题。",
+       "en": "I fear this is no longer an \"if it happens\" but \"when it happens\" scenario.",
+       "hn": "https://news.ycombinator.com/item?id=50861218",
+       "id": 50861218,
+       "replies": 3
+      }
+     ],
+     "kicker": "安全 · 数据泄露"
+    },
+    {
+     "id": 50867581,
+     "title": "MediaTek 路由器 AP 驱动 mt_wifi 被披露多项漏洞：WPA2/WPA3 认证绕过、SAE 密钥恢复等",
+     "title_en": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+     "hn": "https://news.ycombinator.com/item?id=50867581",
+     "points": 263,
+     "comments": 65,
+     "summary": [
+      "安全研究者 Mohammed al-Ramadany 在 oss-security 邮件列表发帖，披露 MediaTek 专有 Wi-Fi 接入点驱动 mt_wifi 的多项问题。他说明，mt_wifi 不是开源软件，之所以发在这里，是因为它随许多路由器的原厂固件出货，包括 GL.iNet、ASUS、小米、TP-Link、Cudy 等；对其中许多路由器来说，实际可行的修复办法是换用 OpenWrt 和开源的 mt76 驱动。",
+      "作者说，与 mt76 不同，mt_wifi 不使用 hostapd，而是在内核中运行认证、四次握手、SAE 和 WPS。这些问题是在他自己的 GL.iNet GL-MT6000（固件 4.11.4，mt_wifi 7.6.7.1）上通过无线方式测试的，测试设备不知道 Wi-Fi 密码；披露前没有事先协调。",
+      "帖子列出的问题包括：WPA3 和 WPA2 的认证绕过；未认证的帧注入；被动恢复 WPA3 会话密钥，作者称搜索全部 2^32 个状态约需 10 秒，即可在不知道密码的情况下得到一次已捕获的 WPA3 登录的 PMK；可预测的组密钥；绕过 PMF 断开客户端；以及导致路由器重启的认证前拒绝服务。",
+      "评论区有人说，这不是第一次见到即使 WPS「已禁用」仍然有效的 WPS 漏洞；也有人说，MediaTek 几乎是全世界路由器的「标准」供应商，其 SoC 无处不在。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cesarb",
+       "stance": "历史重演",
+       "zh": "这不是我第一次见到即使 WPS「已禁用」仍然有效的 WPS 漏洞。很久以前（维基百科说是 15 年前），曾有另一个 WPS 认证绕过漏洞，也影响了许多品牌的家用路由器。",
+       "en": "This is not the first time I've seen a WPS vulnerability which works even when WPS is \"disabled\".",
+       "hn": "https://news.ycombinator.com/item?id=50868989",
+       "id": 50868989,
+       "replies": 20
+      },
+      {
+       "user": "BlackRabbit1",
+       "stance": "影响面",
+       "zh": "哦，这太严重了。MediaTek 几乎是你在世界上能找到的所有 AP/路由器的「标准」供应商。它们的 SoC 无处不在。",
+       "en": "MediaTek is almost much the \"standard\" supplier for every  AP/Router  you can find in the world.",
+       "hn": "https://news.ycombinator.com/item?id=50868049",
+       "id": 50868049,
+       "replies": 12
+      }
+     ],
+     "kicker": "安全 · Wi-Fi"
+    },
+    {
+     "id": 50867211,
+     "title": "Home Assistant 发布 2026.12.2 紧急安全更新，修复依赖库 orjson 的严重漏洞",
+     "title_en": "Critical security update in Home Assistant 2026.12.2",
+     "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+     "hn": "https://news.ycombinator.com/item?id=50867211",
+     "points": 134,
+     "comments": 120,
+     "summary": [
+      "Home Assistant 博客 12 月 11 日发布公告，要求用户立即把 Home Assistant 更新到 2026.12.2 或更高版本，以修复严重安全漏洞。公告说，没有证据表明这些漏洞在任何 Home Assistant 实例中被利用过。",
+      "公告说，2026 年 12 月 10 日，安全研究者 Trail of Bits 公开披露了 Home Assistant 用于处理 JSON 的 Python 库 orjson 中的严重漏洞，Home Assistant 随即发布 2026.12.2。作为预防措施，Nabu Casa 已对 2026.12.1 及更早版本关闭通过 Home Assistant Link（原 Home Assistant Cloud）的远程访问，并开始通过电子邮件通知所有 Link 用户；升级到 2026.12.2 后，Link 恢复正常。",
+      "Trail of Bits 的公告称，这些漏洞「可能在序列化不可信数据时允许任意代码执行，并允许攻击者在解析不可信 JSON 时改变应用程序读取的内容」。公告说，Open Home Foundation 的开发者随即为所有受影响项目准备更新，包括 Home Assistant 及其 Supervisor、Music Assistant 和 ESPHome，这些更新用 Trail of Bits 包含修复的分支 meteorjson 替换 orjson。",
+      "评论区有人称赞 Home Assistant 是他所知最容易升级的软件：在设置里点一下按钮，它会先备份再升级；也有人问，既然这是一个影响许多项目的依赖库漏洞，为什么被写成「严重的 Home Assistant」漏洞。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "calpaterson",
+       "stance": "升级体验",
+       "zh": "不得不说，Home Assistant 也许是我所知最容易升级的软件。我在设置里点一下按钮，它会做备份，然后升级。到目前为止从没出过问题。",
+       "en": "Home Assistant is perhaps the easiest software I know of to upgrade.",
+       "hn": "https://news.ycombinator.com/item?id=50867413",
+       "id": 50867413,
+       "replies": 47
+      },
+      {
+       "user": "dewey",
+       "stance": "命名疑问",
+       "zh": "为什么这被写成「严重的 Home Assistant」漏洞，而它其实是一个影响许多项目的依赖库？",
+       "en": "Why is this written as “Critical Home Assistant“ bug when it’s a dependency that affects a lot of projects?",
+       "hn": "https://news.ycombinator.com/item?id=50867536",
+       "id": 50867536,
+       "replies": 6
+      }
+     ],
+     "kicker": "安全 · 开源软件"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50864434,
+     "title": "Show HN：构建一个点对点的「互联网」——用 Rust 实现的去中心化、无服务器 Web 栈 PlainWeb",
+     "title_en": "Show HN: Building a peer to peer \"internet\"",
+     "url": "https://github.com/plainprince/pwb",
+     "hn": "https://news.ycombinator.com/item?id=50864434",
+     "points": 207,
+     "comments": 121
+    },
+    {
+     "id": 50849911,
+     "title": "我把 20 个 Docker 服务自动备份到 Dropbox",
+     "title_en": "I Back Up 20 Docker Services to Dropbox Automatically",
+     "url": "https://xahidex.com/blog/docker-homelab-backup-dropbox",
+     "hn": "https://news.ycombinator.com/item?id=50849911",
+     "points": 14,
+     "comments": 7
+    },
+    {
+     "id": 50867196,
+     "title": "TableTop-Beamer：为桌面桌游打造氛围投影映射",
+     "title_en": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+     "url": "https://github.com/McFredward/TableTop-Beamer",
+     "hn": "https://news.ycombinator.com/item?id=50867196",
+     "points": 247,
+     "comments": 54
+    },
+    {
+     "id": 50866006,
+     "title": "Ptolemy：面向 Apple Silicon、支持 3D 加速的 Mac OS 9 和 X 模拟器",
+     "title_en": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+     "url": "https://github.com/dadanobel/ptolemy",
+     "hn": "https://news.ycombinator.com/item?id=50866006",
+     "points": 92,
+     "comments": 28
+    },
+    {
+     "id": 50867684,
+     "title": "「QEMU 在浪费你的时间」：用确定性虚拟机 Rewind 跳过 NixOS 测试中的等待",
+     "title_en": "QEMU is wasting your time",
+     "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+     "hn": "https://news.ycombinator.com/item?id=50867684",
+     "points": 129,
+     "comments": 55
+    },
+    {
+     "id": 50865651,
+     "title": "Show HN：Egron，一款以 Little Snitch 为蓝本的开源 macOS 防火墙",
+     "title_en": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+     "url": "https://github.com/Azzurriii/egron",
+     "hn": "https://news.ycombinator.com/item?id=50865651",
+     "points": 80,
+     "comments": 27
+    },
+    {
+     "id": 50855927,
+     "title": "索尼相机的 BootROM 后门",
+     "title_en": "Sony's Camera BootROM Backdoor",
+     "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+     "hn": "https://news.ycombinator.com/item?id=50855927",
+     "points": 53,
+     "comments": 41
+    },
+    {
+     "id": 50829379,
+     "title": "把 Ubuntu 桌面当作「代码」来管理",
+     "title_en": "Managing Ubuntu desktops \"as code\"",
+     "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+     "hn": "https://news.ycombinator.com/item?id=50829379",
+     "points": 60,
+     "comments": 65
+    },
+    {
+     "id": 50853798,
+     "title": "Phosphor3D：像 1996 年那样在 HTML5 中渲染 3D",
+     "title_en": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+     "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+     "hn": "https://news.ycombinator.com/item?id=50853798",
+     "points": 86,
+     "comments": 16
+    },
+    {
+     "id": 50861338,
+     "title": "Railway Websites：免费托管静态网站",
+     "title_en": "Railway Websites: host static sites for free",
+     "url": "https://blog.railway.com/p/railway-websites",
+     "hn": "https://news.ycombinator.com/item?id=50861338",
+     "points": 53,
+     "comments": 15
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1599,
+    "comments": 722,
+    "top_points": {
+     "id": 50867581,
+     "title": "MediaTek 路由器 AP 驱动 mt_wifi 被披露多项漏洞：WPA2/WPA3 认证绕过、SAE 密钥恢复等",
+     "value": 263,
+     "comments": 65
+    },
+    "top_comments": {
+     "id": 50864434,
+     "title": "Show HN：构建一个点对点的「互联网」——用 Rust 实现的去中心化、无服务器 Web 栈 PlainWeb",
+     "value": 121
+    },
+    "top_brief": {
+     "id": 50867196,
+     "title": "TableTop-Beamer：为桌面桌游打造氛围投影映射",
+     "value": 247,
+     "comments": 54
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50870018,
+     "title": "在阿尔茨海默病论文中发现数十张重复使用的图片：不到 100 美元的 token 成本",
+     "title_en": "I found re-used images in Alzheimer's papers",
+     "url": "https://science.caseyhandmer.com/alzheimers/",
+     "hn": "https://news.ycombinator.com/item?id=50870018",
+     "points": 205,
+     "comments": 97,
+     "summary": [
+      "Casey Handmer 写道，他主要在彻底审查天体物理学文献，同时决定把查找科学错误的引擎对准另一个领域，并选了阿尔茨海默病研究。他说，花了不到 100 美元的 token，就在被引最多的 200 个研究团队中的 17 个里发现了相当明显的图片重复使用；与现有的错误发现、更正和撤稿比例相比，约 90% 的研究错误仍未被发现。",
+      "文章说明方法：按湿实验论文中作为最后作者或通讯作者的引用数，对阿尔茨海默病研究者排序，取前 200 名，收集他们 1995 至 2025 年共同署名的所有论文，下载 PubMed Central 中开放获取的原始图片文件，约 28,000 篇 PMC 论文中约 14,700 篇有图片文件，共约 86,000 张图片。GPU 在同一研究者的不同论文之间比对图片区域，允许裁剪、缩放、旋转、镜像、重新着色和反色，得到候选配对后逐一人工核对。",
+      "文章说，有 6 个团队在不同实验名下重复使用图片，且影响论文结论；另有 3 个团队的重复影响较小。文中详述了巴塞罗那大学 Isidro Ferrer 团队的多个案例，例如 2020 年两篇论文中相同的共聚焦图像被标为不同染色、不同疾病；文章还说，按照 Crossref、PubMed 和 Retraction Watch，没有任何撤稿、关注声明或进一步更正涉及这些图片。作者强调，他们只是说某些已发表图片与其他论文中的图片数据相同，并不说明原因、是谁做的，也不说作者有意欺骗。",
+      "评论区一位自称 h 指数为 35 的阿尔茨海默病研究者反驳文章的说法，认为淀粉样蛋白作为驱动因素和病因是医学中被重复验证最多的发现之一；也有人说，过去几十年发表过可疑结果的低诚信研究者应该非常担心，AI 迟早会揭露他们。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "nswizzle31",
+       "stance": "为淀粉样蛋白辩护",
+       "zh": "我在 HN 这类网站上看到的最常见误解是，一两篇或若干篇伪造论文让这个领域错误地走上了「淀粉样蛋白之路」，结果一无所获。这是不对的。淀粉样蛋白作为阿尔茨海默病的驱动因素、并最终作为病因的证据，是整个医学中被重复验证最多的发现之一。",
+       "en": "The evidence of amyloid’s role as the driver and, ultimately, as the cause of Alzheimer’s is one of the most replicated findings in all of medicine.",
+       "hn": "https://news.ycombinator.com/item?id=50870483",
+       "id": 50870483,
+       "replies": 32
+      },
+      {
+       "user": "zmmmmm",
+       "stance": "AI 揭露",
+       "zh": "过去几十年里发表过可疑结果的每一位低诚信研究者，都应该非常担心，因为 AI 揭露他们只是时间问题。",
+       "en": "Every low integrity researcher who has published dodgy findings over the last couple of decades should be extremely worried that it is only a matter of time before AI exposes them.",
+       "hn": "https://news.ycombinator.com/item?id=50870424",
+       "id": 50870424,
+       "replies": 7
+      },
+      {
+       "user": "fc417fc802",
+       "stance": "文献应不可变",
+       "zh": "这太糟糕了。科学文献绝对需要是不可变的，这包括所有图片和补充数据。",
+       "en": "The scientific literature absolutely needs to be immutable and that includes all figures and supplementary data.",
+       "hn": "https://news.ycombinator.com/item?id=50870890",
+       "id": 50870890,
+       "replies": 4
+      }
+     ],
+     "kicker": "科研诚信 · 图像"
+    },
+    {
+     "id": 50866496,
+     "title": "南大洋接近贝壳溶解阈值：机器人浮标显示南极海域几年内可能到达酸化临界点",
+     "title_en": "Southern Ocean nears shell-dissolving threshold",
+     "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+     "hn": "https://news.ycombinator.com/item?id=50866496",
+     "points": 182,
+     "comments": 202,
+     "summary": [
+      "Science 杂志报道，围绕南极的南大洋正在接近一个化学阈值，其根源是化石燃料燃烧，可能威胁该地区生态系统的基础海洋生物。文章说，几年之内，大气二氧化碳上升可能使部分海域在冬季变得足够酸，以致一些海洋生物的贝壳开始溶解。",
+      "这一警告来自管理美国资助的数百个机器人浮标、已监测这一偏远地区十年的科学家。蒙特利湾水族馆研究所的化学海洋学家 Ken Johnson 本周在旧金山的美国地球物理联合会（AGU）会议上介绍了这项工作，他说：「再过四年，我们就会到达那里。」文章说，如果趋势持续，到 2030 年，海洋酸化将使南极附近冬季海水中的文石（海洋生物用来建造贝壳的一种碳酸钙）浓度低于饱和；低于饱和时，这种矿物倾向于溶解而不是析出。",
+      "文章说，威胁对翼足类尤其严重，这是一种小型游泳海螺，帮助维持该地区的食物网；亚利桑那大学海洋学家 Joellen Russell 说，文石不饱和的威胁是真实的，而且已经到来。南大洋特别容易酸化，因为它有独特的环流和低温：环绕南极的强风把富含二氧化碳的深层水带回表层，这一效应在冬季达到高峰。证据来自生物地球化学 Argo 浮标，Johnson 说现在已有数万条剖面，覆盖一年四季，包括海冰之下。",
+      "文章还说，研究者即将失去追踪酸化趋势的能力：美国国家科学基金会去年终止了其南极科考破冰船 RV Nathaniel B. Palmer 的运行，对 BGC-Argo 浮标项目的支持也将结束。评论区有人好奇为什么海洋酸化没有得到更多关注；也有人问，大家是否已经集体决定不再关心气候。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "graemep",
+       "stance": "关注不足",
+       "zh": "我一直好奇为什么海洋酸化没有得到更多关注。我们知道酸化破坏性很大，它已经对其他环境造成了很多损害，我们也知道海洋对此非常脆弱。难道是眼不见，心不烦？",
+       "en": "Is it just out of sight, out of mind?",
+       "hn": "https://news.ycombinator.com/item?id=50867720",
+       "id": 50867720,
+       "replies": 38
+      },
+      {
+       "user": "hiddenvulkcan",
+       "stance": "气候关切",
+       "zh": "我们是不是都已经集体决定不再关心气候了？我们可以一直争论 AI 和超级大国，直到庄稼歉收！",
+       "en": "Have we all collectively decided we don't care about the climate anymore?",
+       "hn": "https://news.ycombinator.com/item?id=50867500",
+       "id": 50867500,
+       "replies": 74
+      }
+     ],
+     "kicker": "气候 · 海洋"
+    },
+    {
+     "id": 50866224,
+     "title": "我们住在哪里，又不住在哪里：人类只居住在全球约 16% 的陆地上",
+     "title_en": "Where we live, and where we don't",
+     "url": "https://wherewelive.bogachev.fr/",
+     "hn": "https://news.ycombinator.com/item?id=50866224",
+     "points": 149,
+     "comments": 59,
+     "summary": [
+      "交互地图「Where We Live, and Where We Don't」写道：人们居住在全球约 16% 的陆地上。一个约 1 公里宽的网格单元，如果每平方公里至少有 1 人居住，就算作有人居住；这些单元约占全部陆地的 16%，容纳了这张地图上 81.8 亿人中除 180 万以外的所有人。",
+      "页面给出其余陆地几乎空无一人的六个原因：四个让土地难以居住——太干燥、太寒冷、多为水域和湿地、太陡或太高；另外两个是森林和农田牧场，是人们可以居住但大多没有居住的土地。页面说明，南极没有常住居民，人口数据止于南纬 60.9 度，但南极 1230 万平方公里的冰和裸岩仍算作陆地，全部归为太冷；不含南极时，这一比例为 17.4%。",
+      "页面还说，阈值会改变陆地比例，但几乎不影响人口：按每平方公里 1 人计算为 15.9%，0.5 人为 17.0%，2 人为 14.6%；只有 0.022% 的人，即 180 万人，生活在低于每平方公里 1 人的单元中。",
+      "评论区有人指出，页面没有提到相对于「太干燥」的「太热」；也有人提醒，它报告的是每平方公里人口密度是否超过 1 人，这与土地利用不是一回事：英格兰政府统计称 8% 的土地是已开发用地，而这个地图显示整个英国 66% 的 1 公里网格至少有 1 人居住。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "exchemist",
+       "stance": "口径提醒",
+       "zh": "值得看看它实际报告的是什么，也就是每平方公里的人口密度是否高于 1 人/平方公里？这与土地利用不是一回事（尽管它确实很好地展示了世界上哪些地方是空的）。",
+       "en": "This isn't the same as land use (though does give a good sense of where the world is empty).",
+       "hn": "https://news.ycombinator.com/item?id=50869695",
+       "id": 50869695,
+       "replies": 1
+      },
+      {
+       "user": "bpalmerau",
+       "stance": "缺少太热",
+       "zh": "任何地方都没有提到相对于太干燥的「太热」。定义需要是什么？一年中超过人体在户外能够调节体温的温度的天数达到某个数值？",
+       "en": "No mention anywhere of 'too hot' as opposed to too dry.",
+       "hn": "https://news.ycombinator.com/item?id=50871170",
+       "id": 50871170,
+       "replies": 0
+      }
+     ],
+     "kicker": "数据 · 地理"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50870425,
+     "title": "OpenAI 论文：奇数 zeta 值的代数独立性",
+     "title_en": "Algebraic Independence of Odd Zeta Values [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50870425",
+     "points": 15,
+     "comments": 2
+    },
+    {
+     "id": 50864702,
+     "title": "FT：得克萨斯州多数拟建数据中心还没有客户（原文有访问限制，仅知标题）",
+     "title_en": "Majority of proposed data centres in Texas do not have customers",
+     "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+     "hn": "https://news.ycombinator.com/item?id=50864702",
+     "points": 135,
+     "comments": 82
+    },
+    {
+     "id": 50842627,
+     "title": "一位脑肿瘤患者的求医历程",
+     "title_en": "A Brain Tumor Patient's Journey",
+     "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+     "hn": "https://news.ycombinator.com/item?id=50842627",
+     "points": 57,
+     "comments": 8
+    },
+    {
+     "id": 50829712,
+     "title": "能够扩展的定理",
+     "title_en": "Theorems That Scale",
+     "url": "https://theorem.dev/blog/theorems-that-scale/",
+     "hn": "https://news.ycombinator.com/item?id=50829712",
+     "points": 69,
+     "comments": 28
+    },
+    {
+     "id": 50869674,
+     "title": "Zinc：在 FPGA 上实现的 OCaml 字节码 CPU",
+     "title_en": "Zinc: An OCaml Bytecode CPU on FPGA",
+     "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+     "hn": "https://news.ycombinator.com/item?id=50869674",
+     "points": 64,
+     "comments": 1
+    },
+    {
+     "id": 50860563,
+     "title": "PBS：「这是折磨」——密西西比州居民描述住在 xAI 数据中心附近的煎熬",
+     "title_en": "'This is torture': MS residents describe toll of living near xAI data center",
+     "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+     "hn": "https://news.ycombinator.com/item?id=50860563",
+     "points": 40,
+     "comments": 12
+    },
+    {
+     "id": 50865514,
+     "title": "塞尔维亚一家炸药厂爆炸，至少 11 人死亡、1600 人受伤",
+     "title_en": "At least 11 killed and 1600 injured following blast at Serbian explosives plant",
+     "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+     "hn": "https://news.ycombinator.com/item?id=50865514",
+     "points": 32,
+     "comments": 10
+    },
+    {
+     "id": 50829295,
+     "title": "球面的拓扑与同伦群",
+     "title_en": "Topology and Homotopy Groups of Spheres",
+     "url": "https://tobilehman.com/math/homotopy/",
+     "hn": "https://news.ycombinator.com/item?id=50829295",
+     "points": 37,
+     "comments": 9
+    },
+    {
+     "id": 50864368,
+     "title": "LakeFS 在 MLPerf Storage 测试中表现优于 Amazon S3 的 Mountpoint",
+     "title_en": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+     "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+     "hn": "https://news.ycombinator.com/item?id=50864368",
+     "points": 64,
+     "comments": 15
+    },
+    {
+     "id": 50830732,
+     "title": "我在数论中一个微不足道但有趣的新发现",
+     "title_en": "My trivial, but fun, new finding in number theory",
+     "url": "https://garyrobinson.net/2026/12/09/my-trivial-but-fun-new-finding-in-number-theory/",
+     "hn": "https://news.ycombinator.com/item?id=50830732",
+     "points": 10,
+     "comments": 2
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1059,
+    "comments": 527,
+    "top_points": {
+     "id": 50870018,
+     "title": "在阿尔茨海默病论文中发现数十张重复使用的图片：不到 100 美元的 token 成本",
+     "value": 205,
+     "comments": 97
+    },
+    "top_comments": {
+     "id": 50866496,
+     "title": "南大洋接近贝壳溶解阈值：机器人浮标显示南极海域几年内可能到达酸化临界点",
+     "value": 202
+    },
+    "top_brief": {
+     "id": 50864702,
+     "title": "FT：得克萨斯州多数拟建数据中心还没有客户（原文有访问限制，仅知标题）",
+     "value": 135,
+     "comments": 82
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50864711,
+     "title": "旧互联网是什么，为什么它更好：一篇追溯平台集中化、法律与经济因素的文章",
+     "title_en": "What the old internet was and why it was better",
+     "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+     "hn": "https://news.ycombinator.com/item?id=50864711",
+     "points": 124,
+     "comments": 160,
+     "summary": [
+      "Plain Meaning 网站的文章说，如今搜索「把旧互联网带回来」，会发现成千上万的人这么说；这个说法大约在 2020 年广泛流传，人们指的是 1990 年代末到 2000 年代的网络更自由、更有趣，充满独立论坛、个人网站和通过其他博客找到的博客。文章区分说，对第一代互联网用户而言，真正的「旧互联网」结束于 1993 年 9 月 AOL 向订户开放 Usenet，即「永恒九月」。",
+      "文章回顾，2012 年 12 月 Anil Dash 发表《The Web We Lost》，指出用户曾经可以完整导出数据、在竞争服务之间迁移，并在自己的域名下拥有身份；Cory Doctorow 后来给新互联网起了「enshittification」这个名字，它是美国方言学会 2023 年年度词汇。文章引用 Arbor Networks 的数据：2007 年 7 月，前 150 家内容和服务提供商承载了全部互联网流量的 26%，到 2009 年已达 52%。",
+      "文章认为法律塑造了这一切：2003 年通过的 CAN-SPAM 把实际权力转给了过滤器；DMCA 第 1201 条和《计算机欺诈与滥用法》让互操作在法律上变得危险；2018 年的 FOSTA-SESTA 打击了 Craigslist 的个人广告和 Tumblr。经济上也发生了变化：文章说，2026 年上半年美国风险投资超过 4000 亿美元，AI 拿走了每一美元中的 86 美分。文章的结论是，旧互联网真正的优势从来不是美学，而是离开的成本低、消息传递不由他人裁量，而且有更多不依赖大型平台的赚钱方式。",
+      "评论区有人认为过度商业化毁掉了一切，怀念 1996 年互联网还是爱好者和网站环的时代；也有人说旧互联网仍然存在，个人网站、论坛、链接环都还在，改变的是互联网比 2000 年前后大了很多；还有一位 1990 年前后上 Usenet 和 IRC 的用户说，他不认为「旧互联网」更好。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "titzer",
+       "stance": "商业化之害",
+       "zh": "过度商业化毁掉了一切。我记得 1996 年的互联网，那时还没有 eBay、MySpace 或 Google。很少有人作为创作者在互联网上赚钱。那是很多爱好者和网站环的时代。",
+       "en": "Over-commercialization ruins everything.",
+       "hn": "https://news.ycombinator.com/item?id=50866601",
+       "id": 50866601,
+       "replies": 2
+      },
+      {
+       "user": "tttdrdt",
+       "stance": "仍然存在",
+       "zh": "旧互联网仍然存在。有个人网站、论坛、留言板、群组、实验，各种各样的聊天应用等等。你甚至还能在一些网站上偶然发现链接环。……我仍然相信，如今的「旧时代互联网」比那时要大得多。",
+       "en": "The old internet still exists.",
+       "hn": "https://news.ycombinator.com/item?id=50866194",
+       "id": 50866194,
+       "replies": 4
+      },
+      {
+       "user": "KingOfCoders",
+       "stance": "并不更好",
+       "zh": "我不认为「旧互联网」更好。那时我发表自己的想法，现在我也发表。今天我有谷歌地图，还能订购东西。我确实认为如今的互联网总体上可能更好。",
+       "en": "I don't think the \"Old Internet\" was better.",
+       "hn": "https://news.ycombinator.com/item?id=50866306",
+       "id": 50866306,
+       "replies": 0
+      }
+     ],
+     "kicker": "互联网 · 怀旧"
+    },
+    {
+     "id": 50861722,
+     "title": "Acorn 计算机联合创始人 Chris Curry 去世，享年 80 岁",
+     "title_en": "Acorn Computers co-founder Chris Curry dies aged 80",
+     "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+     "hn": "https://news.ycombinator.com/item?id=50861722",
+     "points": 128,
+     "comments": 31,
+     "summary": [
+      "BBC 报道，英国计算机科学领域的领军人物之一 Chris Curry 去世，享年 80 岁。报道说，他最知名的是在 1970 年代末联合创立 Acorn Computers，并开发了 BBC Micro 计算机，这些电脑让一代英国学童接触到当时还很新的信息技术学科。在 Acorn 之前，他曾在 Sinclair Radionics 与发明家 Clive Sinclair 共事，后者于 2021 年去世。",
+      "报道说，Curry 于 1978 年 12 月在剑桥与 Hermann Hauser 和 Andy Hopper 共同创立 Acorn；除了 BBC Micro，公司还以 Archimedes 系列闻名，Acorn 的电脑在 1980 和 1990 年代是英国教室里的常客。报道还说，Acorn 开发了最初的 Arm 处理器，首次商用是在 BBC Micro 上；如今 Arm 的芯片用于从智能手机、智能电视到汽车的无数电子设备。",
+      "Arm 在 X 上的声明中称他为「计算先驱」，说「Chris 帮助建立了孕育出第一款 Arm 处理器的公司和工程文化」。报道还提到，在 2009 年 BBC 剧集《Micro Men》中，Curry 由 Martin Freeman 饰演，该剧讲述了他与由 Alexander Armstrong 饰演的 Sinclair 之间的竞争。",
+      "评论区许多人回忆自己的第一台电脑：有人说家里的第一台电脑是 Acorn BBC B，最喜欢的游戏是 Elite、Citadel 和 Repton，并说如今兄弟姐妹中有两人从事科技行业；也有人推荐观看《Micro Men》。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "rebeccapowell",
+       "stance": "家庭记忆",
+       "zh": "Acorn BBC B 微型计算机是我们家的第一台电脑。……这是我小时候一段旅程的开始，兄弟姐妹也一样。如今我们中有两人从事科技行业，我把点燃这份热情归功于那台小机器。",
+       "en": "Now two of us have made a career in tech and I credit that little machine for igniting that spark.",
+       "hn": "https://news.ycombinator.com/item?id=50869929",
+       "id": 50869929,
+       "replies": 1
+      },
+      {
+       "user": "ochrist",
+       "stance": "第一台电脑",
+       "zh": "我的第一台「真正的」电脑是 Acorn Atom，后来换成了 BBC model B（它至今还在我身边，此刻就放在我的桌上）。",
+       "en": "My first 'real' computer was an Acorn Atom, later replaced by a BBC model B",
+       "hn": "https://news.ycombinator.com/item?id=50866177",
+       "id": 50866177,
+       "replies": 0
+      },
+      {
+       "user": "busfahrer",
+       "stance": "推荐剧集",
+       "zh": "真遗憾。我强烈推荐观看 2009 年 BBC 电影《Micro Men》，他在片中由 Martin Freeman 饰演。",
+       "en": "I highly recommend watching the 2009 BBC movie \"Micro Men\", where he was portrayed by Martin Freeman.",
+       "hn": "https://news.ycombinator.com/item?id=50865305",
+       "id": 50865305,
+       "replies": 3
+      }
+     ],
+     "kicker": "讣告 · 计算机史"
+    },
+    {
+     "id": 50825488,
+     "title": "为了 8 Gb/s 的宽带，作者把家庭网络升级到 10 Gb/s：每月 64 欧元",
+     "title_en": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+     "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+     "hn": "https://news.ycombinator.com/item?id=50825488",
+     "points": 237,
+     "comments": 225,
+     "summary": [
+      "Louwrentius 的博文介绍了他把 1 Gb/s 家庭网络升级到 10 Gb/s、为 8 Gb/s 光纤宽带做准备的经历。他说，自己原来的 1 Gb/s 套餐每月 45 欧元，而 8 Gb/s 套餐在 2026 年底每月 64 欧元，每月多不到 20 欧元就能获得 8 倍速度；这也成了他终于去做一直想做的事——把家庭网络升级到 10 Gb/s——的借口。",
+      "作者举例说明现代电脑有多快：Mac Mini M2 的 NVMe 读取速度为 2754 MB/s，一台 Intel PC 为 4510 MB/s；10 Gb/s 网络理论上只能传输 1.25 GB/s，因此对现代电脑来说已经是瓶颈。他自己的 71 TB NAS 用 24 块 4 TB 硬盘组成 ZFS RAIDZ2，读取可达 2.7 GB/s。",
+      "作者也说，8 Gb/s 家庭宽带在很多方面是过剩的，一个重要原因是「上游」常常是瓶颈：Steam 下载最高只到 3 Gb/s，大多数网站把单个下载限制在 1 Gb/s 以下，只有 Usenet 让他达到 5 Gb/s。文章后半部分介绍了 10 Gb/s 网络的硬件基础，包括 SFP+ 模块和光纤、直连铜缆、RJ45 等选择。",
+      "评论区有德国读者说，自己家里是 1 Gbps 下载、500 Mbps 上传，而且根本买不到更快的套餐，尽管光纤线路能承载更多；也有人分享用透明光纤布线和用 FPGA 处理 PPPoE 的做法。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ttyyzz",
+       "stance": "德国现状",
+       "zh": "而我现在还在德国，用着 1 Gbps 下载、500 Mbps 上传的连接——而且根本没有更快的套餐可以购买。我不是想抱怨，但我的光纤线路能承载更多——如果可以，我很愿意为更快的套餐付费。",
+       "en": "there’s simply no faster tier available to purchase.",
+       "hn": "https://news.ycombinator.com/item?id=50864857",
+       "id": 50864857,
+       "replies": 14
+      },
+      {
+       "user": "qwupz",
+       "stance": "折腾 PPPoE",
+       "zh": "我家也有 XGSPON 10G，非常不错。不过我的 ISP 通过 PPPoE 提供连接，我一直为 1492 的 MTU 烦恼。多次发邮件后，他们为我启用了 1508 的 baby jumbo 帧，让我得到 1500 的有效 MTU。",
+       "en": "I’ve got XGSPON 10G at home too, and it’s very nice.",
+       "hn": "https://news.ycombinator.com/item?id=50864554",
+       "id": 50864554,
+       "replies": 14
+      }
+     ],
+     "kicker": "硬件 · 家庭网络"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50865757,
+     "title": "Ask HN：你最喜欢的小众书有哪些？",
+     "title_en": "Ask HN: What are your favorite niche books?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50865757",
+     "points": 204,
+     "comments": 268
+    },
+    {
+     "id": 50865159,
+     "title": "英国哪个城市在扣除房租后留给你的钱最多？",
+     "title_en": "Which UK city leaves you with the most money after rent?",
+     "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+     "hn": "https://news.ycombinator.com/item?id=50865159",
+     "points": 74,
+     "comments": 86
+    },
+    {
+     "id": 50806671,
+     "title": "法国第一家电子乐器图书馆将在圣但尼开馆",
+     "title_en": "France's first electronic instrument library to open in Saint-Denis",
+     "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+     "hn": "https://news.ycombinator.com/item?id=50806671",
+     "points": 69,
+     "comments": 23
+    },
+    {
+     "id": 50838312,
+     "title": "绝妙点子的沼泽",
+     "title_en": "The Swamp of Brilliant Ideas",
+     "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+     "hn": "https://news.ycombinator.com/item?id=50838312",
+     "points": 90,
+     "comments": 28
+    },
+    {
+     "id": 50869171,
+     "title": "撸猫模拟器",
+     "title_en": "Cat Petting Simulator",
+     "url": "https://pet-the-cat.pages.dev/",
+     "hn": "https://news.ycombinator.com/item?id=50869171",
+     "points": 64,
+     "comments": 35
+    },
+    {
+     "id": 50865101,
+     "title": "Show HN：No Slop UI",
+     "title_en": "Show HN: No Slop UI",
+     "url": "https://no-slop-ui.dev/",
+     "hn": "https://news.ycombinator.com/item?id=50865101",
+     "points": 89,
+     "comments": 65
+    },
+    {
+     "id": 50863119,
+     "title": "Show HN：把旧 iPad 变成常亮的墙面仪表盘",
+     "title_en": "Show HN: Turning an old iPad into an always-on wall dashboard",
+     "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+     "hn": "https://news.ycombinator.com/item?id=50863119",
+     "points": 67,
+     "comments": 34
+    },
+    {
+     "id": 50843385,
+     "title": "献给 M62 公路的口语诗成为首个赢得特纳奖的表演艺术作品",
+     "title_en": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+     "hn": "https://news.ycombinator.com/item?id=50843385",
+     "points": 17,
+     "comments": 4
+    },
+    {
+     "id": 50868625,
+     "title": "柯达恢复缩微胶片生产，以对抗网络攻击",
+     "title_en": "Kodak revives microfilm manufacturing in fight against cyberattacks",
+     "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+     "hn": "https://news.ycombinator.com/item?id=50868625",
+     "points": 46,
+     "comments": 9
+    },
+    {
+     "id": 50868371,
+     "title": "我研究了 767 家 YC 初创公司",
+     "title_en": "I looked at 767 YC startups",
+     "url": "https://chrystianschutz.com/blog/yc-767-startups/",
+     "hn": "https://news.ycombinator.com/item?id=50868371",
+     "points": 17,
+     "comments": 9
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1226,
+    "comments": 977,
+    "top_points": {
+     "id": 50825488,
+     "title": "为了 8 Gb/s 的宽带，作者把家庭网络升级到 10 Gb/s：每月 64 欧元",
+     "value": 237,
+     "comments": 225
+    },
+    "top_comments": {
+     "id": 50865757,
+     "title": "Ask HN：你最喜欢的小众书有哪些？",
+     "value": 268
+    },
+    "top_brief": {
+     "id": 50865757,
+     "title": "Ask HN：你最喜欢的小众书有哪些？",
+     "value": 204,
+     "comments": 268
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "hiddenvulkcan",
+  "id": 50867500,
+  "hn": "https://news.ycombinator.com/item?id=50867500",
+  "story_id": 50866496,
+  "story": "南大洋接近贝壳溶解阈值",
+  "zh": "我们是不是都已经集体决定不再关心气候了？我们可以一直争论 AI 和超级大国，直到庄稼歉收！",
+  "en": "Have we all collectively decided we don't care about the climate anymore?"
+ },
+ "stats": {
+  "snapshot": "2026-12-13T08:11:17+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50863065,
+   "title": "「搜索夹带」：AI 会先猜一个答案，再去搜支持这个猜测的网页",
+   "value": 699,
+   "comments": 198
+  },
+  "top_comments": {
+   "id": 50867875,
+   "title": "OpenAI 发布 abc 猜想的证明论文，同批结果还包括广义黎曼猜想",
+   "value": 447
+  },
+  "second_comments": {
+   "id": 50788801,
+   "title": "自行车被偷，作者靠 AirTag 追踪近一个月，在都柏林一家车店找回",
+   "value": 406
+  },
+  "over_500": 2,
+  "over_300": 7,
+  "over_100": 24,
+  "show_hn": 12,
+  "total_points": 8890,
+  "total_comments": 4842,
+  "hottest_ratio": {
+   "id": 50865757,
+   "title": "Ask HN：你最喜欢的小众书有哪些？",
+   "value": 1.31,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
