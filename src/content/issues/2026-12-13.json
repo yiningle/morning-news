@@ -1,0 +1,1309 @@
+{
+ "date": "2026-12-13",
+ "published_at": "2026-12-14T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-13",
+ "schema_version": 2,
+ "lead": {
+  "id": 50872798,
+  "title": "Ask HN：你对什么感到乐观？一场上千条评论的年度提问",
+  "title_en": "Ask HN: What are you optimistic about?",
+  "url": null,
+  "hn": "https://news.ycombinator.com/item?id=50872798",
+  "points": 588,
+  "comments": 1141,
+  "summary": [
+   "发帖人 joddystreet 说，他想在 HN 上做一系列模仿 John Brockman 在 edge.org 上「年度提问」的帖子，这一问是「你对什么感到乐观？」，并附上了 edge.org 上同一问题的链接。帖子拿到 588 个点赞和 1141 条评论，是当天点赞和评论的双料第一。",
+   "排在最前的回答之一是本地 AI：Tade0 说几个月前要跑勉强有用的模型，还得把两台笔记本通过 Llama.cpp RPC 连起来凑 14GB 显存；现在他在一台游戏本级别的机器上跑 Qwen4，每秒 40 多个 token、50 万上下文，虽然比不上前沿模型，但已经够用。smoe 则期待文化的「去数字化」和「去全球化」：他认为当一切被 AI 内容工厂淹没，相当多的人会渴望和真实的人及其怪癖互动，有点像工业革命之后的工艺美术运动。",
+   "教育和科学是另一条主线：有人期待 AI 用在数学和更广泛的教育上，帮助人建立理解而不只是给答案；也有人认为全球普及的 AI 一对一辅导能释放大量人的潜力。也有人极为看好可再生能源，尤其是光伏板和电池降价。也有人完全不乐观：AmbroseBierce 说「什么都不乐观，AI 把一切都拿走了」，自由职业艺术家的收入已经减半，其他几乎所有工作也会如此。",
+   "更多回答落在个人生活上：重新去徒步、明年的探险、下周二的两场面试、冰箱里今晚的第一瓶啤酒。还有人为战争远离普通人的生活许愿。总体看，乐观大多系于 AI、能源和年轻一代，悲观也大多来自 AI 对工作和生活的冲击。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "Tade0",
+    "stance": "本地 AI",
+    "zh": "本地 AI。就在几个月前，要跑任何勉强有用的东西，我还得用 Llama.cpp RPC 把两台笔记本连起来，凑出总共 14GB 显存。现在我在 Strata 上跑 Qwen4，每秒 40 多个 token，50 万上下文，而且明显比那时在我硬件上勉强能跑的任何东西都聪明。它和前沿模型不在一个档次，但够用了，我仍然惊讶它能在一台差不多就是游戏本的机器上跑起来。",
+    "en": "Just a few months ago running anything of marginal use required me to connect my two laptops via Llama.cpp RPC for a combined 14GB of VRAM.",
+    "hn": "https://news.ycombinator.com/item?id=50874577",
+    "id": 50874577,
+    "replies": 114
+   },
+   {
+    "user": "smoe",
+    "stance": "去数字化",
+    "zh": "文化的去数字化和去全球化。我想，当一切都不可避免地被 AI 内容工厂淹没，相当多的人会渴望与真实的人及其怪癖互动，而这些在网上会越来越难找到。有点像工业革命之后兴起的工艺美术运动。",
+    "en": "I think that with everything inevitably getting swamped by AI content factories, a significant number of people will crave interactions with real people and their idiosyncrasies",
+    "hn": "https://news.ycombinator.com/item?id=50874935",
+    "id": 50874935,
+    "replies": 89
+   },
+   {
+    "user": "chongonwa",
+    "stance": "AI 与教育",
+    "zh": "AI 在数学以及更广泛的教育中的应用。本科时我很喜欢学数学，尤其是那种慢慢让大脑理解一个概念、中间夹着偶尔「哦，我懂了」时刻的感觉，但天哪，那真是煎熬——每一步没搞懂，后面都可能跟着几个小时的困惑。我非常期待我们弄清楚如何优化 AI 来帮助人建立理解，而不只是给出答案、替人把事情做掉。",
+    "en": "Really look forward to a time where we've figured out how to optimize AI for building human understanding, instead of just providing answers / doing the thing.",
+    "hn": "https://news.ycombinator.com/item?id=50883167",
+    "id": 50883167,
+    "replies": 0
+   }
+  ],
+  "kicker": "要闻 · 社区提问",
+  "tag": "点赞评论双料第一"
+ },
+ "side": [
+  {
+   "id": 50869171,
+   "title": "撸猫模拟器：在网页上顺着毛摸一只猫",
+   "title_en": "Cat Petting Simulator",
+   "url": "https://pet-the-cat.pages.dev/",
+   "hn": "https://news.ycombinator.com/item?id=50869171",
+   "points": 507,
+   "comments": 149,
+   "summary": [
+    "这是一个网页小游戏，页面标题是日文的「猫撫でシミュレーター」。页面说明：沿头部或背部划动就是抚摸；从尾巴往外划，尾巴会伸长；划回尾巴根部左侧，就变成摸背。键盘操作时，空格键摸背，T 键摸尾巴。",
+    "帖子拿到 507 个点赞，是当天点赞第二高的帖子。评论区有人说，轻轻摸猫时它的尾巴会摆动，但无论摸得太快、太慢、摸错地方或方向，都没能让猫咬自己；有人觉得这像 2005 年在网上偶然发现、会立刻转发给所有认识的人的东西。也有人嫌它不如预期，说无论怎么弄，猫都毫无反应；还有人提醒页面上有音量和「胖瘦」调节。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Waterluvian",
+     "stance": "摸不生气",
+     "zh": "好像轻轻摸猫的话，它的尾巴会摆动。但无论我摸得太快、太慢、摸错地方、摸错方向、摸错时段、摸错半球、用错手，还是天气不对，我都没法让它咬我。",
+     "en": "It seems like if you pet the cat gently its tail wags.",
+     "hn": "https://news.ycombinator.com/item?id=50870106",
+     "id": 50870106,
+     "replies": 57
+    },
+    {
+     "user": "Pawenniag",
+     "stance": "怀旧",
+     "zh": "这感觉像是 2005 年我会在网上偶然发现、然后立刻发给所有认识的人的东西。",
+     "en": "This feels like something I would have stumbled upon on the internet in 2005 and immediately sent to everyone I knew",
+     "hn": "https://news.ycombinator.com/item?id=50876991",
+     "id": 50876991,
+     "replies": 0
+    },
+    {
+     "user": "bradthebeaverfa",
+     "stance": "失望",
+     "zh": "考虑到现代编程智能体的强大，这比我预想的差得多。不管你对它做什么，猫都毫无反应。",
+     "en": "The cat doesn't react at all no matter what you do to it.",
+     "hn": "https://news.ycombinator.com/item?id=50871067",
+     "id": 50871067,
+     "replies": 6
+    }
+   ],
+   "kicker": "趣味 · 网页游戏"
+  },
+  {
+   "id": 50870672,
+   "title": "扩展黎曼猜想的 Lean 证明通过 MIT 数学家的独立核验",
+   "title_en": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "hn": "https://news.ycombinator.com/item?id=50870672",
+   "points": 471,
+   "comments": 281,
+   "summary": [
+    "MIT 数学家 Andrew Sutherland 发布了一个核验页面，对象是 OpenAI 在 12 月 12 日发布的 Lean 证明，涉及 Dedekind zeta 函数的扩展黎曼猜想、黎曼猜想、本原 Dirichlet 特征的广义黎曼猜想，以及 Hecke 和 Artin L 函数。页面写明检查借助 Claude Code 完成，最后更新于 12 月 12 日 21:00 UTC，所有检查均已结束。",
+    "页面说，这些挑战的解答模块及其从仓库导入的全部内容共 1,081 个模块、199,784 行 Lean，只依赖 Mathlib。检查在一台 192 核 AWS 机器上进行，运行证明代码的每一步都在无网络的沙箱里。页面给出的当前状态是：全部通过。逐模块回放覆盖 2,008 个模块，其中包括同一目录、同一台机器上构建的 abc 证明的另外 927 个模块。",
+    "具体检查包括：沙箱构建 0 错误；用 Lean 内核和 lean4lean 逐模块回放，2,008 个模块全部通过；5 个定理的公理依赖检查通过。页面也写明，被检查的是 OpenAI 挑战文件里的陈述，这些陈述是否表达了论文所声称的内容是另一个问题，这些检查并不能回答。",
+    "评论区有人认为「氛围数学」可能走上和「氛围编程」相似的路，后者起初产出的代码常常正确，但结构怪异、让人难以读懂，几年内却变得精致易读。有人质疑这类证明是否还有以往数学证明带来的理解价值；也有人指出，核验并没有检查 Lean 代码是否对应英文论文，而这才是更重要的部分。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "nomilk",
+     "stance": "乐观",
+     "zh": "「氛围数学」可能正在走一条和「氛围编程」相似的路。后者起初产出的代码往往是正确的，但结构古怪，或者对人类读者相当误导。然而几年之内，它已经变得精致、非常易读、容易消化。也许数学会沿着类似的曲线发展。",
+     "en": "Vibe-mathing might be following a similar path to vibe coding.",
+     "hn": "https://news.ycombinator.com/item?id=50871644",
+     "id": 50871644,
+     "replies": 100
+    },
+    {
+     "user": "verandaguy",
+     "stance": "理解之忧",
+     "zh": "我确实想知道，这些长期未被证明的定理的证明，是否还具有以往数学证明所具有的那种价值。",
+     "en": "I do wonder if these proofs of long-unproven theorems hold any value in the sense that previous math proofs did.",
+     "hn": "https://news.ycombinator.com/item?id=50872496",
+     "id": 50872496,
+     "replies": 42
+    },
+    {
+     "user": "markhahn",
+     "stance": "关键问题",
+     "zh": "有人来核验，我想是值得的。但主要问题是 Lean 代码是否与英文论文相符。这项工作完全没有做这件事（而且它自己也这么说）。那么更重要的那部分要怎么验证？",
+     "en": "but the main issue is whether the Lean code matches the English paper.",
+     "hn": "https://news.ycombinator.com/item?id=50871859",
+     "id": 50871859,
+     "replies": 7
+    }
+   ],
+   "kicker": "数学 · AI 证明"
+  },
+  {
+   "id": 50875995,
+   "title": "医疗账单压得美国人喘不过气，医疗公司 CEO 合计拿走 43 亿美元",
+   "title_en": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "hn": "https://news.ycombinator.com/item?id=50875995",
+   "points": 458,
+   "comments": 639,
+   "summary": [
+    "Ars Technica 报道，从昂贵的医院账单、处方药到飙升的保险费，美国人今年难以负担医疗费用，而医疗公司的 CEO 仍在积累惊人的财富。Stat 周五发布的分析显示，2025 财年 237 家头部医疗公司的 CEO 平均收入 1700 万美元，高于 2024 年的 1430 万美元，涨幅 19%；其中 96 人至少拿到 1000 万美元，6 人达到或超过 1 亿美元。",
+    "排名第一的是 Regeneron 制药的 CEO 兼联合创始人 Leonard Schleifer，收入高达 5.14 亿美元，几乎全部来自已归属的股票奖励和期权。总体上，美国 350 多位医疗 CEO 合计拿走 43 亿美元。前十名中还有礼来 CEO David Ricks，收入 1.04 亿美元；Stat 称他持有的股票价值近 12 亿美元。",
+    "Stat 记者分析的是 350 多位 CEO 的「实际已实现收益」：高管在 2025 年行使已归属股票所得的金额，即使股份是前几年授予的。Stat 称这种算法更能反映一个人的潜在应税收入。",
+    "评论区争论集中在这笔钱是否是医疗费用高昂的原因：有人算账说，即使 CEO 工资为零并平分给每个美国居民，每人大约只有 14 美元；也有人认为 CEO 薪酬与美国医疗服务的高价毫无关系。也有人主张给个人收入设一个有效上限并重新分配其余部分。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "flowerlad",
+     "stance": "亲身账单",
+     "zh": "这是如今医疗保险贵得离谱的一个例子：如果你和配偶都是 64 岁，这个 Bronze 计划每年要 49,933 美元。但等等，在达到免赔额之前，保险除了门诊之外什么都不付，而免赔额每人还要再加 7 千美元。加起来一年就是 63,933 美元。",
+     "en": "If you and spouse are both 64 years old, then this [1] Bronze plan costs $49,933 annually.",
+     "hn": "https://news.ycombinator.com/item?id=50877608",
+     "id": 50877608,
+     "replies": 83
+    },
+    {
+     "user": "59percentmore",
+     "stance": "收入上限",
+     "zh": "给个人收入设一个有效上限，把其余部分重新分配（可以按人均分给地方，再由公投决定）。说真的：我们不能再这样下去了。",
+     "en": "An effective ceiling on individual earnings and redistribution of the rest",
+     "hn": "https://news.ycombinator.com/item?id=50876300",
+     "id": 50876300,
+     "replies": 282
+    },
+    {
+     "user": "cm2012",
+     "stance": "无关论",
+     "zh": "医疗 CEO 的薪酬和美国医疗服务的高价一点关系都没有。只是个零头。",
+     "en": "Healthcare CEO comp have jack shit to do with the high cost of health services in America.",
+     "hn": "https://news.ycombinator.com/item?id=50876971",
+     "id": 50876971,
+     "replies": 1
+    }
+   ],
+   "kicker": "健康 · 医疗费用",
+   "tag": "当天评论第二多"
+  },
+  {
+   "id": 50874752,
+   "title": "正在消失的白色圣诞节：欧洲城市近年几乎见不到积雪的圣诞早晨",
+   "title_en": "Disappearing White Christmas",
+   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+   "hn": "https://news.ycombinator.com/item?id=50874752",
+   "points": 379,
+   "comments": 206,
+   "summary": [
+    "博主 Adrian Krebs 说，每年这个时候大家都会问「今年会有白色圣诞节吗？」，于是他查了历史数据。按 NOAA 的定义，圣诞早晨地上有一英寸积雪就算白色圣诞节，雪不一定要在当天下；欧洲站点按整厘米记录，所以那里的门槛是 3 厘米。统计覆盖 28 个美国都会区、德国奥地利瑞士的 22 座大城市，以及波兰和捷克的 14 座城市，记录从 1951 年开始。",
+    "图表同时画出单年数据和截至当年的五年平均值。2010 年出现一个高峰：那一年正值德国自 1969 年以来最冷的 12 月，也是德国最后一次全国性的白色圣诞节，22 座德国、奥地利和瑞士城市中有 18 座迎来白色圣诞节；一年后只剩 1 座。到 2015 年，2010 年滑出五年平均值，橙色曲线明显下降。",
+    "作者还用 Copernicus ERA5 积雪估计绘制了 1996 至 2025 年白色圣诞节概率地图，并用 5,861 个气象站的读数按海拔和地形做了校正。表中估计：莫斯科 88%，蒙特利尔 74%，明尼阿波利斯 71%，纽约 15%，伦敦 3%，巴黎 2%。",
+    "作者也问，为什么人们会期待圣诞节是白色的？他认为部分答案可能在狄更斯：他成长于英国异常寒冷的十年，《圣诞颂歌》里的雪景影响了几代读者对圣诞节应有样子的想象，并感谢 HN 用户 drayfield 把他引向这个话题。评论区多是个人回忆：有人说半个世纪前欧洲的住处从 12 月初到 3 月底几乎一直有积雪，近 15 年冬天最多下两三场雪，而且很快融化。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "adrian_b",
+     "stance": "亲历变化",
+     "zh": "半个多世纪前我还是孩子的时候，在我住的欧洲地方，从 12 月初之后不久一直到 3 月底前几天，地上都一直有积雪。",
+     "en": "where I live in Europe there was permanent snow cover since soon after the beginning of December until a few days before the end of March.",
+     "hn": "https://news.ycombinator.com/item?id=50875655",
+     "id": 50875655,
+     "replies": 76
+    },
+    {
+     "user": "drayfield",
+     "stance": "狄更斯",
+     "zh": "你可以怪查尔斯·狄更斯普及了白色圣诞节的观念，这源于他对几十年里最冷的几个冬天之一的童年记忆。",
+     "en": "You can blame Charles Dickens for popularising the notion of a white Christmas",
+     "hn": "https://news.ycombinator.com/item?id=50875431",
+     "id": 50875431,
+     "replies": 1
+    },
+    {
+     "user": "Teynah",
+     "stance": "数据解读",
+     "zh": "2010 年那一个多雪的 12 月对五年平均值产生了如此明显的影响，这本身就说明这类事件有多么罕见。",
+     "en": "The fact that a single snowy December in 2010 had such a visible effect on the five-year average really puts the rarity of these events into perspective",
+     "hn": "https://news.ycombinator.com/item?id=50876823",
+     "id": 50876823,
+     "replies": 0
+    }
+   ],
+   "kicker": "气候 · 数据可视化"
+  },
+  {
+   "id": 50875702,
+   "title": "Apple 密码重置页面一度无法访问，返回 503 错误",
+   "title_en": "Apple's password reset was offline with error 503",
+   "url": "https://iforgot.apple.com/",
+   "hn": "https://news.ycombinator.com/item?id=50875702",
+   "points": 366,
+   "comments": 211,
+   "summary": [
+    "这条帖子链接到 Apple 的账户找回页面 iforgot.apple.com，标题是「Apple 的密码重置页面因 503 错误无法使用」。今天早上抓取该页面时，页面显示「This page can't be displayed」（无法显示此页面），并提示换一个浏览器或设备、稍后再试。Apple 没有在这个页面上说明原因。",
+    "评论区的讨论很快转到 Apple 账户本身。有人讲了同事家人遭遇冒充 Apple Card 客服的钓鱼电话：对方谎称有欺诈扣款、情况紧急，索要邮件里的验证码，用户把密码重置验证码告诉了对方；攻击者随后用 iCloud 锁定并重置了他们所有设备，Apple 账户包括 iCloud 云盘和备份里的内容都丢了。",
+    "也有人说，iCloud 的验证流程在需要验证账户、重置密码或做其他「不寻常操作」时，是他能想到的最不友好的体验之一：错误信息奇怪、依赖 Apple 设备，有时步骤之间要等好几个小时。还有人说自己一个多月前一个闲置的旧 Apple 账户被人盗走，密码、安全问题和邮箱都被改掉。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "mrbuttons454",
+     "stance": "亲历盗号",
+     "zh": "我不放心把任何你承受不起丢失的东西交给你的 Apple 账户。如果你有家人在用 Apple 设备，一定要把这类事情讲给他们听。",
+     "en": "I wouldn't trust your Apple account with anything you can't afford to lose.",
+     "hn": "https://news.ycombinator.com/item?id=50877694",
+     "id": 50877694,
+     "replies": 95
+    },
+    {
+     "user": "dj68k",
+     "stance": "体验差",
+     "zh": "我理解验证的必要性，但 iCloud 的认证流程偶尔很难用，如果你需要验证账户、重置密码，或者对账户做其他「不寻常的操作」，这是我能想到的最不友好的用户体验之一：非常奇怪的错误信息、依赖它的设备，有时步骤之间还要等好几个小时。",
+     "en": "it's one of the most user-hostile experiences I can think of",
+     "hn": "https://news.ycombinator.com/item?id=50876588",
+     "id": 50876588,
+     "replies": 40
+    },
+    {
+     "user": "weird-eye-issue",
+     "stance": "账户被盗",
+     "zh": "一两个月前，有人盗走了我一个闲置的旧 Apple 账户。",
+     "en": "Somebody stole one of my old unused Apple accounts a month or two ago.",
+     "hn": "https://news.ycombinator.com/item?id=50877575",
+     "id": 50877575,
+     "replies": 2
+    }
+   ],
+   "kicker": "服务故障 · Apple"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50879862,
+     "title": "AI 每 15 天写出相当于整个公开互联网的文本",
+     "title_en": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "hn": "https://news.ycombinator.com/item?id=50879862",
+     "points": 309,
+     "comments": 222,
+     "summary": [
+      "SID AI 发布研究报告，比较大模型输出与人类撰写文本的体量。报告估计，截至 2026 年 12 月，大模型生成的输出 token 很可能已达到人类在所有数字来源中写下的文本的 1.7 倍，这些来源包括被索引的公开网页、私人消息和邮件、本地文档和云端文件。换句话说，报告估计 2026 年大模型每 15 天就生成相当于一个被索引公开互联网的输出 token。",
+      "报告从 2026 年 3 月马斯克在 X 上转发一张图表并称「AI 内容将远远超过所有人类内容」说起，指出那张图没有列出来源，也没有分析。报告用三种方法估算：2026 年全球大模型 token 总量可能在 200Q 到 230Q 之间，其中约 6.5% 是输出 token，约 15Q。报告估计人类生成的数字文本存量约为 8.7Q token，其中 0.6Q 在被索引的公开网页上，8.1Q 在私人消息、邮件、软件工具、云端和本地文件等地方。",
+      "按报告的估计，仅 2026 年的大模型输出 token 就在 2 月初超过了被索引公开网页上的 token 数，并在夏末超过了人类生成的全部私人数字文本存量。报告还说，大多数大模型输出 token 似乎并没有进入这两个人类文本库，反而可能抵消了它们的增长；过去几年，被索引公开网页的表面增长率降到了十年来的最低水平。如果增长保持类似速度，这个间隔到 2028 年会缩短到 1 至 2 天。报告没有尝试从人类文本中剔除 AI 生成的内容，并认为这使其推算的交叉时间即便有偏差也偏保守。",
+      "评论区有人认为这个比较没有意义：大模型天然会产出大量文本，其中大部分不被保留、也没有人读，就像说「监控摄像头每天录下相当于所有上映电影和电视节目的画面」一样。也有人指出，对智能体来说，绝大多数输出 token 是工具调用和推理，只有一小部分是给人读的；这位评论者查了自己的数据集，发现只有 1.9% 的输出对用户可见。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "CommieBobDole",
+       "stance": "质疑意义",
+       "zh": "这是一个有趣的分析，但大模型本质上就产出文本，而且量很大，其中大部分不会被保留，也没有人读。这有点像说「监控摄像头每天录下的画面相当于所有上映的电影和电视节目」。这是真的，但它说明了什么吗？",
+       "en": "This is sort of like saying \"CCTV cameras record the equivalent footage of all released films and TV shows every day\". It's true, but does it mean anything?",
+       "hn": "https://news.ycombinator.com/item?id=50881029",
+       "id": 50881029,
+       "replies": 33
+      },
+      {
+       "user": "skybrian",
+       "stance": "不同事物",
+       "zh": "这似乎有点像问所有谷歌搜索结果页的总大小与公开互联网的大小相比如何。它们是不同的东西。",
+       "en": "This seems sort of like asking how the total size of all Google search result pages compares with the size of the public Internet.",
+       "hn": "https://news.ycombinator.com/item?id=50880749",
+       "id": 50880749,
+       "replies": 2
+      },
+      {
+       "user": "seizethecheese",
+       "stance": "输出构成",
+       "zh": "很多评论以为这和人类阅读的文本量有关，他们混淆了这里在测量什么。对智能体来说，绝大多数输出 token 是工具调用和推理。只有少量是输出给人类阅读的。",
+       "en": "For agents, the vast majority of output tokens are tool calls and reasonsing.",
+       "hn": "https://news.ycombinator.com/item?id=50883012",
+       "id": 50883012,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 数据研究"
+    },
+    {
+     "id": 50876644,
+     "title": "对着一台旧 Echo Dot 说话，他把家乡变成了 144 平方公里的开放世界",
+     "title_en": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "hn": "https://news.ycombinator.com/item?id=50876644",
+     "points": 284,
+     "comments": 144,
+     "summary": [
+      "作者来自波兰与捷克边境的小镇 Kudowa-Zdrój。他开头写道：Meta 在元宇宙上花了 800 亿美元，人们却讨厌它；他花 100 美元用 Codex 在沙发上给家乡做了一个，第一周结束时，感觉半个镇子都玩过了。起初他只想做一张虚拟地图，展示镇中心有多美；后来女儿们问能不能走到祖父母家，其他早期测试者问能不能骑车、能不能像 GTA 那样在车里换电台，他决定走得更远。三周后，游戏覆盖了 144 平方公里。",
+      "他说自己几乎完全靠语音做了整个游戏。他原本打算花约 400 美元买 Hugging Face 的 Reachy Mini，把「贾维斯」装进小机器人，但三个月的等待劝退了他，于是翻新了一台十年前的 Echo Dot。说「Alexa, open Jarvis」后，一个自定义 Alexa 技能通过 Cloudflare Tunnel 连到他的 Mac Studio；主对话循环使用 OpenClaw，配合 Codex 订阅，具体实现交给 Codex。",
+      "他把链接发到本地群组后，第一周约有 1,000 人玩过，游戏还上了当地媒体。作者说他很少玩电子游戏，地图的想法来自 Piotr Migdał 的华沙体素地图；他等到 GPT-6.2 Astra 发布，再在 Codex 里请它为家乡做一个类似的东西。他用 OpenStreetMap 数据起步，Blender 导出模型，Three.js 按玩家移动加载。游戏里新修的健身步道起初找不到资料，Astra 在公共采购门户里找到了设计图纸。",
+      "费用方面，他为一个月的 Codex Pro 支付了不到 100 美元，用了大约三周业余时间。用量导出覆盖 11 月 19 日至 12 月 3 日，370 个会话中模型处理了 75.4 亿 token，其中 74.1 亿是缓存输入；按标准短上下文 API 价格估算，这两周约合 2,791 美元。评论区有人称赞项目很棒，认为真实的邻居喜欢它本身就说明了问题；也有人说至今没见过质量好的「氛围编程」游戏。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "zellyn",
+       "stance": "赞赏",
+       "zh": "这太棒了。我看到很多对质量的负面评论，但真实的邻居喜欢它，这本身就说明了问题！",
+       "en": "the fact that real neighbors have enjoyed it pretty much speaks for itself!",
+       "hn": "https://news.ycombinator.com/item?id=50877953",
+       "id": 50877953,
+       "replies": 19
+      },
+      {
+       "user": "yellow_lead",
+       "stance": "质疑",
+       "zh": "至今还没见过一款质量好的氛围编程游戏。",
+       "en": "Still haven't seen a good quality vibe coded game.",
+       "hn": "https://news.ycombinator.com/item?id=50877488",
+       "id": 50877488,
+       "replies": 46
+      },
+      {
+       "user": "post-it",
+       "stance": "成本对比",
+       "zh": "有意思，我也在用类似的方式做我的家乡。我发现这个过程要贵得多：如果有好照片，Sonnet 能做出不错的建筑，每栋大约 0.50 美元。Opus 做得更好，每栋最多约 10 美元。",
+       "en": "Sonnet builds decent buildings if there's good photos, for around $0.50/building.",
+       "hn": "https://news.ycombinator.com/item?id=50876980",
+       "id": 50876980,
+       "replies": 6
+      }
+     ],
+     "kicker": "AI · 语音编程"
+    },
+    {
+     "id": 50869724,
+     "title": "AI 智能体从 303 款显示器固件中找出密钥，破解 HDMI 的 HDCP 2.x 加密",
+     "title_en": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "hn": "https://news.ycombinator.com/item?id=50869724",
+     "points": 370,
+     "comments": 113,
+     "summary": [
+      "MLQ.ai 报道，Vector 35 的研究员 Xusheng Li 用 AI 智能体分析了 814 个显示器固件文件，覆盖三星、LG、华硕、技嘉等品牌的 303 款型号，找回了 12 个 HDCP 2.x 私钥。报道称研究发表在 Binary Ninja 博客上，并注明这是第三方新闻网站；评论区也有人贴出原始讨论帖。",
+      "报道说，Li 最初用 ChatGPT 查看桌面显示器是否像智能电视那样回传屏幕内容，意外发现了一个暴露的 HDCP 接收端密钥。在显示器固件里找到 LC128 之前，他的 AI 智能体用时约 5.5 小时 root 了一台二手 OnePlus 7 Pro，利用一个已知漏洞逐字节暴力破解这个 16 字节的共享秘密；之后又花了 24 小时以上，在 AMD/Xilinx ZCU104 FPGA 开发板上从零写出一个 HDCP 2.x 接收端。LC128 后来也在 627 个固件文件中被找到。",
+      "12 个密钥全部通过认证，开发板得以解密受保护的 HDMI 视频，包括 Chrome 中 Blender 的 Sintel 和 Safari 中的 4K Netflix 流。与 MacBook 的实时握手测试确认，零售版三星 U32J590 和 Pixio PX278 Wave 确实在使用暴露的固件密钥；Pixio 确认了问题并撤下了固件下载。",
+      "Li 向相关显示器厂商和 HDCP 授权机构 DCP 报告了泄露。DCP 可以对泄露密钥的被授权方追讨最高 100 万美元的赔偿，也可以把被攻破的接收端 ID 列入黑名单，但它公布的 HDCP 2.x 吊销名单目前是零条，因为吊销共享密钥可能让多达 303 款零售显示器的合法用户无法正常播放 4K 内容。Li 没有公开原始密钥。评论区有人说「很好，HDCP 本来就该消失」，认为它对阻止盗版毫无作用，只给想合法播放内容的付费用户带来很多挫败。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "neonihil",
+       "stance": "赞成破解",
+       "zh": "很好。HDCP 反正也该消失了。它对阻止盗版毫无作用。它唯一做到的，是给那些想合法播放内容的付费用户带来大量挫败。",
+       "en": "HDCP needs to go anyways. It had ZERO effect on stopping piracy.",
+       "hn": "https://news.ycombinator.com/item?id=50881500",
+       "id": 50881500,
+       "replies": 46
+      },
+      {
+       "user": "maxrev17",
+       "stance": "嘲讽",
+       "zh": "这很精彩。他们的两难处境在我看来恰恰说明了这项技术有多愚蠢。",
+       "en": "Their dilemma shows just how stupid this tech is imo.",
+       "hn": "https://news.ycombinator.com/item?id=50880643",
+       "id": 50880643,
+       "replies": 7
+      },
+      {
+       "user": "qnleigh",
+       "stance": "模型之问",
+       "zh": "我想知道他用的是什么模型，以及他是否通过了可信访问计划。这类事情前沿实验室的模型似乎会拒绝做，但为它申请可信访问又有点奇怪。",
+       "en": "This seems like the kind of thing that the frontier lab models would refuse to do, but also an odd thing to get trusted access for.",
+       "hn": "https://news.ycombinator.com/item?id=50880946",
+       "id": 50880946,
+       "replies": 2
+      }
+     ],
+     "kicker": "安全 · 内容保护"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50872677,
+     "title": "Opus 和 Sonnet 屡屡违反技能里写明的规则：作者建议前沿模型少装 Superpowers 之类的技能",
+     "title_en": "Opus and Sonnet keep breaking written rules in skills",
+     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+     "hn": "https://news.ycombinator.com/item?id=50872677",
+     "points": 82,
+     "comments": 56
+    },
+    {
+     "id": 50879674,
+     "title": "AI Hulud：针对 AI 智能体的恶意活动仍在扩散，往开发者已有的仓库里植入智能体配置文件",
+     "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "hn": "https://news.ycombinator.com/item?id=50879674",
+     "points": 90,
+     "comments": 52
+    },
+    {
+     "id": 50868221,
+     "title": "在 499 美元的笔记本上离线运行 1.1 万亿参数的前沿模型",
+     "title_en": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+     "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+     "hn": "https://news.ycombinator.com/item?id=50868221",
+     "points": 80,
+     "comments": 24
+    },
+    {
+     "id": 50874373,
+     "title": "Ask HN：如何衡量一个节省 token 的工具到底省了多少？",
+     "title_en": "Ask HN: How to measure what a token-saving tool saves?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50874373",
+     "points": 18,
+     "comments": 3
+    },
+    {
+     "id": 50874344,
+     "title": "Ace Music V1 Flash：本地运行的开放权重文本生成歌曲模型",
+     "title_en": "Ace Music V1 Flash: Local open weight text to song",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "hn": "https://news.ycombinator.com/item?id=50874344",
+     "points": 39,
+     "comments": 65
+    },
+    {
+     "id": 50871509,
+     "title": "撸猫模拟器——Astra 6.3 版",
+     "title_en": "Cat Petting Simulator – Astra 6.3 Edition",
+     "url": "https://dthree.github.io/cat-petting-simluator-2-0/",
+     "hn": "https://news.ycombinator.com/item?id=50871509",
+     "points": 13,
+     "comments": 13
+    },
+    {
+     "id": 50873924,
+     "title": "AI 从我的学生身上拿走了什么",
+     "title_en": "What AI has taken from my students",
+     "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+     "hn": "https://news.ycombinator.com/item?id=50873924",
+     "points": 25,
+     "comments": 3
+    },
+    {
+     "id": 50872622,
+     "title": "GPT-6.3 Astra：第一个把最难的放射影像全部判断正确的模型",
+     "title_en": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+     "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+     "hn": "https://news.ycombinator.com/item?id=50872622",
+     "points": 13,
+     "comments": 2
+    },
+    {
+     "id": 50882583,
+     "title": "Kaiser 护士准备因 AI 问题罢工",
+     "title_en": "Kaiser nurses set to strike over AI",
+     "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+     "hn": "https://news.ycombinator.com/item?id=50882583",
+     "points": 29,
+     "comments": 10
+    },
+    {
+     "id": 50879332,
+     "title": "Ask HN：AI 工程师，你们怎么应对不堪重负？",
+     "title_en": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50879332",
+     "points": 22,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1374,
+    "comments": 710,
+    "top_points": {
+     "id": 50869724,
+     "title": "AI 智能体从 303 款显示器固件中找出密钥，破解 HDMI 的 HDCP 2.x 加密",
+     "value": 370,
+     "comments": 113
+    },
+    "top_comments": {
+     "id": 50879862,
+     "title": "AI 每 15 天写出相当于整个公开互联网的文本",
+     "value": 222
+    },
+    "top_brief": {
+     "id": 50879674,
+     "title": "AI Hulud：针对 AI 智能体的恶意活动仍在扩散，往开发者已有的仓库里植入智能体配置文件",
+     "value": 90,
+     "comments": 52
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development & Security",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50873078,
+     "title": "编译期检查的内存安全 C 和 C++：Safe C 项目",
+     "title_en": "Memory safe C and C++, checked at compile time",
+     "url": "https://safe-c-project.github.io/",
+     "hn": "https://news.ycombinator.com/item?id=50873078",
+     "points": 337,
+     "comments": 239,
+     "summary": [
+      "Safe C 项目的网站说，Safe C 和 Safe C++ 接受 ISO C 和 C++ 中一个可以被检查的子集，new/delete、指针运算、悬垂引用这类「陷阱」会被拒绝；编译器拒绝不安全的代码，并引导开发者改成正确、安全的写法。",
+      "分析可以静态运行，不必替换现有工具链，在本地或 CI 中运行就能得到错误列表，按自己的节奏逐个处理。它也可以直接充当编译器，这时会在无法静态证明索引安全的地方加入运行时边界检查；项目称，在他们移植的大多数代码中，这带来 0% 到 9% 的运行时间开销，取决于代码里有多少索引操作。热点循环可以用 __unsafe 选择退出。",
+      "项目说大多数修复是改写成普通 ISO C++ 的小改动；在他们的移植中，最常见的两类错误是取对象的地址，以及创建持有借用的类的临时对象。每个错误都会指出安全的替代写法，人或编程智能体可以一步修好。网站称核心逻辑在 Lean 中被证明是可靠的，实现经过模糊测试、NIST 的 Juliet 测试集、真实代码改写、历史 CVE 和用户问题报告的检验。分析 C 代码时，项目利用了边界检查和生命周期注解方面的新进展，并加入新的编译器专用宏来表达所有权。",
+      "项目由 LLVM 贡献者、gdbgui 和 pipx 的作者 Chad Smith 制作，他说起因是十多年来为航空电子以及在 Meta 大规模交付 C 和 C++ 代码时的挫败与不安。评论区有人给出一段示例代码，怀疑这个设计并不健全，认为其中的未定义行为似乎被接受了；也有人认为这个项目很酷，因为它允许不安全的旧代码和经过检查的新代码轻松混用。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "safercplusplus",
+       "stance": "质疑健全性",
+       "zh": "就目前而言，我不确定这个设计是否健全（以及是否实用）。例如，下面这段未定义行为似乎被接受了。",
+       "en": "As is, I'm not sure this is design is sound (and practical).",
+       "hn": "https://news.ycombinator.com/item?id=50883053",
+       "id": 50883053,
+       "replies": 0
+      },
+      {
+       "user": "adrianN",
+       "stance": "渐进迁移",
+       "zh": "这是一个非常酷的项目，因为它允许不安全的旧代码和经过检查的新代码轻松混用。在 C++ 旧核心和 Rust 代码库之间维护绑定、同时维护两套工具链，对大多数项目来说是不可接受的。",
+       "en": "This is a very cool project because it allows easily mixing unsafe legacy code with checked new code.",
+       "hn": "https://news.ycombinator.com/item?id=50873554",
+       "id": 50873554,
+       "replies": 1
+      },
+      {
+       "user": "uecker",
+       "stance": "行业支持不足",
+       "zh": "尽管内存安全如今突然被认为非常重要，但在编译器或语言层面改进它几乎没有得到任何行业支持，尽管有很多显而易见的事情只需非常适度的努力就能做到。",
+       "en": "there is virtually no industry support for improving it on the compiler or language level",
+       "hn": "https://news.ycombinator.com/item?id=50874190",
+       "id": 50874190,
+       "replies": 39
+      }
+     ],
+     "kicker": "语言 · 内存安全"
+    },
+    {
+     "id": 50871407,
+     "title": "微软推出 Web Install API：在网页里放一个按钮就能安装 PWA",
+     "title_en": "Installing PWA just became way easier",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+     "hn": "https://news.ycombinator.com/item?id=50871407",
+     "points": 318,
+     "comments": 183,
+     "summary": [
+      "微软 Edge 开发团队在博客中宣布新功能 Web Install API，已在 Microsoft Edge 和其他基于 Chromium 的浏览器中可用。文章说，如今安装网页应用并不总是显而易见，可能浏览器里有安装图标，也可能网站给出说明，用户常常根本不知道可以安装；开发者对何时、如何向用户提供安装自己应用的选项，控制也很有限。",
+      "有了这个 API，用户已经在 Edge 中使用的网页应用可以在自己的界面里直接放一个安装按钮；点击后由浏览器接管，提供熟悉、可信的安装流程。文章强调，这不意味着任何网站都能悄悄在你的机器上安装应用，Edge 仍然控制安装流程。这个 API 还可以由应用商店类网站触发安装其他网页应用。通过它安装的网页应用会在开始菜单和任务栏有自己的图标、有独立窗口，但背后仍由 Edge 运行。",
+      "开发者有两种用法：HTML 的 <install> 元素，一个由浏览器提供的安装按钮；以及 navigator.install() 浏览器 API，可以自己设计安装界面。因为后者由开发者自己设计安装体验，通过它安装应用需要用户授权，而 <install> 按钮不需要。",
+      "文章说，Edge 团队与 Chrome 团队合作在 Chromium 中实现了这个 API，现在在 Edge 和 Chrome 158 及更高版本（或版本对应的其他 Chromium 浏览器）中默认可用，覆盖 Windows、macOS、Linux 和 ChromeOS。评论区有人指出 Apple 似乎永远不会实现它，WebKit 已经关闭了相关的标准立场议题；也有人说自己作为 PWA 作者很高兴看到改进，但让网站自己决定安装，似乎很容易被用来骗人。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mtomweb",
+       "stance": "Apple 立场",
+       "zh": "Apple 看起来永远不会实现这个。他们直接关闭了标准立场议题。",
+       "en": "Apple doesn't look like they will ever implement this.",
+       "hn": "https://news.ycombinator.com/item?id=50873612",
+       "id": 50873612,
+       "replies": 44
+      },
+      {
+       "user": "codazoda",
+       "stance": "担忧滥用",
+       "zh": "起初的反应是：我很纠结。作为一名 PWA 作者，我对任何改进都很兴奋，但让网站自己决定，似乎是骗人的好办法。",
+       "en": "letting the site decide seems like a great way to scam people.",
+       "hn": "https://news.ycombinator.com/item?id=50872285",
+       "id": 50872285,
+       "replies": 5
+      },
+      {
+       "user": "kstrauser",
+       "stance": "示例有误",
+       "zh": "这篇博客链接到一个开源项目。这个被链接的应用实际上并没有实现微软所说的功能。",
+       "en": "The linked app doesn't actually implement the functionality Microsoft is talking about.",
+       "hn": "https://news.ycombinator.com/item?id=50871783",
+       "id": 50871783,
+       "replies": 0
+      }
+     ],
+     "kicker": "Web · 浏览器"
+    },
+    {
+     "id": 50876802,
+     "title": "新服务器的第一步：一份个人的 Debian 服务器初始化清单",
+     "title_en": "First steps on a new server",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "hn": "https://news.ycombinator.com/item?id=50876802",
+     "points": 374,
+     "comments": 177,
+     "summary": [
+      "作者说，过去十年他用过来自多家服务商的几十台服务器，这是他不断完善的上手步骤，写下来主要是给自己参考，希望对别人也有用。硬件可以是 VPS、树莓派或独立服务器；他在笔记本上用 Arch，但认为 Debian 更适合服务器，因为稳定、支持周期长。他建议干净安装 Linux，只分一个大的根分区加大交换分区，并在 DNS 服务商处把域名的 A 和 AAAA 记录指向服务器。",
+      "清单随后是：以 root 登录、改密码、更新系统，创建有 sudo 权限的普通用户；把家目录当作 Git 仓库来配置 dotfiles，换成 zsh 并安装 starship；用 ssh-copy-id 复制公钥，确认能免密登录后，至少对 root 关闭密码认证。",
+      "然后设置时区、启用 en_US.UTF-8、设置主机名；安装 ufw，默认拒绝所有入站流量，只放行 22 端口，作者提醒启用防火墙前要先放行 SSH，否则会把自己锁在外面。接着配置 unattended-upgrades 自动安装安全更新，安装 fail2ban 临时封禁疑似暴力破解的 IP。最后安装 nginx 验证端到端可用，再用 Let's Encrypt 的 Certbot 启用 HTTPS 并自动续期。",
+      "评论区最热的分歧是时区：有人说不要改时区，系统时间用 UTC 就好，而且通常推荐这样做，需要显示用户时间的应用应该在应用配置里设置时区。也有人说用 Ansible 比一串命令更好，并认为如今不应该再允许任何账户通过暴露在公网的 SSH 用密码登录。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "harshreality",
+       "stance": "时区之争",
+       "zh": "别改时区。系统时间用 UTC 就好，而且通常推荐这样做。如果你觉得不是这样，那你很可能错了。",
+       "en": "Leave off the timezone changing.  UTC for system time is fine and recommended in general.",
+       "hn": "https://news.ycombinator.com/item?id=50877532",
+       "id": 50877532,
+       "replies": 29
+      },
+      {
+       "user": "cube00",
+       "stance": "自动化",
+       "zh": "我发现 Ansible 比一张要执行的命令清单更适合做这件事。运行 ansible-playbook，新服务器就准备好了。AI 让编写 playbook 比以往任何时候都容易。",
+       "en": "I've found Ansible better then a sheet of commands to run for this.",
+       "hn": "https://news.ycombinator.com/item?id=50877035",
+       "id": 50877035,
+       "replies": 23
+      },
+      {
+       "user": "gradschool",
+       "stance": "防锁死",
+       "zh": "补充这些建议：手动改防火墙设置时，我总担心把自己锁在外面。一个能减轻这种焦虑的办法，是在改防火墙之前，安排一个两分钟后执行的 at 任务，把防火墙恢复原样，除非我取消这个任务。",
+       "en": "I always worry about locking myself out when messing around manually with firewall settings.",
+       "hn": "https://news.ycombinator.com/item?id=50877801",
+       "id": 50877801,
+       "replies": 0
+      }
+     ],
+     "kicker": "运维 · Linux 服务器"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50880229,
+     "title": "Gravity Linux 发布 M4 Mac 的 Alpha 版：支持 Vulkan 1.4，M5 版本即将推出",
+     "title_en": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "hn": "https://news.ycombinator.com/item?id=50880229",
+     "points": 297,
+     "comments": 139
+    },
+    {
+     "id": 50876782,
+     "title": "为开放权重模型生成确定性的 BitTorrent infohash",
+     "title_en": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "hn": "https://news.ycombinator.com/item?id=50876782",
+     "points": 236,
+     "comments": 39
+    },
+    {
+     "id": 50872936,
+     "title": "RScode：用 Rust 重写的 VSCode",
+     "title_en": "RScode: A VSCode Clone in Rust",
+     "url": "https://github.com/rokartur/rscode",
+     "hn": "https://news.ycombinator.com/item?id=50872936",
+     "points": 172,
+     "comments": 138
+    },
+    {
+     "id": 50877748,
+     "title": "Rust 需要去中心化",
+     "title_en": "Rust Needs to Decentralize",
+     "url": "https://jyn.dev/rust-needs-to-decentralize/",
+     "hn": "https://news.ycombinator.com/item?id=50877748",
+     "points": 155,
+     "comments": 93
+    },
+    {
+     "id": 50870327,
+     "title": "BMDS（Bare Metal Do Stuff）：把 ESP32-P4 小板变成一台独立的个人电脑",
+     "title_en": "BMDS – Bare Metal Do Stuff",
+     "url": "https://github.com/jthwho/bmds",
+     "hn": "https://news.ycombinator.com/item?id=50870327",
+     "points": 118,
+     "comments": 26
+    },
+    {
+     "id": 50869295,
+     "title": "在 2020 款 A12Z 芯片 iPad Pro 上运行 Debian Linux",
+     "title_en": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+     "url": "https://github.com/Pauli1Go/a12z-linux",
+     "hn": "https://news.ycombinator.com/item?id=50869295",
+     "points": 153,
+     "comments": 44
+    },
+    {
+     "id": 50872883,
+     "title": "用电磁故障注入提取智能家居设备固件",
+     "title_en": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+     "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+     "hn": "https://news.ycombinator.com/item?id=50872883",
+     "points": 185,
+     "comments": 23
+    },
+    {
+     "id": 50880412,
+     "title": "Azure 全球性故障",
+     "title_en": "Global Azure Outage",
+     "url": "https://azure.status.microsoft/en-us/status",
+     "hn": "https://news.ycombinator.com/item?id=50880412",
+     "points": 151,
+     "comments": 30
+    },
+    {
+     "id": 50869995,
+     "title": "具备与 Rust 同样强的编译期内存安全保证的 C 和 C++",
+     "title_en": "C and C++ with compile-time memory safety guarantees as strong as Rust",
+     "url": "https://github.com/safe-c-project/safe-c",
+     "hn": "https://news.ycombinator.com/item?id=50869995",
+     "points": 51,
+     "comments": 48
+    },
+    {
+     "id": 50825662,
+     "title": "教分布式 SQLite 就时间达成一致",
+     "title_en": "Teaching distributed SQLite to agree on what time it is",
+     "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+     "hn": "https://news.ycombinator.com/item?id=50825662",
+     "points": 81,
+     "comments": 18
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2628,
+    "comments": 1197,
+    "top_points": {
+     "id": 50876802,
+     "title": "新服务器的第一步：一份个人的 Debian 服务器初始化清单",
+     "value": 374,
+     "comments": 177
+    },
+    "top_comments": {
+     "id": 50873078,
+     "title": "编译期检查的内存安全 C 和 C++：Safe C 项目",
+     "value": 239
+    },
+    "top_brief": {
+     "id": 50880229,
+     "title": "Gravity Linux 发布 M4 Mac 的 Alpha 版：支持 Vulkan 1.4，M5 版本即将推出",
+     "value": 297,
+     "comments": 139
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50875205,
+     "title": "新型织物在极端高温下让皮肤最多降温 12°C",
+     "title_en": "Engineered fabric cools skin by up to 12°C in extreme heat",
+     "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+     "hn": "https://news.ycombinator.com/item?id=50875205",
+     "points": 242,
+     "comments": 114,
+     "summary": [
+      "沙特阿卜杜拉国王科技大学（KAUST）的新闻稿说，该校研究人员开发出一种纺织品，在极端高温下能让皮肤比棉布更凉爽，同时抑制与汗湿衣物相关的细菌。这种材料昵称「Anti-B」，发表在 Microsystems & Nanoengineering 上，不需要电力就能降温。",
+      "新闻稿说，早期的降温纺织品会加入金属氧化物纳米颗粒或金属有机框架等抗菌剂，这些材料遇汗可能降解，或带来潜在健康风险；KAUST 的设计则把抗菌功能直接整合进全聚合物的光子纤维，通过氢键把源自生物质的壳聚糖和聚甲醛结合起来。壳聚糖来自虾蟹壳等海鲜废弃物，具有天然抗菌性；聚甲醛是一种廉价、防水的塑料。",
+      "这种织物用卷对卷静电纺丝工艺制成米级幅面，并在 KAUST 户外测试。在炎热潮湿的条件下，研究人员用模拟人体皮肤的加热装置，把它与棉布和普通防护织物比较：Anti-B 让模拟皮肤比棉布最多低 12.3 摄氏度，比防护织物低 6.2 摄氏度；在阴天和模拟出汗条件下，降温效果仍然存在。另一项测试中，志愿者穿上一件装有 Anti-B 布片的 T 恤，布片下的皮肤比另一侧普通降温织物下最多低 5.1 摄氏度。",
+      "在 KAUST 屋顶放置 60 天后，Anti-B 反射阳光的能力没有明显下降。实验室测试显示，在包括大肠杆菌和金黄色葡萄球菌在内的四种菌株上，Anti-B 最多把细菌生长减少到棉布的 1/7.6。评论区有人认为热成像图有误导性，因为这种材料反射率很高，照片并没有测试它是否把热量从身体带走；也有人说聚甲醛在紫外线下可能降解并释放甲醛，不确定是否愿意让含这种材料的织物贴着皮肤。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "deckar01",
+       "stance": "质疑图像",
+       "zh": "那些热成像图有误导性。这种材料似乎反射率很高，所以它不吸收红外线，而是反射空旷天空的红外线。但看看那件散出体温的实验服。降温织物需要把热量从身体带走。这些照片都没有测试这一点。",
+       "en": "Those thermal images are misleading.",
+       "hn": "https://news.ycombinator.com/item?id=50880300",
+       "id": 50880300,
+       "replies": 0
+      },
+      {
+       "user": "TSiege",
+       "stance": "安全担忧",
+       "zh": "我看到聚甲醛在紫外线下会降解并释放甲醛。我不确定自己是否愿意让含有这种材料的织物接触皮肤。研究很有意思，希望他们能找到无毒的替代品。",
+       "en": "I’m seeing that poly-oxymethylene can degrade in UV light and release formaldehyde.",
+       "hn": "https://news.ycombinator.com/item?id=50876552",
+       "id": 50876552,
+       "replies": 3
+      },
+      {
+       "user": "glimshe",
+       "stance": "期待",
+       "zh": "有意思。我想知道这种织物贴在皮肤上是什么感觉。如果确实如此且没有重大缺点，它可能价值连城。",
+       "en": "I wonder how the fabric feels on the skin. If true with no major downsides, this could be worth a fortune.",
+       "hn": "https://news.ycombinator.com/item?id=50875694",
+       "id": 50875694,
+       "replies": 25
+      }
+     ],
+     "kicker": "材料 · 降温织物"
+    },
+    {
+     "id": 50871717,
+     "title": "S-Transistors 报告石墨烯超导晶体管试产晶圆良率达 99.86%",
+     "title_en": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+     "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+     "hn": "https://news.ycombinator.com/item?id=50871717",
+     "points": 141,
+     "comments": 20,
+     "summary": [
+      "Quantum Computing Report 报道，低温电子器件开发商 S-Transistors 报告，在一片 150 毫米的试产晶圆上，基于石墨烯的约瑟夫森场效应晶体管（JoFET）器件良率达到 99.86%，制造的 2,178 个器件中有 2,175 个通过了室温晶圆探针测试。",
+      "报道说，这些超导晶体管采用与 CMOS 兼容的制造流程，设计目标是在标准 CMOS 电平的栅极电压下可调，以便集成进低温量子控制架构。超导 JoFET 被设计为直接放在稀释制冷机内部的低温级，为超导和自旋量子比特处理器执行低功耗开关、多路复用和信号路由，从而减少限制单台制冷机量子比特扩展的密集同轴电缆瓶颈。",
+      "报道也指出，99.86% 的良率反映的是室温电学探针测试，而不是毫开尔文温度下的超导特性表征；不过，实现可重复的晶圆级器件一致性，是商用低温控制电路的一项核心制造前提。",
+      "评论区有人认为，晶体管 99.85% 的良率其实还不能用于集成电路，单是晶体管就需要达到 99.9999999% 的良率才有用，但把良率推到那个水平是大公司的事，人们不会指望一个小实验室做到。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ycui7",
+       "stance": "良率门槛",
+       "zh": "晶体管 99.85% 的良率其实不能用于集成电路。单是晶体管就需要达到 99.9999999% 的良率才有用。不过话说回来，把晶体管良率做到 99.9999999% 是大玩家的努力，人们不会指望一个小实验室做到。",
+       "en": "99.85% yield on transistor is actually not usable for integrated circuit.",
+       "hn": "https://news.ycombinator.com/item?id=50873695",
+       "id": 50873695,
+       "replies": 10
+      },
+      {
+       "user": "reader9274",
+       "stance": "嘲讽",
+       "zh": "哪个骗局更大，石墨烯还是量子计算机？",
+       "en": "Which one is a bigger grift, graphene or quantum computers",
+       "hn": "https://news.ycombinator.com/item?id=50872869",
+       "id": 50872869,
+       "replies": 0
+      }
+     ],
+     "kicker": "量子 · 低温电子"
+    },
+    {
+     "id": 50870425,
+     "title": "OpenAI 论文：证明 π 与奇数 zeta 值在代数数上代数独立",
+     "title_en": "Algebraic Independence of Odd Zeta Values [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50870425",
+     "points": 67,
+     "comments": 23,
+     "summary": [
+      "OpenAI 发布的论文《奇数 zeta 值的代数独立性》摘要写道：我们证明 π、ζ(3)、ζ(5)……在代数数域 Q̄（有理数的代数闭包）上代数独立。论文还证明，由 2 和 3 组成的词所标记的多重 zeta 值（包括空词），构成多重 zeta 值代数在 Q 或 Q̄ 上的一组基；特别地，它在权重 w 上的维数是 1/(1 − t² − t³) 中 t^w 的系数，正如 Zagier 在 Q̄ 上所猜想的。",
+      "引言说，欧拉公式把 ζ(2n) 表示为 π 的 2n 次方的有理数倍；这些公式是否解释了 π 和黎曼 zeta 函数在整数 2、3……处取值之间所有的有理系数多项式关系？论文证明了等价的断言。",
+      "评论区有人说自己被这个问题吸引了近 50 年，Apéry 关于 ζ(3) 的工作没能推广，也没有排除它与 π 之间存在某种复杂代数关系，没想到有生之年能看到这么大的进展，也没想到能看到黎曼猜想方面的结果。也有人说，这篇论文在同一批发布的其他论文中似乎没被注意到，但它意味着奇数 zeta 值都是无理数，并且彼此之间以及与 π 之间代数独立。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "EpiMath",
+       "stance": "见证者",
+       "zh": "这个问题让我着迷了将近 50 年。Apéry 关于 3 的工作没有推广，也没有排除与 π 之间存在某种复杂代数关系。我没想到有生之年能看到这么大的进展。也没想到有生之年能看到黎曼猜想的结果。这真是令人震惊。",
+       "en": "Apery's work with 3 didn't generalize, and didn't rule out some complicated algebraic relation with pi.",
+       "hn": "https://news.ycombinator.com/item?id=50872910",
+       "id": 50872910,
+       "replies": 0
+      },
+      {
+       "user": "scuppernong",
+       "stance": "补充",
+       "zh": "在这一批发布的其他论文中，它似乎没被注意到，但奇数 zeta 值都是无理数，并且彼此之间以及与 π 之间代数独立。",
+       "en": "Seems to have flown under the radar with all the other papers from this drop",
+       "hn": "https://news.ycombinator.com/item?id=50870426",
+       "id": 50870426,
+       "replies": 4
+      }
+     ],
+     "kicker": "数学 · AI 证明"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50851402,
+     "title": "古 DNA 显示，直到中世纪才出现现代犬种的迹象",
+     "title_en": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "hn": "https://news.ycombinator.com/item?id=50851402",
+     "points": 54,
+     "comments": 13
+    },
+    {
+     "id": 50872367,
+     "title": "P-256 密钥藏在护照的哪里？",
+     "title_en": "Where does P-256 live in a passport?",
+     "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+     "hn": "https://news.ycombinator.com/item?id=50872367",
+     "points": 76,
+     "comments": 26
+    },
+    {
+     "id": 50872467,
+     "title": "用引力实现无法被屏蔽的通信",
+     "title_en": "Unblockable Communication with Gravity [pdf]",
+     "url": "https://arxiv.org/abs/2511.16710",
+     "hn": "https://news.ycombinator.com/item?id=50872467",
+     "points": 47,
+     "comments": 20
+    },
+    {
+     "id": 50881264,
+     "title": "《道德经》第四十二章猜想的证明",
+     "title_en": "Proof of the Dao De Jing 42 Conjecture",
+     "url": "https://github.com/yuj1r0/dao42",
+     "hn": "https://news.ycombinator.com/item?id=50881264",
+     "points": 13,
+     "comments": 2
+    },
+    {
+     "id": 50878595,
+     "title": "裸盖菇素增强线粒体能量，为神经重塑提供动力",
+     "title_en": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+     "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/",
+     "hn": "https://news.ycombinator.com/item?id=50878595",
+     "points": 16,
+     "comments": 1
+    },
+    {
+     "id": 50859485,
+     "title": "濒危元素周期表",
+     "title_en": "Periodic Table of Endangered Elements",
+     "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+     "hn": "https://news.ycombinator.com/item?id=50859485",
+     "points": 39,
+     "comments": 28
+    },
+    {
+     "id": 50810679,
+     "title": "便利贴背后软绵绵的物理学",
+     "title_en": "The Squishy Physics Behind Sticky Notes",
+     "url": "https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes",
+     "hn": "https://news.ycombinator.com/item?id=50810679",
+     "points": 12,
+     "comments": 1
+    },
+    {
+     "id": 50797621,
+     "title": "《柯蒂斯植物学杂志》之美",
+     "title_en": "The Beauty of Curtis's Botanical Magazine",
+     "url": "https://blog.alexbeals.com/posts/curtis-botanical",
+     "hn": "https://news.ycombinator.com/item?id=50797621",
+     "points": 28,
+     "comments": 1
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "points": 735,
+    "comments": 249,
+    "top_points": {
+     "id": 50875205,
+     "title": "新型织物在极端高温下让皮肤最多降温 12°C",
+     "value": 242,
+     "comments": 114
+    },
+    "top_comments": {
+     "id": 50875205,
+     "title": "新型织物在极端高温下让皮肤最多降温 12°C",
+     "value": 114
+    },
+    "top_brief": {
+     "id": 50872367,
+     "title": "P-256 密钥藏在护照的哪里？",
+     "value": 76,
+     "comments": 26
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50871734,
+     "title": "希捷称明年硬盘产能已全部售罄，不断涨价试探需求仍未见顶",
+     "title_en": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+     "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+     "hn": "https://news.ycombinator.com/item?id=50871734",
+     "points": 273,
+     "comments": 211,
+     "summary": [
+      "Tom's Hardware 报道，希捷已经售出未来一年的产量，并确定了数量、交付时间和价格。公司表示尚未看到产品的价格天花板，因为客户愿意支付更高的价格。",
+      "希捷执行副总裁兼首席财务官 Gianluca Romano 在巴克莱第 24 届年度全球科技大会上说，希捷已经承诺了它认为能合理生产的全部产量；任何额外产能会在季度内以更高价格提供给客户，这也用来试探需求。他说：「我们把价格稍微提高一点，看看哪里有顶。到目前为止，我们还没有碰到那个顶。」",
+      "Romano 还说，行业连续 14 个季度保持供需缺口，这帮助希捷把毛利率从约 20% 提升到 60%。公司预计未来两到三年出货容量（以 EB 计）增长在 25% 左右。HAMR（热辅助磁记录）将在推动这一增长中发挥重要作用，到本季度末约占其数据中心出货容量的一半。",
+      "报道说，希捷目前最大的挑战是让工厂准备就绪：HAMR 制造耗时更长，需要更多设备和厂房空间；电子元件和内存成本上涨也拖慢了每 TB 成本的下降，上一季度降幅约为 5% 到 6%，而此前是百分之十几。评论区有人追问这些销量中有多少卖给了计划转售的零售商和分销商、多少是企业直销；也有人说自己以大约五年前愿意接受的每 TB 价格买了一批翻新的 SAS 硬盘。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "iamnothere",
+       "stance": "追问构成",
+       "zh": "这些销售中有多少是卖给计划转售的零售商和分销商，多少是企业直销？如果是经销商预期需求而囤货，而不是（比如）数据中心持续采购，故事就大不一样了。",
+       "en": "What percentage of these are sales to retailers and distributors who plan on reselling, versus direct enterprise sales?",
+       "hn": "https://news.ycombinator.com/item?id=50872417",
+       "id": 50872417,
+       "replies": 23
+      },
+      {
+       "user": "benlivengood",
+       "stance": "翻新硬盘",
+       "zh": "我刚以大约五年前我都乐意支付的每 TB 价格买了一批翻新的 SAS 硬盘。至少企业级硬盘的设计寿命很长。",
+       "en": "I just bought a bunch of refurbished SAS drives for a price/terabyte I would have been happy to pay about 5 years ago.",
+       "hn": "https://news.ycombinator.com/item?id=50872701",
+       "id": 50872701,
+       "replies": 15
+      },
+      {
+       "user": "wewewedxfgdf",
+       "stance": "怀念竞争",
+       "zh": "唉，竞争都到哪儿去了。",
+       "en": "Ugh what ever happened to competition.",
+       "hn": "https://news.ycombinator.com/item?id=50872283",
+       "id": 50872283,
+       "replies": 33
+      }
+     ],
+     "kicker": "硬件 · 存储价格"
+    },
+    {
+     "id": 50839932,
+     "title": "安卓应用 SØPHIA 用 Wi-Fi 和蓝牙信号识别附近的无标识警车",
+     "title_en": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+     "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+     "hn": "https://news.ycombinator.com/item?id=50839932",
+     "points": 199,
+     "comments": 103,
+     "summary": [
+      "The Drive 介绍了一款在 Instagram 上流传的安卓应用 SØPHIA。开发者称它为「无线感知工具」，功能包括实时观察附近的 Wi-Fi 网络和蓝牙设备、用内置分类标出支持的设备和基础设施、把标识符或关键词加入观察列表并在再次出现时提醒、导出 CSV 或 JSON。文章说，它的工作方式就像一部针对一切发射信号的物体的雷达。",
+      "开发者表示，SØPHIA 观察手机能获取的无线信息，一些无人机、摄像头、车辆和其他设备在范围内发出受支持的信号时可能被观察到，但并非每个设备都会广播可检测的信号；信号或厂商匹配只是背景信息，不能证明设备归谁所有或作何用途，应用也不读取私人消息或定位发射源。",
+      "文章说，现代警车装满电子设备，包括执法记录仪、行车记录仪、车载路由器、笔记本电脑等，其中不少设备会不断通过蓝牙和 Wi-Fi 发出信号以便互相配对；一辆无标识的道奇 Charger 看起来可以和普通车一样，却很难隐藏自己像一个移动的 IT 机柜那样在广播。SØPHIA 在开发者网站上一次性售价 39 美元，支持大多数安卓 8 及以上设备，不支持 iOS。",
+      "文章也提到，警方同样在用类似技术追踪普通人：一款面向执法部门的 SignalTrace 旨在接收过往车辆中设备发出的蓝牙、Wi-Fi 和 RFID 信号，马里兰州一个警察局已在测试。至于合法性，文章说雷达探测器只在弗吉尼亚州和华盛顿特区（以及全国范围内的商用车辆上）被禁止，这些法律是否适用于不探测雷达的应用并不清楚，最可能惹麻烦的是开车时使用手机。评论区有人说自己十年前用树莓派加摄像头和车牌识别，做过一个识别无标识警车的装置。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "aftbit",
+       "stance": "胎压传感器",
+       "zh": "顺便说一句，虽然不专指警车，但别忘了胎压监测系统的工作原理：每个车轮里有一个发射器，每 30 到 120 秒发送一个唯一的 32 位 ID。这样一辆车就有了 128 位的 ID，只有换轮胎时才会改变。",
+       "en": "Tire Pressure Monitoring System works by using a transmitter in each wheel which sends a unique 32-bit ID every 30 to 120 seconds.",
+       "hn": "https://news.ycombinator.com/item?id=50880011",
+       "id": 50880011,
+       "replies": 23
+      },
+      {
+       "user": "giobox",
+       "stance": "自制探测器",
+       "zh": "十年前，我为在湾区 17 号公路上的通勤做了一个无标识警车探测器，用的是一台带摄像头的小树莓派和一个基础的车牌识别算法。",
+       "en": "I built an under-cover cop car detector for my commute over highway 17 in the bay area a decade ago, using a little Raspberry Pi with camera and a basic license plate recognition algorithm.",
+       "hn": "https://news.ycombinator.com/item?id=50881786",
+       "id": 50881786,
+       "replies": 2
+      },
+      {
+       "user": "mort96",
+       "stance": "名字吐槽",
+       "zh": "那里为什么有个「Ø」？对任何母语里有「Ø」这个字母的人来说，这个标题读起来会非常奇怪。",
+       "en": "This title will read extremely weird to anyone whose native language has an \"Ø\" character.",
+       "hn": "https://news.ycombinator.com/item?id=50880945",
+       "id": 50880945,
+       "replies": 11
+      }
+     ],
+     "kicker": "隐私 · 监控"
+    },
+    {
+     "id": 50878719,
+     "title": "「保密协议时代结束了」：科技公司在压力下收缩数据中心保密做法",
+     "title_en": "'The era of NDAs is over': Tech companies retrench under pressure",
+     "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+     "hn": "https://news.ycombinator.com/item?id=50878719",
+     "points": 100,
+     "comments": 43,
+     "summary": [
+      "Politico 报道，在州和联邦官员的压力下，大型科技公司正在放弃它们用来敲定数据中心项目的一项核心做法——保密协议。各州为回应公众对数据中心开发日益增长的愤怒，开始禁止政府官员签署保密协议，科技巨头也相应放弃了这一曾经标准的商业做法。",
+      "亚马逊云科技公共政策副总裁 Shannon Kellogg 说：「保密协议的时代结束了。」报道说，Meta 周一成为最新一家公开放弃与政府官员签署保密协议的科技巨头；微软是第一个，在 3 月终止了与政府官员的所有现有保密协议，并承诺今后不再使用；亚马逊和谷歌在 10 月承诺，数据中心项目不再与政府签署保密协议。行业组织数据中心联盟现在要求所有成员公司不得要求民选官员签署保密协议。",
+      "但该联盟并不包括所有数据中心公司，尤其是 SpaceX。报道援引 ABI Research 汇编的 2025 年数据称，SpaceX 计划明年建设超过 10 吉瓦的算力，约为亚马逊、微软、Meta 和甲骨文合计容量的两倍。",
+      "报道说，特拉华、弗吉尼亚、宾夕法尼亚等州已经通过法律或出台规定，限制科技公司使用保密协议。众议员 Jamie Raskin 上月致信 Meta、甲骨文等公司，询问它们为何要求州和地方官员签署保密协议，周一又把 SpaceX 列入名单。评论区最热的一条问：一开始，公职人员和企业签保密协议怎么会是可以的？"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ipython",
+       "stance": "根本之问",
+       "zh": "我想我不太明白，公职人员一开始怎么就可以和私营企业签保密协议？",
+       "en": "I guess I don't understand how it was OK for public officials to sign non-disclosure agreements with private companies in the first place?",
+       "hn": "https://news.ycombinator.com/item?id=50879185",
+       "id": 50879185,
+       "replies": 25
+      },
+      {
+       "user": "PeterHolzwarth",
+       "stance": "标题需限定",
+       "zh": "是指数据中心项目中与政府官员签的保密协议。标题可以再展开说明一下。",
+       "en": "With government officials for data center projects, that is. The title could use an expansion.",
+       "hn": "https://news.ycombinator.com/item?id=50879672",
+       "id": 50879672,
+       "replies": 0
+      },
+      {
+       "user": "heikkilevanto",
+       "stance": "立法建议",
+       "zh": "很简单：通过一项法律，禁止政府部门签署保密协议。如果卖方坚持要签，那就不成交。",
+       "en": "Pass a law that forbids the authorities from signing a NDA. If the seller insists on one, no deal.",
+       "hn": "https://news.ycombinator.com/item?id=50880512",
+       "id": 50880512,
+       "replies": 0
+      }
+     ],
+     "kicker": "科技政策 · 数据中心"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50870982,
+     "title": "《经济学人》：为什么 J.R.R. 托尔金永不过时（原文需订阅，仅知标题和副题「只要权力会腐蚀人心，邪恶的魔戒就显得切题」）",
+     "title_en": "Why JRR Tolkien never goes out of date",
+     "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+     "hn": "https://news.ycombinator.com/item?id=50870982",
+     "points": 162,
+     "comments": 376
+    },
+    {
+     "id": 50876124,
+     "title": "Ask HN：2026 年最好的播客有哪些？",
+     "title_en": "Ask HN: Best podcasts of 2026?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50876124",
+     "points": 170,
+     "comments": 233
+    },
+    {
+     "id": 50880426,
+     "title": "Ask HN：你在做什么？（2026 年 12 月）",
+     "title_en": "Ask HN: What are you working on? (December 2026)",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50880426",
+     "points": 128,
+     "comments": 454
+    },
+    {
+     "id": 50879699,
+     "title": "想想龙虾（Consider the Lobster，2004）",
+     "title_en": "Consider the Lobster (2004) [pdf]",
+     "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50879699",
+     "points": 105,
+     "comments": 28
+    },
+    {
+     "id": 50873458,
+     "title": "牛津手册系列（Oxford Handbooks）",
+     "title_en": "Oxford Handbooks",
+     "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+     "hn": "https://news.ycombinator.com/item?id=50873458",
+     "points": 86,
+     "comments": 54
+    },
+    {
+     "id": 50879762,
+     "title": "Google Fi 新增 Verizon 作为第二个 5G 网络",
+     "title_en": "Google Fi adds Verizon as a second 5G network",
+     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+     "hn": "https://news.ycombinator.com/item?id=50879762",
+     "points": 147,
+     "comments": 103
+    },
+    {
+     "id": 50872748,
+     "title": "为独自出庭的人准备的民事法庭指南",
+     "title_en": "A guide through civil court for people who show up alone",
+     "url": "https://free.law/justice-initiatives/litigant-portal/",
+     "hn": "https://news.ycombinator.com/item?id=50872748",
+     "points": 74,
+     "comments": 15
+    },
+    {
+     "id": 50878609,
+     "title": "巴西为何仍存在奴役劳动：「我八岁就开始干活了」",
+     "title_en": "Why does slave labor still exist in Brazil?: 'I started working at age eight.'",
+     "url": "https://english.elpais.com/international/2026-12-10/why-does-slave-labor-still-exist-in-brazil-i-started-working-at-the-age-of-eight-i-was-never-paid-a-cent.html",
+     "hn": "https://news.ycombinator.com/item?id=50878609",
+     "points": 18,
+     "comments": 15
+    },
+    {
+     "id": 50878809,
+     "title": "《无敌金刚》主演李·梅杰斯去世，享年 87 岁",
+     "title_en": "Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87",
+     "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+     "hn": "https://news.ycombinator.com/item?id=50878809",
+     "points": 18,
+     "comments": 7
+    },
+    {
+     "id": 50872944,
+     "title": "走进诺基亚 60 KB 的通用 MIDI 音色库",
+     "title_en": "Inside Nokia's 60 KB General MIDI Soundbank",
+     "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+     "hn": "https://news.ycombinator.com/item?id=50872944",
+     "points": 68,
+     "comments": 9
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1548,
+    "comments": 1651,
+    "top_points": {
+     "id": 50871734,
+     "title": "希捷称明年硬盘产能已全部售罄，不断涨价试探需求仍未见顶",
+     "value": 273,
+     "comments": 211
+    },
+    "top_comments": {
+     "id": 50880426,
+     "title": "Ask HN：你在做什么？（2026 年 12 月）",
+     "value": 454
+    },
+    "top_brief": {
+     "id": 50876124,
+     "title": "Ask HN：2026 年最好的播客有哪些？",
+     "value": 170,
+     "comments": 233
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "ellis0n",
+  "id": 50883206,
+  "hn": "https://news.ycombinator.com/item?id=50883206",
+  "story_id": 50872798,
+  "story": "Ask HN：你对什么感到乐观？",
+  "zh": "我祝每个人一生都不知道战争是什么滋味，当然，除非你在职业上对它感兴趣。",
+  "en": "I wish everyone a lifetime of never knowing what war is like in your life, unless, of course, you're professionally interested in it."
+ },
+ "stats": {
+  "snapshot": "2026-12-14T08:15:51+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50872798,
+   "title": "Ask HN：你对什么感到乐观？一场上千条评论的年度提问",
+   "value": 588,
+   "comments": 1141
+  },
+  "top_comments": {
+   "id": 50872798,
+   "title": "Ask HN：你对什么感到乐观？一场上千条评论的年度提问",
+   "value": 1141
+  },
+  "second_comments": {
+   "id": 50875995,
+   "title": "医疗账单压得美国人喘不过气，医疗公司 CEO 合计拿走 43 亿美元",
+   "value": 639
+  },
+  "over_500": 2,
+  "over_300": 11,
+  "over_100": 32,
+  "show_hn": 1,
+  "total_points": 10482,
+  "total_comments": 6825,
+  "hottest_ratio": {
+   "id": 50880426,
+   "title": "Ask HN：你在做什么？（2026 年 12 月）",
+   "value": 3.55,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
