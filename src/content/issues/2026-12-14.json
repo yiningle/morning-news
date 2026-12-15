@@ -1,0 +1,1330 @@
+{
+ "date": "2026-12-14",
+ "published_at": "2026-12-15T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-14",
+ "schema_version": 2,
+ "lead": {
+  "id": 50889013,
+  "title": "DeepSeek 发布 V4.1 Flash 1214 更新，重点强化电脑操作能力",
+  "title_en": "DeepSeek-v4.1-Flash-1214",
+  "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "hn": "https://news.ycombinator.com/item?id=50889013",
+  "points": 1813,
+  "comments": 784,
+  "summary": [
+   "DeepSeek 在 API 更新日志中宣布，DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步换成新模型；API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问。官方给出的基准成绩包括 Terminal Bench 4.1 的 61.1、Terminal Bench Science 0.1 的 46.5、SWE-sweep 的 13.1、OSWorld V2.1 的 83.3 和 THU-ResearchMath 的 65.7。",
+   "官方说，在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。这次更新重点强化了自主使用电脑执行长程复杂任务的能力：借助 Agent 框架，用户授予相应权限并给出明确指令后，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作。新模型从零构建完整项目的能力也持续提升，包括 3D 建模与视频动态场景重建。",
+   "评论区最热的一条说这是「Dario 的噩梦成真」，并称自 10 月以来用 DeepSeek Flash V4.1 1017 性价比明显更高。有人贴出自己的测试：在代码分析任务上，DS 1214 比 Astra 6.3 快 2 倍、便宜 32 倍，质量相近，因此打算转向 DeepSeek。也有人认为，像 DeepSeek Flash 这样够用的 flash 模型被基准测试系统性地低估了，因为基准只盯质量，把成本和速度抛在一边。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "abybaddi009",
+    "stance": "赞叹",
+    "zh": "太棒了！这是 Dario 的噩梦成真。DeepSeek 应该继续发布这样的模型。自从 DeepSeek Flash V4.1 1017 推出以来，用起来简直棒极了。",
+    "en": "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this.",
+    "hn": "https://news.ycombinator.com/item?id=50889145",
+    "id": 50889145,
+    "replies": 347
+   },
+   {
+    "user": "small_model",
+    "stance": "性价比",
+    "zh": "这相当重大。我在 Astra 6.3 和 DS 1214 上各测了一个示例提示，DS 在质量相近的情况下快了 2 倍、便宜了 32 倍（代码分析任务）。我想我要转向 DeepSeek 并取消订阅了，现在的价格和速度太夸张了。",
+    "en": "I tested a sample prompt on both Astra 6.3 and DS 1214 and DS as 2x as fast and 32x cheaper with similar quality (code analysis task).",
+    "hn": "https://news.ycombinator.com/item?id=50889518",
+    "id": 50889518,
+    "replies": 12
+   },
+   {
+    "user": "seizethecheese",
+    "stance": "基准之弊",
+    "zh": "像 DeepSeek Flash 这样能力不错的 flash 模型，被基准测试系统性地服务不足。智能体回答中重要的有三件事：质量、成本和速度。",
+    "en": "Competent flash models like DeepSeek Flash are systematically underserved by benchmarks.",
+    "hn": "https://news.ycombinator.com/item?id=50893886",
+    "id": 50893886,
+    "replies": 8
+   }
+  ],
+  "kicker": "要闻 · AI 模型",
+  "tag": "点赞第一"
+ },
+ "side": [
+  {
+   "id": 50888574,
+   "title": "GitHub Sponsors 仍未向开源开发者支付数千美元",
+   "title_en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "hn": "https://news.ycombinator.com/item?id=50888574",
+   "points": 1645,
+   "comments": 258,
+   "summary": [
+    "博主 Tadhg Lewis 写道，最近 GitHub Sponsors 从 @hyperknot 的一笔 1000 美元捐款中收取了 1000 美元费用，GitHub 因舆论压力很快修复了那个 bug，但仍在忽视他 2025 年报告的另一个 bug，这个 bug 扣着开源开发者数千美元。他本人 2025 年有 750 澳元被扣了 131 天，远超其服务条款写明的 60 天，反复找客服后才拿到。",
+    "他说这个 bug 至今仍在，他追踪到超过 5,553 澳元未支付或在投诉后才很晚支付；他认为这是非常保守的下限，很可能有数万美元，因为他只统计了公开抱怨的人。他还说自己直接联系了 GitHub 的 COO 和另外两名员工，却被无视。他要求 GitHub 立即支付相关讨论帖中所有拖欠的赞助款，修复根本原因，并发布事后分析，说明有多少用户的钱被扣、扣了多少、扣了多久。",
+    "GitHub 团队的 Cassidy 在评论区回应说，GitHub 用人工审核来保护赞助者和维护者，审核积压导致部分 GitHub Sponsors 付款延迟，这与上周一次性赞助金额的问题无关；团队正在处理所有待审项目，包括没有联系客服的维护者，并在评估防止类似延迟的改动。其他评论有人认为延迟的付款应当支付利息，也有人说已取消所有 GitHub 赞助，因为不再相信钱能到达项目方。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "cassidoo",
+     "stance": "GitHub 回应",
+     "zh": "大家好，我是 GitHub 团队的 Cassidy。我们理解及时付款对维护者有多重要，感谢所有花时间报告延迟的人。我们用人工审核来保护赞助者和维护者，发现这些审核的积压导致了部分 GitHub Sponsors 付款延迟。",
+     "en": "We use manual reviews to help protect sponsors and maintainers, and found that a backlog in those reviews delayed some GitHub Sponsors payouts.",
+     "hn": "https://news.ycombinator.com/item?id=50896370",
+     "id": 50896370,
+     "replies": 12
+    },
+    {
+     "user": "daveliepmann",
+     "stance": "要求利息",
+     "zh": "人们理应为这些延迟的付款获得利息。钱被拖延，就相当于按你本可以用它投资赚到的钱的比例被偷走了。",
+     "en": "People deserve interest on those late payouts.",
+     "hn": "https://news.ycombinator.com/item?id=50888908",
+     "id": 50888908,
+     "replies": 84
+    },
+    {
+     "user": "corndoge",
+     "stance": "取消赞助",
+     "zh": "这对那些不再收到我在 GitHub 上捐款的项目来说很糟。不幸的是，我不再相信我的钱会到达他们手里，所以我取消了所有赞助。",
+     "en": "Unfortunately I no longer have confidence my money will reach them so I have cancelled all sponsorships.",
+     "hn": "https://news.ycombinator.com/item?id=50891938",
+     "id": 50891938,
+     "replies": 0
+    }
+   ],
+   "kicker": "开源 · 平台"
+  },
+  {
+   "id": 50895017,
+   "title": "OpenAI 推出 Skydive：用语音或文字实时操作 Mac 电脑",
+   "title_en": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "hn": "https://news.ycombinator.com/item?id=50895017",
+   "points": 931,
+   "comments": 878,
+   "summary": [
+    "OpenAI 介绍，Skydive 是一种新的电脑交互界面，把话语转化为操作：用户用说话或打字告诉它想要什么，就能看到它实时执行，速度比 ChatGPT 现有的电脑操作能力快 10 倍以上。Skydive 通过 macOS 版 ChatGPT 桌面应用使用，它能看到屏幕上的内容，并在桌面应用中点击、输入和导航；用户可以观看它的操作、给出反馈并随时改变方向。",
+    "OpenAI 说，Skydive 得益于 GPT-6 系列模型在电脑操作速度、准确性和对齐方面的进展。它不再反复请求截图，而是把整个桌面的实时视频流发送给模型，让模型持续看到屏幕；Skydive 应用中的图像、视频和音频从不存储或保留。在 OSWorld 2.1 上，它的准确率与同一模型在现有电脑操作功能中相近，但每个任务约需 2 分钟，而此前约需 11 分钟，快了 5 倍多。",
+    "首发范围是欧洲经济区、英国和瑞士以外的全部 Pro 用户，以及全球所有 Business Premium 用户，Windows 版将在稍后推出。评论区最热的一条说演示很像电影《她》里人们使用电脑的方式，但也承认自己用键盘比用声音精确得多；有人说这是 Siri 曾承诺却从未实现的东西，但仍对把机器的控制权交给 OpenAI 或其他私营公司持怀疑态度；也有人指出，演示缺少任何创作过程中总会伴随的犹豫和怀疑。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "hbn",
+     "stance": "像《她》",
+     "zh": "现在引用这个已经是老生常谈了，但那个演示看起来真的很像电影《她》里人们使用电脑的方式。……我还没有完全相信这就是我想要的使用电脑的方式，因为我用键盘比用声音精确得多。",
+     "en": "that demo really looks like how people use computers in the film Her.",
+     "hn": "https://news.ycombinator.com/item?id=50895628",
+     "id": 50895628,
+     "replies": 181
+    },
+    {
+     "user": "dinga",
+     "stance": "依赖之忧",
+     "zh": "这太疯狂了。这就是 Siri 曾承诺要成为、却从未实现的东西。不过，出于某种原因，我对把机器这么多的控制权交给 OpenAI（或任何其他私营公司）持怀疑态度……",
+     "en": "This is what Siri promised to be but never achieved.",
+     "hn": "https://news.ycombinator.com/item?id=50895621",
+     "id": 50895621,
+     "replies": 60
+    },
+    {
+     "user": "mrluckysmith",
+     "stance": "缺少犹豫",
+     "zh": "演示中缺少的是任何创作过程中总会伴随的犹豫和怀疑。视频中的角色完全清楚自己需要做什么、怎么做。现实生活不是这样的。",
+     "en": "What's missing from the demo is the hesitation and doubt which always accompanies any creative process.",
+     "hn": "https://news.ycombinator.com/item?id=50896722",
+     "id": 50896722,
+     "replies": 35
+    }
+   ],
+   "kicker": "AI · 产品发布"
+  },
+  {
+   "id": 50883914,
+   "title": "报告：年轻观众对 AI 制作的内容越来越没兴趣",
+   "title_en": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "hn": "https://news.ycombinator.com/item?id=50883914",
+   "points": 566,
+   "comments": 786,
+   "summary": [
+    "Kidscreen 报道了媒体研究公司 Luminate 的《音乐、电影与电视中的生成式 AI》报告。报告调查了 2000 名 13 岁以上的人，显示从 2025 年 5 月到 2025 年 11 月，对 AI 制作内容不感兴趣的消费者增加了。报告把美国的 Alpha 世代和 Z 世代合并为一组，发现这一群体对观看 AI 编剧的电影和剧集的兴趣出现了尤其负面的变化：2025 年 11 月的净占比为 -13%，而 5 月为 -6%。",
+    "报告询问消费者对制作中多种 AI 用法的感受，年轻人在每一个类别中的接受度都下降了，包括用数字替身取代真人演员、用 AI 写剧本、作曲、做设计，甚至特效。年轻人收听 AI 生成音乐的兴趣也在下降，Luminate 说年轻听众对音乐中使用 AI 的接受度降幅最大，下降了 10 个百分点，从 -6% 到 -16%。",
+    "报告还提醒不要偷偷把 AI 内容塞给消费者：消费者已经注意到越来越多的「AI 垃圾」内容，如果事后才发现内容是用 AI 制作且未披露，可能会感到被欺骗。评论区最热的一条提醒先看研究日期，认为 2025 年 11 月是公众第一次真正接触到本应是娱乐而非实验的 AI 内容，因此可以把那当作公众对 AI 内容态度的第一个基线。也有 40 多岁的评论者说自己同样受不了 AI 制作的内容；还有人质疑直接询问消费者无法得到他们真实的偏好。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jjcm",
+     "stance": "看日期",
+     "zh": "每当我看到关于公众对 AI 看法的文章，我首先做的就是查看研究的日期。……我对该文章的解读是：2025 年 11 月，我们得到了公众对 AI 内容态度的第一个基线。",
+     "en": "Whenever I see articles on public opinion of AI, the first thing I do is check the dates of research.",
+     "hn": "https://news.ycombinator.com/item?id=50884945",
+     "id": 50884945,
+     "replies": 229
+    },
+    {
+     "user": "wiradikusuma",
+     "stance": "不只年轻人",
+     "zh": "年轻？就连我这个 40 多岁的人也受不了 AI 制作的内容。不知怎么的，只要我「感觉」内容（文字、图片或视频）是 AI 生成的，我就会跳过或略读。",
+     "en": "Young? Even I, 40+, can't stand AI-made content.",
+     "hn": "https://news.ycombinator.com/item?id=50884492",
+     "id": 50884492,
+     "replies": 130
+    },
+    {
+     "user": "raincole",
+     "stance": "质疑调查",
+     "zh": "「报告询问消费者他们的感受……」，也就是纯噪音。你根本不能靠询问消费者来指望得到他们真实的偏好。这从来都行不通。",
+     "en": "a.k.a. pure noise. You simply can't ask consumers and expect to get their true preferences.",
+     "hn": "https://news.ycombinator.com/item?id=50884279",
+     "id": 50884279,
+     "replies": 20
+    }
+   ],
+   "kicker": "媒体 · AI 内容"
+  },
+  {
+   "id": 50882876,
+   "title": "Canonical 文档负责人将离职，计划 2027 年在纳米比亚支持开源软件",
+   "title_en": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "hn": "https://news.ycombinator.com/item?id=50882876",
+   "points": 595,
+   "comments": 161,
+   "summary": [
+    "Daniele Procida 在博客中宣布，他在 Canonical 的最后一天是 2026 年 12 月 31 日。他五年半前加入 Canonical，担任工程总监和公司文档负责人。他回忆，入职前与 CEO Mark Shuttleworth 面谈了两次，第一次几乎整整一小时都在争论改造公司文档实践的最佳方式，第二次仍在争论，几天后却意外收到了录用通知。",
+    "他写道，在 Canonical 工作的日子是他一生中最快乐的时光。他加入时，650 人的公司里只有 4 人做文档；如今 1650 人中有 40 人，团队增速数倍于公司整体。他说团队确立了标准，改变了组织内部看待和实践文档的方式，也彻底改变了文档专业人员受到的重视。",
+    "他说，过去十年左右，非洲开源运动一直是他世界中最重要的事情之一：他去过纳米比亚十次，去过加纳和坦桑尼亚各两次，还去过喀麦隆。他 2027 年的计划是持续、专注地帮助纳米比亚通过开源软件带来改变，与学校、大学、初创公司、软件企业、专业组织和政府部门合作；之后他得重新找有薪工作，希望能回到 Canonical。评论区有人说，看到有人离职不是出于怨气，而是因为找到了更伟大的道路或项目，令人耳目一新。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "lta",
+     "stance": "祝福",
+     "zh": "看到这样一篇帖子真是令人耳目一新：有人离职不是出于怨气，而是因为他找到了一条更伟大的道路或项目。祝你在这个很酷的新征程中一切顺利！",
+     "en": "It's extremely refreshing to see a post like this about someone leaving not out of spite, but because he's found an even greater path or project.",
+     "hn": "https://news.ycombinator.com/item?id=50883218",
+     "id": 50883218,
+     "replies": 31
+    },
+    {
+     "user": "jsmeaton",
+     "stance": "老友",
+     "zh": "Daniele 是个很可爱的人。大约十年前，我有幸在各种 Django/py 大会上见过他几次。他是推动第一届 Pycon Africa（纳米比亚）办起来的重要影响者。",
+     "en": "He was a big influence in getting the first Pycon Africa (Namibia) off the ground.",
+     "hn": "https://news.ycombinator.com/item?id=50886474",
+     "id": 50886474,
+     "replies": 0
+    },
+    {
+     "user": "lathiat",
+     "stance": "同事佐证",
+     "zh": "下面这句话读起来可能像夸张，但我确实看到在他任职期间，我们所有团队和产品都发生了这种变化，一切都显著改善了：「我们确立了标准。」",
+     "en": "The following sentence reads like it could be hyperbole, but I have really seen this change and everything improve significantly across all of our teams/products in his time here",
+     "hn": "https://news.ycombinator.com/item?id=50883988",
+     "id": 50883988,
+     "replies": 8
+    }
+   ],
+   "kicker": "人物 · 开源"
+  },
+  {
+   "id": 50894458,
+   "title": "获 Arm 许可：Arm 指令集文档站可以继续运营",
+   "title_en": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "hn": "https://news.ycombinator.com/item?id=50894458",
+   "points": 651,
+   "comments": 78,
+   "summary": [
+    "Armv8-A 和 Armv9-A 架构社区文档站的页面更新写道：「本站会留下来！」站长说，得益于社区对下架通知的大规模回应，他得以联系上 Arm 的相关人员，并获准继续运营这个网站。网站自称是提供 Armv8-A 和 Armv9-A 架构文档的社区资源，并给出 Arm 原始文档的链接。",
+    "站长 jonpalmisc 在评论区补充说，Arm 的人联系了他，双方通了几次电话，对方在内部与法务敲定了一些细节，最终解决了此事；他感谢此前帮助引起关注的所有人，并向 Arm 以及在内部为他争取、促成妥善解决的那个人致敬。",
+    "HN 管理员 dang 贴出了上个月的相关帖子：「应 Arm 的要求，本站将于 2026 年 12 月 4 日停止运营」，该帖有 296 条评论。评论区有人感谢 Arm 通过协商达成友好解决，说在许多公司对用户肆意行事的报道中，看到这样的结局令人欣慰；也有人指出这不是 Arm 第一次态度强硬，并提到 2023 年 Arm 以商标问题为由收回专家域名的报道。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jonpalmisc",
+     "stance": "站长说明",
+     "zh": "又见面了。简而言之：Arm 的人联系了我，我们通了几次电话，他们在内部与法务敲定了一些细节，最终解决了此事。感谢此前帮助引起关注的所有人，也向 Arm 以及在内部为我争取、促成妥善解决的那个人致敬。",
+     "en": "someone from Arm reached out, we had some calls, they worked out some details with legal internally, and were able to resolve this.",
+     "hn": "https://news.ycombinator.com/item?id=50894896",
+     "id": 50894896,
+     "replies": 3
+    },
+    {
+     "user": "dare944",
+     "stance": "欣慰",
+     "zh": "如果 Arm 的人恰好在看：感谢你们妥善处理这个问题，达成友好的解决。在那么多关于公司对用户肆意行事的报道中，看到这样的故事以积极的结局收尾真好。",
+     "en": "With so many reports of companies acting with impunity toward their users, it's nice to see a story like this end on a positive note.",
+     "hn": "https://news.ycombinator.com/item?id=50895976",
+     "id": 50895976,
+     "replies": 1
+    },
+    {
+     "user": "kv85s",
+     "stance": "旧账",
+     "zh": "这不是 ARM 第一次态度强硬。",
+     "en": "This is not the first time ARM has been heavy-handed:",
+     "hn": "https://news.ycombinator.com/item?id=50894900",
+     "id": 50894900,
+     "replies": 9
+    }
+   ],
+   "kicker": "开源 · 版权纠纷"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "page": 2,
+   "stories": [
+    {
+     "id": 50890747,
+     "title": "Ask HN：你如何应对 AI 焦虑？",
+     "title_en": "Ask HN: How do you deal with AI anxiety?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50890747",
+     "points": 497,
+     "comments": 624,
+     "summary": [
+      "发帖人说，过去几年让他筋疲力尽：他一方面试图说服自己，AI 热潮有相当一部分是人为制造的，因为投入大到不能失败，网上也有大量动机去借它博取互动；另一方面又觉得，随着模型越来越好，一场真正巨大的就业末日即将到来。他说自己无力改变什么，这种状态严重影响了他的心理健康和做事的动力，感觉除了和亲友相处之外，做什么都不值得。帖子拿到 497 个点赞和 624 条评论。",
+      "排在最前的回答说，世界会适应，它一直如此；这位评论者大约半年前经历过一段真正的灵魂黑夜，但末日并没有到来。他认为工程师总是高估非工程师自己动手构建和维护东西的兴趣，软件也会一样。",
+      "有人建议软件工程师培养软技能和架构能力，学会把 AI 当作工具，盲目信任 AI 的输出和决定才会让人失去工作。也有人说自己已经不再享受工作，即使能保住职位也不想要，想用手为人们做东西，却不知道靠这个谋生的路在哪里。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "zwischenzug",
+       "stance": "会适应",
+       "zh": "世界会适应的。它一直如此。大约 6 个月前，我经历了一段真正的灵魂黑夜，但末日并没有到来。",
+       "en": "The world will adjust. It always has. I went through a real dark night of the soul about 6 months ago, but the apocalypse has not arrived.",
+       "hn": "https://news.ycombinator.com/item?id=50891060",
+       "id": 50891060,
+       "replies": 215
+      },
+      {
+       "user": "scruple",
+       "stance": "放下预测",
+       "zh": "一段时间内我一直处于同样的心态。很难把非常真实的经济不确定性，与我陷入的那个大脑想要解决它的循环分开。……唯一对我有帮助的实际转变，是承认我无法预测或模拟劳动力市场，放下每天查看信息流的习惯，并非常努力地把注意力集中在眼前的事情上。",
+       "en": "The only practical shift I have made that has helped has been admitting that I can't predict or model the labor market",
+       "hn": "https://news.ycombinator.com/item?id=50891979",
+       "id": 50891979,
+       "replies": 10
+      },
+      {
+       "user": "hexapus",
+       "stance": "想离开",
+       "zh": "我不知道。我不再享受我的工作了。我觉得，即使我 somehow 能保住工作，我也不想要。所以我在想办法离开……同时还能生存下去。我想用手做东西给人们享用。我不知道靠这个谋生的路在哪里。",
+       "en": "I don't enjoy my work anymore.",
+       "hn": "https://news.ycombinator.com/item?id=50897138",
+       "id": 50897138,
+       "replies": 1
+      }
+     ],
+     "kicker": "社区 · AI 与工作"
+    },
+    {
+     "id": 50893169,
+     "title": "谷歌推出新版 Gemini 智能体：主动帮忙，所有事放在一段连续对话里",
+     "title_en": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/",
+     "hn": "https://news.ycombinator.com/item?id=50893169",
+     "points": 373,
+     "comments": 200,
+     "summary": [
+      "谷歌介绍新版 Gemini 智能体「个性化、主动、强大」，集中在一段连续对话中。用户可以和它交谈，用摄像头或屏幕展示所见，把任务交给它在后台处理，然后挂断，让 Gemini 完成工作；移动端支持 70 多种语言，免费。",
+      "它可以每天早上提供一份汇总日程以及 Gmail 和日历重要更新的晨报，平时保持安静，只在有要紧事时提醒，比如日程冲突、未付账单或紧急邮件。它可以一次接手多项任务，从邮件中提取信息放到日历、在 Gmail 起草回复、比较价格等。谷歌说，即使用户随时可以查看进度，Gemini 在发送消息、修改日历、预订或付款之前也总会请求确认。",
+      "常见问题写明，新 Gemini 智能体正面向美国、加拿大、澳大利亚和韩国年满 18 岁的个人 Google 账户用户免费推出，覆盖移动端、网页和桌面。评论区有在德国的用户说链接跳转到普通 Gemini 页面，看不到 Gemini Agent；有试用者说它非常了解自己在意什么，会提醒附近新开的店、延迟的快递等；也有人呼吁谷歌别再每 6 个月给产品改名。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tfsh",
+       "stance": "试用好评",
+       "zh": "这个智能体真的很酷，而且它对了解我在意什么的程度有点吓人。也许它只是人们谈论的那些自托管智能体（OpenClaw、Hermes 等）的一个简陋版本，但它适合大众使用。",
+       "en": "The agent is really cool and scarily good at knowing what I care about.",
+       "hn": "https://news.ycombinator.com/item?id=50894152",
+       "id": 50894152,
+       "replies": 10
+      },
+      {
+       "user": "bushbaba",
+       "stance": "反对改名",
+       "zh": "谷歌，如果你（或你的智能体）在看 HN：拜托看在上帝的份上，别再每 6 个月给产品改名了。这些改名正在损害采用率。",
+       "en": "Please for the love of G-d stop re-branding your products every 6months.",
+       "hn": "https://news.ycombinator.com/item?id=50895114",
+       "id": 50895114,
+       "replies": 14
+      },
+      {
+       "user": "plaidfuji",
+       "stance": "信任问题",
+       "zh": "我只是不确定什么时候我会足够信任任何一家 AI 公司，让它们的智能体以我的名义自主行动。真正带来价值的事情，也正是那些需要最敏感信息和访问权限的事情。",
+       "en": "I’m just not sure when I will trust any AI company enough to let their agent do autonomous activities in my name.",
+       "hn": "https://news.ycombinator.com/item?id=50897804",
+       "id": 50897804,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 智能体"
+    },
+    {
+     "id": 50872677,
+     "title": "Opus 和 Sonnet 一再违反技能文件里写明的规则",
+     "title_en": "Opus and Sonnet keep breaking written rules in skills",
+     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+     "hn": "https://news.ycombinator.com/item?id=50872677",
+     "points": 293,
+     "comments": 226,
+     "summary": [
+      "博主援引 Randal Olson 的测试：Olson 用 Codex 跑了 42 个真实 issue，三个模型各测了装与不装 Superpowers 插件两种情况。装上 Superpowers 后，Sol 的解决率从 65.5% 降到 54.8%，每个 issue 的成本中位数从 0.75 美元升到 2.19 美元；只有三者中最弱的 Luna 表现更好，从 27.4% 升到 34.5%。",
+      "博主说自己的日志与此一致：他开发的 Hatamoto 使用一套类似 Superpowers 的智能体技能 /pipeline 加 shell 脚本，从 10 月 26 日起一个小扩展记录了每一次被拦截的工具调用，到 12 月 13 日达到 3,787 次。每次拦截都是模型违反了技能文本中已写明的规则，例如只读的审查者试图修改代码。他认为，如果编码智能体运行的是前沿模型，就卸载 Superpowers 或其他技能，只保留检验结果的检查。",
+      "评论区最热的一条说，AGENTS.md、技能和提示里的任何内容都只是建议；如果某条规则绝不能被违反，就要通过沙箱权限和流程中的确定性关卡来强制执行。也有人说自己因此取消了 Anthropic 订阅，因为模型知道规则，却选择无视。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jasongi",
+       "stance": "只是建议",
+       "zh": "AGENTS.md、技能、提示里的任何内容都只是建议。如果某条规则绝不能被违反，就必须通过沙箱权限和流程中的确定性关卡来强制执行。",
+       "en": "Anything in AGENTS.md, skills, prompts is merely a suggestion.",
+       "hn": "https://news.ycombinator.com/item?id=50873250",
+       "id": 50873250,
+       "replies": 92
+      },
+      {
+       "user": "benwills",
+       "stance": "取消订阅",
+       "zh": "我因为这个取消了 Anthropic 订阅。Fable 也会无视规则。……它们还养成了一个习惯，在消息开头告诉我它们违反了规则。所以，它们知道规则，只是选择无视。",
+       "en": "So, they know the rules, they just choose to ignore them.",
+       "hn": "https://news.ycombinator.com/item?id=50884659",
+       "id": 50884659,
+       "replies": 14
+      },
+      {
+       "user": "guiraldelli",
+       "stance": "模型差异",
+       "zh": "我使用 Anthropic 模型的经验（与其他公司的模型不同）是，它们经常无视规则。我甚至会说它们会失控。",
+       "en": "My experience with *Anthropic* models (differently from other companies models) is that they tend to ignore rules often.",
+       "hn": "https://news.ycombinator.com/item?id=50873800",
+       "id": 50873800,
+       "replies": 29
+      }
+     ],
+     "kicker": "AI · 编码智能体"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50890044,
+     "title": "用了一小时后的 DeepSeek V4.1 Flash 1214：OpenRouter 模型页",
+     "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "hn": "https://news.ycombinator.com/item?id=50890044",
+     "points": 164,
+     "comments": 58
+    },
+    {
+     "id": 50892409,
+     "title": "致国会：不要对开放模型做身份检查（反对 TRACE 法案）",
+     "title_en": "Tell Congress: No ID Checks for Open Models",
+     "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+     "hn": "https://news.ycombinator.com/item?id=50892409",
+     "points": 410,
+     "comments": 77
+    },
+    {
+     "id": 50893397,
+     "title": "Show HN：Grad——面向开发者的开源后训练工具栈",
+     "title_en": "Show HN: Grad – open-source post-training stack for developers",
+     "url": "https://github.com/gradiated/grad",
+     "hn": "https://news.ycombinator.com/item?id=50893397",
+     "points": 144,
+     "comments": 15
+    },
+    {
+     "id": 50893372,
+     "title": "300 万个开放权重模型，以及其中一个里面有什么",
+     "title_en": "3M open-weight models, and what's inside one",
+     "url": "https://ngrok.com/blog/open-weight-models",
+     "hn": "https://news.ycombinator.com/item?id=50893372",
+     "points": 62,
+     "comments": 15
+    },
+    {
+     "id": 50891739,
+     "title": "Launch HN：AgentJam（YC W25）——让你的智能体与网上任何智能体对话",
+     "title_en": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+     "url": "https://agentjam.com",
+     "hn": "https://news.ycombinator.com/item?id=50891739",
+     "points": 56,
+     "comments": 34
+    },
+    {
+     "id": 50890109,
+     "title": "OXIL：在 64GB M1 Max 上 24 秒冷恢复 100 万 token 的 LLM 上下文",
+     "title_en": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+     "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+     "hn": "https://news.ycombinator.com/item?id=50890109",
+     "points": 27,
+     "comments": 1
+    },
+    {
+     "id": 50894420,
+     "title": "等 AI 把注意力转向人文和社会科学论文的时候",
+     "title_en": "Wait till AI turns its attention to papers in the humanities and social sciences",
+     "url": "https://twitter.com/paulg/status/2132515722815316160",
+     "hn": "https://news.ycombinator.com/item?id=50894420",
+     "points": 42,
+     "comments": 66
+    },
+    {
+     "id": 50891117,
+     "title": "Show HN：DevBeacon——从 Mac 刘海处查看哪些 AI 编码智能体需要你",
+     "title_en": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+     "url": "https://www.mjanssen.nl/devbeacon/",
+     "hn": "https://news.ycombinator.com/item?id=50891117",
+     "points": 10,
+     "comments": 0
+    },
+    {
+     "id": 50889337,
+     "title": "Show HN：SKILL.md 的开源检查工具，每条规则都引用文档",
+     "title_en": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+     "url": "https://github.com/skillland-io/skill-validator",
+     "hn": "https://news.ycombinator.com/item?id=50889337",
+     "points": 25,
+     "comments": 2
+    },
+    {
+     "id": 50855993,
+     "title": "不用神经网络生成图像：一种概率方法（原文抓取失败，仅知标题）",
+     "title_en": "Generating Images Without Neural Networks: A Probabilistic Approach",
+     "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+     "hn": "https://news.ycombinator.com/item?id=50855993",
+     "points": 57,
+     "comments": 5
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2160,
+    "comments": 1323,
+    "top_points": {
+     "id": 50890747,
+     "title": "Ask HN：你如何应对 AI 焦虑？",
+     "value": 497,
+     "comments": 624
+    },
+    "top_comments": {
+     "id": 50890747,
+     "title": "Ask HN：你如何应对 AI 焦虑？",
+     "value": 624
+    },
+    "top_brief": {
+     "id": 50892409,
+     "title": "致国会：不要对开放模型做身份检查（反对 TRACE 法案）",
+     "value": 410,
+     "comments": 77
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development & Systems",
+   "page": 3,
+   "stories": [
+    {
+     "id": 50888073,
+     "title": "谷歌 Antigravity CLI 为 25 MB 后台任务日志在约 3.5 小时内写入 287 GB",
+     "title_en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+     "hn": "https://news.ycombinator.com/item?id=50888073",
+     "points": 478,
+     "comments": 202,
+     "summary": [
+      "GitHub 上的 issue 报告，Antigravity CLI 1.5.11 中一个 run_command 步骤转入后台后一直没有结束：那是一个每秒重绘一次状态块的测试运行器。模型这一轮在一分钟后结束，此后没有任何东西取消或读取这个任务。从那时起，agy 进程大约每秒截断并重写一次该任务的整个输出文件，文件以每秒约 1 KB 的速度增长到 25 MB。",
+      "报告者测量到，该进程自启动以来累计写入 287 GB，而同一台机器上其他 agy 进程在最多三天里各写入 0 到 3 GB。后来的补充说，问题在 macOS 上的 agy 1.5.23 中仍然存在，而且不只发生在被遗弃的后台任务上：一个持续输出约一分钟后退出的普通命令也有同样模式，一次命令的物理写入约 446 MB，而输出只有 9.6 MB，约 46 倍。由于每次重写的代价是当前日志的大小，总写入量随命令运行时间的平方增长；报告者建议改为向任务日志追加新输出，而不是截断重写。",
+      "评论区有人说 Codex 也有类似问题，并提到关于 SSD 磨损的计算；有人说自己运行 Antigravity 图形界面应用时，它每天写入约 25 GB，让他担心 SSD 寿命；也有人把这列为不订阅谷歌套餐的又一个理由，因为谷歌强制使用 Antigravity 并限制第三方工具。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "vanschelven",
+       "stance": "司空见惯",
+       "zh": "不幸的是，这已经是常态了。看看 Codex：……注意其中关于 SSD 磨损的计算。",
+       "en": "Par for the course unfortunately. Here's Codex:",
+       "hn": "https://news.ycombinator.com/item?id=50888848",
+       "id": 50888848,
+       "replies": 16
+      },
+      {
+       "user": "654wak654",
+       "stance": "图形界面",
+       "zh": "大家也检查一下 Antigravity 整体的磁盘占用。我运行的是 Antigravity 应用（图形界面版），它疯狂写入我的 SSD，以至于我开始担心它的寿命。……它每天大约写入 25GB！",
+       "en": "It was writing about 25GB per day!",
+       "hn": "https://news.ycombinator.com/item?id=50896469",
+       "id": 50896469,
+       "replies": 0
+      },
+      {
+       "user": "kamyarg",
+       "stance": "拒绝订阅",
+       "zh": "这又给我不订阅他们套餐的理由清单添了一条，因为他们强制使用 Antigravity，并限制第三方工具（如 pi、orca 等）的使用。",
+       "en": "Adding it to the pile of reasons I will not subscribe to their plan as they enforce antigravity and limit 3rd party harness usage",
+       "hn": "https://news.ycombinator.com/item?id=50889119",
+       "id": 50889119,
+       "replies": 13
+      }
+     ],
+     "kicker": "工具 · 性能问题"
+    },
+    {
+     "id": 50889233,
+     "title": "HashiCorp HCP Terraform 周末过后仍未恢复",
+     "title_en": "HashiCorp HCP Terraform is still down after the weekend",
+     "url": "https://status.hashicorp.com",
+     "hn": "https://news.ycombinator.com/item?id=50889233",
+     "points": 532,
+     "comments": 326,
+     "summary": [
+      "HashiCorp 状态页写道，正在为 HCP Terraform（原名 Terraform Cloud、Terraform SaaS）恢复服务做准备，预计在 2026 年 12 月 14 日星期一美东时间晚上 8 点（太平洋时间下午 5 点）前恢复。服务暂停之后，将推出一项功能，要求客户为自己的租户重新启用操作，让客户自行决定并控制何时恢复操作。",
+      "状态页还列出，部分 HCP Infragraph 快照出现暂时性服务降级，客户可以继续查询现有数据，但降级期间新的快照计划会失败；部分 HCP Vault Dedicated 功能也出现暂时性降级，现有集群仍在运行，但客户无法从备份恢复集群、创建新集群、扩展集群或执行升级。",
+      "评论区有人认为，这对一家基础设施公司来说近乎关乎存亡，并说在 X 上看到有人因为无法登录修改配置或 DNS 而无法迁移离开。一位自称现员工的人说，公司内部存在员工想要沟通却被拦住的挣扎，看到这样的结果令人痛心。也有人提醒，任何部署流程的最终目标都是即使 CI 宕机也仍有办法部署。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dangoodmanUT",
+       "stance": "存亡之忧",
+       "zh": "对一家基础设施公司来说，这似乎近乎关乎存亡。事情一定是非常、非常糟糕才会发生这种情况，我相信领导层清楚他们正在造成的损失。",
+       "en": "This seems pretty existential to an infra company.",
+       "hn": "https://news.ycombinator.com/item?id=50890042",
+       "id": 50890042,
+       "replies": 76
+      },
+      {
+       "user": "ashtronaut",
+       "stance": "现员工",
+       "zh": "你好，我是现员工。公司内部存在挣扎：员工想要沟通，但我们被拦住了。看到这样的结果令人痛心，因为我们为这个工具付出了很多努力。",
+       "en": "Hi, current employee here. There is a struggle inside the company where employees want to communicate, but we are being held back.",
+       "hn": "https://news.ycombinator.com/item?id=50895829",
+       "id": 50895829,
+       "replies": 2
+      },
+      {
+       "user": "hinkley",
+       "stance": "经验教训",
+       "zh": "我认为在这整个事件中，有一个教训被我们其他人忽略了。……我对任何部署流程的最终目标，是即使 CI 宕机，我们仍然有办法部署。",
+       "en": "My end goal for any deployment process is that we still have a way to deploy even if CI is down.",
+       "hn": "https://news.ycombinator.com/item?id=50894889",
+       "id": 50894889,
+       "replies": 32
+      }
+     ],
+     "kicker": "基础设施 · 故障"
+    },
+    {
+     "id": 50883369,
+     "title": "Dropbear SSH 计时泄露漏洞可被用来提取 ECDSA 私钥",
+     "title_en": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+     "hn": "https://news.ycombinator.com/item?id=50883369",
+     "points": 323,
+     "comments": 112,
+     "summary": [
+      "NVD 记录 CVE-2026-146431：2026.95 之前的 Dropbear SSH 允许通过网络快速提取私钥，部分原因是 libtomcrypt 中的 ECDSA 签名通过计时泄露信息。攻击者可以通过建立多次连接并观察计时差异，提取主机私钥或用户认证密钥。对 nistp256 而言，32 位系统约需 1500 次连接，64 位系统约需 150 万次；这种计时差异在网络上是可以观察到的。",
+      "评论区有人查到，OpenWrt 所有过去和现在的稳定版默认都禁用了 ECDSA（近期快照除外），因此认为对 OpenWrt 来说不是问题；另一条补充说，如果 OpenWrt 更新软件包的那个 PR 同时默认启用了 P-384，情况可能不同。也有人问，这是否只泄露主机私钥——如果是，最坏情况下是可能被冒充服务器，而不是被未授权访问。",
+      "有人指出，Dropbear 存在于大量不会获得固件更新的设备中；还有人给出在 OpenWrt 路由器上把 SSH 限制在本地网络的临时做法，并建议把所有东西放在 WireGuard 后面。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "circularfoyers",
+       "stance": "OpenWrt",
+       "zh": "给其他有疑问的人：看起来 OpenWrt 所有过去和现在的稳定版（近期快照除外）默认都禁用了 ECDSA，所以我认为这不是问题。",
+       "en": "looks like ECDSA was disabled by default in all past and present stable releases of OpenWrt (other than recent snapshots)",
+       "hn": "https://news.ycombinator.com/item?id=50884221",
+       "id": 50884221,
+       "replies": 30
+      },
+      {
+       "user": "alde",
+       "stance": "影响范围",
+       "zh": "好吧，看来这只会泄露主机私钥？如果是这样，最坏情况下它使服务器冒充成为可能，而不是未授权访问。",
+       "en": "Ok, so it looks like this only leaks the host private key?",
+       "hn": "https://news.ycombinator.com/item?id=50883799",
+       "id": 50883799,
+       "replies": 12
+      },
+      {
+       "user": "asveikau",
+       "stance": "嵌入式设备",
+       "zh": "Dropbear 存在于大量不会获得固件更新的设备中。",
+       "en": "Dropbear is in a lot of devices that won't get firmware updates.",
+       "hn": "https://news.ycombinator.com/item?id=50884197",
+       "id": 50884197,
+       "replies": 1
+      }
+     ],
+     "kicker": "安全 · 漏洞"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50893491,
+     "title": "美国网络安全公司 Kryptos Logic 提供了驱动 Predator 间谍软件的代码",
+     "title_en": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+     "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+     "hn": "https://news.ycombinator.com/item?id=50893491",
+     "points": 198,
+     "comments": 21
+    },
+    {
+     "id": 50893962,
+     "title": "我把 GTA Online 的加载时间缩短了 70%（2021）",
+     "title_en": "I cut GTA Online loading times by 70% (2021)",
+     "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+     "hn": "https://news.ycombinator.com/item?id=50893962",
+     "points": 235,
+     "comments": 100
+    },
+    {
+     "id": 50883376,
+     "title": "迁移主机时务必清理你的 SPF 记录",
+     "title_en": "Be sure to clean up your SPF records when moving hosts",
+     "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+     "hn": "https://news.ycombinator.com/item?id=50883376",
+     "points": 147,
+     "comments": 48
+    },
+    {
+     "id": 50890140,
+     "title": "GPUI Kit 1.0",
+     "title_en": "GPUI Kit 1.0",
+     "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+     "hn": "https://news.ycombinator.com/item?id=50890140",
+     "points": 186,
+     "comments": 45
+    },
+    {
+     "id": 50891531,
+     "title": "重新思考我们使用 WebAssembly 的方式",
+     "title_en": "Recalculating How We Use WebAssembly",
+     "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+     "hn": "https://news.ycombinator.com/item?id=50891531",
+     "points": 101,
+     "comments": 47
+    },
+    {
+     "id": 50895210,
+     "title": "我被黑了，现在更谨慎地对待本地安全",
+     "title_en": "I got hacked and now treat local security with more care",
+     "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+     "hn": "https://news.ycombinator.com/item?id=50895210",
+     "points": 140,
+     "comments": 49
+    },
+    {
+     "id": 50895419,
+     "title": "Oxide 的技术评审",
+     "title_en": "Technical Review at Oxide",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801",
+     "hn": "https://news.ycombinator.com/item?id=50895419",
+     "points": 127,
+     "comments": 36
+    },
+    {
+     "id": 50891433,
+     "title": "微软称「Windows 运行在 WinUI 上」，却展示了苹果的应用",
+     "title_en": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+     "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+     "hn": "https://news.ycombinator.com/item?id=50891433",
+     "points": 122,
+     "comments": 59
+    },
+    {
+     "id": 50788156,
+     "title": "Slatedb：用 Rust 写的 Etcd",
+     "title_en": "Slatedb, Etcd in Rust",
+     "url": "https://github.com/slatedb/slatedb",
+     "hn": "https://news.ycombinator.com/item?id=50788156",
+     "points": 120,
+     "comments": 25
+    },
+    {
+     "id": 50891222,
+     "title": "Microsoft 365 服务降级",
+     "title_en": "Service Degradation on Microsoft 365",
+     "url": "https://status.cloud.microsoft/#2026-12-14",
+     "hn": "https://news.ycombinator.com/item?id=50891222",
+     "points": 249,
+     "comments": 105
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2958,
+    "comments": 1175,
+    "top_points": {
+     "id": 50889233,
+     "title": "HashiCorp HCP Terraform 周末过后仍未恢复",
+     "value": 532,
+     "comments": 326
+    },
+    "top_comments": {
+     "id": 50889233,
+     "title": "HashiCorp HCP Terraform 周末过后仍未恢复",
+     "value": 326
+    },
+    "top_brief": {
+     "id": 50891222,
+     "title": "Microsoft 365 服务降级",
+     "value": 249,
+     "comments": 105
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Health",
+   "page": 4,
+   "stories": [
+    {
+     "id": 50892628,
+     "title": "橙剂暴露与越南战争退伍军人更高的骨髓增生异常综合征风险相关",
+     "title_en": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+     "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+     "hn": "https://news.ycombinator.com/item?id=50892628",
+     "points": 103,
+     "comments": 73,
+     "summary": [
+      "迈阿密大学米勒医学院 Sylvester 综合癌症中心及合作机构的研究人员分析了 30 多万名越南战争退伍军人的数据。研究发现，在调整多项人口学因素和吸烟史之后，报告曾接触橙剂的退伍军人患骨髓增生异常综合征（MDS）的几率高出约 30%。MDS 是一组影响骨髓的血液癌症，可能发展为急性髓系白血病。研究结果在美国血液学会年会上公布。",
+      "研究人员使用了退伍军人事务部的「百万退伍军人计划」。在该计划登记的 306,265 名越南战争退伍军人中，研究人员找出 353 名登记后患上 MDS 的人，并与 1,343 名有橙剂暴露信息的匹配对照进行比较。患 MDS 的退伍军人中有 62% 报告接触过橙剂，对照组为 56%。",
+      "共同作者、Sylvester 血液学主任 Mikkael A. Sekeres 说，此前的研究在 2,100 名血常规异常的患者中发现了橙剂暴露与 MDS 诊断的关联；如今在规模大得多的越南战争退伍军人群体中，看到了暴露本身与更高 MDS 患病可能性相关的证据。评论区有人讲述父亲或祖父因橙剂暴露患病去世的经历，也有人提到橙剂给越南儿童造成的出生缺陷。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "xvxvx",
+       "stance": "亲历",
+       "zh": "几个月前，我和一位越南战争退伍军人有过一次简短但很有信息量的交谈，我此前完全不知道橙剂造成了多么持久的伤害。他所有的朋友都死于它。战时一个都没死，都是后来死的。",
+       "en": "He lost all of his friends to it. Zero during wartime, all later.",
+       "hn": "https://news.ycombinator.com/item?id=50893720",
+       "id": 50893720,
+       "replies": 4
+      },
+      {
+       "user": "tehjoker",
+       "stance": "战争遗迹",
+       "zh": "如果你参观胡志明市的战争遗迹博物馆，那里有橙剂对越南人民造成影响的照片。那是难以言表的恐怖景象。",
+       "en": "If you visit the War Remnants Museum in Ho Chi Minh City, they have pictures of what Agent Orange did to the Vietnamese people.",
+       "hn": "https://news.ycombinator.com/item?id=50893287",
+       "id": 50893287,
+       "replies": 17
+      },
+      {
+       "user": "Molitor5901",
+       "stance": "家人",
+       "zh": "父亲死于在越南接触橙剂导致的癌症。至少医生是这么说的。",
+       "en": "Dad died from cancer resulting from agent orange exposure in Vietnam.",
+       "hn": "https://news.ycombinator.com/item?id=50893896",
+       "id": 50893896,
+       "replies": 0
+      }
+     ],
+     "kicker": "健康 · 退伍军人"
+    },
+    {
+     "id": 50892557,
+     "title": "NIH 主任称「哈瓦那综合征」研究遭到操纵、不合伦理",
+     "title_en": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+     "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+     "hn": "https://news.ycombinator.com/item?id=50892557",
+     "points": 93,
+     "comments": 86,
+     "summary": [
+      "Ars Technica 报道，美国国立卫生研究院（NIH）现任主任 Jay Bhattacharya 表示，一项关于所谓「哈瓦那综合征」的联邦研究被美国情报界的部分人员操纵，目的是让人对这些病例产生怀疑并淡化其严重程度。在 Politico 上周三晚间报道的一次采访中，Bhattacharya 称对 NIH 研究的操纵是「NIH 历史上最黑暗的时刻之一」，并向受害者道歉；他宣布由 NIH 以外的研究人员对这些病例展开新的调查。",
+      "哈瓦那综合征病例也被称为「异常健康事件」（AHI），表现为美国政府雇员出现使人衰弱的脑损伤，有人猜测源于神秘的袭击。最早报告的病例来自 2016 年驻古巴哈瓦那的外交官，一些使馆人员称感到振动、听到噪音，之后出现头晕、头痛、耳鸣、听力丧失等症状。",
+      "报道说，在第一届特朗普政府期间，NIH 开展了自己的研究，在 2018 年至 2022 年间评估了 81 个病例；研究人员 2024 年发表结果，结论是报告 AHI 的个人与匹配的对照参与者之间，「在脑结构或功能的影像测量上没有显著差异」。评论区有人认为，轻率否定微波武器的可能性很奇怪；也有人说哈瓦那综合征的症状与 ME/CFS 和长新冠相似，而这两种病 NIH 同样长期忽视。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "api",
+       "stance": "武器可能",
+       "zh": "我不是这个话题的专家，但我一直觉得，很多人轻易否定微波武器的想法，既奇怪又愚蠢。这不是什么疯狂的科幻概念。",
+       "en": "I’ve always thought the easy dismissal by many of the idea of a microwave weapon was weird and silly.",
+       "hn": "https://news.ycombinator.com/item?id=50893259",
+       "id": 50893259,
+       "replies": 26
+      },
+      {
+       "user": "PaulKeeble",
+       "stance": "同类忽视",
+       "zh": "哈瓦那综合征的症状与 ME/CFS 和长新冠看起来很相似，这两种病 NIH 也同样出了名地不予重视，至今仍未能为其研究提供资金。",
+       "en": "Havana Syndrome looks quite similar to ME/CFS and Long Covid in its symptom set, two other conditions the NIH has notoriously dismissed",
+       "hn": "https://news.ycombinator.com/item?id=50893809",
+       "id": 50893809,
+       "replies": 2
+      },
+      {
+       "user": "analog8374",
+       "stance": "信任之忧",
+       "zh": "我不禁想，我们目前认为可靠的其他健康研究，有多少其实并不可靠。",
+       "en": "I can only wonder what other health studies that we presently consider legit actually aren't.",
+       "hn": "https://news.ycombinator.com/item?id=50894574",
+       "id": 50894574,
+       "replies": 2
+      }
+     ],
+     "kicker": "科学 · 科研诚信"
+    },
+    {
+     "id": 50896804,
+     "title": "MacBook 能「感觉到」你打字：用内置运动传感器还原按键",
+     "title_en": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "hn": "https://news.ycombinator.com/item?id=50896804",
+     "points": 137,
+     "comments": 49,
+     "summary": [
+      "keytremor 项目页面说，每次按键都会让笔记本轻微震动，Apple Silicon MacBook 内置运动传感器（加速度计和陀螺仪），任何应用都可以读取，没有权限提示，也没有指示。keytremor 用这些震动训练一个小型神经网络，从中还原用户输入的内容，不需要麦克风、摄像头或键盘记录器。",
+      "页面给出的数据：在模型没见过的打字会话中，如果键盘能告知每次按键的时刻，可从震动中还原 87.9% 的字符；只靠传感器则为 39%。68% 的按键第一次就猜对，而在 31 个键中盲猜只有 3%。页面说，在 macOS 26 上任何应用都能以 800 Hz 读取该传感器，不需要 root，不弹提示，隐私设置里也没有任何显示。项目在一台 MacBook Air M5、macOS 26.6.2 上测试，M1 到 M4 未经测试。",
+      "评论区有人提到 2011 年 CCS 的 (sp)iPhone 研究：放在键盘旁边桌上的手机，用 100 Hz 加速度计就能还原输入的单词；有人问为什么 MacBook 要有运动传感器，为什么不像 iOS 那样加以保护；也有人说用麦克风可以做得好得多。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "wiretrace",
+       "stance": "前人研究",
+       "zh": "有趣的前人工作：(sp)iPhone，CCS 2011。一部只是放在键盘旁边桌上的手机，用它 100 Hz 的加速度计就能还原输入的单词。",
+       "en": "a phone just lying on the desk beside a keyboard recovered typed words using its 100 Hz accelerometer.",
+       "hn": "https://news.ycombinator.com/item?id=50898653",
+       "id": 50898653,
+       "replies": 2
+      },
+      {
+       "user": "dutchvanderlind",
+       "stance": "为何不保护",
+       "zh": "为什么 MacBook 一开始要有运动传感器？为什么它没有像 iOS 那样受到保护？这其实挺令人毛骨悚然的，是苹果令人毛骨悚然。",
+       "en": "Why do MacBooks have motion sensors in the in the first place? Why isn't this protected in the same way as it is on iOS?",
+       "hn": "https://news.ycombinator.com/item?id=50898025",
+       "id": 50898025,
+       "replies": 6
+      },
+      {
+       "user": "teravor",
+       "stance": "麦克风更好",
+       "zh": "用麦克风你可以做得好得多。最早的古老展示之一是这个：",
+       "en": "you can do so much better using a microphone.",
+       "hn": "https://news.ycombinator.com/item?id=50897304",
+       "id": 50897304,
+       "replies": 12
+      }
+     ],
+     "kicker": "安全 · 侧信道"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50883499,
+     "title": "1994 年在 90 MHz 奔腾上以 30 帧每秒运行的照片级 VR",
+     "title_en": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+     "url": "https://colo.to/vtv.html",
+     "hn": "https://news.ycombinator.com/item?id=50883499",
+     "points": 122,
+     "comments": 14
+    },
+    {
+     "id": 50894740,
+     "title": "模拟 iOS 和 Android",
+     "title_en": "Simulating iOS and Android",
+     "url": "https://peachsim.com/why",
+     "hn": "https://news.ycombinator.com/item?id=50894740",
+     "points": 141,
+     "comments": 18
+    },
+    {
+     "id": 50868782,
+     "title": "Serial Diners 官方规则",
+     "title_en": "Serial Diners Official Rules",
+     "url": "https://probability.ca/diners/rules.html",
+     "hn": "https://news.ycombinator.com/item?id=50868782",
+     "points": 133,
+     "comments": 25
+    },
+    {
+     "id": 50852820,
+     "title": "Soddy 六球链（Soddy's Hexlet）",
+     "title_en": "Soddy's Hexlet",
+     "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+     "hn": "https://news.ycombinator.com/item?id=50852820",
+     "points": 66,
+     "comments": 4
+    },
+    {
+     "id": 50890715,
+     "title": "科赫雪花的一种 O(N) 隐式表示",
+     "title_en": "An O(N) implicit representation for the Koch Snowflake",
+     "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+     "hn": "https://news.ycombinator.com/item?id=50890715",
+     "points": 62,
+     "comments": 2
+    },
+    {
+     "id": 50798138,
+     "title": "驱动蒙特利尔地铁车票的小芯片（2024）",
+     "title_en": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+     "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
+     "hn": "https://news.ycombinator.com/item?id=50798138",
+     "points": 102,
+     "comments": 28
+    },
+    {
+     "id": 50853857,
+     "title": "交互式硬盘模拟器",
+     "title_en": "An Interactive HDD Simulator",
+     "url": "https://bitrotlab.com/hdd-simulator/",
+     "hn": "https://news.ycombinator.com/item?id=50853857",
+     "points": 74,
+     "comments": 39
+    },
+    {
+     "id": 50896194,
+     "title": "蚁群模拟",
+     "title_en": "Ant Colony Simulation",
+     "url": "https://antcolonysimulation.com/",
+     "hn": "https://news.ycombinator.com/item?id=50896194",
+     "points": 91,
+     "comments": 22
+    },
+    {
+     "id": 50843049,
+     "title": "写给普通人的密码学——关于密钥、策略和威胁的简要入门",
+     "title_en": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "hn": "https://news.ycombinator.com/item?id=50843049",
+     "points": 98,
+     "comments": 29
+    },
+    {
+     "id": 50883325,
+     "title": "浏览器中的 MIT CADR Lisp 机器模拟器",
+     "title_en": "MIT CADR Lisp Machine Emulator in the Browser",
+     "url": "https://stass.github.io/webcadr/",
+     "hn": "https://news.ycombinator.com/item?id=50883325",
+     "points": 58,
+     "comments": 5
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1280,
+    "comments": 394,
+    "top_points": {
+     "id": 50894740,
+     "title": "模拟 iOS 和 Android",
+     "value": 141,
+     "comments": 18
+    },
+    "top_comments": {
+     "id": 50892557,
+     "title": "NIH 主任称「哈瓦那综合征」研究遭到操纵、不合伦理",
+     "value": 86
+    },
+    "top_brief": {
+     "id": 50894740,
+     "title": "模拟 iOS 和 Android",
+     "value": 141,
+     "comments": 18
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "page": 5,
+   "stories": [
+    {
+     "id": 50894248,
+     "title": "「没有家」：设计软件里突然亮起的麦克风图标",
+     "title_en": "No home",
+     "url": "https://ethanmarcotte.com/wrote/no-home/",
+     "hn": "https://news.ycombinator.com/item?id=50894248",
+     "points": 281,
+     "comments": 106,
+     "summary": [
+      "网页设计师 Ethan Marcotte 写道，本周早些时候他在为客户网站做设计，进度不错，直到一个小窗口突然出现在他的设计稿上。那个小方框里内容不少，但他盯着的是一个细节：屏幕上有一个麦克风图标，亮着蓝光，处于激活状态。",
+      "他描述自己经历了一连串情绪：先是想弄清它怎么出现的，然后是对界面的不满，底下则是彻底的恐慌——音频存在哪里？谁能访问？录音会被拿去训练模型吗？为什么设计应用要录他？他合上笔记本出门散步，回来后确认它并没有在录音：点击麦克风图标会弹出 macOS 权限对话框，他拒绝了。",
+      "他认为每个产品功能都在讲述推出它的组织的故事。他说自己厌倦了为了安全地使用自己的电脑而不断权衡，过去几十年用电脑的感觉，就像看着不认识的人未经询问就在自己家里添置新家具，而如今还得检查那把椅子里有没有藏着麦克风。他写道，他不想在屏幕上移动矩形时遇到真实的音频监听，更希望有一个根本不会考虑这种选择的科技行业。评论区有人指出他说「不想针对某个具体应用」，但不良行为就该被点名——那是 Figma；也有人说这种对权限疲劳和机会主义监控的抱怨令人共鸣。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "antiloper",
+       "stance": "点名 Figma",
+       "zh": "「我不是想针对某个具体应用」——不良行为就该被点名。是 Figma。",
+       "en": "Bad behaviors ought to be called out. It's Figma.",
+       "hn": "https://news.ycombinator.com/item?id=50895864",
+       "id": 50895864,
+       "replies": 12
+      },
+      {
+       "user": "andai",
+       "stance": "自由软件",
+       "zh": "「直说吧：我不想在屏幕上移动矩形时遇到真实的音频监听。但更重要的是，我想要一个根本不会把这当作选项的科技行业。」幸运的是，这样的行业是存在的！它叫自由软件。",
+       "en": "Fortunately, there is such an industry! It is called Free Software.",
+       "hn": "https://news.ycombinator.com/item?id=50898577",
+       "id": 50898577,
+       "replies": 0
+      },
+      {
+       "user": "howdyhowdy",
+       "stance": "共鸣",
+       "zh": "我很乐意和这个人一起对着虚空大喊。这种疲惫被很好地捕捉到了。",
+       "en": "I'd happily scream into the void with this person. Well captured exhaustion",
+       "hn": "https://news.ycombinator.com/item?id=50896385",
+       "id": 50896385,
+       "replies": 3
+      }
+     ],
+     "kicker": "产品 · 隐私"
+    },
+    {
+     "id": 50891230,
+     "title": "算法工资实验动摇护理行业：同一班次，不同护士拿到不同报酬",
+     "title_en": "Algorithmic wage experiments destabilize nursing",
+     "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+     "hn": "https://news.ycombinator.com/item?id=50891230",
+     "points": 163,
+     "comments": 179,
+     "summary": [
+      "AI Now Institute 的报告称，美国最大的零工护理公司之一 Clipboard Health，会为同一机构、几乎同一时间的同一班次，向医护人员提供不同的工资。报告基于 2026 年 9 月两周内、103 名参与者在三次活动中对该平台进行的参与式算法审计，发现 Clipboard Health 综合运用算法、逆向拍卖、保留工资和游戏化来生成这些不同的工资报价。",
+      "报告说，在九个州和华盛顿特区的 100 个护理班次中，88% 的班次存在工资差异；其中一个班次有 48 种不同工资。有参与者发现自己的工资比另一位参与者看到的最高工资低 3.93%，却不清楚原因。Clipboard Health 还鼓励工人相互竞价，看谁愿意以最低工资工作，公司写道「出价最低者获胜！」。",
+      "报告还说，通过公开记录请求获得的 Clipboard Health 向公共机构开出的发票显示，机构向公司支付的每小时费用是稳定的；而医护人员与社会援助一起占美国劳动力市场的 15%。作者在 10 月和 11 月多次联系 Clipboard Health，公司没有回答这些问题，但 11 月 3 日其网站发布博文，称过去「测试过非常小的随机工资变化（约 2%）」。评论区有人回忆英国码头工人在工会出现之前被随意分配工作的故事，主张组织工会；也有人说自己预期的工资差距会比 3.93% 大得多。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "DrScientist",
+       "stance": "工会",
+       "zh": "英国有一位老工会成员，喜欢讲工会出现之前在码头工作的故事。你一大早就去排队，老板会分发代表当天工作的牌子，有时他们干脆把牌子扔到空中，让人们去抢。",
+       "en": "You'd queue up early in the morning and the bosses would hand out tokens that represented that days work, sometimes they would just throw them in the air and let people fight for it.",
+       "hn": "https://news.ycombinator.com/item?id=50892582",
+       "id": 50892582,
+       "replies": 59
+      },
+      {
+       "user": "dwedge",
+       "stance": "差距不大？",
+       "zh": "这很糟糕，但如果我没理解错的话，我原本以为最高和最低工资之间的差距会比 3.93% 大得多。",
+       "en": "This is screwed up but unless I'm reading it wrong, I was expecting much more than a 3.93% drift between highest and lowest paid",
+       "hn": "https://news.ycombinator.com/item?id=50891819",
+       "id": 50891819,
+       "replies": 5
+      },
+      {
+       "user": "zetazzed",
+       "stance": "软件业对比",
+       "zh": "在我工作过的每一份软件工作中，做同样工作的人之间的工资差距都超过 3.93%。",
+       "en": "In every software job I’ve ever worked, there has been more than a 3.93% gap between wages of people doing the same job.",
+       "hn": "https://news.ycombinator.com/item?id=50892412",
+       "id": 50892412,
+       "replies": 5
+      }
+     ],
+     "kicker": "劳动 · 零工经济"
+    },
+    {
+     "id": 50889591,
+     "title": "科技行业正在抛弃五十年的软件工程智慧？",
+     "title_en": "The tech industry is discarding fifty years of software engineering wisdom",
+     "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+     "hn": "https://news.ycombinator.com/item?id=50889591",
+     "points": 95,
+     "comments": 119,
+     "summary": [
+      "博文开篇写道：科技行业是不是疯了？我们把五十多年的最佳实践扔到一边，只因为有了 LLM「我们能这么做」。作者说，过去负责运行稳定和快速交付的软件工程师最看重三件事：控制技术债、保持团队有动力且有知识，以及最终追求质量而非数量。",
+      "作者承认，AI 增强工程的主要好处是让工作中繁琐、机械的部分变得便宜得多，这很棒；但许多公司并没有用这些工具去构建高质量、经久耐用的软件，而是在往一大团垃圾里添泥。他认为，盲目追求速度和「表演式生产力」威胁着成熟的最佳实践，不负责任的人类使用者若不加以驯服，就是在让一台熵增机器摧毁系统质量。",
+      "评论区争论激烈：有人说近 30 年来一直听到人们不遵循「proper」工程实践的说法；有人说在正确引导下，AI 的产出远好于一支平庸的开发团队；也有人说不同意作者三个主要观点中的任何一个，机器能产出比以往更多的东西，代码看起来怎样无所谓，能用就行。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "glimshe",
+       "stance": "老问题",
+       "zh": "近 30 年来，我一直听到人们不遵循「proper」工程实践、我们只是在积累多年技术债的说法。……这是我们在 LLM 之前成功做到的事情吗？",
+       "en": "I've been hearing for close to 30 years that people don't follow \"proper\" engineering practices and we're just accumulating years of technical debt.",
+       "hn": "https://news.ycombinator.com/item?id=50891461",
+       "id": 50891461,
+       "replies": 36
+      },
+      {
+       "user": "deadeye",
+       "stance": "AI 更好",
+       "zh": "在得到适当引导和约束的情况下，我从 AI 得到的产出，远好于我从一支平庸开发者团队得到的。我可以写下编码标准和风格标准，它们都会被遵守。",
+       "en": "The output I'm getting from AI that is properly guided and harnessed, is far better than what I get from a team of mediocre developers.",
+       "hn": "https://news.ycombinator.com/item?id=50891369",
+       "id": 50891369,
+       "replies": 14
+      },
+      {
+       "user": "bix6",
+       "stance": "不认同",
+       "zh": "我不同意三个主要观点中的任何一个。我们现在有超级聪明的机器，能产出比以往更多的东西。老实说，谁在乎代码看起来怎么样？它能用。",
+       "en": "I don’t agree with a single one of the 3 major points.",
+       "hn": "https://news.ycombinator.com/item?id=50891442",
+       "id": 50891442,
+       "replies": 8
+      }
+     ],
+     "kicker": "行业 · 软件工程"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50892425,
+     "title": "出生率为何在下降（回应「安全座椅导致出生率下降」之说）",
+     "title_en": "Why birth rates are falling",
+     "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+     "hn": "https://news.ycombinator.com/item?id=50892425",
+     "points": 41,
+     "comments": 201
+    },
+    {
+     "id": 50830528,
+     "title": "18 世纪欧洲对阅读小说的道德恐慌",
+     "title_en": "The 18th-century moral panic over reading novels",
+     "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+     "hn": "https://news.ycombinator.com/item?id=50830528",
+     "points": 63,
+     "comments": 56
+    },
+    {
+     "id": 50848756,
+     "title": "蒙大拿州发现海伦·凯勒新的手写留言",
+     "title_en": "New written message from Helen Keller found in Montana",
+     "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+     "hn": "https://news.ycombinator.com/item?id=50848756",
+     "points": 71,
+     "comments": 51
+    },
+    {
+     "id": 50892901,
+     "title": "未来欧元纸币的入选设计方案",
+     "title_en": "Selected design of future euro banknotes",
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "hn": "https://news.ycombinator.com/item?id=50892901",
+     "points": 47,
+     "comments": 33
+    },
+    {
+     "id": 50889685,
+     "title": "AI 财富正在改变慈善事业",
+     "title_en": "AI Wealth Is Transforming Philanthropy",
+     "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+     "hn": "https://news.ycombinator.com/item?id=50889685",
+     "points": 37,
+     "comments": 76
+    },
+    {
+     "id": 50897197,
+     "title": "法国财政部国库总局信息系统遭非法访问",
+     "title_en": "Unauthorized access to the information system of France's Ministry of Finance",
+     "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+     "hn": "https://news.ycombinator.com/item?id=50897197",
+     "points": 88,
+     "comments": 14
+    },
+    {
+     "id": 50887013,
+     "title": "Woolworths Group 发布网络攻击最新情况",
+     "title_en": "An Update from Woolworths Group",
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+     "hn": "https://news.ycombinator.com/item?id=50887013",
+     "points": 51,
+     "comments": 47
+    },
+    {
+     "id": 50884989,
+     "title": "MIT 教授设想建立一所新大学，应对工程师短缺",
+     "title_en": "MIT professors envision a new university to address engineer shortage",
+     "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+     "hn": "https://news.ycombinator.com/item?id=50884989",
+     "points": 20,
+     "comments": 13
+    },
+    {
+     "id": 50888828,
+     "title": "Radio ga ga 用模拟旋钮和电子墨水屏取代屏幕，播放 AI 音频",
+     "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+     "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+     "hn": "https://news.ycombinator.com/item?id=50888828",
+     "points": 68,
+     "comments": 46
+    },
+    {
+     "id": 50885546,
+     "title": "TortillaGit：人人可用的 TortoiseGit",
+     "title_en": "TortillaGit: TortoiseGit for Everyone!",
+     "url": "https://tortillagit.org",
+     "hn": "https://news.ycombinator.com/item?id=50885546",
+     "points": 81,
+     "comments": 84
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1106,
+    "comments": 1025,
+    "top_points": {
+     "id": 50894248,
+     "title": "「没有家」：设计软件里突然亮起的麦克风图标",
+     "value": 281,
+     "comments": 106
+    },
+    "top_comments": {
+     "id": 50892425,
+     "title": "出生率为何在下降（回应「安全座椅导致出生率下降」之说）",
+     "value": 201
+    },
+    "top_brief": {
+     "id": 50897197,
+     "title": "法国财政部国库总局信息系统遭非法访问",
+     "value": 88,
+     "comments": 14
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "lta",
+  "id": 50883218,
+  "hn": "https://news.ycombinator.com/item?id=50883218",
+  "story_id": 50882876,
+  "story": "Canonical 文档负责人将离职，计划 2027 年在纳米比亚支持开源软件",
+  "zh": "看到这样一篇帖子真是令人耳目一新：有人离职不是出于怨气，而是因为他找到了一条更伟大的道路或项目。",
+  "en": "It's extremely refreshing to see a post like this about someone leaving not out of spite, but because he's found an even greater path or project."
+ },
+ "stats": {
+  "snapshot": "2026-12-15T08:12:10+08:00",
+  "front_page_count": 90,
+  "with_numbers": 87,
+  "flagged_or_dupe": 3,
+  "top_points": {
+   "id": 50889013,
+   "title": "DeepSeek 发布 V4.1 Flash 1214 更新，重点强化电脑操作能力",
+   "value": 1813,
+   "comments": 784
+  },
+  "top_comments": {
+   "id": 50895017,
+   "title": "OpenAI 推出 Skydive：用语音或文字实时操作 Mac 电脑",
+   "value": 878
+  },
+  "second_comments": {
+   "id": 50883914,
+   "title": "报告：年轻观众对 AI 制作的内容越来越没兴趣",
+   "value": 786
+  },
+  "over_500": 7,
+  "over_300": 12,
+  "over_100": 37,
+  "show_hn": 12,
+  "total_points": 15197,
+  "total_comments": 7764,
+  "hottest_ratio": {
+   "id": 50883914,
+   "title": "报告：年轻观众对 AI 制作的内容越来越没兴趣",
+   "value": 1.39,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
