@@ -1,0 +1,1333 @@
+{
+ "date": "2026-12-15",
+ "published_at": "2026-12-16T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-15",
+ "schema_version": 2,
+ "lead": {
+  "id": 50906571,
+  "title": "研究员称苹果五个月未回应，公开 iOS 零日沙箱逃逸",
+  "title_en": "Researcher releases iOS zero-day after no response from Apple",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "hn": "https://news.ycombinator.com/item?id=50906571",
+  "points": 1680,
+  "comments": 845,
+  "summary": [
+   "安全研究员 lostfnm 在 GitHub 发布了名为 hotd0g 的项目，称它是针对 iOS 15.0 至 27.3（RC）的沙箱逃逸，并说明截至发文时仍是零日漏洞。作者说，该漏洞可以读写 /private/var/mobile/Containers、/private/var/mobile/Media 和 /private/var/mobile/Library 这三个目录及其中归 mobile 所有的内容，但不包括钥匙串（Keychain）、TCC 和实时健康数据。",
+   "作者在文中说明，问题出在负责协调「快捷指令」运行与同步的 siriactionsd：它对外提供的一个解析文件书签的接口，没有做其他同类接口都会做的调用方权限检查，作者认为苹果「只是忘了加这个检查」。作者随后把这个缺陷与 PhotosFileProvider 的另一个问题串联起来，扩大了影响范围。",
+   "在写给苹果的说明中，作者说自己在 2026 年 7 月 24 日报告了这个漏洞，距今已五个月，报告此后没有进展，原本预计的 2026 年秋季修复时间也有一天突然消失；作者还说自己没有把漏洞分享给任何人，但至少已有另外两个人掌握了它，并表示如果不是因为奖励机制对先报告者不利，自己本不想以零日形式公开。",
+   "评论区争论集中在双方责任上。有人指出，研究员本可以先公开漏洞细节的哈希值作为「加密承诺」，证明自己最早发现，而不必让公众承担风险；有人质疑作者在五个月里到底跟进了多少次；也有人为研究员辩护，说苹果在处理外部报告的严重 bug 时常年没有动静，报告像掉进黑洞。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "blueperry",
+    "stance": "可先承诺",
+    "zh": "这不对。他们本可以发布一个加密承诺，证明自己在别人之前就掌握了这个漏洞。……如果别人公开了这个漏洞，你可以公开那个文本文件，并指出你发布哈希值的日期，从而证明你是第一个。",
+    "en": "They could have published a cryptographic commitment proving they had the exploit before others.",
+    "hn": "https://news.ycombinator.com/item?id=50907277",
+    "id": 50907277,
+    "replies": 146
+   },
+   {
+    "user": "hmokiguess",
+    "stance": "跟进几次",
+    "zh": "如果我们先假定对方是善意的，我很好奇这位研究员在这五个月里尝试联系或跟进了多少次。这一点没有被分享，也不清楚。……五个月里一次都没跟进，和五个月里频繁跟进，是两回事。",
+    "en": "I am curious to how many times the researcher attempted contacting/follow-up on the request in the 5 months.",
+    "hn": "https://news.ycombinator.com/item?id=50907636",
+    "id": 50907636,
+    "replies": 28
+   },
+   {
+    "user": "AnonC",
+    "stance": "黑洞",
+    "zh": "根据我报告严重 bug（不是安全漏洞）的经验，苹果会按自己的节奏行动，有些 bug 甚至可能几年都不处理。一旦你提交了 bug 报告，它就掉进了某个黑洞。",
+    "en": "Once you file a bug report, it goes into some black hole.",
+    "hn": "https://news.ycombinator.com/item?id=50907267",
+    "id": 50907267,
+    "replies": 76
+   }
+  ],
+  "kicker": "要闻 · 安全",
+  "tag": "点赞第一"
+ },
+ "side": [
+  {
+   "id": 50899404,
+   "title": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色",
+   "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "hn": "https://news.ycombinator.com/item?id=50899404",
+   "points": 899,
+   "comments": 424,
+   "summary": [
+    "Simon Willison 写道，OpenAI 的新模型 GPT-6.3 Astra 全面开放才约 48 小时，但它在 2D、3D 动画和建模方面的才能已迅速显现。他试用了别人分享的提示「做一段你能做出的最 AI 垃圾风视频」，在 ChatGPT iOS 应用的 Work 会话中用 GPT-6.3 Astra Ultra 运行；OpenAI 今年早些时候已停用视频生成模型 Sora，Astra 的做法是把代码与静态图像生成模型结合起来。",
+    "按 Astra 自己的说法，它生成了六张图，然后专门为这段 30 秒视频用 C++ 写了一个自定义动画引擎；Willison 统计它用了 1,635 行 C++、660 行 Python 和 158 行 JavaScript，其中有用于眼泪的流体模拟、用代码生成旋转硬币和飘落钞票的部分，以及把鹈鹕图像的腿部提取并变形、让它看起来像在骑车的部分。旁白用 CMU 的 Flite 语音合成生成，配乐用 Python 借助 FluidSynth 完成。",
+    "他还让 Astra 改进自己主要由 Claude Opus 5.5 搭建的 Battle Drones 即时战略游戏，认为游戏明显更有「乐趣」；在 Blender 实验中，他欣赏初始画面的羽毛效果，但播放时脸部动作似乎与身体脱节，并发现模型只认真做了会出现在镜头里的部分。评论区有人分享自己的基准测试，说 Astra 6.3 远超预期；有人说以前在 3D 设计上 Claude Opus 5.5 明显领先，现在遥遥领先的是 Astra 6.3；也有人认为 Astra 擅长营造环境和特效，但一旦要让镜头以外的东西动起来就很令人沮丧。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "aenis",
+     "stance": "基准测试",
+     "zh": "为了简单比较一下，这里是我的一个基准测试——基本上是「设计一个车祸模拟引擎、渲染器和物理系统，在里面放一个与 AI 有关的笑话，再往残骸上浇糖浆」。我原以为 Fable 5.2 已经彻底把这个基准做到头了，但随后 Astra 6.3 证明我大错特错。",
+     "en": "I thought Fable 5.2 saturated the benchmark for good",
+     "hn": "https://news.ycombinator.com/item?id=50901134",
+     "id": 50901134,
+     "replies": 49
+    },
+    {
+     "user": "primitivesuave",
+     "stance": "3D 设计",
+     "zh": "我一直在为二战工业工程设计做 3D 建模。以前 Claude Opus 5.5 在生成 3D 设计上是明显的赢家，现在（遥遥领先的）是 Astra 6.3。",
+     "en": "Previously Claude Opus 5.5 was the clear winner on producing 3D designs, now it is (by far) Astra 6.3.",
+     "hn": "https://news.ycombinator.com/item?id=50899945",
+     "id": 50899945,
+     "replies": 31
+    },
+    {
+     "user": "XenophileJKO",
+     "stance": "动画短板",
+     "zh": "最终的结果是，这个模型在创建环境和特效方面非常出色，但一旦你想让镜头以外的东西动起来，它就成了一团令人沮丧的乱麻（至少在 3D 中是这样）",
+     "en": "wildly good at creating environments and effects, but a frustrating mess as soon as you want things to move other than the camera (at least in 3D)",
+     "hn": "https://news.ycombinator.com/item?id=50899863",
+     "id": 50899863,
+     "replies": 9
+    }
+   ],
+   "kicker": "AI · 模型能力"
+  },
+  {
+   "id": 50906074,
+   "title": "Ask HN：我怎样才能不再变笨？",
+   "title_en": "Ask HN: How do I stop getting dumber",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=50906074",
+   "points": 550,
+   "comments": 400,
+   "summary": [
+    "一位初级开发者在 Ask HN 发帖说，随着 AI 的新进展，自己的生产力大幅提升，但这也只是被期待的增长；他想知道怎样确保自己不只是智能体的「人类代理」，而是真正学习和掌握留在这个行业、或者让自己变得更聪明所需的技能。他说，自己发现会匆匆略过 AI 的日志，并没有真正记住任何新东西。",
+    "评论区最热的回复只有一句「保持好奇」。作者引用《Coders at Work》中 Brad Fitzpatrick 的访谈，说学习新的、更底层的技术栈总会有回报，例如在 LiveJournal 时期，理解数据如何排布在旋转的硬盘盘片上，帮助他找到优化网站的新方法；作者还说，如果用得得当，AI 可以加快学习不同主题的速度。",
+    "有人建议做不用 AI 的个人项目，认为只靠大模型写代码还能保持编程功底、继续进步的人是在自欺欺人，因为读东西永远不等于亲手做；有人建议「别把自己从循环里剔除」，即使不写代码，也要负责架构、审查、理解、记录并拥有它；也有人把这比作计算器、个人电脑出现时的情形，主张学会使用新工具，让 AI 成为大脑的延伸和力量倍增器。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "simonw",
+     "stance": "保持好奇",
+     "zh": "保持好奇。……如果你担心自己现在没有在学习，那说明你已经处于一个不错的位置，因为你在主动思考自己的成长。",
+     "en": "Stay curious.",
+     "hn": "https://news.ycombinator.com/item?id=50906511",
+     "id": 50906511,
+     "replies": 69
+    },
+    {
+     "user": "iainctduncan",
+     "stance": "不用 AI",
+     "zh": "其实很简单：做不用 AI 的个人项目。任何说只靠大模型写代码就能保持编程功底、继续学会更好地编程的人，都是在自欺欺人。读东西永远、永远不会和做东西一样。",
+     "en": "It's actually really simple: do personal projects without AI.",
+     "hn": "https://news.ycombinator.com/item?id=50906760",
+     "id": 50906760,
+     "replies": 24
+    },
+    {
+     "user": "ChrisMarshallNY",
+     "stance": "工具延伸",
+     "zh": "学会使用新工具。你的大脑是一个强大、灵活的器官，没有任何 AI 有丝毫机会胜过它，但它有一些局限，可以由 AI 来弥补。让 AI 成为你大脑的延伸，让它成为力量倍增器。",
+     "en": "Learn to use the new tools.",
+     "hn": "https://news.ycombinator.com/item?id=50909665",
+     "id": 50909665,
+     "replies": 2
+    }
+   ],
+   "kicker": "社区 · AI 与成长"
+  },
+  {
+   "id": 50909348,
+   "title": "comma.ai 发布 openpilot 1.0：通过观看人类驾驶学会开车",
+   "title_en": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "hn": "https://news.ycombinator.com/item?id=50909348",
+   "points": 513,
+   "comments": 192,
+   "summary": [
+    "comma.ai 发布 openpilot 1.0，称它通过观看人们开车来学习驾驶：训练时只问一个问题——「给定这段视频，人类会如何转向和加速？」没有人为红灯停车、保持在车道线之间或弯道减速编写规则，openpilot 从 1000 万分钟的人类驾驶数据中自行学会了这些。",
+    "官方说，在驾驶员保持注意力的情况下，openpilot 可以连续驾驶数小时而不需要接管；它基于视觉的驾驶员监控系统帮助驾驶员保持专注，1.0 新增的睡眠检测始终开启，即使 openpilot 没有启用也一样。openpilot 支持 26 个品牌的 335 款车型，包括丰田、现代、福特和 Rivian，官方把它比作 CarPlay 升级地图和音乐那样，用来升级汽车原有的巡航控制；搭配 comma four，5 分钟即可接入车辆。",
+    "comma.ai 说，公司从第一天起就坚持开放，研究、数据集和代码全部公开，openpilot 可免费使用、fork 和发布；它是第一个在真实世界中向用户推出的端到端驾驶策略：2021 年实现转向，2022 年以测试版实现加速，到 1.0 两者兼具。在英伟达自己的驾驶基准上，openpilot 相比 NVIDIA Alpamayo 和 Qwen-Drive 等领先的开源驾驶模型取得了最先进的成绩。",
+    "评论区有用户说，comma 可能是他花这些钱买到的、对生活质量提升最大的东西；也有人更担心安全记录，称它迄今涉及至少 2 起碰撞和 3 人死亡，并附上美国国家公路交通安全管理局（NHTSA）的文件链接；还有人认为 1000 万分钟的训练数据并不算多，不足以覆盖足够多的极端情况。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "chunkyks",
+     "stance": "用户好评",
+     "zh": "comma 可能是我花这些钱买到的、对生活质量提升最大的东西。",
+     "en": "The comma is probably the single-best quality-of-life improvement [3] I've ever had, for the cost.",
+     "hn": "https://news.ycombinator.com/item?id=50909862",
+     "id": 50909862,
+     "replies": 24
+    },
+    {
+     "user": "druidsbane",
+     "stance": "安全担忧",
+     "zh": "我更担心的是它们的安全记录。它们迄今已涉及至少 2 起碰撞和 3 人死亡。",
+     "en": "I'm much more worried about their safety record.  They've been involved in at least 2 crashes and 3 fatalities so far.",
+     "hn": "https://news.ycombinator.com/item?id=50910160",
+     "id": 50910160,
+     "replies": 46
+    },
+    {
+     "user": "arrsingh",
+     "stance": "数据不足",
+     "zh": "1000 万分钟看起来并不算多。……极端情况就藏在例外之中，而 1000 万分钟覆盖不了足够多的极端情况。",
+     "en": "10M minutes doesn't seem like a lot.",
+     "hn": "https://news.ycombinator.com/item?id=50909603",
+     "id": 50909603,
+     "replies": 27
+    }
+   ],
+   "kicker": "汽车 · 自动驾驶"
+  },
+  {
+   "id": 50903585,
+   "title": "循环工程的原则：让 AI 自主工作、评估并反复修正",
+   "title_en": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "hn": "https://news.ycombinator.com/item?id=50903585",
+   "points": 512,
+   "comments": 332,
+   "summary": [
+    "作者把「循环工程」定义为设计循环，让 AI 自主工作、评估结果并给出修正，如此反复。作者认为首先需要对迭代目标有清楚的理解，而且目标最好可直接或间接衡量；但目标不能是缓慢走向完美，系统更重要的是适应性，目标不是绝对正确，而是「亚稳态」。因此第二个前提是容忍一定程度的退步：理解其后果、能够衡量，并且有能力测试、控制和回滚改动。",
+    "文章列出九条实践原则：反压（队列满了就停止提 PR）；避免循环（每项产出只有一个所有者，防止循环互相抵消）；闭合回路（获取上线内容的反馈）；给循环一个目的（每个循环只有一个可衡量的目的）；代码库就是约束框架（把框架放进仓库，修复得以累积）；循环必须能做减法（如果没有循环能删除代码，循环就不完整）；缓慢的反馈会让循环不稳定；循环不能改写自己的指令（但另一个循环可以）；设置停止触发条件和紧急停止开关。",
+    "作者以自己在 Pyn 的实践举例：有一个智能体可以查看 PostHog 会话录像，从中发现问题并修复；CI 构建在几周内从十分钟缩短到九十秒；被「冷读」评为 C 或更差的 PR 比例从 9 月的 33% 降到一个月后的 15%，11 月降到 8%。作者说自己每天有一半时间花在约束框架上。",
+    "评论区有人分享自己从 10 月初开始为公司搭建软件「工厂」的经历，说大部分时间都在与无数导致流程中断的边缘情况搏斗，后来前沿模型提供商还开始抱怨他们使用 token 的方式；有人认为软件开发正在重新发现反馈回路和类似「改善」（Kaizen）的反馈驱动流程，而这在制造业自 20 世纪 50 年代以来并不新鲜；也有人说，前沿模型本身已经擅长长程任务，许多复杂的约束框架可以直接用一套详细的指令替代。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ttul",
+     "stance": "实践之难",
+     "zh": "现实是，我大部分时间都在与无数导致流程中途停止的边缘情况搏斗。事实证明，开发者每天做的关键事情之一，就是一次一次迭代地处理微小的边缘情况。……要把这件事做好绝非易事。",
+     "en": "The reality was that I spend most of my time battling a billion edge cases that kept stopping production along the way.",
+     "hn": "https://news.ycombinator.com/item?id=50906903",
+     "id": 50906903,
+     "replies": 34
+    },
+    {
+     "user": "Geof25",
+     "stance": "并不新鲜",
+     "zh": "软件开发正在重新发现反馈回路和类似「改善」的反馈驱动流程，而这在制造业自 20 世纪 50 年代以来并不新鲜",
+     "en": "Software development is rediscovering feedback loops and feedback driven process like Kaizen, which is nothing new for manufacturing since 1950s",
+     "hn": "https://news.ycombinator.com/item?id=50904120",
+     "id": 50904120,
+     "replies": 84
+    },
+    {
+     "user": "jrflo",
+     "stance": "不再必要",
+     "zh": "但老实说，这些现在都不再必要了。前沿模型本身就擅长长程任务。我意识到，我许多复杂的约束框架都可以直接用一套详细的指令来替代。",
+     "en": "But, to be honest, none of this is necessary anymore. The frontier models are just inherently good at long-horizon tasks.",
+     "hn": "https://news.ycombinator.com/item?id=50905623",
+     "id": 50905623,
+     "replies": 14
+    }
+   ],
+   "kicker": "AI · 智能体工程"
+  },
+  {
+   "id": 50910525,
+   "title": "「CVS 强制处方 App 用健康信息训练 AI、投放广告」引争议",
+   "title_en": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "hn": "https://news.ycombinator.com/item?id=50910525",
+   "points": 273,
+   "comments": 89,
+   "summary": [
+    "这条帖子的标题称，CVS 强制使用的处方 App 会根据你的健康信息训练 AI、出售广告。链接指向 Health100 的「隐私与安全声明：Health100 个人健康记录隐私政策」，页面标注最后更新于 2026 年 8 月 20 日。",
+    "该政策写明，除非用户同意，否则不会对个人信息进行任何出售、共享或定向广告；用户成为个人健康记录服务的使用者时，会被询问是否同意接收某些个性化体验或个性化营销，同意后，其各类个人信息（包括敏感个人信息）可能被用于展示定向广告或发送定制的直接营销信息，并可随时选择退出。政策还说，可能对收集的信息进行去标识化或聚合，使其不再被视为个人信息，并可将这些去标识化或聚合的信息用于商业目的，包括数据分析以及改进其技术、数据模型或其他系统；在沟通用途中，政策提到 AI 服务或其他机器人「可能由第三方供应商提供支持，并可能通过基于 AI 的技术在你的输入上进行训练」。",
+    "评论区多人质疑标题中的「强制」。一位以 CVS 为日常药房的用户说这个 App 并不是强制的，药房目前也看不到对它的宣传或推广；有人直接说「不存在强制的处方 App」；也有人指出 Health100 是 CVS 的子公司，但 App 仍然是可选的，即使使用 App，关联 CVS 以外的数据也是可选的。另有评论者概括说，如果自己理解正确，他们在你同意的情况下根据个人数据出售广告，并在匿名化数据上训练 AI 模型，情况「本可以更糟」，但也不算好。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "thereader12",
+     "stance": "不算最糟",
+     "zh": "我粗略看了一下并搜索了，情况似乎是：1. 如果你同意，他们会根据个人数据出售广告。2. 他们在匿名化数据上训练 AI 模型。（而要做到彻底匿名其实并不可能）如果这是对的，那情况本可以更糟。不过也不算好",
+     "en": "If this is correct then, it could be worse. It is not great though",
+     "hn": "https://news.ycombinator.com/item?id=50910931",
+     "id": 50910931,
+     "replies": 1
+    },
+    {
+     "user": "whartung",
+     "stance": "并非强制",
+     "zh": "这个 App 不是强制的，CVS 是我们日常用的药房。……我目前在药房看不到对这个 App 的真正提及或推广。",
+     "en": "The app is not mandatory, CVS is our routine pharmacy.",
+     "hn": "https://news.ycombinator.com/item?id=50910964",
+     "id": 50910964,
+     "replies": 30
+    },
+    {
+     "user": "alistairSH",
+     "stance": "可选",
+     "zh": "Health 100 是 CVS 的子公司。但这个 App 仍然是可选的，而且即使你使用这个 App，关联 CVS 以外的数据也是可选的。",
+     "en": "But, the app is still optional, and even if you use the app, linking outside of CVS is optional as well.",
+     "hn": "https://news.ycombinator.com/item?id=50910911",
+     "id": 50910911,
+     "replies": 2
+    }
+   ],
+   "kicker": "隐私 · 健康数据"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "stories": [
+    {
+     "id": 50911482,
+     "title": "谷歌发布决策模型 Gemini Decision 2",
+     "title_en": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "hn": "https://news.ycombinator.com/item?id=50911482",
+     "points": 103,
+     "comments": 41,
+     "summary": [
+      "谷歌宣布发布最新决策模型 Gemini Decision 2。官方称它在 Artificial Analysis Decision Index 上达到前沿水平，提升了原生多模态和长上下文准确率，运行速度也比 Gemini Decision 1 更快；目前可通过 Google AI Studio 中的 Gemini Decisions API 使用，并在面向企业的 Gemini 中公开预览，价格不变，每 100 万输入 token 0.10 美元，输出 token 不计费。",
+      "与逐字生成文本的生成式模型不同，决策模型接收输入（文本、图像、音频、视频或 PDF）以及固定的问题，一步直接返回每个选项的概率分数；用户可以在毫秒级时间内，针对同一份输入提出数百个是非、多选或量表评分问题。官方说，自上个月推出 Gemini Decisions API 以来，谷歌内部团队和外部开发者已通过该 API 完成超过 300 亿次决策评分。Gemini Decision 2 在该指数上以 79 的得分并列第一，端到端 API 延迟降至 120 至 170 毫秒。",
+      "评论区有开放权重模型团队表示，这一类别中有许多优秀的开放权重模型，他们的模型在部分基准上超过 Gemini Decision 2，在另一些上略落后；有人认为谷歌正全力推进，凭借多年来在搜索、图像、音频、视频等方面积累的数据有很大优势；也有人好奇这是否能以更低成本带来更可靠的结果，并认为廉价的校验或验证可能是最佳用例。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mjb",
+       "stance": "开放权重",
+       "zh": "这一类别中有大量优秀的开放权重模型。我们的模型（Strands Decider V2）在一些基准上超过 Gemini Decision 2，在另一些上略落后。",
+       "en": "There are a ton of great open weight models in this category.",
+       "hn": "https://news.ycombinator.com/item?id=50912558",
+       "id": 50912558,
+       "replies": 0
+      },
+      {
+       "user": "Kuyawa",
+       "stance": "谷歌优势",
+       "zh": "谷歌正火力全开，以这样的速度，它很有机会赢得 AI 竞赛。多年来它通过搜索、图像、音频、视频、图书、App Engine 等积累的所有数据孤岛，给了它巨大的优势",
+       "en": "Google is firing on all cylinders and at that pace they have a clear chance at winning the AI race.",
+       "hn": "https://news.ycombinator.com/item?id=50912619",
+       "id": 50912619,
+       "replies": 4
+      },
+      {
+       "user": "arkaya-labs",
+       "stance": "可靠性",
+       "zh": "我想知道这是否会让大模型更确定或更可靠，尤其是在更低成本下。……也许像廉价的校验或验证这样的应用会是最佳用例？",
+       "en": "I wonder if this will lead to more determinism or reliability in LLMs especially at lower cost.",
+       "hn": "https://news.ycombinator.com/item?id=50912067",
+       "id": 50912067,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 谷歌"
+    },
+    {
+     "id": 50906936,
+     "title": "ChatGPT 与 Codex 改为共享同一份用量额度",
+     "title_en": "ChatGPT: Chat, Work and Codex now share usage limits",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "hn": "https://news.ycombinator.com/item?id=50906936",
+     "points": 141,
+     "comments": 95,
+     "summary": [
+      "OpenAI 在 ChatGPT 发布说明中于 12 月 14 日宣布，正在简化 ChatGPT 的使用体验，用户不再需要在 Chat 和 Work 标签之间切换，从一个简单问题到最宏大的项目都可以在同一个对话中完成，单独的 Chat 和 Work 标签将被移除。对于更复杂的任务，ChatGPT 可以自动从 Instant 切换到更高的推理强度。",
+      "同一条说明写道：ChatGPT 与 Codex 现在共享同一份用量额度；Instant 上的文字聊天仍然不限量，即使达到上限也一样；用户可以在「设置 → 用量」中查看剩余额度和重置时间。统一体验从当天开始在 ChatGPT Plus、Pro 和 Business 套餐的移动端、网页端和桌面端推出，Codex 在 ChatGPT 桌面应用中仍是独立的体验。",
+      "评论区有人问，合并后共享的是两边额度之和还是其中一份，这决定了影响有多大；有人说自己原本把 ChatGPT 当作研究、搜索工具，但在它和 Codex 之间只能选一个的情况下，会选择 Codex，并称已因此取消了两个 ChatGPT Plus 账户，转而增加在 Anthropic 上的花费；也有人说共享用量只会促使自己转向 Gemini 等其他提供商，以免浪费本可用于 Codex 的额度。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "51Cards",
+       "stance": "额度多少",
+       "zh": "我没看到有人澄清额度本身。如果我（简单起见）有 10 个单位的 Chat 和 10 个单位的 Codex，现在我是有 20 个单位的共享容量，还是 10 个？因为这决定了影响有多大。",
+       "en": "Or 10?  Because that makes all the difference in the impact.",
+       "hn": "https://news.ycombinator.com/item?id=50912833",
+       "id": 50912833,
+       "replies": 0
+      },
+      {
+       "user": "suby",
+       "stance": "取消订阅",
+       "zh": "我曾把 ChatGPT 当作研究工具、搜索工具，用来回答我突然想到的各种问题。但如果要在它和 Codex 之间做选择，我会选择 Codex，把网站的使用降到接近零。……我原本有两个 ChatGPT Plus 账户，现在都因为这件事取消了。",
+       "en": "I had two ChatGPT plus accounts which I've now cancelled over this.",
+       "hn": "https://news.ycombinator.com/item?id=50909437",
+       "id": 50909437,
+       "replies": 4
+      },
+      {
+       "user": "mashlol",
+       "stance": "转向他处",
+       "zh": "共享用量只会把我推向另一家提供商（比如 Gemini）来替代 ChatGPT，这样我就不会浪费本可以在 Codex 里使用的额度。",
+       "en": "All a shared usage does is push me to another provider (e.g. Gemini) to replace chatgpt so I don't waste usage I could use in codex.",
+       "hn": "https://news.ycombinator.com/item?id=50907812",
+       "id": 50907812,
+       "replies": 12
+      }
+     ],
+     "kicker": "AI · 产品调整"
+    },
+    {
+     "id": 50899739,
+     "title": "巴西 Nubank 为 AI 智能体提供 MCP 服务器",
+     "title_en": "Brazil's Nubank will provide an MCP server for AI agents",
+     "url": "https://nu-mcp.nubank.com.br/?lang=en",
+     "hn": "https://news.ycombinator.com/item?id=50899739",
+     "points": 124,
+     "comments": 59,
+     "summary": [
+      "Nubank 的页面标题为「用你的 AI 安全地完成 Pix 转账」，介绍用户可以把 AI 连接到 Nubank，用它付款和整理财务。连接指南说明，用户自己选择授予哪些权限，并决定是否在 Nubank 应用中授权这次连接；在 Claude 中可通过添加自定义 MCP 配置，其他应用则优先使用官方集成，手动登记时使用的服务器地址为 mcp.nubank.com.br/mcp。",
+      "指南还提醒，如果连接状态不明，不要查询金融数据，也不要发起一笔 Pix 作为测试；MCP 连接是否可用，可能因智能体、套餐、模型和所用平台而不同。",
+      "评论区有人说，澳大利亚的新银行 Up 推出了 MCP，用起来相当有用，很高兴看到其他银行也这样做；一位巴西用户说 Nubank 是当地最受欢迎的银行，但他作为技术用户可能不会直接使用，不过金融类应用会喜欢它；也有人认为这是未来方向，但安全和隐私是主要担忧，银行需要改进欺诈检测并设置速率限制，在形成成熟的最佳实践之前，应谨慎在大额账户上使用。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "liamwire",
+       "stance": "他山之石",
+       "zh": "Up 是澳大利亚一家相对较新的银行，它推出了自己的 MCP，到目前为止我觉得相当有用。很高兴看到其他银行也这样做。",
+       "en": "launched their MCP and I’ve found it to be pretty useful so far. Glad to see other banks doing so the same.",
+       "hn": "https://news.ycombinator.com/item?id=50902768",
+       "id": 50902768,
+       "replies": 0
+      },
+      {
+       "user": "leojuriolli7",
+       "stance": "巴西用户",
+       "zh": "但即使作为一名懂技术的用户，我可能也不会费心直接使用它，只是作为用户看不出价值；不过金融类应用会很喜欢它，而这肯定会让我用上它。",
+       "en": "I probably won't bother using it directly, just don't see the value as a user, but finance apps will love it",
+       "hn": "https://news.ycombinator.com/item?id=50905566",
+       "id": 50905566,
+       "replies": 0
+      },
+      {
+       "user": "glimshe",
+       "stance": "安全担忧",
+       "zh": "显然，安全和隐私是主要担忧，我们应该为滥用、欺诈等做好准备。……银行将不得不改进它们的欺诈检测器并实施速率限制。",
+       "en": "Obviously, security/privacy are the main concerns and we should be ready for abuses, fraud etc.",
+       "hn": "https://news.ycombinator.com/item?id=50903886",
+       "id": 50903886,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 金融"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50891904,
+     "title": "LLM 显存计算器：估算推理显存与生成速度",
+     "title_en": "LLM Memory Calculator",
+     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+     "hn": "https://news.ycombinator.com/item?id=50891904",
+     "points": 155,
+     "comments": 30
+    },
+    {
+     "id": 50905922,
+     "title": "Perplexity 在 Agent API 中推出浏览器",
+     "title_en": "Browser in the Agent API",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+     "hn": "https://news.ycombinator.com/item?id=50905922",
+     "points": 88,
+     "comments": 53
+    },
+    {
+     "id": 50908817,
+     "title": "Lyria 4：让音乐生成走向共同创作",
+     "title_en": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "hn": "https://news.ycombinator.com/item?id=50908817",
+     "points": 64,
+     "comments": 54
+    },
+    {
+     "id": 50905672,
+     "title": "这种权重不会带来喜悦：靠删除权重做后训练",
+     "title_en": "This Weight Does Not Spark Joy",
+     "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+     "hn": "https://news.ycombinator.com/item?id=50905672",
+     "points": 106,
+     "comments": 15
+    },
+    {
+     "id": 50906326,
+     "title": "HarnessKG：面向大模型上下文工程的演化超图记忆",
+     "title_en": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+     "url": "https://arxiv.org/abs/2612.19018",
+     "hn": "https://news.ycombinator.com/item?id=50906326",
+     "points": 52,
+     "comments": 3
+    },
+    {
+     "id": 50897868,
+     "title": "360-JEPA：潜空间预测就够了",
+     "title_en": "360-JEPA: Latent Prediction Is All You Need (2026)",
+     "url": "https://deepcybo-physai.github.io/360-JEPA/",
+     "hn": "https://news.ycombinator.com/item?id=50897868",
+     "points": 75,
+     "comments": 9
+    },
+    {
+     "id": 50902486,
+     "title": "Anthropic 扩展智能体规模的证据",
+     "title_en": "Evidence from Scaling Agents at Anthropic",
+     "url": "https://www.anthropic.com/institute/scaling-agents",
+     "hn": "https://news.ycombinator.com/item?id=50902486",
+     "points": 32,
+     "comments": 8
+    },
+    {
+     "id": 50900415,
+     "title": "用 Claude 制作自己的手机小组件",
+     "title_en": "Make your own phone widgets with Claude",
+     "url": "https://claude.com/resources/articles/make-widgets",
+     "hn": "https://news.ycombinator.com/item?id=50900415",
+     "points": 28,
+     "comments": 10
+    },
+    {
+     "id": 50907830,
+     "title": "Anthropic 挫败利用 Claude 为俄罗斯战争进行欺骗性招募的行动",
+     "title_en": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "hn": "https://news.ycombinator.com/item?id=50907830",
+     "points": 41,
+     "comments": 5
+    },
+    {
+     "id": 50908952,
+     "title": "Meta 拆书扫描，力图追赶 AI 竞争对手",
+     "title_en": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+     "hn": "https://news.ycombinator.com/item?id=50908952",
+     "points": 56,
+     "comments": 59
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1065,
+    "comments": 441,
+    "top_points": {
+     "id": 50891904,
+     "title": "LLM 显存计算器：估算推理显存与生成速度",
+     "value": 155,
+     "comments": 30
+    },
+    "top_comments": {
+     "id": 50906936,
+     "title": "ChatGPT 与 Codex 改为共享同一份用量额度",
+     "value": 95
+    },
+    "top_brief": {
+     "id": 50891904,
+     "title": "LLM 显存计算器：估算推理显存与生成速度",
+     "value": 155,
+     "comments": 30
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development & Systems",
+   "stories": [
+    {
+     "id": 50905666,
+     "title": "Go 团队谈大模型时代的贡献：作者须自行审查并能为每一行负责",
+     "title_en": "Go Contributions in the LLM Era",
+     "url": "https://go.dev/blog/llm-era",
+     "hn": "https://news.ycombinator.com/item?id=50905666",
+     "points": 295,
+     "comments": 96,
+     "summary": [
+      "Go 官方博客发文说，2026 年初以来，公开可用的生成式 AI 系统编写可用代码的能力大幅提升，但大模型也可能带来巨大的负担。文章称，过去三个月 Go 项目收到的 CL（变更列表，相当于 PR）总数比去年同期翻了一倍多，而且增速还在加快；「临时」贡献增加了两倍，但其成功合入的比例减半，只剩 30%。文章认为，贡献变得廉价后，贡献的主要价值已从「做什么」转向「为什么」。",
+      "文章说，Go 今后期望贡献者在请维护者审查代码或 bug 报告之前，已经自行审查并完全理解自己的贡献；对 Go 贡献的责任在人，而不在 AI 或其他工具。具体要求包括：请求审查前自行审查；代码和文档符合 Go 项目的标准；能解释每一行改动的代码；不得把 AI 工具列为共同作者；bug 报告和修复须清楚说明为何重要；CL 描述顶部应有简洁摘要，最好手写。不满足这些期望的贡献，维护者可以不经审查直接关闭，屡次违反者可能被禁止贡献。",
+      "评论区有人引用文中关于安全、银行、医疗等基础软件必须坚持人工审查的段落，认为它很好地概括了问题；有人认为这是唯一现实的立场，因为禁止大模型无法执行，而要求作者「在审查中解释并捍卫每一行」把过滤放在了真正有效的地方；也有人建议反过来，除了概念验证之外不再接受代码贡献，由维护者控制的智能体来实现 issue 和需求。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jzelinskie",
+       "stance": "人工审查",
+       "zh": "另一方面，用于安全、银行、医疗、工业控制的软件，以及推而广之作为它们基础的软件——操作系统、库、编译器、数据库——必须满足严格得多的质量标准。……这包括人工审查。",
+       "en": "must satisfy much stricter quality criteria.",
+       "hn": "https://news.ycombinator.com/item?id=50908193",
+       "id": 50908193,
+       "replies": 40
+      },
+      {
+       "user": "sparefolio",
+       "stance": "现实立场",
+       "zh": "感觉这是唯一现实的立场。禁止大模型无法执行，所以要求作者「在审查中解释并捍卫每一行」，把过滤放在了真正有效的地方。",
+       "en": "Banning LLMs isn't enforceable, so holding authors to \"explain and defend every line in review\" puts the filter where it actually works.",
+       "hn": "https://news.ycombinator.com/item?id=50911337",
+       "id": 50911337,
+       "replies": 1
+      },
+      {
+       "user": "ricardobeat",
+       "stance": "反向模式",
+       "zh": "到了这一步，实现已经比人的注意力便宜得多，我认为模式应该反过来：除了作为概念验证，不再接受代码贡献。",
+       "en": "I believe the model should be flipped:",
+       "hn": "https://news.ycombinator.com/item?id=50911775",
+       "id": 50911775,
+       "replies": 4
+      }
+     ],
+     "kicker": "开源 · Go"
+    },
+    {
+     "id": 50854178,
+     "title": "如何从 Let's Encrypt 获取 P-384 证书",
+     "title_en": "How to get P-384 certificates from Let's Encrypt",
+     "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+     "hn": "https://news.ycombinator.com/item?id=50854178",
+     "points": 264,
+     "comments": 103,
+     "summary": [
+      "文章开头概括：Let's Encrypt 已经签发 ECDSA P-384 证书，只需要 ACME 客户端去申请，大多数客户端只需改一项设置。Certbot、acme.sh、lego 和 instant-acme 在 2026 年 12 月的前十天把默认值改成了 P-384，升级可能就够了；Caddy、Traefik、nginx 自带的 ACME 模块、uacme、Node 的 acme-client 和 cert-manager 仍需手动设置；Go 的 autocert、rustls-acme 以及 Quarkus 和 WildFly 中的 Let's Encrypt 命令则完全做不到。",
+      "起因是同一天的两项公告：2026 年 12 月 3 日，谷歌表示 Chrome 将从 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 的证书颁发机构密钥，并「强烈鼓励网站运营者把自己服务器的密钥从 ECDSA P-256 迁移走」；同一天，Let's Encrypt 要求所有申请 ECDSA 证书的 ACME 客户端「默认请求 384 位证书」。文章指出，前者对 CA 密钥是硬性期限，后者针对你自己的密钥，没有附带日期。",
+      "文章说，Let's Encrypt 的 ECDSA 中间证书和根证书已经是 P-384，因此无论申请哪种密钥，Let's Encrypt 证书都不受 Chrome 3 月 15 日规则影响；大多数服务器上仍是 P-256 的，是 ACME 客户端生成的证书密钥，所以「获取 P-384 证书」实际上就是让客户端生成 P-384 密钥。文章还提醒，大多数客户端只在申请证书时读取密钥设置，改完设置后要强制续期一次，否则会一直沿用旧的 P-256 密钥直到下次续期。",
+      "评论区有人考虑改用 RSA-3072 甚至 RSA-4096，并说自己不专业的结论是椭圆曲线似乎比 RSA 更可能先被破解；有人指出 OpenBSD 的 acme-client 一直默认使用 RSA4096；也有人认为椭圆曲线没有 RSA 那么安全，打算等后量子方案完全明朗后再说。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "einichi",
+       "stance": "改用 RSA？",
+       "zh": "我一直在考虑改用 RSA-3072，在支持的情况下甚至 RSA-4096，因为我们的网络服务流量不大。……在信息持续不足的情况下很难知道该怎么做，我这个业余人士不完整的结论是，椭圆曲线似乎比 RSA 更可能先被破解。",
+       "en": "my incomplete amateur conclusion was that EC seems more likely to be broken before RSA.",
+       "hn": "https://news.ycombinator.com/item?id=50900809",
+       "id": 50900809,
+       "replies": 66
+      },
+      {
+       "user": "upofadown",
+       "stance": "OpenBSD",
+       "zh": "OpenBSD 的 acme-client 默认使用 RSA4096。它一直如此，这个选择与最近的传言无关。OpenBSD 大概只是运气好。",
+       "en": "OpenBSD's acme-client defaults to RSA4096. It always has, the choice had nothing to do with the recent rumours.",
+       "hn": "https://news.ycombinator.com/item?id=50903522",
+       "id": 50903522,
+       "replies": 2
+      },
+      {
+       "user": "sneak",
+       "stance": "等等再看",
+       "zh": "RSA 不是后量子的，但 P-384 也不是，而且那个尚未公开的秘密似乎是：椭圆曲线比以前认为的要不安全得多。目前还没有任何迹象表明 4096 位 RSA 有问题。",
+       "en": "it seems like the unreleased secret is that ECs are a lot less secure than previously believed.",
+       "hn": "https://news.ycombinator.com/item?id=50900827",
+       "id": 50900827,
+       "replies": 1
+      }
+     ],
+     "kicker": "安全 · 证书"
+    },
+    {
+     "id": 50906148,
+     "title": "ZRuby：用 Zig 编写的 Ruby 实现",
+     "title_en": "ZRuby: A Ruby Implementation in Zig",
+     "url": "https://github.com/tenderlove/zruby",
+     "hn": "https://news.ycombinator.com/item?id=50906148",
+     "points": 189,
+     "comments": 33,
+     "summary": [
+      "ZRuby 是一个用 Zig 编写的 Ruby 实现，目标是 Ruby master（目前为 4.1），使用 MMTk 实现垃圾回收，用 Prism 作为解析器。它的对象关系和内部结构与 CRuby 非常相似，虚拟机使用寄存器和寄存器传输语言；编译器是优化编译器，因此比 CRuby 的 YARV 编译器对 Ruby 做了更多「自由发挥」。",
+      "作者说，最初写 ZRuby 是为了在把编译技术实现进 ZJIT 之前先做试验，后来想看看这个项目能走多远；现在的目标是用 Zig 写一个在语言层面做取舍的 Ruby 实现，用语言特性换取速度或实现上的便利。作者提醒，不要指望 ZRuby 与 CRuby 100% 兼容，它会与常用代码和惯用法非常兼容，但与很少使用的特性不兼容；ZRuby 目前比 CRuby 慢，目标是在大型 Ruby 应用上实现高速。",
+      "项目说明列出的进展包括：两个移动式垃圾回收器、带非阻塞 IO 的绿色线程、用于真正 CPU 并行的 Ractor、强制执行的 RBS 类型标注、实验性的 C 扩展支持等；CRuby 的 btest 启动测试套件通过，有 7 个已知失败，约 3,790 个 ruby/spec 文件中约 2,970 个在 CI 中运行。作者在评论区说这是一个业余项目，会在假期期间写得更详细。",
+      "评论区有人提出一条可能可行的路线：支持大约 95% 到 99% 的 Ruby 特性，为被舍弃的慢特性提供更快的替代，再借助 AI 智能体把代码库移植过来；有人注意到它是 Zig 实现，但解析器是 C、垃圾回收器是 Rust，并分享了自己参与的纯 Rust mruby 虚拟机；也有人说非常希望它成为真正可用于生产的东西。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "iagooar",
+       "stance": "移植路线",
+       "zh": "我认为下面的策略是可行的：1. 一个新的 Ruby 实现，支持大约 95% 到 99% 的 Ruby 特性，舍弃最慢的那些……4. 运行一个 AI 智能体，把代码库移植到新的 ZRuby 上",
+       "en": "A new Ruby implementation that supports something like 95-99% of Ruby features, leaving out the slowest offenders",
+       "hn": "https://news.ycombinator.com/item?id=50909552",
+       "id": 50909552,
+       "replies": 2
+      },
+      {
+       "user": "dahrkael",
+       "stance": "语言混搭",
+       "zh": "所以它是 Zig 实现，但解析器是 C，垃圾回收器是 Rust？真是个大杂烩！",
+       "en": "so its a Zig implementation but the parser is C and the garbage collector is in Rust? what a mix!",
+       "hn": "https://news.ycombinator.com/item?id=50909650",
+       "id": 50909650,
+       "replies": 0
+      },
+      {
+       "user": "Robdel12",
+       "stance": "期待",
+       "zh": "天哪，我非常希望这能成为一个真正可用于生产的东西。",
+       "en": "Oh my, I want this to be a real production ready thing so bad.",
+       "hn": "https://news.ycombinator.com/item?id=50909086",
+       "id": 50909086,
+       "replies": 0
+      }
+     ],
+     "kicker": "编程语言 · Ruby"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50907779,
+     "title": "fibmalloc：号称新的最快通用内存分配器",
+     "title_en": "Fibmalloc, the new fastest general-purpose memory allocator",
+     "url": "https://github.com/rfgplk/fibmalloc",
+     "hn": "https://news.ycombinator.com/item?id=50907779",
+     "points": 133,
+     "comments": 34
+    },
+    {
+     "id": 50906767,
+     "title": "Anthropic 和 OpenAI 的 SDK 让我的 Go 二进制文件增大了 75 MB",
+     "title_en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+     "url": "https://jo3-l.dev/posts/chonky-sdk/",
+     "hn": "https://news.ycombinator.com/item?id=50906767",
+     "points": 158,
+     "comments": 96
+    },
+    {
+     "id": 50899866,
+     "title": "忍痛割爱：你的网络边界该退场了",
+     "title_en": "Kill Your Darlings: Your Network Edge Needs to Go",
+     "url": "https://taggart-tech.com/edge/",
+     "hn": "https://news.ycombinator.com/item?id=50899866",
+     "points": 204,
+     "comments": 106
+    },
+    {
+     "id": 50899849,
+     "title": "Haiku 2026 年 11 月活动与合约报告",
+     "title_en": "Haiku Activity and Contract Report, November 2026",
+     "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+     "hn": "https://news.ycombinator.com/item?id=50899849",
+     "points": 108,
+     "comments": 52
+    },
+    {
+     "id": 50906969,
+     "title": "Sprites 2",
+     "title_en": "Sprites 2",
+     "url": "https://docs.fly.io/sprites/sprites-2/overview",
+     "hn": "https://news.ycombinator.com/item?id=50906969",
+     "points": 101,
+     "comments": 57
+    },
+    {
+     "id": 50901877,
+     "title": "Open 486",
+     "title_en": "Open 486",
+     "url": "https://open486.com/",
+     "hn": "https://news.ycombinator.com/item?id=50901877",
+     "points": 72,
+     "comments": 15
+    },
+    {
+     "id": 50906026,
+     "title": "Show HN：AMDA——无需 ROCm 在 AMD GPU 上运行 CUDA 二进制文件",
+     "title_en": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+     "url": "https://github.com/cleett/amda",
+     "hn": "https://news.ycombinator.com/item?id=50906026",
+     "points": 70,
+     "comments": 15
+    },
+    {
+     "id": 50900215,
+     "title": "Oracle VirtualBox 走到尽头",
+     "title_en": "End of the Road for Oracle VirtualBox",
+     "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+     "hn": "https://news.ycombinator.com/item?id=50900215",
+     "points": 96,
+     "comments": 35
+    },
+    {
+     "id": 50887502,
+     "title": "波兰语变音符号：怎么输入？",
+     "title_en": "Polish Diacritics: How To?",
+     "url": "https://www.twardoch.com/download/polishhowto/index.html",
+     "hn": "https://news.ycombinator.com/item?id=50887502",
+     "points": 126,
+     "comments": 86
+    },
+    {
+     "id": 50899045,
+     "title": "macOS 27.3 的新辅助功能权限将导致许多桌面应用无法使用",
+     "title_en": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+     "url": "https://www.recall.ai/blog/ax-app-access",
+     "hn": "https://news.ycombinator.com/item?id=50899045",
+     "points": 42,
+     "comments": 7
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1858,
+    "comments": 735,
+    "top_points": {
+     "id": 50905666,
+     "title": "Go 团队谈大模型时代的贡献：作者须自行审查并能为每一行负责",
+     "value": 295,
+     "comments": 96
+    },
+    "top_comments": {
+     "id": 50899866,
+     "title": "忍痛割爱：你的网络边界该退场了",
+     "value": 106
+    },
+    "top_brief": {
+     "id": 50899866,
+     "title": "忍痛割爱：你的网络边界该退场了",
+     "value": 204,
+     "comments": 106
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Health",
+   "stories": [
+    {
+     "id": 50902382,
+     "title": "OpenAI 发布论文：证明比尔猜想",
+     "title_en": "Beal's Conjecture Solved [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "hn": "https://news.ycombinator.com/item?id=50902382",
+     "points": 159,
+     "comments": 135,
+     "summary": [
+      "OpenAI 于 2026 年 12 月 14 日发布预印本《比尔猜想与三阶素数》。摘要写道：「我们证明了比尔猜想。如果正整数满足 x^i + y^j = z^k，且 i、j、k ≥ 3，那么 x、y、z 有一个共同的素因子。」摘要还说，指数相等的情形给出了费马大定理的一个新证明；论文同时解决了正整数范围内的 Nagell–Ljunggren 方程，以及有理数上的带符号 Catalan 方程。",
+      "引言介绍，比尔在 1993 年夏天提出这一猜想，并于 1997 年公布这一问题；指数相等时，该猜想与费马大定理等价。论文的核心结果之一是关于「三阶素数」的界：在一定条件下，反例只能出现在某个上界之内，从而可以通过有限的穷举计算排除。",
+      "评论区有人说，多年来人们一直认为费马大定理应当有比现有证明更简单的证明，现在似乎有了：它只有三分之一的长度，而且证明的是一个更一般的猜想，费马大定理是其特例；有人指出这个证明部分依赖暴力搜索——先证明任何反例都必须小于 2 的 57 次方，再枚举 271,433,350 个候选并逐一验证不存在反例；也有人问，这些数学难题接连被解决，是否会对科学产生实际影响。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "JoshTriplett",
+       "stance": "更短的证明",
+       "zh": "多年来人们一直说，费马大定理肯定有比我们现有证明更简单的证明。现在我们似乎有了一个。它只有三分之一的长度，而且证明的是一个更一般的猜想，费马大定理是它的特例。",
+       "en": "It's a third the length, and proves a more general conjecture of which Fermat's Last Theorem is a special case.",
+       "hn": "https://news.ycombinator.com/item?id=50902575",
+       "id": 50902575,
+       "replies": 29
+      },
+      {
+       "user": "tristanj",
+       "stance": "暴力搜索",
+       "zh": "有点好笑的是，这个证明部分依赖暴力搜索。在定理 1.2 中，他们证明任何反例都必须出现在 2^57 以下。然后在引理 2.1 中，他们枚举了 2^57 以下全部 271,433,350 个候选，并用暴力方式验证不存在反例。",
+       "en": "It's somewhat amusing that this proof partially relies on brute force.",
+       "hn": "https://news.ycombinator.com/item?id=50902655",
+       "id": 50902655,
+       "replies": 16
+      },
+      {
+       "user": "integricho",
+       "stance": "实际影响",
+       "zh": "这些数学难题日复一日地被证明，它们会对我们的科学产生切实的影响吗？也就是说，我们是否正在解锁没有它们就根本做不到的事情？",
+       "en": "are these going to have a tangible impact on our science,as in, are we unlocking stuff we simply couldn't do without them?",
+       "hn": "https://news.ycombinator.com/item?id=50903359",
+       "id": 50903359,
+       "replies": 11
+      }
+     ],
+     "kicker": "数学 · 数论"
+    },
+    {
+     "id": 50899093,
+     "title": "MIT 独立核查 Alpöge–Anonymous–Claude 的 Lean 证明：41 条陈述全部通过",
+     "title_en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "hn": "https://news.ycombinator.com/item?id=50899093",
+     "points": 146,
+     "comments": 137,
+     "summary": [
+      "MIT 的 Andrew Sutherland 发布页面，介绍对 2026 年 12 月 12 日收到的 15 个 Lean 项目所做的独立核查，对照对象是 12 月 7 日发布的 41 条陈述；页面注明核查使用 Claude Code 运行，最后更新于 12 月 14 日 16:28 UTC，所有核查均已完成。15 个项目合计 100,327 个模块、14,577,554 行 Lean 代码，此外还有 Mathlib。",
+      "页面总结说，这 41 条发布的陈述全部在这些项目中得到证明；41 条陈述全部通过了所有已完成的核查，没有一条未通过：对每个目标，与发布陈述的比对都通过，证明只依赖 Lean 的三个标准公理，并且 Lean 的内核接受它。页面也说明，这些核查表明 Lean 接受了这些发布陈述的证明，但这些陈述是否表达了原本想表达的意思，是另一个问题，这里并未解决。",
+      "评论区有自称数学门外汉的人问，这 1450 万行是真正复杂的 Lean 逻辑，还是大量其实是数据的代码；有人说这些 Lean 证明显然被混淆了，例如定理名变成了 w072955 之类，而且混淆是系统性的；也有人回顾了此前的争论，认为 Levent 发布混淆版证明是为了表明自己确实解决了这些问题、不被 OpenAI 抢先，并感叹无论怎么做都无法让所有人满意。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "hannofcart",
+       "stance": "数据还是逻辑",
+       "zh": "作为一个对数学一无所知的人，能不能请懂行的人解释一下：这 1400 万行是 Lean 中真正复杂的逻辑，还是说证明之所以很长，是因为包含了大量其实是数据的代码？",
+       "en": "whether this is 14 million lines of genuinely complex logic in Lean, or is it the case that the proof is very long because it includes a lot of code that is actually data?",
+       "hn": "https://news.ycombinator.com/item?id=50899709",
+       "id": 50899709,
+       "replies": 11
+      },
+      {
+       "user": "slopinthebag",
+       "stance": "被混淆",
+       "zh": "显然这些 Lean 证明被混淆了。……这种混淆是系统性的，远远超出了定理名称的范围。",
+       "en": "Apparently the lean proofs have been obfuscated.",
+       "hn": "https://news.ycombinator.com/item?id=50899094",
+       "id": 50899094,
+       "replies": 66
+      },
+      {
+       "user": "tristanj",
+       "stance": "两难",
+       "zh": "作为回应，Levent 决定发布其证明的混淆版本，以表明他确实解决了这些问题，并且不被 OpenAI 抢先。……而现在人们又对此不满。这说明，无论你做什么，都无法让所有人满意。",
+       "en": "Goes to show, no matter what you do, you can't please everybody.",
+       "hn": "https://news.ycombinator.com/item?id=50899556",
+       "id": 50899556,
+       "replies": 35
+      }
+     ],
+     "kicker": "数学 · 形式化验证"
+    },
+    {
+     "id": 50870037,
+     "title": "据信是世界上最年长野生鸟类的「智慧」现身夏威夷岛屿",
+     "title_en": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+     "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+     "hn": "https://news.ycombinator.com/item?id=50870037",
+     "points": 167,
+     "comments": 69,
+     "summary": [
+      "美联社报道，一只据信是世界上最年长野生鸟类的黑背信天翁「智慧」（Wisdom）本周在夏威夷群岛最北端被发现，科学家希望它会在那里产下一枚蛋。「智慧」和它的配偶属于每年飞越大洋、到中途岛国家野生动物保护区筑巢产卵的数十万对信天翁之一，这里是世界上最大的信天翁栖息地。",
+      "「智慧」于 1956 年产蛋后首次被戴上编号为「Z333」的脚环。野生动物官员认为它至少已 75 岁，一生最多产下 60 枚蛋，孵出多达 30 只雏鸟。几天前，一位保护区生物学家看到「智慧」和它的新伴侣在筑新巢、互相梳理羽毛，认为这些迹象意味着它会再产一枚蛋。信天翁一生只有一个配偶，「智慧」已经比好几任伴侣活得更久；去年它与一位新伴侣育有一只雏鸟，此前它的长期伴侣没有回到岛上。",
+      "美国鱼类及野生动物管理局生物学家、保护区负责人 Jared Underwood 说，科学家已为那里筑巢的 100 万只信天翁中约 20% 戴上脚环，没有一只像「智慧」这么老，「最接近的那些大概只有 30 或 40 岁」。",
+      "评论区有人感叹，它的年龄几乎是同物种其他老年个体的两倍，怀疑它是否有某种特殊的基因变化；有人希望报道措辞更谨慎一些，认为它应该是据信最年长的「已知」野生鸟类，因为肯定还有数百万只鸟没有被追踪；也有人说，在 2026 年还能看到振奋人心的新闻，简直不敢相信。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "torben-friis",
+       "stance": "长寿之谜",
+       "zh": "几乎是这个物种其他老年个体（75 岁，而通常最多 30 到 40 岁）的两倍，太疯狂了。它有没有可能有某种奇怪的基因变化？",
+       "en": "Almost doubling the other old members of the species (75 when it's usually 30-40 max) is crazy.",
+       "hn": "https://news.ycombinator.com/item?id=50905971",
+       "id": 50905971,
+       "replies": 1
+      },
+      {
+       "user": "david-gpu",
+       "stance": "措辞",
+       "zh": "我希望他们措辞更谨慎一些。我认为她是据信最年长的已知野生鸟类。因为肯定有数百万只没有被追踪的鸟。",
+       "en": "I presume that she is believed to be the oldest known wild bird.",
+       "hn": "https://news.ycombinator.com/item?id=50904840",
+       "id": 50904840,
+       "replies": 16
+      },
+      {
+       "user": "voy707",
+       "stance": "振奋人心",
+       "zh": "振奋人心的新闻？在 2026 年？我没看错吧？",
+       "en": "Uplifting news? In 2026? Am I seeing correctly?",
+       "hn": "https://news.ycombinator.com/item?id=50905422",
+       "id": 50905422,
+       "replies": 1
+      }
+     ],
+     "kicker": "自然 · 鸟类"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50872804,
+     "title": "高通下一代旗舰手机芯片采用类似笔记本处理器的设计，令人担忧",
+     "title_en": "Qualcomm builds its next flagship phone chip like a laptop processor",
+     "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+     "hn": "https://news.ycombinator.com/item?id=50872804",
+     "points": 103,
+     "comments": 88
+    },
+    {
+     "id": 50901760,
+     "title": "科学家为何无法重现斯特拉迪瓦里小提琴的声音",
+     "title_en": "Why scientists can't recreate the sound of Stradivarius violins",
+     "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+     "hn": "https://news.ycombinator.com/item?id=50901760",
+     "points": 63,
+     "comments": 112
+    },
+    {
+     "id": 50899414,
+     "title": "Vaught 猜想为假",
+     "title_en": "Vaught's Conjecture Is False",
+     "url": "https://hexagonmath.org/2612.01919v1",
+     "hn": "https://news.ycombinator.com/item?id=50899414",
+     "points": 35,
+     "comments": 33
+    },
+    {
+     "id": 50872035,
+     "title": "波士顿郊外猫头鹰袭击事件持续，头号嫌疑猫头鹰已被捕获",
+     "title_en": "Owl attacks persist outside Boston, despite capture of top suspect",
+     "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+     "hn": "https://news.ycombinator.com/item?id=50872035",
+     "points": 132,
+     "comments": 96
+    },
+    {
+     "id": 50877143,
+     "title": "我在高斯素数中发现了一只鸟",
+     "title_en": "I found a bird in Gaussian primes",
+     "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+     "hn": "https://news.ycombinator.com/item?id=50877143",
+     "points": 61,
+     "comments": 8
+    },
+    {
+     "id": 50867084,
+     "title": "相对论性环形世界（2019）",
+     "title_en": "Relativistic Ringworlds (2019)",
+     "url": "https://oikofuge.com/relativistic-ringworlds/",
+     "hn": "https://news.ycombinator.com/item?id=50867084",
+     "points": 50,
+     "comments": 23
+    },
+    {
+     "id": 50866753,
+     "title": "「圣诞场景」：一棵由量子物理点亮的圣诞树",
+     "title_en": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+     "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+     "hn": "https://news.ycombinator.com/item?id=50866753",
+     "points": 70,
+     "comments": 8
+    },
+    {
+     "id": 50910359,
+     "title": "康奈尔大学研发的可看见原子的探测器现已上市",
+     "title_en": "Cornell-born detector that sees atoms now on the market",
+     "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+     "hn": "https://news.ycombinator.com/item?id=50910359",
+     "points": 35,
+     "comments": 9
+    },
+    {
+     "id": 50865952,
+     "title": "Mecari——日语发音与音调预测工具",
+     "title_en": "Mecari – Japanese pronunciation and pitch accent predictor",
+     "url": "https://google.github.io/mecari/",
+     "hn": "https://news.ycombinator.com/item?id=50865952",
+     "points": 124,
+     "comments": 38
+    },
+    {
+     "id": 50910889,
+     "title": "计算模 2 的幂下的逆元",
+     "title_en": "Computing an inverse modulo a power of two",
+     "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+     "hn": "https://news.ycombinator.com/item?id=50910889",
+     "points": 5,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1150,
+    "comments": 759,
+    "top_points": {
+     "id": 50870037,
+     "title": "据信是世界上最年长野生鸟类的「智慧」现身夏威夷岛屿",
+     "value": 167,
+     "comments": 69
+    },
+    "top_comments": {
+     "id": 50899093,
+     "title": "MIT 独立核查 Alpöge–Anonymous–Claude 的 Lean 证明：41 条陈述全部通过",
+     "value": 137
+    },
+    "top_brief": {
+     "id": 50872035,
+     "title": "波士顿郊外猫头鹰袭击事件持续，头号嫌疑猫头鹰已被捕获",
+     "value": 132,
+     "comments": 96
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "stories": [
+    {
+     "id": 50906352,
+     "title": "西班牙法院命令 Proton 按西甲要求屏蔽网站，Proton 将上诉",
+     "title_en": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+     "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+     "hn": "https://news.ycombinator.com/item?id=50906352",
+     "points": 187,
+     "comments": 116,
+     "summary": [
+      "Proton VPN 在 X 上发帖称，西班牙一家法院已命令 Proton 遵从西甲联盟（LaLiga）的要求，屏蔽对方要求的所有条目；法院承认「这些名单可能包含错误」，但仍命令 Proton 屏蔽它们。Proton 表示正在对该决定提起上诉。",
+      "Proton 说，裁决本身称这些名单可能来自「不加区分的扫网」，如果 Proton 拒绝屏蔽某个条目，「必须通过证明来说明为何不屏蔽」，举证责任因此落到了被要求屏蔽的公司身上，而名单包含数十万个条目。Proton 还说，该命令的目的是阻止比赛日的非法直播，西甲告诉法院会「在每个比赛日之前」发送名单，但大多数名单在比赛结束后才送达，有时晚好几天；10 月 17 日，西甲在巴伦西亚对毕尔巴鄂的比赛开球前仅 14 分钟，向 Proton 发来一份包含 217,080 个条目的屏蔽名单。",
+      "Proton 在博客文章中说，法官在裁决前曾在个人 LinkedIn 账号上发帖称「只有非法流量会受到影响」，而裁决中又承认名单可能有误；法官还承认，在没有事先司法审查的情况下把屏蔽名单交给西甲处理可能「不太正统」。Proton 表示，遵从对企业来说会更容易，但在 Proton 基金会的支持下将提起上诉。",
+      "评论区有人认为，如果 VPN 提供商遵从任何法院命令，就不该再用它；有人说这个问题在西班牙完全没有得到媒体报道；也有人说，比赛期间自己访问的很大一部分网站不用 VPN 就无法使用，而真正的盗版者似乎照样绕过了屏蔽。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "pr337h4m",
+       "stance": "不该遵从",
+       "zh": "如果你的 VPN 提供商遵从任何法院命令，你就不应该使用它。",
+       "en": "If your VPN provider complies with any court order, you shouldn’t be using it.",
+       "hn": "https://news.ycombinator.com/item?id=50906749",
+       "id": 50906749,
+       "replies": 43
+      },
+      {
+       "user": "contubernio",
+       "stance": "无人报道",
+       "zh": "我觉得很有意思的是，这个问题在西班牙完全没有得到任何媒体报道。",
+       "en": "It is interesting to me that this issue gets absolutely zero press coverage in Spain.",
+       "hn": "https://news.ycombinator.com/item?id=50908626",
+       "id": 50908626,
+       "replies": 1
+      },
+      {
+       "user": "debugnik",
+       "stance": "殃及用户",
+       "zh": "哦，拜托，现在他们连 VPN 也要对付了？比赛期间，我访问的很大一部分互联网如果不用 VPN 就无法使用。我不在那个时间看球却受到惩罚，而真正的盗版者似乎能很好地绕过屏蔽。",
+       "en": "A good share of the internet I visit becomes unusable during matches without one.",
+       "hn": "https://news.ycombinator.com/item?id=50906876",
+       "id": 50906876,
+       "replies": 9
+      }
+     ],
+     "kicker": "网络 · 审查"
+    },
+    {
+     "id": 50906896,
+     "title": "亚马逊针对纽约市第 518 号法案的邮件游说引发讨论",
+     "title_en": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+     "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+     "hn": "https://news.ycombinator.com/item?id=50906896",
+     "points": 164,
+     "comments": 86,
+     "summary": [
+      "博主 Eric Bolton 写道，他早上打开亚马逊 App，看到一个弹窗：「纽约市议会可能给每笔订单增加最多 5 美元。」12 月 17 日，市议会将对第 518 号法案《配送保护法》（Delivery Protection Act）进行投票，亚马逊希望他就此写信给自己的市议员。",
+      "作者说，信件是预先起草好的，请市议员「保护配送体系」；他想试试能不能提交一封表达强烈支持的信，但做不到，文字是锁定的，无法用自己的真实想法改写。按钮和表单上都写着「联系你的市议员」，但作者认为这显然不是这个表单的用途。作者称，据报道亚马逊的这项活动在最初 36 小时内给市议员带来了约 6 万封邮件。他随后在页面上提供了一个表单，用来提交支持该法案的信件，信件会在用户自己的邮件应用中打开草稿，发送前不会发出任何内容。",
+      "评论区有人认为标题不止是标题党，而是有误导性：亚马逊展示的是让用户自动生成格式邮件的弹窗，作者所说的「窃取你的声音」不过是邮件内容不可编辑；有人说政客并不傻，常常会忽略那些明显没有花心思写原创内容的群发邮件，100 人写原创信件的影响远大于 6 万人点击格式信按钮；也有人问这有什么大不了，这不就像在请愿书上签名吗。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "seizethecheese",
+       "stance": "标题误导",
+       "zh": "我认为这已经超出了标题党，实际上是误导。……亚马逊向用户展示一个弹窗，用来自动生成格式邮件。作者所说的「窃取你的声音」，只不过是邮件内容不可编辑。",
+       "en": "What the author considers \"stealing your voice\" is simply that the message is not editable.",
+       "hn": "https://news.ycombinator.com/item?id=50907476",
+       "id": 50907476,
+       "replies": 34
+      },
+      {
+       "user": "cmiles8",
+       "stance": "效果有限",
+       "zh": "顺便说一句，政客并不傻，常常会忽略那些明显能看出发送者毫不费力、懒得写出原创想法的群发邮件。100 人写原创信件，比 6 万人点击格式信按钮的影响大得多。",
+       "en": "100 people writing original letters has vastly more impact than 60k people clicking a form letter button.",
+       "hn": "https://news.ycombinator.com/item?id=50907375",
+       "id": 50907375,
+       "replies": 16
+      },
+      {
+       "user": "raincole",
+       "stance": "如同请愿",
+       "zh": "这有什么大不了的？这不就跟在请愿书上签名差不多吗？",
+       "en": "What's the big deal? Isn't it pretty much like signing a petition?",
+       "hn": "https://news.ycombinator.com/item?id=50907876",
+       "id": 50907876,
+       "replies": 0
+      }
+     ],
+     "kicker": "政治 · 游说"
+    },
+    {
+     "id": 50908326,
+     "title": "Ask HN：你会用同事用 AI 随手做的工具吗？",
+     "title_en": "Ask HN: Are you using your co-workers vibecoded tools?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50908326",
+     "points": 202,
+     "comments": 199,
+     "summary": [
+      "一位 HN 用户发帖说，自己大概不是唯一一个看过很多场内部工具演示的人，这些用 AI 随手做出来的工具用来自动化某些重复性工作流程，每次演示最后都会说「这里可以下载」。但他注意到，似乎每个人都在做工具，却没有人用别人的工具；他想知道是否有人也注意到了这一点。他说，光是自己的团队大概就有 10 个不同的小工具，但每个人似乎都只用自己的。",
+      "评论区一位在公司工具团队工作的人说，做一个给别人用的工具很难，要考虑界面、与其他工具的组合方式、文档、出错情况，还要为用户提供支持；给别人做工具至少比给自己做难 3 倍。他说这与 AI 随手编程无关，他在这个团队的十年里一直如此。",
+      "也有人说，当自己花 20 分钟就能做一个东西时，去学习同事的工具、迁就它的怪癖和流程，比自己提示 AI 做出一个还算像样的东西更费劲，结果就是原本一个共享工具变成 10 个做同样事情的工具；还有人说自己大多数时候连自己随手做的工具都不用。也有团队分享了确实在用同事工具的例子，比如一个为嵌入式平台做的开发者客户端。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bluGill",
+       "stance": "工具之难",
+       "zh": "做一个给别人用的工具很难。……给别人做工具至少比给自己做难 3 倍。当用户要求一些你自己不会用的功能时，这个难度很快就会变成许多倍。",
+       "en": "Making a tool for others is 3x harder than making a tool for yourself at best.",
+       "hn": "https://news.ycombinator.com/item?id=50909764",
+       "id": 50909764,
+       "replies": 10
+      },
+      {
+       "user": "fathermarz",
+       "stance": "各自为政",
+       "zh": "我认为，当花 20 分钟就能做出自己的东西时，去学习同事的工具、迁就他们的怪癖和流程，比自己提示 AI 做出一个还算像样的东西阻力更大。但这样一来，原本一个共享工具就变成了 10 个做同样事情的工具",
+       "en": "instead of 1 shared tool you get 10 tools that do the same thing",
+       "hn": "https://news.ycombinator.com/item?id=50909071",
+       "id": 50909071,
+       "replies": 16
+      },
+      {
+       "user": "notatoad",
+       "stance": "自己也不用",
+       "zh": "大多数时候，我甚至不用自己随手做的工具。做一个普遍有用的工具仍然是艰苦的工作，比大多数随手做的工具所投入的精力要多。",
+       "en": "I’m not even using my own vibe coded tools most of the time.",
+       "hn": "https://news.ycombinator.com/item?id=50909697",
+       "id": 50909697,
+       "replies": 1
+      }
+     ],
+     "kicker": "职场 · AI 工具"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50905789,
+     "title": "程序员和「氛围编程者」是有区别的",
+     "title_en": "There's a difference between a programmer and vibecoder",
+     "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+     "hn": "https://news.ycombinator.com/item?id=50905789",
+     "points": 71,
+     "comments": 126
+    },
+    {
+     "id": 50910683,
+     "title": "Ask HN：Hacker News 是不是变慢了？",
+     "title_en": "Ask HN: Is Hacker News getting slower?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50910683",
+     "points": 162,
+     "comments": 91
+    },
+    {
+     "id": 50903761,
+     "title": "富裕世界的「性衰退」正在加剧",
+     "title_en": "The rich world's sexual recession is getting worse",
+     "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+     "hn": "https://news.ycombinator.com/item?id=50903761",
+     "points": 76,
+     "comments": 199
+    },
+    {
+     "id": 50899701,
+     "title": "尽管各项指标都显示相反，年轻人却很穷",
+     "title_en": "Young adults are poor despite every metric which suggests otherwise",
+     "url": "https://twitter.com/JohannKurtz/status/2077113148524417439",
+     "hn": "https://news.ycombinator.com/item?id=50899701",
+     "points": 60,
+     "comments": 58
+    },
+    {
+     "id": 50911359,
+     "title": "在我们离不开 AI 之前，AI 一直很便宜",
+     "title_en": "AI Was Cheap Until We Couldn't Work Without It",
+     "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+     "hn": "https://news.ycombinator.com/item?id=50911359",
+     "points": 38,
+     "comments": 67
+    },
+    {
+     "id": 50907738,
+     "title": "Stellantis 将暂停北美九家工厂的生产",
+     "title_en": "Stellantis to Pause Production at Nine North American Plants",
+     "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+     "hn": "https://news.ycombinator.com/item?id=50907738",
+     "points": 49,
+     "comments": 57
+    },
+    {
+     "id": 50911433,
+     "title": "麦肯齐·斯科特向 Feeding America 捐出创纪录的 10.75 亿美元",
+     "title_en": "MacKenzie Scott donates record $1.075B to Feeding America",
+     "url": "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/",
+     "hn": "https://news.ycombinator.com/item?id=50911433",
+     "points": 30,
+     "comments": 7
+    },
+    {
+     "id": 50909523,
+     "title": "「超级智能」被写入 G20 声明，是出于对美国的「尊重」",
+     "title_en": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+     "hn": "https://news.ycombinator.com/item?id=50909523",
+     "points": 30,
+     "comments": 22
+    },
+    {
+     "id": 50898243,
+     "title": "马萨诸塞州法院禁止 Kalshi 在该州提供体育博彩",
+     "title_en": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+     "url": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306",
+     "hn": "https://news.ycombinator.com/item?id=50898243",
+     "points": 36,
+     "comments": 4
+    },
+    {
+     "id": 50901955,
+     "title": "《时代》CEO 在阿莫代伊被评为「年度人物」前投资了 Anthropic",
+     "title_en": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+     "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+     "hn": "https://news.ycombinator.com/item?id=50901955",
+     "points": 42,
+     "comments": 11
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1147,
+    "comments": 1043,
+    "top_points": {
+     "id": 50908326,
+     "title": "Ask HN：你会用同事用 AI 随手做的工具吗？",
+     "value": 202,
+     "comments": 199
+    },
+    "top_comments": {
+     "id": 50908326,
+     "title": "Ask HN：你会用同事用 AI 随手做的工具吗？",
+     "value": 199
+    },
+    "top_brief": {
+     "id": 50910683,
+     "title": "Ask HN：Hacker News 是不是变慢了？",
+     "value": 162,
+     "comments": 91
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "simonw",
+  "id": 50906511,
+  "hn": "https://news.ycombinator.com/item?id=50906511",
+  "story_id": 50906074,
+  "story": "Ask HN：我怎样才能不再变笨？",
+  "zh": "保持好奇。",
+  "en": "Stay curious."
+ },
+ "stats": {
+  "snapshot": "2026-12-16T08:18:24+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50906571,
+   "title": "研究员称苹果五个月未回应，公开 iOS 零日沙箱逃逸",
+   "value": 1680,
+   "comments": 845
+  },
+  "top_comments": {
+   "id": 50906571,
+   "title": "研究员称苹果五个月未回应，公开 iOS 零日沙箱逃逸",
+   "value": 845
+  },
+  "second_comments": {
+   "id": 50899404,
+   "title": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色",
+   "value": 424
+  },
+  "over_500": 5,
+  "over_300": 5,
+  "over_100": 30,
+  "show_hn": 6,
+  "total_points": 10838,
+  "total_comments": 5785,
+  "hottest_ratio": {
+   "id": 50908326,
+   "title": "Ask HN：你会用同事用 AI 随手做的工具吗？",
+   "value": 0.99,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
