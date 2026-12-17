@@ -1,0 +1,1345 @@
+{
+ "date": "2026-12-16",
+ "published_at": "2026-12-17T08:10:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-16",
+ "schema_version": 2,
+ "lead": {
+  "id": 50924202,
+  "title": "Anna's Archive 宣布停止运营：服务器遭执法行动封锁",
+  "title_en": "The end of Anna's Archive",
+  "url": "https://annas-archive.gl/",
+  "hn": "https://news.ycombinator.com/item?id=50924202",
+  "points": 2090,
+  "comments": 474,
+  "summary": [
+   "影子图书馆 Anna's Archive 在首页发布题为「The end of Anna's Archive」的声明。声明称，由于一起「看起来像执法行动」的事件，团队已被锁在服务器之外；志愿者团队本身安然无恙，但没有服务器、也无法访问数据，运营无法继续，「这很可能就是 Anna's Archive 的终点」。",
+   "声明说，大部分数据已由志愿者和少数公司备份，团队将探索确保其长期保存的办法；捐款渠道也大多被封锁，而每月捐款本来就只够勉强维持服务器运转，团队会把少量积蓄用于长期保存。声明表示无法退还捐款，如果将来能够继续运营，会尽力兑现现有会员资格，并为此道歉。",
+   "声明公布了 Anna 的 PGP 公钥，供日后发布官方消息时验证，并给出源代码最后一个完整 git 树的下载地址。声明请其他人托管其代码或数据时不要使用 Anna's Archive 这个名字，并称如果没有用上述公钥签名的官方消息，任何自称 Anna's Archive 的都是骗子。",
+   "评论区有人惋惜，称这是互联网和所有人的损失；一位读者说自己去年买了二手服务器硬件，花约 1.1 万欧元配了 18 块 22TB 硬盘，下载了 Sci-Hub、Z-Library 等数据并持续做种。也有人认为，与书籍相比，Spotify 曲库事件带来的后果要严重得多，没有那件事网站或许还能继续运行。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "robtherobber",
+    "stance": "惋惜",
+    "zh": "确实是令人难过的消息，因为它曾是众多群体极为珍视的资源，从研究人员到普通公众。……无论如何，这对互联网和我们所有人来说确实是一个损失。",
+    "en": "Sad news indeed, as it was a hugely valued resource for numerous groups of people, from researchers to the general public.",
+    "hn": "https://news.ycombinator.com/item?id=50924751",
+    "id": 50924751,
+    "replies": 77
+   },
+   {
+    "user": "davem8",
+    "stance": "自己备份",
+    "zh": "去年这个时候，我读了 Anna 的一篇博客文章后，突发奇想，买了二手服务器硬件来下载并做种 Anna's Archive 的部分内容。我花了大约 11,000 欧元，买了一台配有 18 块 22TB 硬盘的戴尔 R740XD2。……现在它没了，我很庆幸自己当初这么做了，不过这些数据的副本仍然存在，并且仍在被做种。",
+    "en": "I spent about 11,000 euro on a dell r740xd2 with 18 22tb drives.",
+    "hn": "https://news.ycombinator.com/item?id=50926728",
+    "id": 50926728,
+    "replies": 7
+   },
+   {
+    "user": "jddj",
+    "stance": "Spotify 曲库",
+    "zh": "Spotify 曲库事件带来的后果，似乎比书籍事件严重得多。我认为如果没有那件事，他们现在还会继续运营。事后看来这很鲁莽，而且可以说当时看来也是如此。",
+    "en": "The fallout from the Spotify catalog seemed to come down a lot heavier than the books.",
+    "hn": "https://news.ycombinator.com/item?id=50924530",
+    "id": 50924530,
+    "replies": 29
+   }
+  ],
+  "kicker": "要闻 · 互联网",
+  "tag": "点赞第一"
+ },
+ "side": [
+  {
+   "id": 50913048,
+   "title": "公开信呼吁美国国会保护开源与开放权重 AI",
+   "title_en": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "hn": "https://news.ycombinator.com/item?id=50913048",
+   "points": 1164,
+   "comments": 393,
+   "summary": [
+    "openintelligence.foundation 发布了一封致美国国会的公开信和公众请愿，呼吁保护开源和开放权重人工智能、「捍卫宪法自由」。公开信说，一波加速推进的 AI 立法可能改变谁能开发、获取和分发人工智能，点名《禁止人工超级智能法》、SAFE AI 法、MONITOR 法、RSI 安全法、半导体出口限制、《远程访问安全法》以及商务部近期的规定，并称新提出的两党法案 TRACE 法（H.R. 11301）「最令人担忧」，因为它提出了根本性的第一修正案问题。",
+    "按公开信的描述，TRACE 法将要求在线平台收集上传或下载指定外国来源 AI 模型及其衍生模型者的个人身份信息，并保存把用户身份与其访问的模型对应起来的记录。公开信把 AI 模型比作书籍、科学出版物和软件，列举 Lamont 诉 Postmaster General（1965）、Bernstein 案（1996）、Junger 诉 Daley（2000）、Sorrell 案（2011）和 McIntyre 案（1995）等判例，同时承认法院尚未明确裁定 AI 模型权重的宪法地位。",
+    "公开信表示承认应对 AI 滥用、网络安全和国家安全威胁的合理需要，但主张「下载一个模型不是犯罪」，监管应针对可证明的风险和有害行为。它请求国会否决现行版本的 TRACE 法，取消对合法访问和发布公开可用 AI 模型的强制身份登记，并防止监管俘获。",
+    "评论区分歧明显。有人认为开放权重模型目前只有少数公司的利益与之一致，而前沿实验室并不在其中；有人质疑该法案能否让事情更安全，因为身份登记要求针对美国人，却影响不到美国以外的攻击者；也有人预测，由于开放权重模型的使用无法被监控，西方国家将在 2027 年禁止前沿开放权重模型及其使用。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "subygan",
+     "stance": "谁支持开放",
+     "zh": "开放模型很棒！但到目前为止，只有少数几家公司的利益与开放权重模型一致。……但它们都不是「前沿实验室」，也不属于 DeepSeek 或阿里巴巴那个级别的创造者。",
+     "en": "Open models are great! but so far there are only a handful of companies whose incentives align with open weight models.",
+     "hn": "https://news.ycombinator.com/item?id=50913494",
+     "id": 50913494,
+     "replies": 16
+    },
+    {
+     "user": "tim333",
+     "stance": "能否更安全",
+     "zh": "我不确定这项法案会如何让事情更安全。……但它不会影响非美国人吗？我猜这在某种程度上与黑客攻击有关，那么美国的安全研究人员会因繁文缛节而放慢脚步，而坏人很可能在朝鲜等地，不受影响？",
+     "en": "I'm not sure how the bill would make things safer.",
+     "hn": "https://news.ycombinator.com/item?id=50918354",
+     "id": 50918354,
+     "replies": 3
+    },
+    {
+     "user": "davidpapermill",
+     "stance": "预测被禁",
+     "zh": "预测：2027 年，西方各国将禁止前沿开放权重模型及其使用。当模型位于 API 之后时，其使用可以被监控。随着模型进步，这将变得至关重要。开放权重模型无法被监控，因此它们将被禁止。",
+     "en": "Prediction: frontier open-weight models and their use will be banned in 2027 in western nations.",
+     "hn": "https://news.ycombinator.com/item?id=50922703",
+     "id": 50922703,
+     "replies": 7
+    }
+   ],
+   "kicker": "政策 · 开放模型"
+  },
+  {
+   "id": 50912948,
+   "title": "RTINGS 发现多家电视固件中提及自己，LG 被指只优化测试画面",
+   "title_en": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "hn": "https://news.ycombinator.com/item?id=50912948",
+   "points": 994,
+   "comments": 318,
+   "summary": [
+    "电视评测网站 RTINGS 发布视频称，几个月前一位会员发来线索：一台 LG 电视的软件里出现了对 RTINGS 的引用。RTINGS 随后反编译了各主要品牌电视的固件，在三星、TCL 和海信的电视里也找到了对其测试的引用，由此提出问题：电视厂商是在借助这些测试做出更好的电视，还是在做出更擅长通过测试的电视？",
+    "RTINGS 说，此前会员反映不少电视播放 25 帧的英国和欧洲内容（如《混沌少年时》）时抖动明显，因为多数电视的刷新率为 60 或 120 赫兹，不能被 25 整除。三星固件里也提到 RTINGS，但用真实 25 帧内容测试后，修复确实有效。LG 则不同：G6 在 RTINGS 的抖动测试图上几乎看不出抖动，换成真实内容后却无法正确消除抖动。RTINGS 在代码中发现一个图案检测器，针对与其测试图（黑色背景上的白色方块）相符的特定直方图；只要把黑色背景稍微改成很深的灰色，改善就消失了。",
+    "TCL 和海信电视的放大设置中也有对 RTINGS 的引用：通过 HDMI 输入 480p 信号时放大设置有效，但同样的 480p 内容由输出 4K 信号的外接流媒体设备播放时，该设置似乎不再起作用。海信回复称这是设计如此，RTINGS 标签只是标记一轮调校的工程备注；TCL 未置评。RTINGS 还发现，LG 固件中有一项针对 RTINGS 的调整，会改善 8% 至 12% 窗口大小下的白平衡。RTINGS 表示已改用修改过的测试图，并据此更新受影响电视的评测。",
+    "视频发布后，RTINGS 在视频下留言称 LG 已回复：LG 表示 12 月 1 日发布了固件 43.22.38，RTINGS 测试后认为它确实修复了真实内容的抖动，抖动功能也不再提及 RTINGS，但 SDR 亮度和白平衡功能仍有提及。LG 的声明称，这些与 RTINGS 相关的代码名称并不表示专门为特定测试环境设计的功能。评论区有人质疑这是否构成欺诈；也有人认为 RTINGS 的相关测试本身就奖励了电视的「愚蠢行为」，例如要求电视识别藏在 4K 信号里的 480p 内容。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "0cf8612b2e1e",
+     "stance": "是否欺诈",
+     "zh": "这会被视为欺诈吗，还是厂商有回旋余地，因为他们在技术上从未声称过第三方基准测试所发现的东西？很少有作弊事件能达到「柴油门」那样的知名度，但现在我不禁想知道，这些年来到底有多少指标被暗中操纵过。",
+     "en": "Well this be considered fraud or do the manufacturers have wiggle room",
+     "hn": "https://news.ycombinator.com/item?id=50913173",
+     "id": 50913173,
+     "replies": 72
+    },
+    {
+     "user": "LiamPowell",
+     "stance": "测试本身有问题",
+     "zh": "公平地说，在这件事上 RTINGS 的测试极其愚蠢，并且会给实现愚蠢行为的电视加分。我不赞成在测试中作弊，但我认为在这些测试中不及格的电视客观上更好。",
+     "en": "the RTINGs tests are incredibly stupid and give points to TVs implementing stupid behaviour.",
+     "hn": "https://news.ycombinator.com/item?id=50916145",
+     "id": 50916145,
+     "replies": 25
+    },
+    {
+     "user": "rickdeckard",
+     "stance": "不一定是恶意",
+     "zh": "关于为什么这么多厂商被发现有名为「RTINGS」的例程（以及为什么这不一定意味着恶意）的一些背景：消费电子公司常常会设立专门的研发小组，来处理产品现场报告中发现的问题。",
+     "en": "Some Background on why so many vendors are found to have routines named \"RTINGS\" (and why it's not necessarily an indication of evil)",
+     "hn": "https://news.ycombinator.com/item?id=50916858",
+     "id": 50916858,
+     "replies": 1
+    }
+   ],
+   "kicker": "消费电子 · 评测"
+  },
+  {
+   "id": 50915069,
+   "title": "中学老师的办法：自己先把手机放进「手机旅馆」",
+   "title_en": "I figured out how to handle cell phones in my classroom",
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+   "hn": "https://news.ycombinator.com/item?id=50915069",
+   "points": 623,
+   "comments": 493,
+   "summary": [
+    "一名中学教师在 Substack 上写道：「我花了二十一年，但终于做到了」，找到了在课堂上处理手机的办法。他回忆，多年来自己试图当那个「酷老师」，允许学生把手机屏幕朝下放在桌上或放在书包上层，结果是学生看 Netflix、刷 TikTok，甚至和隔壁教室的朋友 FaceTime。",
+    "他说，许多人都试过某种版本的「手机旅馆」，他自己也试过好几种；问题在于他没有权力强迫任何人把设备放到教室前面，为此争执只会把负面情绪转移。今年他第一次不再要求学生必须怎么处理手机，而是「邀请」他们。他先讲一系列关于人脑和成瘾研究的「冗长无聊的老爸式演讲」，全班都能和他一起说出结束语：「手机离开身体时，我们的大脑运转得最好。」",
+    "作者说，光靠演讲并不能成功，几年只靠演讲的尝试都没效果；关键在于他自己也把手机放进旅馆。他会大声说出那句口号，然后把自己的手机投进旅馆，并说「我邀请你们利用这个机会」。学生的配合度随之大幅提高。他还说，有学生偷偷用手机时，其他同学往往会用他的话告发对方。",
+    "这篇帖子是当天评论最多的，有 493 条评论。评论区有人认为，既然英国已全面禁止课堂使用手机，彻底禁止才是唯一真正的解决办法；有人认为问题的根源在家长，不该给孩子智能手机；也有人指出，真正的失败在学校，学生被允许带手机进课堂，老师却无权要求他们收起来。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jwblackwell",
+     "stance": "不如禁止",
+     "zh": "英国刚刚全面禁止在课堂上使用手机。我认为这是禁令方面少有的胜利之一。读到这位老师不得不付出的种种努力，只会证实我的怀疑：彻底禁止才是唯一真正的解决办法",
+     "en": "Reading all the effort this teacher has to go through just confirms my suspicion that an outright ban is the only real solution",
+     "hn": "https://news.ycombinator.com/item?id=50916528",
+     "id": 50916528,
+     "replies": 20
+    },
+    {
+     "user": "vanelsas",
+     "stance": "家长责任",
+     "zh": "我很喜欢你赢得了年轻人的认同。这是解决这个问题的聪明而有力的方式。我们不要忘记真正的问题。我们这些父母，不应该给孩子智能手机。",
+     "en": "Let's not forget the real issue. We, the parents, should not give our children smart phones.",
+     "hn": "https://news.ycombinator.com/item?id=50916260",
+     "id": 50916260,
+     "replies": 0
+    },
+    {
+     "user": "kioleanu",
+     "stance": "学校之失",
+     "zh": "我认为这完全是学校的失败：学生被允许在课堂上带着手机，而老师却不被允许让学生把手机收起来。",
+     "en": "I see this as a complete failure from the school, that students are allowed to have their phones in class and a teacher is not allowed to make students put them away.",
+     "hn": "https://news.ycombinator.com/item?id=50915339",
+     "id": 50915339,
+     "replies": 0
+    }
+   ],
+   "kicker": "教育 · 手机",
+   "tag": "评论第一"
+  },
+  {
+   "id": 50921547,
+   "title": "谷歌发布网络安全模型 Gemini Titanium，仅向审核通过的伙伴开放",
+   "title_en": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "hn": "https://news.ycombinator.com/item?id=50921547",
+   "points": 622,
+   "comments": 297,
+   "summary": [
+    "谷歌宣布推出 Gemini Titanium，称其为面向网络防御的前沿网络安全模型。Titanium 通过新的 Fairwind Beacon 层级向获批伙伴提供；谷歌说，这一层级需要额外审查，并采用 Fairwind 计划中最严格的安全控制。谷歌称，随着攻击者开始用智能体自动化网络攻击，常规防御已不够用。",
+    "谷歌列举了内部和合作方的测试：Chrome 安全团队借助自动漏洞发现与修补智能体 CodeMender 测试 Titanium，称它发现的已验证漏洞是同类竞争模型的 5 倍，其中包括 140 个此前未知的漏洞；Wiz 在其 AI 渗透测试工具 Red Agent 中评估，称 Titanium 在一次运行中用 15 分钟完成从初始线索到完整绕过，而此前 370 多个智能体小时没有发现任何严重问题。谷歌还说，在早期测试计划中，五位顶尖网络研究人员和研究团队在 48 小时内用 Titanium 发现并报告了互联网关键系统上的 100 多个零日漏洞，所有发现都在走负责任披露流程。",
+    "谷歌称 Titanium 覆盖七项防御能力：漏洞发现、利用、渗透测试、修补、逆向分析复杂恶意软件、协助安全运营和 AI 红队测试。价格为每百万输入 token 6 美元、每百万输出 token 30 美元。Fairwind Beacon 的访问对象限于获批的关键基础设施运营方、盟国政府和符合额外审查标准的授权红队与安全研究服务商。",
+    "评论区最集中的不满是访问门槛。有人认为谷歌仍让除大型企业之外的人几乎无法使用这些能力，独立安全研究人员需要像 Anthropic 的计划那样能以订阅方式使用；有人担心这类网络安全模型大多需要专门申请和审查，普通开发者如何跟上；也有人表示，最先进的模型普通人用不上，令人担忧，并问普通人是否不配得到像样的防御。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "r1ch",
+     "stance": "门槛太高",
+     "zh": "谷歌似乎仍然让除大型企业以外的任何人几乎都无法获得这些能力，因为它们被锁在 Google Cloud 及其合作伙伴之后。独立安全研究人员需要一种能通过订阅来使用它们的方式，就像 Anthropic 的 CVP 计划那样。",
+     "en": "Independent security researchers need a way to use these on a subscription much like Anthropic's CVP program works.",
+     "hn": "https://news.ycombinator.com/item?id=50923670",
+     "id": 50923670,
+     "replies": 52
+    },
+    {
+     "user": "quibono",
+     "stance": "普通开发者",
+     "zh": "所有这些专注于网络安全的模型的安全门槛让我担忧。似乎大多数新出的模型都需要专门的申请和审查流程才能使用，而任何与网络安全沾边的用途都会触发封禁。",
+     "en": "The security gating of all these cyber-security focused models worries me.",
+     "hn": "https://news.ycombinator.com/item?id=50921935",
+     "id": 50921935,
+     "replies": 24
+    },
+    {
+     "user": "vbezhenar",
+     "stance": "普通人用不上",
+     "zh": "最先进的模型普通人用不上，这让我非常担忧。我们要如何保护自己那些小小的系统？难道我们不配得到像样的防御吗？",
+     "en": "It is really concerning to me, that SotA models are not available to mere mortals.",
+     "hn": "https://news.ycombinator.com/item?id=50927849",
+     "id": 50927849,
+     "replies": 0
+    }
+   ],
+   "kicker": "AI · 网络安全"
+  },
+  {
+   "id": 50925154,
+   "title": "「Own Your Phone」倡议：推动立法保障手机引导加载程序可解锁",
+   "title_en": "Own Your Phone Initiative",
+   "url": "https://www.ownyourphone.org/",
+   "hn": "https://news.ycombinator.com/item?id=50925154",
+   "points": 580,
+   "comments": 190,
+   "summary": [
+    "ownyourphone.org 介绍，Own Your Phone 是一个推动国际法律保护的团体，反对由公司决定用户能对自己的手机做什么。网站主张，既然买了手机，就应能在上面安装任何想装的东西；它认为这些锁定会造成计划性淘汰、迫使人们购买新设备而损害环境，并把独立开发者和替代操作系统排除在外。",
+    "网站列出的主张包括：开放的引导加载程序可以让用户在厂商停止更新后安装其他操作系统，延长硬件寿命、减少电子垃圾；银行、政府身份和支付类应用越来越多地依赖 Google Play Integrity 等硬件认证，需要一个开放标准，避免公民为了参与日常生活而被迫使用特定企业的操作系统。",
+    "该团体表示，正在准备一项正式的欧洲公民倡议（ECI），要求制定有约束力的欧盟立法，保障所有消费设备上的引导加载程序解锁和软件自由。网站列出的阶段为：起草技术和法律请愿、向欧盟委员会提交并接受审查、在欧盟范围内收集 100 万个经核实的签名、在欧洲议会辩论以引入有约束力的法律。具体诉求包括「无条件」解锁和用自定义密钥重新锁定所有硬件上的引导加载程序，以及禁止 Play Integrity 这类阻止替代操作系统和自定义 ROM 的封闭硬件认证。",
+    "评论区有人表示全力支持；也有人提出质疑：许多人的手机是通过运营商分期付款的，并不完全拥有硬件；还有人认为「无条件」意味着如果用户装了破坏硬件的恶意引导加载程序，损失要由厂商承担，而且绝大多数硬件认证服务是为了反欺诈，即使你能在手机上装任何软件，这些生态也没有义务让你进入。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "t1234s",
+     "stance": "现实问题",
+     "zh": "这件事有几个问题：1）大多数人其实并不拥有手机硬件，因为他们还没有全额付款，而是通过运营商融资购买的。2）现代生活中有许多应用是必需的：汽车智能钥匙、网约车（Uber 等）、停车。",
+     "en": "Most people don't actually own the phone hardware because they haven't paid in full for it.",
+     "hn": "https://news.ycombinator.com/item?id=50926673",
+     "id": 50926673,
+     "replies": 21
+    },
+    {
+     "user": "legitster",
+     "stance": "无条件之忧",
+     "zh": "无条件？那么如果我安装了一个会损坏硬件的恶意引导加载程序，损失要由厂商来承担吗？大多数地方的维修权并没有走得这么远——更好的做法是只要求厂商提供这个选项，并明确说明风险自负。",
+     "en": "Unconditional? So if I install a malicious bootloader that destroys the hardware, it's on the manufacturer to cover the loss?",
+     "hn": "https://news.ycombinator.com/item?id=50927509",
+     "id": 50927509,
+     "replies": 6
+    },
+    {
+     "user": "EMIRELADERO",
+     "stance": "权力对等",
+     "zh": "总体而言，最重要的理念是权力对等（售出后，最终用户对代码执行的控制权应与制造商相等或更多，绝不能更少）以及不歧视（通过前一点获得的权力，其行使选择应受到保护，不被应用和服务歧视）",
+     "en": "the end user should have equal or more control over code execution post-sale than the manufacturer, never less",
+     "hn": "https://news.ycombinator.com/item?id=50927381",
+     "id": 50927381,
+     "replies": 1
+    }
+   ],
+   "kicker": "权利 · 设备所有权"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "stories": [
+    {
+     "id": 50921426,
+     "title": "谷歌与 FTC 和解：支付 10 亿美元，允许学校关闭搜索中的 AI 模式",
+     "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+     "hn": "https://news.ycombinator.com/item?id=50921426",
+     "points": 548,
+     "comments": 220,
+     "summary": [
+      "路透社报道，谷歌同意支付 10 亿美元，并允许家长和学校在不使用 AI 模式的情况下使用其搜索引擎，以了结美国联邦贸易委员会（FTC）的指控。TechCrunch 援引路透社称，这是《儿童在线隐私保护法》（COPPA）下迄今最大的和解，此前的纪录是 TikTok 与 FTC 的 4 亿美元和解。",
+      "ABC 援引 FTC 的说法称，和解解决的是 FTC 关于谷歌在未明确告知家长或取得其同意的情况下默认开启 Gemini 和搜索服务的指控，FTC 称谷歌此前曾承诺让家长控制学生的访问权限；和解不包括公司承认过错。和解要求谷歌提供允许家长开启和关闭 Gemini 的设置，并删除通过 Gemini 从儿童那里收集的个人信息，除非已取得家长同意保留。",
+      "谷歌教育业务副总裁兼总经理 Chris Phillips 在博客中说，「我们清楚地听到了教育工作者、家长和政策制定者的声音」，并将「让学校和家庭对 AI 有更多控制」。他说，未来几个月，全球 K-12 学校管理员将能选择一个不含 AI 概览、AI 模式或 Lens 的搜索版本，该版本仍保留网页、图片、视频、新闻和图书搜索。TechCrunch 指出，谷歌 11 月曾宣布，如果学校限制 AI 功能，学校对谷歌搜索的访问基本上会被禁用，当时谷歌称 AI 与搜索「深度整合」。",
+      "评论区有人细读 FTC 新闻稿后认为，诉状实际上相当站不住脚，核心是谷歌虽给了通知，但通知不够清楚（被藏在「查看更多」后面）；也有人说，学生无论如何都能想办法用 ChatGPT 或 Claude 做作业，谷歌坚持在搜索结果中保留 AI 有其生存层面的原因；还有人称自己孩子的学校账号当天早上已经停用了 Gemini。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "akersten",
+       "stance": "诉状单薄",
+       "zh": "先把当事方（谷歌）和对象（Gemini「超级」智能）放在一边，读一读 FTC 的新闻稿……这份诉状实际上似乎相当站不住脚。",
+       "en": "The complaint actually seems rather flimsy.",
+       "hn": "https://news.ycombinator.com/item?id=50925471",
+       "id": 50925471,
+       "replies": 12
+      },
+      {
+       "user": "danso",
+       "stance": "生存之争",
+       "zh": "我能理解谷歌为何如此努力地要在搜索结果中保留 AI，这有生存层面的原因：学生们无疑能想办法访问 ChatGPT/Claude 来帮助完成作业；下一代用户长大后会把谷歌搜索视为寻找信息的笨拙过时方式。",
+       "en": "I can see the existential reason why Google is fighting so hard for keeping AI in its search results",
+       "hn": "https://news.ycombinator.com/item?id=50921965",
+       "id": 50921965,
+       "replies": 95
+      },
+      {
+       "user": "yablak",
+       "stance": "已经停用",
+       "zh": "可以确认；我孩子学校的账号今天早上刚刚停用了 Gemini。",
+       "en": "Can confirm; my kid's school account just disabled Gemini this morning.",
+       "hn": "https://news.ycombinator.com/item?id=50922079",
+       "id": 50922079,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 儿童隐私"
+    },
+    {
+     "id": 50920909,
+     "title": "Opensky：开源的 OpenAI Skydive 替代品，可用本地模型",
+     "title_en": "Opensky – Open-source alternative to OpenAI Skydive",
+     "url": "https://github.com/saadkamal/opensky",
+     "hn": "https://news.ycombinator.com/item?id=50920909",
+     "points": 416,
+     "comments": 106,
+     "summary": [
+      "GitHub 上的 Opensky 自称是面向 macOS、Windows 和 Linux 的免费 AI 桌面智能体，可用语音或文字下达指令，能打开应用、指向按钮、点击、滚动并跨窗口输入。它可以通过 Codex 使用 ChatGPT，用 Gemini Live 实时传输屏幕，或用 Ollama 和 Whisper 离线运行。项目以 MIT 许可证免费提供，当前版本为 0.8.0。",
+      "项目页面把 Opensky 与 OpenAI Skydive 作了对比：Skydive 只提供 macOS 26 或更高版本的 ChatGPT 桌面应用，面向符合条件的 ChatGPT Pro 套餐和 Business Premium 席位；Opensky 则可选择模型，以及屏幕和音频在本地还是云端处理。页面提醒，Gemini Live 和 MiniCPM Live 即使在用户不说话时也会共享麦克风和主屏幕；审查提示让用户查看拟执行的操作，并选择「允许一次」或「取消」。",
+      "页面展示了一段购物演示：作者让 Opensky 打开 Chrome，在 JB Hi-Fi 找到一台粉色 Instax Mini 13 并查看评价，再加入购物车，在结账前停下。页面说明，这段录制在 Linux 上用 ChatGPT 和 GPT-6.3 Astra 快速模式完成，实际用时 73 秒，剪掉了停顿，并加上了生成的配音和音乐。",
+      "评论区有人注意到项目在大约两天里有 356 次提交，而且并非琐碎的小提交，好奇这类项目六个月后会怎样；有人指出演示是加速过的，文档说用了 73 秒，视频却只有 33 秒；也有人认为它并没有提供 Skydive 真正有意思的流式推理功能。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jjice",
+       "stance": "开发速度",
+       "zh": "对我来说最有意思的是，它在大约两天里有 356 次提交，而且不只是超级小的无意义提交。这是相当可观的代码量，来自多个人。……我很好奇，比如说六个月后，这样的项目会是什么样子。",
+       "en": "The most interesting part of this to me is the fact it's got 356 commits in like two days that aren't just super small nonsense commits.",
+       "hn": "https://news.ycombinator.com/item?id=50921190",
+       "id": 50921190,
+       "replies": 31
+      },
+      {
+       "user": "hidelooktropic",
+       "stance": "演示加速",
+       "zh": "演示是加速过的。文档说它用了 73 秒，但视频只有 33 秒。AI 配音是后来加上的。",
+       "en": "The demo is sped up. The docs said it took it 73 seconds but the video is 33.",
+       "hn": "https://news.ycombinator.com/item?id=50921233",
+       "id": 50921233,
+       "replies": 0
+      },
+      {
+       "user": "hi_hi",
+       "stance": "缺少流式",
+       "zh": "这似乎并没有提供 Skydive 真正有意思的功能，即流式推理。另一个项目 freefall 声称做到了。",
+       "en": "This doesn’t seem to provide the actual interesting feature from skydive of streaming inference.",
+       "hn": "https://news.ycombinator.com/item?id=50924569",
+       "id": 50924569,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 桌面智能体"
+    },
+    {
+     "id": 50922254,
+     "title": "Requesty 测试：新版 DeepSeek Flash 与 Sonnet 5.5、GPT-6 Astra 并列",
+     "title_en": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "hn": "https://news.ycombinator.com/item?id=50922254",
+     "points": 206,
+     "comments": 86,
+     "summary": [
+      "Requesty 在博客中写道，DeepSeek V4.1 Flash 1214 在 Requesty 编程基准的 129 道题中解出 113 道，即 87.6%，与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4 名。HN 标题说新版 DeepSeek Flash「击败」这两个模型，但文章正文写的是三者并列。整个测试花费 14.86 美元，即每解出一题 0.13 美元；文章称排在它前面的三个模型每解出一题的成本是它的 7.7 倍到 30 倍。",
+      "该基准的题目取自 Requesty 自己 Go 后端的真实改动，模型拿到改动前那个提交的代码库和需求描述，只有在隐藏测试和原有测试全部通过时才算解出。Requesty 在模型发布次日同时测试了新版和上一版 1017：1214 高出 15 个百分点，提升几乎全部来自最难的题目；在 xhard 题上，1214 解出 83.3%，1017 为 46.7%。",
+      "文章分析称，在两者都能解出的 91 道题上，1214 所需轮数的中位数为 22，1017 为 26；1214 每道题运行的命令多 43%，读取的文件少 33%。文章也列出局限：每个模型只运行一次，并有 4 道题被标记为可能泄露答案，去掉这些题后 1214 的成绩为 84.5%。",
+      "评论区有人质疑这个基准：题目不公开，更大更新的模型并不一定表现更好，而且除一个模型外，所有 Anthropic 或 OpenAI 模型的缓存命中率都是 100%，看起来很可疑；有人说通过率这么高、花费这么低，说明题目很小，没有测试长时间运行的表现；也有人分享自己的 71 道题评测，DeepSeek Flash 解出 56 道，Astra 6.3 解出 57 道，Opus 5.5 解出 70 道。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ggreer",
+       "stance": "结果可疑",
+       "zh": "在点开文章之前，我以为这个基准测的是成本，这在一定程度上是对的。他们的基准不公开，但更大、更新的模型不一定表现更好，这让我觉得奇怪。……除了一个之外，所有 Anthropic 或 OpenAI 模型的缓存命中率都是 100%。这看起来非常可疑。",
+       "en": "it's strange to me that bigger and newer models don't necessarily do better.",
+       "hn": "https://news.ycombinator.com/item?id=50923012",
+       "id": 50923012,
+       "replies": 31
+      },
+      {
+       "user": "chronogram",
+       "stance": "题目太小",
+       "zh": "通过率这么高、花费这么低，算不上一个好基准。Sol 每道题 0.30 美元、Opus 每道题 1.01 美元，这真的很低，所以题目很小，没有测试长时间运行的表现，但也意味着方差很大，这解释了为什么结果乱七八糟。",
+       "en": "Such a high pass rate with such low spending doesn't make for a great benchmark.",
+       "hn": "https://news.ycombinator.com/item?id=50923742",
+       "id": 50923742,
+       "replies": 1
+      },
+      {
+       "user": "taosx",
+       "stance": "自测结果",
+       "zh": "我在自己的评测中也得到了非常好的结果……我测试了 opus 5.5、astra 6.3 和 deepseek-flash，令人惊讶的是 deepseek-flash 几乎和 astra 一样好",
+       "en": "surprisingly deepseek-flash almost as good as astra, especially at understanding my intent and proposing the next step.",
+       "hn": "https://news.ycombinator.com/item?id=50927170",
+       "id": 50927170,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 编程模型"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50917761,
+     "title": "「别再培养放射科医生」十年后，AI 写完整 CT 报告有 81%–93% 出现重大错误",
+     "title_en": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+     "hn": "https://news.ycombinator.com/item?id=50917761",
+     "points": 559,
+     "comments": 335
+    },
+    {
+     "id": 50925298,
+     "title": "谷歌发布 Gemini Live 1 与全双工的 Gemini Live Duplex 1",
+     "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "hn": "https://news.ycombinator.com/item?id=50925298",
+     "points": 208,
+     "comments": 84
+    },
+    {
+     "id": 50921804,
+     "title": "AI 有悖于关于有效解决问题的数十年研究",
+     "title_en": "AI undermines decades of research on effective problem solving",
+     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+     "hn": "https://news.ycombinator.com/item?id=50921804",
+     "points": 341,
+     "comments": 155
+    },
+    {
+     "id": 50922761,
+     "title": "前 Anthropic 安全研究人员：我为何认为 Anthropic 不可信",
+     "title_en": "Why I believe Anthropic is not trustworthy",
+     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+     "hn": "https://news.ycombinator.com/item?id=50922761",
+     "points": 122,
+     "comments": 56
+    },
+    {
+     "id": 50916885,
+     "title": "新版 DeepSeek Flash 在 Artificial Analysis 编程智能体指数上提升 12 点",
+     "title_en": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+     "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+     "hn": "https://news.ycombinator.com/item?id=50916885",
+     "points": 114,
+     "comments": 63
+    },
+    {
+     "id": 50925648,
+     "title": "Meta 发布最小、最经济的多模态模型 Muse Ember 1.1",
+     "title_en": "Muse Ember 1.1",
+     "url": "https://dev.meta.ai/models/muse-ember",
+     "hn": "https://news.ycombinator.com/item?id=50925648",
+     "points": 101,
+     "comments": 38
+    },
+    {
+     "id": 50923471,
+     "title": "Anthropic 经济指数报告：暗流",
+     "title_en": "Anthropic Economic Index report: Undercurrents",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "hn": "https://news.ycombinator.com/item?id=50923471",
+     "points": 46,
+     "comments": 62
+    },
+    {
+     "id": 50919046,
+     "title": "动态「怪异机器」编程",
+     "title_en": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+     "hn": "https://news.ycombinator.com/item?id=50919046",
+     "points": 99,
+     "comments": 56
+    },
+    {
+     "id": 50922922,
+     "title": "LoomNano：三个可以从零训练的微型 Transformer",
+     "title_en": "LoomNano: Three tiny transformers you can train from scratch",
+     "url": "https://github.com/kaicianflone/LoomNano",
+     "hn": "https://news.ycombinator.com/item?id=50922922",
+     "points": 82,
+     "comments": 9
+    },
+    {
+     "id": 50875801,
+     "title": "Zap：通过遗忘保持稳定的上下文大小",
+     "title_en": "Zap Maintaining stable context size through forgetting",
+     "url": "https://timkellogg.me/blog/2026/12/10/zap",
+     "hn": "https://news.ycombinator.com/item?id=50875801",
+     "points": 19,
+     "comments": 3
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2861,
+    "comments": 1273,
+    "top_points": {
+     "id": 50917761,
+     "title": "「别再培养放射科医生」十年后，AI 写完整 CT 报告有 81%–93% 出现重大错误",
+     "value": 559,
+     "comments": 335
+    },
+    "top_comments": {
+     "id": 50917761,
+     "title": "「别再培养放射科医生」十年后，AI 写完整 CT 报告有 81%–93% 出现重大错误",
+     "value": 335
+    },
+    "top_brief": {
+     "id": 50917761,
+     "title": "「别再培养放射科医生」十年后，AI 写完整 CT 报告有 81%–93% 出现重大错误",
+     "value": 559,
+     "comments": 335
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development & Systems",
+   "stories": [
+    {
+     "id": 50923985,
+     "title": "Redis 确认遭入侵：26 个客户数据库的 8.4 MB 备份被取走",
+     "title_en": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "hn": "https://news.ycombinator.com/item?id=50923985",
+     "points": 231,
+     "comments": 64,
+     "summary": [
+      "Redis 在博客中公布一起影响其开发系统和软件发布的安全事件。Redis 称，12 月 13 日攻击者进入其用于管理软件测试结果的服务，当天晚些时候用一个被盗的访问密钥读取了存储的凭据；12 月 14 日，攻击者用被盗的 GitHub 令牌向 Redis 的公开和内部仓库添加恶意工作流，并借 GitHub Actions 在 Redis 的构建和测试系统上运行未授权代码。",
+      "Redis 确认，攻击者取走了一小批 26 个通过第三方服务购买的入门级 Redis 数据库的 8.4 MB 备份数据，这些数据存放在 Redis 管理的存储中；受影响范围不涉及其他层级，Redis 已直接联系所有受影响数据库的所有者。在审查过的分发日志和 Docker Hub 活动中，Redis 称尚未确认 Redis 软件包或容器镜像被篡改，发布审查仍在继续。",
+      "Redis 说，已在发现恶意工作流文件的全部九个公开仓库中禁用 GitHub Actions，这些仓库包括在 Redis 8 和 Redis Stack 中提供 Redis Search、RedisJSON 和 Redis Time Series 功能的项目；截至 12 月 15 日，事件清单中的 208 个仓库均已禁用 GitHub Actions。12 月 16 日的更新称，Redis 更换了原有的开源 Redis 签名密钥，并为 APT 和 RPM 分别创建签名密钥，改为在 AWS KMS 中生成签名，使私钥不再放在 GitHub Actions 中；从 packages.redis.io 安装或更新的用户需移除旧密钥并配置替换密钥。",
+      "评论区有人认为，Redis 处理安全事件时的清晰和透明应成为标准，并点名 HashiCorp（或者说 IBM）应当学习；有人说自己起初以为「MB」是笔误；也有人提出，访问密钥是否应当增加一个按数据量限制的权限维度，让临时令牌无法下载全部历史数据。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Lucasoato",
+       "stance": "透明可取",
+       "zh": "处理安全事件时，清晰度和透明度就应该达到这个水平。Hashicorp（或者更准确地说，IBM）请注意。",
+       "en": "This should be the level of clarity and transparency when dealing with security incidents.",
+       "hn": "https://news.ycombinator.com/item?id=50926842",
+       "id": 50926842,
+       "replies": 1
+      },
+      {
+       "user": "weagle05",
+       "stance": "以为笔误",
+       "zh": "我以为 MB 是笔误。",
+       "en": "I thought MB was a typo.",
+       "hn": "https://news.ycombinator.com/item?id=50926379",
+       "id": 50926379,
+       "replies": 3
+      },
+      {
+       "user": "koolba",
+       "stance": "按量限制",
+       "zh": "这次外泄的 8.4 MiB 大小让我在想，访问密钥是否需要一个新的权限维度：数量。就像我们区分读和写、把令牌限制在几小时或几分钟内，或者更细的粒度一样，许多访问模式已经大致知道自己会读取多少数据。",
+       "en": "The 8.4 MiB size of the exfiltration has me wondering if there’s a new dimension of permissions we need for need for access keys: quantity",
+       "hn": "https://news.ycombinator.com/item?id=50926441",
+       "id": 50926441,
+       "replies": 7
+      }
+     ],
+     "kicker": "安全 · 供应链"
+    },
+    {
+     "id": 50924548,
+     "title": "iOS 漏洞：点了「不允许」，应用仍能拿到实时摄像头画面",
+     "title_en": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+     "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+     "hn": "https://news.ycombinator.com/item?id=50924548",
+     "points": 293,
+     "comments": 83,
+     "summary": [
+      "安全研究博客 dbg.re 披露 CVE-2026-86990：在概念验证中，用户点击「不允许」后，一个应用仍能接收实时摄像头画面。作者说，这个 PoC 应用发送了为苹果「测距仪」（Measure）应用创建的摄像头源的 sourceToken，摄像头守护进程于是使用了测距仪的权限；PoC 应用处于沙箱中，没有任何特殊权限，它自己的权限状态始终是被拒绝。",
+      "作者解释，每个摄像头源都保存着其所有者的审计令牌和所有者的摄像头权限，但守护进程会在所有应用的源中查找 sourceToken，却从不检查发送请求的应用是否就是所有者。作者还说，新建的摄像头、麦克风等源的 sourceToken 来自同一个每次加一的计数器，PoC 应用读取计数器、打开测距仪、再读一次，然后逐个尝试其间的 sourceToken，直到某个能给出实时画面。",
+      "作者称，在测试用的 iPad 上，测距仪显示在屏幕上时绿色摄像头指示灯亮起，切回 PoC 应用后指示灯熄灭，但画面仍在继续传来。苹果于 2026 年 10 月 26 日在 iOS 和 iPadOS 27.2、26.7.2 和 18.7.11，macOS 27.2 和 26.7.2，以及 visionOS 27.2 中修复了该漏洞；修复后的查找会同时核对发送方的审计令牌，只返回该应用自己拥有的源。",
+      "评论区有人认为，文章应把「苹果已修复」这一点放在更显眼的位置；有人对摄像头指示灯并非由硬件驱动感到震惊，并称只有 iPhone 18 和 Duo 会强制执行；一位自称曾在苹果 FaceTime 团队工作的读者说，显示绿点所需的权限曾由使用摄像头的应用一方掌控。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jrmg",
+       "stance": "已修复",
+       "zh": "我觉得这一点应该在文章中更靠前的位置写明：苹果于 2026 年 10 月 26 日在 iOS 和 iPadOS 27.2、26.7.2 和 18.7.11 等系统中修复了 CVE-2026-86990。",
+       "en": "I feel like this should be more up-front in the article:",
+       "hn": "https://news.ycombinator.com/item?id=50926284",
+       "id": 50926284,
+       "replies": 0
+      },
+      {
+       "user": "hnburnsy",
+       "stance": "指示灯",
+       "zh": "令人震惊的是，摄像头指示灯显然不是由硬件驱动的，只有 iPhone 18 和 Duo 会强制执行……",
+       "en": "Floored that the camera indicator is not hardware driven, apparently only the iPhone 18 and Duo enforce it...",
+       "hn": "https://news.ycombinator.com/item?id=50926880",
+       "id": 50926880,
+       "replies": 3
+      },
+      {
+       "user": "neuralkoi",
+       "stance": "内部视角",
+       "zh": "我在苹果 FaceTime 团队工作时，显示绿点所需的那种权限或机制，是由当时使用摄像头的应用掌控的。任何具有那一级访问权限的进程（比如 FaceTime 进程）都可以访问摄像头，不管绿点如何。",
+       "en": "When I worked at Apple on the FaceTime team, that privilege or whatever was required to show the green dot, was at the control and helm of whatever app was using the camera.",
+       "hn": "https://news.ycombinator.com/item?id=50926242",
+       "id": 50926242,
+       "replies": 10
+      }
+     ],
+     "kicker": "安全 · 苹果"
+    },
+    {
+     "id": 50913660,
+     "title": "Voyage AI 的 ilogs：让大模型无损压缩文本快得多",
+     "title_en": "Way faster lossless compression with LLMs",
+     "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+     "hn": "https://news.ycombinator.com/item?id=50913660",
+     "points": 190,
+     "comments": 101,
+     "summary": [
+      "Voyage AI 在博客中说，大模型非常擅长压缩文本数据，但这样做一直慢得、贵得难以承受。为此他们开发了 ilogs，把一个小型语言模型和压缩引擎一起优化，用于文本的无损压缩，采用模型剪枝和推测式解压等技术。",
+      "文章称，在智能体日志和维基百科数据上，与最佳基线 paq8px -8 相比，ilogs 速度快 26 倍，压缩效果好 1.4 倍；它在 Linux 和 Mac 上测试过，并带有保证无损压缩的检查。文章说，在 ilogs 之前，语言模型要每 GB 花费超过一天的算力才能胜过最佳传统压缩器，而 ilogs 在一块 GPU 上几分钟就能胜出；不过 ilogs 仍比 gzip 这类传统工具慢得多，只适合压缩比足够重要、值得付出算力成本的场景。",
+      "方法上，ilogs 把语言模型与算术编码结合：模型预测得越好的文本，存储成本越低。模型方面，他们找到 Qwen3-0.6B-Base 是现有模型中最适合这项任务的，随后把它从 28 层剪到 13 层，并在智能体日志、系统日志和通用文本上微调。文章承认，压缩比没有计入约 400 MB 的模型本身，称这是固定成本，服务的数据越多影响越小。",
+      "评论区有人指出，公平比较压缩算法必须把解码器的全部大小算进去；有人认为，既然语言模型的训练语料很可能包含维基百科文本，这种评测显得有些不公平；也有人说，与 lz4、zstd 相比，在生产环境的通用数据上没有什么能接近它们。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "unglaublich",
+       "stance": "计入解码器",
+       "zh": "公平比较压缩算法时，必须把解码器二进制文件的全部大小包括在内。",
+       "en": "Fair comparison of compression algorithms must include the whole size of the decoder binary.",
+       "hn": "https://news.ycombinator.com/item?id=50916573",
+       "id": 50916573,
+       "replies": 7
+      },
+      {
+       "user": "duskwuff",
+       "stance": "训练数据",
+       "zh": "这感觉有点不公平，因为语言模型的训练语料很可能包含维基百科文本（甚至可能就是同一段文本）。",
+       "en": "This feels a bit unfair given that the language model's training corpus probably included Wikipedia text as well",
+       "hn": "https://news.ycombinator.com/item?id=50914929",
+       "id": 50914929,
+       "replies": 21
+      },
+      {
+       "user": "ozgrakkurt",
+       "stance": "不及 zstd",
+       "zh": "我研究过很多压缩库，并与 lz4/zstd 比较过，但在生产环境的通用数据上，确实没有什么能与它们接近。",
+       "en": "compared to lz4/zstd but there is really nothing that comes close for generic data on production.",
+       "hn": "https://news.ycombinator.com/item?id=50920681",
+       "id": 50920681,
+       "replies": 1
+      }
+     ],
+     "kicker": "系统 · 压缩"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50917360,
+     "title": "WebGL 2 体积云：在浏览器中实时渲染",
+     "title_en": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+     "url": "https://cloud-lab-lovis.vercel.app",
+     "hn": "https://news.ycombinator.com/item?id=50917360",
+     "points": 435,
+     "comments": 86
+    },
+    {
+     "id": 50918356,
+     "title": "Ubiquiti 推出 UniFi Remote 和硬件 KVM",
+     "title_en": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+     "url": "https://blog.ui.com/article/introducing-unifi-remote",
+     "hn": "https://news.ycombinator.com/item?id=50918356",
+     "points": 276,
+     "comments": 119
+    },
+    {
+     "id": 50919789,
+     "title": "将 Unix 动态链接器与 C 库解耦",
+     "title_en": "Decoupling the Unix Dynamic Linker from the C Library",
+     "url": "https://arxiv.org/abs/2612.23815",
+     "hn": "https://news.ycombinator.com/item?id=50919789",
+     "points": 209,
+     "comments": 79
+    },
+    {
+     "id": 50906026,
+     "title": "Show HN：AMDA——无需 ROCm 在 AMD GPU 上运行 CUDA 二进制文件",
+     "title_en": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+     "url": "https://github.com/cleett/amda",
+     "hn": "https://news.ycombinator.com/item?id=50906026",
+     "points": 194,
+     "comments": 59
+    },
+    {
+     "id": 50925118,
+     "title": "Xorg-Server 26.1.0 发布",
+     "title_en": "Xorg-Server 26.1.0",
+     "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+     "hn": "https://news.ycombinator.com/item?id=50925118",
+     "points": 123,
+     "comments": 42
+    },
+    {
+     "id": 50917420,
+     "title": "Pwned Rewind：回顾你的数据泄露历史",
+     "title_en": "Pwned Rewind: Your Data Breach History in Review",
+     "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+     "hn": "https://news.ycombinator.com/item?id=50917420",
+     "points": 112,
+     "comments": 25
+    },
+    {
+     "id": 50914988,
+     "title": "Show HN：Undertone——用近超声波进行离线加密通信",
+     "title_en": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+     "url": "https://sparkyniner.github.io/undertone/",
+     "hn": "https://news.ycombinator.com/item?id=50914988",
+     "points": 120,
+     "comments": 29
+    },
+    {
+     "id": 50900295,
+     "title": "「神奇的」Shell 历史工具：Atuin",
+     "title_en": "The 'magical' Shell history: Atuin",
+     "url": "https://swissmakers.ch/en/shell-history-atuin/",
+     "hn": "https://news.ycombinator.com/item?id=50900295",
+     "points": 85,
+     "comments": 54
+    },
+    {
+     "id": 50917281,
+     "title": "Windows 11 将移除传统 BIOS 启动代码，堵上不受支持电脑的绕过途径",
+     "title_en": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
+     "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+     "hn": "https://news.ycombinator.com/item?id=50917281",
+     "points": 44,
+     "comments": 28
+    },
+    {
+     "id": 50925121,
+     "title": "PHP 即将发布严重级别的安全更新",
+     "title_en": "Upcoming Critical PHP Security Release",
+     "url": "https://www.php.net/archive/2026.php",
+     "hn": "https://news.ycombinator.com/item?id=50925121",
+     "points": 51,
+     "comments": 18
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2363,
+    "comments": 787,
+    "top_points": {
+     "id": 50917360,
+     "title": "WebGL 2 体积云：在浏览器中实时渲染",
+     "value": 435,
+     "comments": 86
+    },
+    "top_comments": {
+     "id": 50918356,
+     "title": "Ubiquiti 推出 UniFi Remote 和硬件 KVM",
+     "value": 119
+    },
+    "top_brief": {
+     "id": 50917360,
+     "title": "WebGL 2 体积云：在浏览器中实时渲染",
+     "value": 435,
+     "comments": 86
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science & Math",
+   "stories": [
+    {
+     "id": 50914594,
+     "title": "预印本称椭圆曲线离散对数可在 L[1/2] 时间内求解，尚无人工审阅",
+     "title_en": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+     "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+     "hn": "https://news.ycombinator.com/item?id=50914594",
+     "points": 260,
+     "comments": 121,
+     "summary": [
+      "GitHub 上发布了一篇署名为清华大学 Kaiyi Zhang 的研究预印本，日期为 2026 年 12 月 16 日，共 37 页，题为在 L[1/2] 时间内求解椭圆曲线离散对数。问题是：给定显式给出的有限域上光滑椭圆曲线上的点 P、Q，求满足 [x]P=Q 的最小 x≥0，或判定这样的 x 不存在。页面说结果涵盖素域和扩域，包括特征 2 和 3。",
+      "页面介绍，第二个算法通过对数字向量球面上的椭圆网权重求和来分离出一个解，并把这些求和化归为格上的高斯和。页面称，较早的「球面」预印本在多带图灵机上提出了相同的首项常数，本文则证明了单头机器上的时间界，所有时间估计都是渐近的。",
+      "页面写明：Kaiyi Zhang 设定了研究目标，OpenAI Codex 在算法设计、数学论证、形式化、实验和写作方面贡献很大；这篇预印本主要由 AI 生成，截至该版本，「没有任何部分同时经过人类的检查和理解」，欢迎独立审阅。页面还说，定理 1.1 的早期 Lean 4 证明覆盖了完整的机器，而定理 1.2 中带有该常数的完整算法没有端到端的 Lean 验证。",
+      "评论区的讨论集中在它是否会威胁实际使用的椭圆曲线密码。安全研究者 tptacek 说，大家都在认真对待这篇论文，但还没有人确定这是否就是「那个攻击」；按发布版本所写，攻击的界为 L[1/2, c=√12]，这使攻击对真实曲线不可行，但他认为对这个常数是牢固下界的信心很低，对 j 不变量为 0 的曲线（如 secp256k1），界似乎是 c=√6。也有人指出，论文本身写明两个时间界都不预示实际的交叉点，并提到这篇论文虽未经人工审阅，却被作者以前的博士导师、前 IACR 编委 Yu Yu 转发。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tptacek",
+       "stance": "尚不确定",
+       "zh": "大家都在认真对待这篇论文。还没有人能确定这是否就是「那个攻击」。按文中所写，这个攻击的界是 L[1/2, c=sqrt(12)]。……按发布仓库中所写的界 c=sqrt(12)，这个攻击对真实曲线是不可行的",
+       "en": "Everyone is taking this paper seriously. Nobody yet knows for sure whether this is The Attack.",
+       "hn": "https://news.ycombinator.com/item?id=50915894",
+       "id": 50915894,
+       "replies": 18
+      },
+      {
+       "user": "dhx",
+       "stance": "银河算法？",
+       "zh": "Kaiyi Zhang 的这篇论文虽然声明未经人工审阅，但已被 Yu Yu（作者以前的博士导师）转发，他是前 IACR 编委。这或许能为这篇看起来有些来路不明的 AI 生成论文增添一些可信度。论文中写着「两个时间界都不预示实际的交叉点」，这表明它是一个银河算法吗？",
+       "en": "The paper states within \"Neither time bound predicts a practical crossover\" which indicates a galactic algorithm?",
+       "hn": "https://news.ycombinator.com/item?id=50915327",
+       "id": 50915327,
+       "replies": 26
+      },
+      {
+       "user": "mushroomcarbon",
+       "stance": "尽快转向",
+       "zh": "唉，这更说明应该尽快转向 MLKem（或类似方案，如果你有理由不信任 NSA 的话）。虽然这篇论文带来的前沿目前仍处于银河算法阶段，但过去把攻击从银河级推进到可行往往需要数年或数十年，以现在的 AI 水平，可能只需要几个月。",
+       "en": "While the 'frontier' here from this paper is still in the galactic algorithm stage, what used to be years or decades of work to bring attacks from galactic to viable is probably going to be months with the level of AI now.",
+       "hn": "https://news.ycombinator.com/item?id=50916137",
+       "id": 50916137,
+       "replies": 1
+      }
+     ],
+     "kicker": "密码学 · 数学"
+    },
+    {
+     "id": 50924467,
+     "title": "MIT 的 Sutherland 核查 Alpöge–匿名–Claude 源码中 41 条之外的定理",
+     "title_en": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+     "hn": "https://news.ycombinator.com/item?id=50924467",
+     "points": 122,
+     "comments": 75,
+     "summary": [
+      "MIT 的 Andrew Sutherland 发布了一个页面，标题为「Alpöge–Anonymous–Claude Lean 证明的核查：更多定理」，页面注明核查借助 Claude Code 运行，最后更新于 2026 年 12 月 16 日 15:38 UTC，所有检查均已完成。",
+      "页面说，源码证明了一些不在已发表的 41 条陈述之内的定理，仓库 README 列出其中 62 条；这些定理并未被作者作为成果宣布。页面称，在这 62 条中，有 60 条在仓库的 further/ 目录下配备了与每条已发表陈述相同的材料：一个只依赖 Mathlib 的陈述、一个留待证明的 challenge，以及一个把源码定理与该陈述连接起来的 bridge。另外 2 条是关于 Artin L 函数的两条定理的条件形式。",
+      "页面称，对全部 60 条，陈述都能只针对 Mathlib 编译，bridge 能针对已构建的项目编译，#print axioms 只显示 Lean 的三个标准公理；随后又运行了每条已发表陈述都经过的八项检查，共 480 项检查全部通过。页面还说明，有三条定理的 lake comparator 第一次运行时，其调用的 nanoda 在工作线程中栈溢出，改为单线程后第二次运行通过。页面列出的定理包括：数域 K 上的椭圆曲线至多有 T_4(64^300)·[K:ℚ]^1080 个挠点，以及源码在项目 15 的 Main.lean 中证明的 AbcConjecture。",
+      "评论区有人问，为什么这类「核查页面」总被分享和点赞，认为目前没人真的相信大型 AI 实验室公布的 Lean 证明是错的或利用了内核漏洞；有人说，纯数学证明中出现如此巨大的数字并不罕见，即使在 AI 浪潮之前也是如此；也有人表示，Gemini Neon 前一天就预测了其中几条。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jbirnick",
+       "stance": "核查必要吗",
+       "zh": "为什么这些「核查页面」总是被分享和点赞？到了现在，还有谁相信大型 AI 实验室宣布的 Lean 证明真的是错的，或者利用了内核漏洞吗？",
+       "en": "Why are these \"verification pages\" being shared/upvoted all the time?",
+       "hn": "https://news.ycombinator.com/item?id=50926739",
+       "id": 50926739,
+       "replies": 3
+      },
+      {
+       "user": "djoldman",
+       "stance": "巨大常数",
+       "zh": "今天才知道，纯数学证明中出现如此巨大的数字并不罕见，即使在 AI 浪潮之前也是如此。顺便说一句：T_4(64^300) = 2 ^ 2 ^ 2 ^ 2 ^ 2 ^ 1800",
+       "en": "TIL that it's not rare to see such gigantic numbers in pure math proofs, even prior to the AI deluge.",
+       "hn": "https://news.ycombinator.com/item?id=50925876",
+       "id": 50925876,
+       "replies": 1
+      },
+      {
+       "user": "gavinray",
+       "stance": "模型预测",
+       "zh": "值得一提的是，Neon（xhigh）昨天就预测了其中几条。",
+       "en": "For what it's worth, Neon (xhigh) predicted several of these yesterday.",
+       "hn": "https://news.ycombinator.com/item?id=50927447",
+       "id": 50927447,
+       "replies": 0
+      }
+     ],
+     "kicker": "数学 · 形式化验证"
+    },
+    {
+     "id": 50912733,
+     "title": "经济学研究：医院关闭平均降低患者死亡率，因为患者转向更好的医院",
+     "title_en": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+     "hn": "https://news.ycombinator.com/item?id=50912733",
+     "points": 213,
+     "comments": 129,
+     "summary": [
+      "《美国经济评论》刊出 Chandra、Dalton 和 Staiger 的论文《验证医院质量指标与医院关闭的因果效应》。HN 标题概括为：医院关闭通过把患者转移到更好的医院，降低了患者死亡率。",
+      "论文摘要说，研究利用医院关闭会把大量患者重新分配到质量不同的医院这一现象，评估常用医院质量指标的有效性。研究使用了 20 多年的 Medicare 理赔数据，涉及 3000 多万名因五种常见诊断入院的患者。",
+      "摘要的结论是：医院质量指标高估了医院对死亡率和再入院率的因果影响，幅度不到 10%，但高估医院对住院费用和住院时长的影响接近 40%。平均而言，医院关闭通过把患者转移到质量更高的医院降低了患者死亡率，但这一效应差异很大。",
+      "评论区不少人质疑结论的适用范围。有人指出，「效应差异很大」这句话承载了很多内容：关闭一家乡村医院、患者要多开四个小时车去看病，与关闭一座有四家医院的城市里的一家三流医院，是完全不同的情形；有人问，那些因为医院关闭而无法获得治疗的潜在患者是否被计入统计；也有人担心，医院关闭后，许多重病患者可能留在家中去世，而不是前往远处的医院。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "AnneTrotter",
+       "stance": "城乡差异",
+       "zh": "「但效应差异极大」这句话承载了很多内容。如果关闭一家乡村医院，患者要多花四个小时才能获得治疗，这与关闭一座有四家医院的城市里的一家三流医院，是完全不同的情形。",
+       "en": "If you close a rural hospital, and patients have to travel an extra four hours to get care, that's a very different scenario than closing a third rate hospital in a city with four hospitals.",
+       "hn": "https://news.ycombinator.com/item?id=50913385",
+       "id": 50913385,
+       "replies": 1
+      },
+      {
+       "user": "tyzoid",
+       "stance": "未计入者",
+       "zh": "有多少潜在患者因为关闭而无法获得治疗？如果他们无法成为患者，那么他们就不会被纳入所研究的统计数据，不是吗？",
+       "en": "How many prospective patients were unable to obtain care due to the closures?",
+       "hn": "https://news.ycombinator.com/item?id=50919309",
+       "id": 50919309,
+       "replies": 0
+      },
+      {
+       "user": "clickety_clack",
+       "stance": "在家去世",
+       "zh": "我想知道，医院关闭是否意味着许多病得很重的人现在留在家里去世，而不是前往远处的医院。",
+       "en": "I wonder if the hospital closures mean that many very ill people now stay home and die there, instead of traveling to a hospital that is far away.",
+       "hn": "https://news.ycombinator.com/item?id=50913631",
+       "id": 50913631,
+       "replies": 53
+      }
+     ],
+     "kicker": "健康 · 经济学"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50920167,
+     "title": "美光与苹果扩大合作，开发美国制造的内存",
+     "title_en": "Micron and Apple expand partnership with American-made memory",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "hn": "https://news.ycombinator.com/item?id=50920167",
+     "points": 407,
+     "comments": 187
+    },
+    {
+     "id": 50880194,
+     "title": "数论新成果",
+     "title_en": "New Number Theory Results",
+     "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+     "hn": "https://news.ycombinator.com/item?id=50880194",
+     "points": 138,
+     "comments": 48
+    },
+    {
+     "id": 50913292,
+     "title": "AI 模型能创造性地思考吗？科学家给它们喂了假宇宙来寻找答案",
+     "title_en": "Can AI models think creatively? Scientists fed them fake universes to find out",
+     "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+     "hn": "https://news.ycombinator.com/item?id=50913292",
+     "points": 96,
+     "comments": 134
+    },
+    {
+     "id": 50874149,
+     "title": "为什么动物总是进化成螃蟹？（2023）",
+     "title_en": "Why do animals keep evolving into crabs? (2023)",
+     "url": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
+     "hn": "https://news.ycombinator.com/item?id=50874149",
+     "points": 40,
+     "comments": 55
+    },
+    {
+     "id": 50860679,
+     "title": "想避免被蚊子叮？别喝啤酒，独自睡觉",
+     "title_en": "Want to avoid mosquito bites? Skip the beer and sleep alone",
+     "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+     "hn": "https://news.ycombinator.com/item?id=50860679",
+     "points": 78,
+     "comments": 72
+    },
+    {
+     "id": 50874877,
+     "title": "用玩具无人机给我的客厅建模",
+     "title_en": "Mapping my living room with a toy drone",
+     "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+     "hn": "https://news.ycombinator.com/item?id=50874877",
+     "points": 93,
+     "comments": 15
+    },
+    {
+     "id": 50923155,
+     "title": "SDR32——现代的 RTL-SDR 替代品",
+     "title_en": "SDR32 – A Modern RTL-SDR Alternative",
+     "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+     "hn": "https://news.ycombinator.com/item?id=50923155",
+     "points": 111,
+     "comments": 34
+    },
+    {
+     "id": 50868316,
+     "title": "单指令集计算机（OISC）",
+     "title_en": "A one-instruction set computer (OISC)",
+     "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+     "hn": "https://news.ycombinator.com/item?id=50868316",
+     "points": 54,
+     "comments": 8
+    },
+    {
+     "id": 50910889,
+     "title": "计算模 2 的幂下的逆元",
+     "title_en": "Computing an inverse modulo a power of two",
+     "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+     "hn": "https://news.ycombinator.com/item?id=50910889",
+     "points": 31,
+     "comments": 8
+    },
+    {
+     "id": 50854560,
+     "title": "在黑暗中生长",
+     "title_en": "Grow in the Dark",
+     "url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
+     "hn": "https://news.ycombinator.com/item?id=50854560",
+     "points": 10,
+     "comments": 2
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1653,
+    "comments": 888,
+    "top_points": {
+     "id": 50920167,
+     "title": "美光与苹果扩大合作，开发美国制造的内存",
+     "value": 407,
+     "comments": 187
+    },
+    "top_comments": {
+     "id": 50920167,
+     "title": "美光与苹果扩大合作，开发美国制造的内存",
+     "value": 187
+    },
+    "top_brief": {
+     "id": 50920167,
+     "title": "美光与苹果扩大合作，开发美国制造的内存",
+     "value": 407,
+     "comments": 187
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Culture & Society",
+   "stories": [
+    {
+     "id": 50918608,
+     "title": "FT 报道：卢特尼克在去年美韩峰会前要求获得三星 15% 股份，双方否认",
+     "title_en": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+     "hn": "https://news.ycombinator.com/item?id=50918608",
+     "points": 404,
+     "comments": 401,
+     "summary": [
+      "《金融时报》（FT）报道称，美国商务部长霍华德·卢特尼克在去年美韩峰会前，要求获得三星 15% 的股份。FT 原文有付费墙，本站未能读取；以下内容依据《韩国时报》等媒体对 FT 报道的转述。",
+      "据《韩国时报》转述，FT 援引多位消息人士称，卢特尼克在 2025 年 8 月李在明总统启程前往华盛顿前不久给他打电话，在韩国 3500 亿美元对美投资承诺之外，还要求获得这一股份。报道称，这一要求激怒了李在明，促使他考虑取消行程；特朗普随后斥责了卢特尼克，峰会仍按计划于 8 月 25 日举行。",
+      "《韩国时报》报道，卢特尼克和韩国总统府周三否认了 FT 的报道。韩国总统府称报道毫无根据，并指出 2025 年 8 月路透社报道美国考虑以《芯片与科学法》补贴换取外国芯片企业股份时，韩方就否认过相关说法。卢特尼克在 X 上写道，FT 应立即撤回这篇「毫无根据的文章」并向韩国政府道歉，同时转发了韩国产业通商部长金正官的一段话，后者称报道是「完全荒谬、不可接受的假新闻」。",
+      "评论区有人提醒，不少评论者似乎只读了标题，以为卢特尼克是为自己索要股份，而实际上报道说他是为美国政府索要，并列举美国政府目前持有英特尔、MP Materials 等公司股份作为先例；也有人主张保持怀疑，称这是一个双方多次否认、只有 FT 一个消息来源的旧事，需要更多来源证实；还有人认为，这听起来像是在建立某种「保护费」体系。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "next_xibalba",
+       "stance": "为政府索要",
+       "zh": "许多评论者似乎只读了标题，而这个标题（我猜？）暗示卢特尼克是为他自己谋求三星 15% 的股份……事实上，他是为美国政府要求的。这并非完全没有先例。",
+       "en": "In fact, he demanded it for the U.S. government. This is not entirely unprecedented.",
+       "hn": "https://news.ycombinator.com/item?id=50919389",
+       "id": 50919389,
+       "replies": 22
+      },
+      {
+       "user": "Joeri",
+       "stance": "保持怀疑",
+       "zh": "所以，我对特朗普政府并无好感，但我们能不能都多一点怀疑？……B. 这是一个旧故事，两国都多次否认，FT 是其唯一来源。这并不意味着它不是真的，只是意味着需要更多来源来证实。",
+       "en": "So, I am not sympathetic to the Trump admin, but can we all be a little more skeptical?",
+       "hn": "https://news.ycombinator.com/item?id=50922815",
+       "id": 50922815,
+       "replies": 1
+      },
+      {
+       "user": "cs702",
+       "stance": "保护费",
+       "zh": "这听起来确实像是在试图建立某种保护费体系，但它很可能是合法的，因为索要保护费的是美国政府。",
+       "en": "but it's probably legal, because it's the US government asking for the protection fee.",
+       "hn": "https://news.ycombinator.com/item?id=50919661",
+       "id": 50919661,
+       "replies": 3
+      }
+     ],
+     "kicker": "政治 · 美韩关系"
+    },
+    {
+     "id": 50921788,
+     "title": "Allstate 称过去几周几乎持续遭到 AI 工具攻击",
+     "title_en": "Allstate has been attacked almost continuously by AI tools",
+     "url": "https://www.allstate.com/serviceupdate",
+     "hn": "https://news.ycombinator.com/item?id=50921788",
+     "points": 400,
+     "comments": 310,
+     "summary": [
+      "保险公司 Allstate 在官网发布一封日期为 2026 年 12 月 15 日、致客户的信，署名董事长、总裁兼首席执行官 Tom Wilson。信中说，过去几周，Allstate 几乎持续遭到旨在侵入或瘫痪技术系统的人工智能工具攻击。",
+      "信中称，公司积极防御了这些 AI 驱动的网络攻击，并加强了网络防御，但为此需要对部分操作系统进行滚动停机，其中一些系统支持客户服务。Allstate 说，已启用运营备用方案处理理赔和客户服务，以尽量减少对客户的影响；并撤销了滞纳金、恢复了已过期的保单，使客户不会遭受经济损失或失去保障，即使这些情况与运营中断无关。",
+      "信中还说，作为一家领先的金融机构，Allstate 将倡导对人工智能进行适当监管，并称网络攻击如今每天都在发生，影响着从医疗到投资再到失业救济金等生活的许多方面。常见问题部分称，如果确定客户的敏感信息被访问，公司将提供个性化支持，并预计网络安全威胁在可预见的未来会增加。",
+      "评论区有人称赞 Allstate 比其他公司更诚实透明，认为所有大公司都面临同样的情况；也有人指出，几十年来每台有公网 IP 的电脑几乎一直在遭受机器人和病毒攻击，持续遭受攻击本身并不新鲜；还有人预测，AI 将摧毁开放的互联网。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cmiles8",
+       "stance": "值得肯定",
+       "zh": "所有大公司都看到了同样的情况。Allstate 只是比其他公司更诚实、更透明。这一点值得肯定。",
+       "en": "All major companies are seeing the same thing. Allstate is just being more honest and transparent than others.",
+       "hn": "https://news.ycombinator.com/item?id=50922338",
+       "id": 50922338,
+       "replies": 68
+      },
+      {
+       "user": "jubilanti",
+       "stance": "并不新鲜",
+       "zh": "但是几十年来，每台有公网 IP 的电脑不都几乎一直在遭受机器人和病毒的攻击吗？？？因为现在是 AI，所以才成了头条？所有地方一直都在持续遭受攻击",
+       "en": "But for decades every computer with a public IP has been getting attacked almost continuously by bots and viruses???",
+       "hn": "https://news.ycombinator.com/item?id=50924464",
+       "id": 50924464,
+       "replies": 10
+      },
+      {
+       "user": "tonic_note",
+       "stance": "开放互联网",
+       "zh": "AI 会摧毁开放的互联网，不是吗？这将是一场类似切尔诺贝利的灾难的自然结果，这场灾难会让数百万人瞬间失去积蓄。",
+       "en": "AI is going to destroy the open internet, isn't it?",
+       "hn": "https://news.ycombinator.com/item?id=50923823",
+       "id": 50923823,
+       "replies": 10
+      }
+     ],
+     "kicker": "安全 · 企业"
+    },
+    {
+     "id": 50914441,
+     "title": "Krebs：AI 攻击工具正在向技术债发出「追加保证金通知」",
+     "title_en": "AI attack tools are making margin calls on tech debt",
+     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+     "hn": "https://news.ycombinator.com/item?id=50914441",
+     "points": 500,
+     "comments": 288,
+     "summary": [
+      "安全记者 Brian Krebs 在 KrebsOnSecurity 撰文说，易于使用的 AI 网络攻击平台近来大量涌现，最近几周在美国企业和政府中引发了一连串数据泄露和技术故障。安全专家警告，这些平台让入侵更流程化、更快速，而犯罪分子取得大量成功，靠的不是利用新颖的「零日」漏洞，而是迅速找出各机构埋藏的信息安全「隐患」。",
+      "文章说，FBI 最近与多家安全公司一起警告，来自 ARTEX 的自动化攻击激增。ARTEX 是 2026 年 7 月在 GitHub 上首次发布的 AI 自主渗透测试工具，开发者在 10 月媒体报道其被用于越来越多的入侵后下线了代码，但那时它已被纳入或「复刻」成几十个开源仿制版本。文章解释，这类平台会迅速找出并串联多个低级别的配置错误、漏洞和暴露的凭据，以获取目标的管理控制权。",
+      "文章借用「技术债」一词解释这些平台为何如此成功：许多机构长期依赖攻击者人手不足、难以利用所有漏洞这一事实，而 AI 改变了这一点。文章提到，安全公司 Infrawatch 描述，12 月 11 日，一名使用 ARTEX 的讲中文的威胁行为者在不到 13 小时内，利用微软 24 小时前刚修补的漏洞，在 81 台美国政府服务器上植入了可用的后门 webshell。Hunt Intelligence 的 CEO 称，ARTEX 的目标中约有 5% 到 10% 被攻破。",
+      "评论区有人认为，很难看到一个既能应对这些 AI 工具大幅扩大攻击面、又能保持互联网开放互联的长期解决方案；有人指出文章中一个要点：攻击已经自动化，并能根据上一次的反馈思考下一个漏洞，而应对仍然基本靠人工；也有人问，为什么没有看到 ARTEX 的对应物，即自动化防御工具。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "achristenson",
+       "stance": "只能收缩暴露",
+       "zh": "很难看到一个长期解决方案，既能应对这些 AI 工具大幅扩大攻击面，又能保持互联网的开放和互联。五年后，减少互联网暴露是否是保持安全的唯一途径？",
+       "en": "It’s hard to see a long-term solution to these AI tools dramatically expanding the surface area for attacks while keeping the internet open and connected.",
+       "hn": "https://news.ycombinator.com/item?id=50915926",
+       "id": 50915926,
+       "replies": 100
+      },
+      {
+       "user": "ashu1461",
+       "stance": "防守仍靠人工",
+       "zh": "文章突出了一个很好的观点：AI 攻击工具或 AI 攻击者拥有自动化的工具，能根据上一个漏洞的反馈思考下一个漏洞，而针对这些工具的应对仍然基本是人工的，这造成了很多混乱。",
+       "en": "the responses to those tools are still pretty much manual which is causing a lot of chaos.",
+       "hn": "https://news.ycombinator.com/item?id=50915088",
+       "id": 50915088,
+       "replies": 12
+      },
+      {
+       "user": "damowangcy",
+       "stance": "防御工具何在",
+       "zh": "我知道攻击比防御容易（不过这取决于你问谁），但为什么我们没有看到自动化防御工具，也就是 ARTEX 的对应物？我的猜测是，大多数网络安全前沿模型都是闭源的",
+       "en": "why aren't we seeing automated defense tools, the counterpart of ARTEX?",
+       "hn": "https://news.ycombinator.com/item?id=50915426",
+       "id": 50915426,
+       "replies": 40
+      }
+     ],
+     "kicker": "安全 · AI 攻击"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50927814,
+     "title": "我不想看你那该死的 Claude 输出",
+     "title_en": "I don't want your goddamn Claude output",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50927814",
+     "points": 219,
+     "comments": 63
+    },
+    {
+     "id": 50922488,
+     "title": "Ask HN：为什么人们对 AI 吞没人类如此兴高采烈？",
+     "title_en": "Ask HN: Why is there such glee for AI subsuming humanity?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=50922488",
+     "points": 134,
+     "comments": 213
+    },
+    {
+     "id": 50916849,
+     "title": "报告称朝鲜是 2026 年全球 83% 加密货币盗窃案的幕后黑手",
+     "title_en": "North Korea behind 83% of global crypto theft in 2026, report says",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+     "hn": "https://news.ycombinator.com/item?id=50916849",
+     "points": 326,
+     "comments": 214
+    },
+    {
+     "id": 50924605,
+     "title": "密苏里州州长因不断升级的网络威胁宣布进入紧急状态",
+     "title_en": "Missouri governor declares state of emergency over escalating cyber threats",
+     "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+     "hn": "https://news.ycombinator.com/item?id=50924605",
+     "points": 123,
+     "comments": 70
+    },
+    {
+     "id": 50914597,
+     "title": "麦肯齐·斯科特向 Feeding America 捐赠 10 亿美元",
+     "title_en": "MacKenzie Scott donates $1B to Feeding America",
+     "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+     "hn": "https://news.ycombinator.com/item?id=50914597",
+     "points": 131,
+     "comments": 90
+    },
+    {
+     "id": 50923141,
+     "title": "多伦多批准为期一年的数据中心暂停令",
+     "title_en": "Toronto approves one-year data centre moratorium",
+     "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+     "hn": "https://news.ycombinator.com/item?id=50923141",
+     "points": 86,
+     "comments": 107
+    },
+    {
+     "id": 50917218,
+     "title": "售价 9990 欧元的菲亚特电动车",
+     "title_en": "Fiat EV for €9990",
+     "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+     "hn": "https://news.ycombinator.com/item?id=50917218",
+     "points": 118,
+     "comments": 221
+    },
+    {
+     "id": 50924121,
+     "title": "网友（xkcd）",
+     "title_en": "Internet Friends",
+     "url": "https://xkcd.com/3338/",
+     "hn": "https://news.ycombinator.com/item?id=50924121",
+     "points": 227,
+     "comments": 40
+    },
+    {
+     "id": 50897442,
+     "title": "风雨无阻：成为一名邮递员",
+     "title_en": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+     "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+     "hn": "https://news.ycombinator.com/item?id=50897442",
+     "points": 117,
+     "comments": 29
+    },
+    {
+     "id": 50923785,
+     "title": "你不会再在 LinkedIn 上找到我了",
+     "title_en": "You won't find me on LinkedIn anymore",
+     "url": "https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore",
+     "hn": "https://news.ycombinator.com/item?id=50923785",
+     "points": 60,
+     "comments": 58
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2845,
+    "comments": 2104,
+    "top_points": {
+     "id": 50914441,
+     "title": "Krebs：AI 攻击工具正在向技术债发出「追加保证金通知」",
+     "value": 500,
+     "comments": 288
+    },
+    "top_comments": {
+     "id": 50918608,
+     "title": "FT 报道：卢特尼克在去年美韩峰会前要求获得三星 15% 股份，双方否认",
+     "value": 401
+    },
+    "top_brief": {
+     "id": 50916849,
+     "title": "报告称朝鲜是 2026 年全球 83% 加密货币盗窃案的幕后黑手",
+     "value": 326,
+     "comments": 214
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "lacker",
+  "id": 50924296,
+  "hn": "https://news.ycombinator.com/item?id=50924296",
+  "story_id": 50922488,
+  "story": "Ask HN：为什么人们对 AI 吞没人类如此兴高采烈？",
+  "zh": "现在这整个世界都成为可能，因为我能接触到动画师、JavaScript 专家、射电天文学家、数学家、硬件高手、3D 建模师、地图专家，所有这些。",
+  "en": "because I have access to an animator, a javascript expert, a radio astronomer, a mathematician, a hardware guy, a 3d modeler, a mapping expert, all of these things."
+ },
+ "stats": {
+  "snapshot": "2026-12-17T08:10:45+08:00",
+  "front_page_count": 90,
+  "with_numbers": 87,
+  "flagged_or_dupe": 3,
+  "top_points": {
+   "id": 50924202,
+   "title": "Anna's Archive 宣布停止运营：服务器遭执法行动封锁",
+   "value": 2090,
+   "comments": 474
+  },
+  "top_comments": {
+   "id": 50915069,
+   "title": "中学老师的办法：自己先把手机放进「手机旅馆」",
+   "value": 493
+  },
+  "second_comments": {
+   "id": 50924202,
+   "title": "Anna's Archive 宣布停止运营：服务器遭执法行动封锁",
+   "value": 474
+  },
+  "over_500": 8,
+  "over_300": 15,
+  "over_100": 47,
+  "show_hn": 5,
+  "total_points": 17161,
+  "total_comments": 7758,
+  "hottest_ratio": {
+   "id": 50917218,
+   "title": "售价 9990 欧元的菲亚特电动车",
+   "value": 1.87,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
