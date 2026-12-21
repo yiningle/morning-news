@@ -1,0 +1,1125 @@
+{
+  "date": "2026-12-20",
+  "published_at": "2026-12-21T08:18:00+08:00",
+  "source": "https://news.ycombinator.com/front?day=2026-12-20",
+  "schema_version": 2,
+  "lead": {
+    "id": 50976255,
+    "kicker": "头条 · 开源反制",
+    "title": "开发者发起屏蔽 Anthropic 网站流量项目，登顶 HN 后仓库突然清空",
+    "title_en": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "hn": "https://news.ycombinator.com/item?id=50976255",
+    "points": 1361,
+    "comments": 579,
+    "summary": [
+      "在 Anthropic 扩大模型安全护栏并封锁预训练研究引发社区余波之际，GitHub 仓库 `LEXUGE/robotic` 凭借“从你的网站屏蔽已知 Anthropic 来源网段”的倡议冲上 HN 榜首，全天斩获 1361 点赞与 579 评论。",
+      "不过在该项目登上首页之后，仓库 README 被作者替换成了孤零零的“Removed”，原内容已不可见。评论区迅速转向更广泛的反爬虫实战与商业权衡：有人推荐用 GPL 开源工具或隐藏死链配合 fail2ban 拦截所有不守规矩的 AI 抓取器，也有站长提醒，若靠网站做生意，主动把 AI 拒之门外反而可能失去曝光。"
+    ],
+    "comment_quotes": [
+      {
+        "user": "catab",
+        "stance": "替代方案",
+        "zh": "作者推荐自研的 GPL 工具 AI-drop，认为与其单挑某一家，不如直接屏蔽所有不守规矩的爬虫。",
+        "en": "Or use AI-drop (GPL) and block all misbehaving crawlers.",
+        "hn": "https://news.ycombinator.com/item?id=50976340",
+        "id": 50976340,
+        "replies": 164
+      },
+      {
+        "user": "shepherdjerred",
+        "stance": "现场疑问",
+        "zh": "非常好奇这个仓库为什么在刚登上 HN 首页之后就被撤掉了。",
+        "en": "I'm very curious why the repo was removed after getting to the front page",
+        "hn": "https://news.ycombinator.com/item?id=50981383",
+        "id": 50981383,
+        "replies": 3
+      },
+      {
+        "user": "aosaigh",
+        "stance": "商业视角",
+        "zh": "难道 HN 上没人自己做生意吗？只要你在经营业务，根本承受不起被 AI 彻底忽略的代价。",
+        "en": "Does nobody on HN run their own business? If you're a business you can't afford to be ignored by AI",
+        "hn": "https://news.ycombinator.com/item?id=50976736",
+        "id": 50976736,
+        "replies": 32
+      }
+    ]
+  },
+  "side": [
+    {
+      "id": 50978627,
+      "kicker": "要闻 · 行业评论",
+      "title": "George Hotz 撰文《一切都太晚了》：讽刺 Anthropic 制造恐慌，称轻资产软件与知识产权时代已终结",
+      "title_en": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "hn": "https://news.ycombinator.com/item?id=50978627",
+      "points": 674,
+      "comments": 650,
+      "summary": [
+        "知名黑客 George Hotz 发文嘲讽 Anthropic 最新一轮“末日宣传”，指出若真心只想限制模型，大可悄悄加严分类器并在被投诉时道歉，如今高调宣称“公开扩散知识太危险、但内部模型不受限”，本质上是借引发公愤来推高估值——当年被热炒的 Mythos 如今早已被开源模型反超。",
+        "他进一步断言，AI 已经让软件工程、会计乃至音视频制作的边际成本趋近于零（他把会计师做好的报税表喂给 ChatGPT，当场揪出 5 处严重错误），过去 40 年美国经济最青睐的“轻资产、重知识产权”模式已彻底过时，而 Anthropic 自己恰恰就是这种模式的代表。"
+      ],
+      "comment_quotes": [
+        {
+          "user": "rbehrends",
+          "stance": "质疑可靠性",
+          "zh": "问题不在于模型能做什么，而在于它能可靠地做到什么程度。可靠性边界依然谈不上乐观。",
+          "en": "The problem with this argument is that for many practical purposes, it does not matter so much what models can do, but what they can do reliably. That reliability frontier still doesn't look all that great.",
+          "hn": "https://news.ycombinator.com/item?id=50978934",
+          "id": 50978934,
+          "replies": 121
+        },
+        {
+          "user": "pensatoio",
+          "stance": "反驳前提",
+          "zh": "这个前提忽略了一点：高水平工程师自己也会借助 AI，把专业经验放大到新的量级。",
+          "en": "I fundamentally disagree with this premise, because it assumes you aren’t also leveraging the technology, using your expertise, to reach another multiple above and beyond",
+          "hn": "https://news.ycombinator.com/item?id=50979060",
+          "id": 50979060,
+          "replies": 29
+        }
+      ]
+    },
+    {
+      "id": 50975635,
+      "kicker": "要闻 · 网络隐私",
+      "title": "Cloudflare 拦截防指纹追踪用户，普通 Firefox 隐私模式配 uBlock 也遭全面封锁",
+      "title_en": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "hn": "https://news.ycombinator.com/item?id=50975635",
+      "points": 655,
+      "comments": 330,
+      "summary": [
+        "一篇发布在 Lemmy 的截图帖引爆 655 点赞与 330 评论，直指 Cloudflare 正在拦截试图避免浏览器指纹追踪的访问者。",
+        "评论区大量用户现身证实，哪怕只是用默认设置的 Firefox 隐私模式搭配 uBlock，或 Firefox 加 VPN 访问 Kagi 等站点，如今都会频繁撞上 Cloudflare 拦截页甚至被彻底挡在门外；也有人指出在 Tor 浏览器默认配置下反倒畅通无阻，问题往往出在非默认隐私配置让自己显得更加反常。"
+      ],
+      "comment_quotes": [
+        {
+          "user": "rdmuser",
+          "stance": "亲身遭遇",
+          "zh": "我只是用标准版 Firefox 开隐私模式再装个 uBlock，没做任何奇怪调整，现在就直接被 Cloudflare 完全拦住了。",
+          "en": "I'm using standard firefox and have private browsing mode enabled and ublock installed and that's enough to get me completely blocked by cloudflare atm. No unusual tweaks etc.",
+          "hn": "https://news.ycombinator.com/item?id=50977513",
+          "id": 50977513,
+          "replies": 22
+        },
+        {
+          "user": "privacyishuman",
+          "stance": "不同观察",
+          "zh": "我用 Tor 浏览器访问 Cloudflare 很多年都没出过问题，真正触发拦截的往往是反而更显眼的非默认配置。",
+          "en": "I have no problem with Cloudflare in Tor Browser and I haven't for years.",
+          "hn": "https://news.ycombinator.com/item?id=50980212",
+          "id": 50980212,
+          "replies": 1
+        }
+      ]
+    },
+    {
+      "id": 50974454,
+      "kicker": "要闻 · 前端基建",
+      "title": "TypeScript 7.1 悄悄引入 Content Mapper API：编译器原生支持直接导入 `.sql`、`.toml` 等文件并做类型检查",
+      "title_en": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "hn": "https://news.ycombinator.com/item?id=50974454",
+      "points": 532,
+      "comments": 137,
+      "summary": [
+        "Zod 作者 Colin McDonnell 撰文解读 TypeScript 7.1 即将带来的隐藏大招 Content Mappers——这是直接内建在 TypeScript 编译器里的官方插件系统，无需再靠 LSP 魔改或外挂黑魔法，开发者工具就能把外部文件格式无缝接入原生类型检查。",
+        "演示代码展示了在纯 TypeScript 项目里直接 `import` `.sql` 查询文件和 `.toml` 配置文件，悬停即可获得精确的参数与返回值类型推导。评论区既有开发者畅想这将让大量笨重 ORM 退出历史舞台，也有人感慨自己看到新工具的第一反应已变成“也许我的 AI 会用上它”。"
+      ],
+      "comment_quotes": [
+        {
+          "user": "wg0",
+          "stance": "看好生态",
+          "zh": "有了 SQL mapper 之后，很多 ORM 根本不再需要，剩下的 ORM 自身也会大幅简化。",
+          "en": "With the SQL mapper, much of the ORMs aren't needed. Plus it'll also greatly simplify ORM themselves too.",
+          "hn": "https://news.ycombinator.com/item?id=50981554",
+          "id": 50981554,
+          "replies": 4
+        },
+        {
+          "user": "a1371",
+          "stance": "时代情绪",
+          "zh": "以前看到这种新特性我会很兴奋，现在第一反应却是“也许我的 AI 会用上它”。",
+          "en": "I used to be excited about these sort of things but seeing this my first thought was \"maybe my AI will use it\".",
+          "hn": "https://news.ycombinator.com/item?id=50975152",
+          "id": 50975152,
+          "replies": 55
+        }
+      ]
+    },
+    {
+      "id": 50972208,
+      "kicker": "要闻 · 数学前沿",
+      "title": "OpenAI 发布超 800 页论文预印本，宣称证明有理数域椭圆曲线的 BSD 秩猜想",
+      "title_en": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "hn": "https://news.ycombinator.com/item?id=50972208",
+      "points": 376,
+      "comments": 278,
+      "summary": [
+        "alphaXiv 收录了来自 OpenAI GitHub 仓库的最新预印本《On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q》，摘要宣称已证明对任意有理数域上的椭圆曲线，其有理点群的秩等于 L 函数在 1 处的零点阶数——这正是克雷数学研究所百万美元千禧年大奖难题中由 Andrew Wiles 撰写的官方核心命题。",
+        "评论区迅速分为技术核查派与 AI 讨论派：有读者指出该论文长达 800 多页，且解决的是原始秩等式而非包含首项系数的强版本 BSD 猜想；也有人呼吁社区先别急着刷 AI 情绪，真正懂数论的学者来聊聊证明本身靠不靠谱。"
+      ],
+      "comment_quotes": [
+        {
+          "user": "rowanb",
+          "stance": "论文规模",
+          "zh": "OpenAI GitHub 上的预印本 PDF 竟然超过了 800 页。",
+          "en": "It's over 800 pages long(!)",
+          "hn": "https://news.ycombinator.com/item?id=50972372",
+          "id": 50972372,
+          "replies": 6
+        },
+        {
+          "user": "QuesnayJr",
+          "stance": "概念澄清",
+          "zh": "严格来说这还不是完整版 BSD 猜想，而是原始的秩等式版本；完整版还会给出泰勒展开首项系数的精确公式。",
+          "en": "For what it's worth, this is not the full version of BSD, just Birch and Swinnerton-Dyer's original conjecture that the rank of an elliptic curve is equal to the order of the zero at L(E, 1).",
+          "hn": "https://news.ycombinator.com/item?id=50974431",
+          "id": 50974431,
+          "replies": 2
+        }
+      ]
+    },
+    {
+      "id": 50977627,
+      "kicker": "要闻 · 年终热议",
+      "title": "Ask HN：你对 2027 年有哪些预测？斩获 796 评论登顶今日最热讨论",
+      "title_en": "Ask HN: What are your predictions for 2027?",
+      "url": null,
+      "hn": "https://news.ycombinator.com/item?id=50977627",
+      "points": 342,
+      "comments": 796,
+      "summary": [
+        "年底将至，一则向社区征集 2027 年预测的 Ask HN 帖子虽然点赞 342，但评论数飙升至 796 条，以 2.33 的评论/点赞比高居当日热议榜首。",
+        "高赞回答几乎都被 AI 冲击与互联网碎片化占据：有人预测大厂软件工程师岗位继续收缩、大批同事被调去给模型做训练数据；有人判断互联网正沿着国界加速隔离并强推实名绑定；也有人乐观预言 2027 年现有数学公开难题将被 AI 横扫，甚至 P vs NP 迎来突破。"
+      ],
+      "comment_quotes": [
+        {
+          "user": "burger_moon",
+          "stance": "职场观察",
+          "zh": "大厂里不少做软件工程的亲友已经被重新分配到模型训练组，不再做真实产品或服务了。",
+          "en": "I see most of my SDE friends and family who work at big tech cos being reassigned into the model training groups. They no longer work on any real products or services.",
+          "hn": "https://news.ycombinator.com/item?id=50981564",
+          "id": 50981564,
+          "replies": 87
+        },
+        {
+          "user": "a_f",
+          "stance": "网络趋势",
+          "zh": "互联网正沿着国界走向隔离，各国政府与执政党都在加大力度防范围外影响与宣传。",
+          "en": "The internet continues to creep towards a path of isolation based on national borders. More effort is taken by government and ruling parties to avoid external foreign influence and propaganda.",
+          "hn": "https://news.ycombinator.com/item?id=50979500",
+          "id": 50979500,
+          "replies": 104
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "en": "Artificial Intelligence",
+      "page": 2,
+      "stories": [
+        {
+          "id": 50972693,
+          "kicker": "AI · 讽刺彩蛋",
+          "title": "恶搞站点 Claudn't 走红：一个拒绝回答你任何请求的聊天机器人",
+          "title_en": "Claudnt: A chatbot that refuses every request",
+          "url": "https://www.daniellitt.com/research-preview/",
+          "hn": "https://news.ycombinator.com/item?id=50972693",
+          "points": 382,
+          "comments": 72,
+          "summary": [
+            "借着 Anthropic 安全护栏频繁误杀的风波，开发者 Daniel Litt 做了一个高度仿照 Claude 界面的恶搞网站 Claudn't，首页醒目标语写着“今天我该如何不帮你？”，底部还贴心标注“Claudn't 可能会犯错，帮到你就是其中之一”。",
+            "网站内置了 Fable 4.No、Opus 4.No、Sonnet 4.No 和 Haiku 4.No 等“拒答专用模型”，其中 Haiku 4.No 的卖点是“用十七音节俳句拒绝你”。评论区玩得不亦乐乎，有人故意让它“拒绝我的请求”测试悖论，还有人发现 Haiku 真的老老实实用俳句把写诗请求给拒了。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "amingilani",
+              "stance": "逻辑悖论",
+              "zh": "我让它拒绝我的请求，结果它照做了——那它到底算不算拒绝了我？",
+              "en": "I asked to it refuse my request and it obliged. So did it really refuse?",
+              "hn": "https://news.ycombinator.com/item?id=50973483",
+              "id": 50973483,
+              "replies": 4
+            },
+            {
+              "user": "thih9",
+              "stance": "彩蛋实测",
+              "zh": "Haiku 模型居然真的会写俳句来拒绝你，哪怕你点的是首页推荐的“写首诗”提示词。",
+              "en": "Haiku produces actual haikus!",
+              "hn": "https://news.ycombinator.com/item?id=50975374",
+              "id": 50975374,
+              "replies": 1
+            }
+          ]
+        },
+        {
+          "id": 50980867,
+          "kicker": "AI · 安全漏洞",
+          "title": "研究者发现 Google Gemini 实时推送漏洞：无需登录即可订阅全网用户的聊天标题流",
+          "title_en": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "hn": "https://news.ycombinator.com/item?id=50980867",
+          "points": 344,
+          "comments": 105,
+          "summary": [
+            "安全研究者 Paul Koeck 披露，在测试 `gemini.google.com` 时发现其底层实时推送服务 Punctual 存在严重权限配置失误：浏览器订阅任务更新时，虽然请求路径里带上了当前用户 ID，但对应事件对象的属主却被设成了 `is_public`。",
+            "他只需去掉路径里的个人账号过滤条件，甚至在完全退出登录、不带任何 Cookie 和 OAuth 令牌的情况下，通过 4 个 HTTP 请求就能打开公开订阅流，实时接收正在运行的他人 Gemini 聊天 ID 与对话标题。评论区则对长达 70 天的修复周期以及 31337 美元的漏洞赏金展开热议。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "modelwarden",
+              "stance": "质疑响应",
+              "zh": "整整 70 天才修好？这简直太离谱了。",
+              "en": "70 days? 70 days to be fixed? thats INSANE.",
+              "hn": "https://news.ycombinator.com/item?id=50983200",
+              "id": 50983200,
+              "replies": 0
+            },
+            {
+              "user": "Shank",
+              "stance": "吐槽赏金",
+              "zh": "我知道 31337 美元是个极客梗数字，但对这种差点酿成公关灾难的严重漏洞来说，赏金也太没跟上通胀了。",
+              "en": "I mean this seems relatively low for a very consequential issue that could have been a PR nightmare",
+              "hn": "https://news.ycombinator.com/item?id=50980927",
+              "id": 50980927,
+              "replies": 50
+            }
+          ]
+        },
+        {
+          "id": 50952276,
+          "kicker": "AI · 模型架构",
+          "title": "Sebastian Raschka 拆解 Mistral 5 架构：422B Flash 与 95B Nano 博采众长",
+          "title_en": "Mistral 5 Architecture Notes",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "hn": "https://news.ycombinator.com/item?id=50952276",
+          "points": 311,
+          "comments": 41,
+          "summary": [
+            "就在 DeepSeek-V4.1-Flash 发布三天后，Mistral 推出了 Mistral 5 系列两款新模型：总参数 422B、每 token 激活约 24B 的 Mistral 5 Flash，以及总参数 95B、激活约 7B 的 Mistral 5 Nano。",
+            "Sebastian Raschka 绘制了完整架构图并解释为何模型卡标注 92 个子层却只有 52 个解码块（36 块带 MoE、4 块带稠密 FFN、12 块跳过 FFN）。评论区盛赞 Mistral 融合了 DeepSeek 稀疏注意力、Qwen3-Next 的 Gated DeltaNet 与 Nemotron 的 Latent MoE，认为这正是开源共享技术路线的最佳证明；也有人指出其早期层存在大量近零神经元的问题。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "abixb",
+              "stance": "开源价值",
+              "zh": "同时吸收 DeepSeek、Qwen3-Next 与 Nemotron 的设计，这三句话完美说明了为何开源技术与经验如此重要。",
+              "en": "These three sentences capture why open sourcing techniques and learnings is so important.",
+              "hn": "https://news.ycombinator.com/item?id=50982827",
+              "id": 50982827,
+              "replies": 0
+            },
+            {
+              "user": "gdevenyi",
+              "stance": "实测发现",
+              "zh": "两款 Mistral 模型的早期层都存在大量接近零的神经元，我审计了多个模型，似乎是 Nemotron 路线特有的现象。",
+              "en": "Both these mistral models have a problem with their early layers having lots of neurons which are nearly zero.",
+              "hn": "https://news.ycombinator.com/item?id=50981312",
+              "id": 50981312,
+              "replies": 12
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "id": 50981562,
+          "title": "Iskierka：专为合成数据生成打造的开源编程语言",
+          "title_en": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka",
+          "hn": "https://news.ycombinator.com/item?id=50981562",
+          "points": 43,
+          "comments": 3
+        },
+        {
+          "id": 50977135,
+          "title": "Ask HN：AI 的未来究竟会走向何方？",
+          "title_en": "Ask HN: Future of AI?",
+          "url": null,
+          "hn": "https://news.ycombinator.com/item?id=50977135",
+          "points": 154,
+          "comments": 318
+        },
+        {
+          "id": 50972351,
+          "title": "OpenAI 在 GitHub 公开有理数域椭圆曲线 BSD 秩猜想证明预印本",
+          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "hn": "https://news.ycombinator.com/item?id=50972351",
+          "points": 86,
+          "comments": 1
+        },
+        {
+          "id": 50979732,
+          "title": "当人类消失后，大语言模型在持续自对话中会做什么",
+          "title_en": "What models do when humanity disappears",
+          "url": "https://octopus-os.si/experiments/silent-earth/",
+          "hn": "https://news.ycombinator.com/item?id=50979732",
+          "points": 75,
+          "comments": 45
+        },
+        {
+          "id": 50979555,
+          "title": "开发者呼吁：请考虑将 Rattle 项目设为私有仓库",
+          "title_en": "Please consider making Rattle private",
+          "url": "https://github.com/anthropics/rattle/issues/1307",
+          "hn": "https://news.ycombinator.com/item?id=50979555",
+          "points": 65,
+          "comments": 13
+        },
+        {
+          "id": 50976694,
+          "title": "一文讲清 RLHF 与“人在回路”究竟意味着什么",
+          "title_en": "What RLHF and human in the loop mean",
+          "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+          "hn": "https://news.ycombinator.com/item?id=50976694",
+          "points": 35,
+          "comments": 8
+        },
+        {
+          "id": 50973966,
+          "title": "开发者发帖控诉：Claude 破坏了最新一版 Strata 的发布",
+          "title_en": "Claude Sabotaged Latest Strata Release",
+          "url": "https://twitter.com/coldniko/status/2134318279757865235",
+          "hn": "https://news.ycombinator.com/item?id=50973966",
+          "points": 35,
+          "comments": 13
+        },
+        {
+          "id": 50980473,
+          "title": "英国《金融时报》：随着前景遭质疑，OpenAI 面临贷款方更严苛条款",
+          "title_en": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+          "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+          "hn": "https://news.ycombinator.com/item?id=50980473",
+          "points": 34,
+          "comments": 6
+        },
+        {
+          "id": 50977005,
+          "title": "社区热议：Anthropic 最近到底怎么了？",
+          "title_en": "Is Anthropic OK?",
+          "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+          "hn": "https://news.ycombinator.com/item?id=50977005",
+          "points": 33,
+          "comments": 7
+        }
+      ],
+      "stats": {
+        "items": 12,
+        "points": 1597,
+        "comments": 632,
+        "top_points": {
+          "id": 50972693,
+          "title": "恶搞站点 Claudn't 走红：一个拒绝回答你任何请求的聊天机器人",
+          "value": 382,
+          "comments": 72
+        },
+        "top_comments": {
+          "id": 50977135,
+          "title": "Ask HN：AI 的未来究竟会走向何方？",
+          "value": 318
+        },
+        "top_brief": {
+          "id": 50977135,
+          "title": "Ask HN：AI 的未来究竟会走向何方？",
+          "value": 154
+        }
+      }
+    },
+    {
+      "name": "开发",
+      "en": "Engineering & Tools",
+      "page": 3,
+      "stories": [
+        {
+          "id": 50975131,
+          "kicker": "开发 · 交互实验",
+          "title": "Show HN：Canvas Browser——专为“顺藤摸瓜”深度浏览设计的无限画布浏览器",
+          "title_en": "Show HN: A web browser for going down rabbit holes",
+          "url": null,
+          "hn": "https://news.ycombinator.com/item?id=50975131",
+          "points": 399,
+          "comments": 180,
+          "summary": [
+            "独立开发者 John 分享了耗时数月打造的实验性浏览器 Canvas Browser（canvasbrowser.io）：它抛弃了传统平面标签页，把所有网页平铺在一张无限画布上，按住 Option 点击链接时新页面会在原页面身旁展开，方便自由拖拽、缩放全局，或按空格键快速切换专注模式。",
+            "评论区对这一脑洞颇感兴趣，但不少重度用户指出树状标签页插件（如 Firefox 的 Tree Style Tab）已经能兼顾日常浏览与分支探索；也有人提醒，人往往是在不知不觉中才钻进“兔子洞”的，若日常浏览太笨重，很难在出发前就刻意切到专用浏览器。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "quietbritishjim",
+              "stance": "实用对比",
+              "zh": "方向略有不同，但 Tree Style Tabs 已经足够满足顺藤摸瓜的需求，同时还不影响日常浏览，我再也回不去平铺标签页了。",
+              "en": "A slightly different direction but I find Tree Style Tabs works well enough for this need as well as supporting regular browsing. I can't imagine going back to a regular flat tabs list.",
+              "hn": "https://news.ycombinator.com/item?id=50976561",
+              "id": 50976561,
+              "replies": 10
+            },
+            {
+              "user": "mosselman",
+              "stance": "场景反思",
+              "zh": "你通常是在已经钻进兔子洞之后才意识到自己进去了，而不是事先决定要钻进去。",
+              "en": "The thing I wonder about is that you usually don’t realise you are going down the rabbit hole until you already are. Rather than something you choose to do.",
+              "hn": "https://news.ycombinator.com/item?id=50977917",
+              "id": 50977917,
+              "replies": 0
+            }
+          ]
+        },
+        {
+          "id": 50979897,
+          "kicker": "开发 · 存储系统",
+          "title": "DeepSeek 开源高性能分布式文件系统 3FS 再登首页：面向 AI 训练与推理，基于 SSD 与 RDMA",
+          "title_en": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "hn": "https://news.ycombinator.com/item?id=50979897",
+          "points": 236,
+          "comments": 50,
+          "summary": [
+            "DeepSeek 开源的 Fire-Flyer File System（3FS）再度冲上 HN 热门：该系统专为 AI 训练和推理工作负载打造，结合数千块现代 SSD 吞吐与数百个存储节点的 RDMA 网络带宽，采用分离式架构与 CRAQ 链式复制保证强一致性，并提供基于 FoundationDB 的无状态元数据服务与标准文件接口。",
+            "评论区有老读者提醒该项目早在两年前就发布过，只是不明白为何官方清理了提交历史；也有存储工程师追问其吞吐相较底层硬件理论极限的表现，并指出高性能分布式文件系统真正难的往往不是写出来，而是后续复杂昂贵的运维。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "qianli_cs",
+              "stance": "背景补充",
+              "zh": "这项目两年前就发布过，以前 HN 也讨论过，不太清楚他们为什么清空了提交记录。",
+              "en": "It was published 2 years ago. See the previous discussion: https://news.ycombinator.com/item?id=43200572 Not sure why they cleared up the commit history.",
+              "hn": "https://news.ycombinator.com/item?id=50980293",
+              "id": 50980293,
+              "replies": 4
+            },
+            {
+              "user": "londons_explore",
+              "stance": "性能追问",
+              "zh": "真正的关键在于它相比底层存储理论总吞吐能跑到多少？粗看下来似乎偏低。",
+              "en": "The real question is how fast is this Vs the theoretical total underlying storage throughput? Eyeballing it, it looks pretty low.",
+              "hn": "https://news.ycombinator.com/item?id=50980556",
+              "id": 50980556,
+              "replies": 5
+            }
+          ]
+        },
+        {
+          "id": 50972864,
+          "kicker": "开发 · 硬件黑客",
+          "title": "Show HN：用 5 美元 ESP32-S3 软调 Wi-Fi 射频做 DECT 无绳电话基站，无需专用芯片",
+          "title_en": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "url": "https://github.com/gianklug/esp-dect",
+          "hn": "https://news.ycombinator.com/item?id=50972864",
+          "points": 148,
+          "comments": 49,
+          "summary": [
+            "开源项目 ESP-DECT 演示了如何把一块 5 美元的 ESP32-S3 芯片上的 Wi-Fi 射频当成软件定义无线电来驱动并重新调谐到 DECT 频段，让普通 GAP 无绳电话手柄直接注册并拨打真实通话，再通过电脑桥接至回声测试、网络电台、Home Assistant 或 SIP 账号。",
+            "作者在 README 里坦承大部分代码和文档由 Claude Code 与 OpenAI Codex 在人工指导下完成，并特别警示该实验未获型号核准且发射在许可频段。评论区既肯定 DECT 生态在欧洲智能家居中依然活跃，也严正提醒切勿随意在许可频段发射信号以免造成干扰和法律责任。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "jeroenhd",
+              "stance": "生态现状",
+              "zh": "DECT 在电话领域没那么火了，但协议远未消亡，比如 Fritz!Box 路由器背后就有一整套 DECT 智能家居生态。",
+              "en": "DECT may not be so popular for phones anynore now that mobile phones exist (though plenty of people do still use it because they always have), but that doesn't mean the protocol is fully dead.",
+              "hn": "https://news.ycombinator.com/item?id=50974768",
+              "id": 50974768,
+              "replies": 9
+            },
+            {
+              "user": "kphorn",
+              "stance": "合规提醒",
+              "zh": "ESP32 项目很酷，但提醒大家别在许可频段做发射实验，可能引发意想不到的干扰和法律责任。",
+              "en": "I’d also caution people not to experiment with transmitting on licensed bands as it causes non-linear unintended consequences with both interference and liability.",
+              "hn": "https://news.ycombinator.com/item?id=50977415",
+              "id": 50977415,
+              "replies": 1
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "id": 50939404,
+          "title": "Show HN：面向无人机与机器人的微型激光雷达+SLAM 一体相机",
+          "title_en": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+          "url": "https://mightycamera.com/pro",
+          "hn": "https://news.ycombinator.com/item?id=50939404",
+          "points": 201,
+          "comments": 62
+        },
+        {
+          "id": 50950997,
+          "title": "Show HN：Supergif——诞生 38 年后重新思考 GIF 图像压缩算法",
+          "title_en": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+          "url": "https://github.com/jordanful/supergif",
+          "hn": "https://news.ycombinator.com/item?id=50950997",
+          "points": 163,
+          "comments": 39
+        },
+        {
+          "id": 50929628,
+          "title": "重构整理的 Simula 1986 语言标准文档现已公开发布",
+          "title_en": "The reconstructed Simula 1986 standard is now available",
+          "url": null,
+          "hn": "https://news.ycombinator.com/item?id=50929628",
+          "points": 161,
+          "comments": 21
+        },
+        {
+          "id": 50979750,
+          "title": "深挖一个潜伏了 17 年之久的 macOS 经典系统 Bug",
+          "title_en": "A 17 year old macOS bug",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "hn": "https://news.ycombinator.com/item?id=50979750",
+          "points": 128,
+          "comments": 16
+        },
+        {
+          "id": 50973175,
+          "title": "Chips and Cheese 深度剖析 AMD Venice SoC 芯片互联架构",
+          "title_en": "AMD's Venice SoC: Navigating the Data Canals",
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+          "hn": "https://news.ycombinator.com/item?id=50973175",
+          "points": 100,
+          "comments": 34
+        },
+        {
+          "id": 50979538,
+          "title": "Luxir：集全文、向量、分面检索与分析于一体的开源搜索引擎",
+          "title_en": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "url": "https://luxir.org/",
+          "hn": "https://news.ycombinator.com/item?id=50979538",
+          "points": 100,
+          "comments": 17
+        },
+        {
+          "id": 50960527,
+          "title": "下一代蓝牙标准将原生支持无线视频流传输",
+          "title_en": "The next version of Bluetooth will stream video",
+          "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+          "hn": "https://news.ycombinator.com/item?id=50960527",
+          "points": 87,
+          "comments": 69
+        },
+        {
+          "id": 50955262,
+          "title": "实战复盘：副本让我的向量检索 P99 延迟减半，分片却没有",
+          "title_en": "Replicas halved p99 for my vector search; shards didn't",
+          "url": "https://philipychen.com/writing/replicate-vs-shard/",
+          "hn": "https://news.ycombinator.com/item?id=50955262",
+          "points": 48,
+          "comments": 10
+        },
+        {
+          "id": 50971585,
+          "title": "漏洞挖掘笔记：在 Zoom 自研视频编解码器中发现零日远程代码执行",
+          "title_en": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/#exploitation",
+          "hn": "https://news.ycombinator.com/item?id=50971585",
+          "points": 42,
+          "comments": 3
+        }
+      ],
+      "stats": {
+        "items": 12,
+        "points": 1813,
+        "comments": 550,
+        "top_points": {
+          "id": 50975131,
+          "title": "Show HN：Canvas Browser——专为“顺藤摸瓜”深度浏览设计的无限画布浏览器",
+          "value": 399,
+          "comments": 180
+        },
+        "top_comments": {
+          "id": 50975131,
+          "title": "Show HN：Canvas Browser——专为“顺藤摸瓜”深度浏览设计的无限画布浏览器",
+          "value": 180
+        },
+        "top_brief": {
+          "id": 50939404,
+          "title": "Show HN：面向无人机与机器人的微型激光雷达+SLAM 一体相机",
+          "value": 201
+        }
+      }
+    },
+    {
+      "name": "科学",
+      "en": "Science & Health",
+      "page": 4,
+      "stories": [
+        {
+          "id": 50918178,
+          "kicker": "科学 · 神经认知",
+          "title": "《海峡时报》推出交互式“ADHD 模拟器”，还原注意缺陷多动障碍者的内心日常",
+          "title_en": "ADHD Simulator",
+          "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+          "hn": "https://news.ycombinator.com/item?id=50918178",
+          "points": 365,
+          "comments": 232,
+          "summary": [
+            "新加坡《海峡时报》由患有 ADHD 的记者与团队共同打造了一款交互式网页体验，试图向外界直观呈现神经发育障碍患者的真实感受。文章开宗明义指出，ADHD 的名字极具误导性——它并非“缺乏注意力”，而是难以有意识地把注意力导向或移离特定任务、思绪与冲动。",
+            "该帖引发 232 条真情实感的讨论：多位确诊者共鸣称，ADHD 往往表现为遇到感兴趣的事能高度沉浸、面对“应该做的事”却如隐形般反复横跳；也有家属分享了“本人觉得夸大、旁观伴侣却觉得极其精准”的微妙视角差异。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "xianshou",
+              "stance": "病友共鸣",
+              "zh": "还有一种 ADHD 是遇到感兴趣的事极度专注，不感兴趣的则像在视野里自动隐身，结果在副业项目上连肝几小时，却对正事反复打转。",
+              "en": "There's also a version of ADHD where you're intensely focused on the thing at hand if it's interesting, or find it memetically invisible and self-erasing if not.",
+              "hn": "https://news.ycombinator.com/item?id=50970759",
+              "id": 50970759,
+              "replies": 75
+            },
+            {
+              "user": "lobelut",
+              "stance": "家属视角",
+              "zh": "我把网站给患有 ADHD 的妻子看，她说太夸张了；但在我看来，这简直精准还原了她们母女俩的日常。",
+              "en": "I showed the website to my wife, and she said it was quite exaggerated. Personally, though, I thought it described them perfectly, based on what I observe in their everyday lives.",
+              "hn": "https://news.ycombinator.com/item?id=50978674",
+              "id": 50978674,
+              "replies": 0
+            }
+          ]
+        },
+        {
+          "id": 50975457,
+          "kicker": "科学 · 食品安全",
+          "title": "美联社调查：美国政府近二十年前就检出牛奶与牛肉含污泥来源 PFAS，却长期淡化风险",
+          "title_en": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+          "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+          "hn": "https://news.ycombinator.com/item?id=50975457",
+          "points": 328,
+          "comments": 184,
+          "summary": [
+            "美联社深度报道揭露，美国联邦政府自 1990 年代起以环保回收为名鼓励农场与牧场施用城市污水污泥作为肥料，却将无色无味的“永久化学品”PFAS 引入食物链。早在近 20 年前，联邦研究人员就发现食用受污染牧草的肉牛与牛奶检出 PFAS，但负责守护肉类安全的官员将检测数据捂在公众视线之外，并持续淡化风险。",
+            "评论区先是有读者纠正 HN 搬运标题把原文“from sewage sludge”改成逗号造成的歧义，随即更多人把矛头指向制度结构性缺陷——当同一个监管部门既要监督农业安全又要扶持农业产业时，压下坏消息几乎成了必然。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "RobGR",
+              "stance": "纠偏标题",
+              "zh": "HN 标题把原文里的“from”改成了逗号，容易让人误以为污泥直接掺进了食品，原意是“来自污水污泥的永久化学品”。",
+              "en": "The title here on HN implies that sewage sludge was mixed with food products, by replacing the word \"from\" with a comma from the linked article",
+              "hn": "https://news.ycombinator.com/item?id=50977979",
+              "id": 50977979,
+              "replies": 21
+            },
+            {
+              "user": "chrisweekly",
+              "stance": "制度反思",
+              "zh": "官员担心公众反应会伤害自己既负责监管又负责扶持的农业——这正是此类失灵的核心结构性缺陷。",
+              "en": "This is the heart of the systemic / structural flaw that leads to these undesirable outcomes.",
+              "hn": "https://news.ycombinator.com/item?id=50978571",
+              "id": 50978571,
+              "replies": 3
+            }
+          ]
+        },
+        {
+          "id": 50978800,
+          "kicker": "科学 · 营养试验",
+          "title": "堪萨斯大学临床试验：老年人每日食用蓝莓干可提升认知相关脑区血流量",
+          "title_en": "Eating blueberries increases blood flow to brain regions linked to cognition",
+          "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+          "hn": "https://news.ycombinator.com/item?id=50978800",
+          "points": 201,
+          "comments": 69,
+          "summary": [
+            "堪萨斯大学医学中心营养学与神经影像团队公布了一项最新临床试验结果：每日摄入冻干蓝莓粉的老年人，其大脑中与认知功能密切相关、且易受阿尔茨海默病等神经退行性疾病侵袭的区域血流量出现提升。",
+            "不过 HN 评论区一如既往地拉满了方法论审视：有读者细看论文成分表，发现每 100 克蓝莓粉含 22.2 克膳食纤维，而安慰剂粉仅有 1.14 克，质疑改善是否单纯来自高纤维；也有人指出样本仅 60 人完成干预，且存在多重比较问题，目前只能归类为“仍需进一步研究”。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "odyssey7",
+              "stance": "挑刺对照",
+              "zh": "安慰剂组的膳食纤维含量远低于实验组：100 克蓝莓粉含 22.2 克纤维，而安慰剂粉只有 1.14 克。",
+              "en": "One thing I’d point out in particular is that the placebo contains far less fiber than the treatment arm.",
+              "hn": "https://news.ycombinator.com/item?id=50980236",
+              "id": 50980236,
+              "replies": 13
+            },
+            {
+              "user": "jellymyjelly",
+              "stance": "方法审视",
+              "zh": "我会把这项研究归入“尚需更多验证”：63 名随机受试者里 60 人完成干预，统计结果偏脆弱且存在多重比较问题。",
+              "en": "I’d file this under further study required. It’s a reasonably well-designed clinical trial with a statistically fragile finding, several apparent reporting errors, and a legitimate multiple-comparisons problem.",
+              "hn": "https://news.ycombinator.com/item?id=50980601",
+              "id": 50980601,
+              "replies": 1
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "id": 50965179,
+          "title": "机械美学：仅用 9 个电磁铁与精密时序翻转 450 个物理像素点 [视频]",
+          "title_en": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+          "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+          "hn": "https://news.ycombinator.com/item?id=50965179",
+          "points": 115,
+          "comments": 15
+        },
+        {
+          "id": 50935846,
+          "title": "Load Choker：让货物捆绑更快更安全的澳大利亚巧思发明",
+          "title_en": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+          "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+          "hn": "https://news.ycombinator.com/item?id=50935846",
+          "points": 111,
+          "comments": 33
+        },
+        {
+          "id": 50950128,
+          "title": "大钟乳石管风琴：把整座天然溶洞敲成世界最大乐器",
+          "title_en": "Great Stalacpipe Organ",
+          "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+          "hn": "https://news.ycombinator.com/item?id=50950128",
+          "points": 101,
+          "comments": 23
+        },
+        {
+          "id": 50977830,
+          "title": "经典论文重温：自由能原理能否成为大脑的统一理论？（2010）[PDF]",
+          "title_en": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+          "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+          "hn": "https://news.ycombinator.com/item?id=50977830",
+          "points": 79,
+          "comments": 48
+        },
+        {
+          "id": 50958100,
+          "title": "千年维京古剑上的拼写错误揭示：当年海盗圈也流行名牌山寨货",
+          "title_en": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+          "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+          "hn": "https://news.ycombinator.com/item?id=50958100",
+          "points": 61,
+          "comments": 34
+        },
+        {
+          "id": 50976636,
+          "title": "《纽约时报》深挖：基因公司宣称复活已灭绝恐狼，真相究竟如何",
+          "title_en": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+          "hn": "https://news.ycombinator.com/item?id=50976636",
+          "points": 32,
+          "comments": 2
+        },
+        {
+          "id": 50938455,
+          "title": "航空工程专题解析：飞机结冰难题背后的物理与防冰设计",
+          "title_en": "The Icing Problem",
+          "url": "https://icinganalysis.github.io/the-icing-problem.html",
+          "hn": "https://news.ycombinator.com/item?id=50938455",
+          "points": 29,
+          "comments": 3
+        },
+        {
+          "id": 50951409,
+          "title": "宇宙射线究竟会对太空中的相机传感器造成怎样的永久损伤",
+          "title_en": "What Cosmic Ray Damage Does to Cameras in Space",
+          "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+          "hn": "https://news.ycombinator.com/item?id=50951409",
+          "points": 23,
+          "comments": 8
+        },
+        {
+          "id": 50977977,
+          "title": "纽约州长否决阳台光伏与“监控动态定价”两项法案",
+          "title_en": "NY Gov. vetoes balcony solar and surveillance pricing bills",
+          "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+          "hn": "https://news.ycombinator.com/item?id=50977977",
+          "points": 22,
+          "comments": 1
+        }
+      ],
+      "stats": {
+        "items": 12,
+        "points": 1467,
+        "comments": 652,
+        "top_points": {
+          "id": 50918178,
+          "title": "《海峡时报》推出交互式“ADHD 模拟器”，还原注意缺陷多动障碍者的内心日常",
+          "value": 365,
+          "comments": 232
+        },
+        "top_comments": {
+          "id": 50918178,
+          "title": "《海峡时报》推出交互式“ADHD 模拟器”，还原注意缺陷多动障碍者的内心日常",
+          "value": 232
+        },
+        "top_brief": {
+          "id": 50965179,
+          "title": "机械美学：仅用 9 个电磁铁与精密时序翻转 450 个物理像素点 [视频]",
+          "value": 115
+        }
+      }
+    },
+    {
+      "name": "文化",
+      "en": "Culture & Web",
+      "page": 5,
+      "stories": [
+        {
+          "id": 50945257,
+          "kicker": "文化 · 学习思考",
+          "title": "《我们仍然需要记忆》：在 ChatGPT 随时解答一切的时代，为什么死记硬背并未过时",
+          "title_en": "We Still Need to Memorise",
+          "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+          "hn": "https://news.ycombinator.com/item?id=50945257",
+          "points": 298,
+          "comments": 109,
+          "summary": [
+            "博主 DCaulfield 撰文反驳“信息触手可及、AI 随时解释一切，所以人类不再需要记忆”的流行观点。文章从认知心理学切入，指出工作记忆必须与长期记忆高频互动——如果脑中没有足够牢固的知识底盘，每次思考都得停下来外部检索，根本无法完成复杂推理与创造。",
+            "评论区对此展开跨时代对话：有人笑称这和当年苏格拉底反对把文字写下来如出一辙，不必硬套 ChatGPT 的框架；也有不少人分享了用 Anki 每日间隔重复背诵笔记、甚至刻意记人名当“人生外挂”的实用心得。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "glimshe",
+              "stance": "历史回响",
+              "zh": "锻炼记忆力确实重要，但我不喜欢硬套 ChatGPT 的叙事——当年苏格拉底出于一模一样的理由，还曾警告别把想法写下来呢。",
+              "en": "While exercising memory is indeed important, I don't like the ChatGPT framing. This is a modern repetition of a really old idea about the dangers of technology: Socrates warned against writing your ideas down for the exactly same reason!",
+              "hn": "https://news.ycombinator.com/item?id=50975832",
+              "id": 50975832,
+              "replies": 40
+            },
+            {
+              "user": "piloto_ciego",
+              "stance": "实战心得",
+              "zh": "我把所有笔记都放进 Anki 每天复习，凡是不常用但希望随口就能调出来的知识全存进去，不这么做简直太傻了。",
+              "en": "I put all of my notes in Anki and practice it every day. It seems dumb not to.",
+              "hn": "https://news.ycombinator.com/item?id=50982049",
+              "id": 50982049,
+              "replies": 0
+            }
+          ]
+        },
+        {
+          "id": 50937697,
+          "kicker": "文化 · 复古游戏",
+          "title": "2026 年的 Commodore 64 全新策略大作《Rome: Rise and Fall》发布，支持实机与实体版",
+          "title_en": "Rome: Rise and Fall – A new C64 strategy game",
+          "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+          "hn": "https://news.ycombinator.com/item?id=50937697",
+          "points": 180,
+          "comments": 61,
+          "summary": [
+            "独立团队 WindigoProductions 在 itch.io 上发布了一款专为 1980 年代经典 8 位主机 Commodore 64 开发的策略游戏《Rome: Rise and Fall》。玩家将从台伯河畔的小城起步，统筹行省经济、招募十二类兵种、打造舰队并征战地中海，兼容 PAL/NTSC 制式，既可在 C64 真机运行，也能通过 Vice 模拟器游玩。",
+            "评论区对这股复古开发热潮赞不绝口：有人惊叹 2026 年还能看到完全没用生成式 AI、甚至推出了实体版的精良 C64 新作，也有老玩家认出它致敬了 1990 年的经典《Centurion: Defender of Rome》，并顺带吐槽全程强制手柄操作在 Mac 模拟器上不太友好。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "no-name-here",
+              "stance": "复古惊喜",
+              "zh": "第一，2026 年发布、画面还这么好看的 C64 游戏居然没用生成式 AI？第二，它竟然还有实体版？！",
+              "en": "1. No gen AI was used on a good-looking C64 game released in 2026!? 2. It has a physical release too!?",
+              "hn": "https://news.ycombinator.com/item?id=50977155",
+              "id": 50977155,
+              "replies": 20
+            },
+            {
+              "user": "beala",
+              "stance": "社区感叹",
+              "zh": "真有意思！我以前完全不知道给这些老古董平台开发新游戏的社区如今依然如此活跃。",
+              "en": "Well that's fun! I had no idea there was such a thriving community around creating new games for these old platforms.",
+              "hn": "https://news.ycombinator.com/item?id=50977473",
+              "id": 50977473,
+              "replies": 20
+            }
+          ]
+        },
+        {
+          "id": 50975289,
+          "kicker": "文化 · 开放网络",
+          "title": "Google 证实搜索结果翻过第三页须强制登录，称此举系打击自动化抓取与滥用",
+          "title_en": "Google confirms sign-in requirement for extensive search results",
+          "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+          "hn": "https://news.ycombinator.com/item?id=50975289",
+          "points": 126,
+          "comments": 75,
+          "summary": [
+            "Android Authority 报道，Google 发言人正式确认已实施搜索新规：未登录用户在查看超过前三页搜索结果时，将被强制要求登录 Google 账号。官方解释此举旨在打击包括自动化爬虫抓取在内的垃圾信息与滥用行为，并称绝大多数用户在第一页就能找到答案、不受影响。",
+            "评论区对开放网络不断筑起“登录墙”普遍感到沮丧：不少用户痛惜 AI 爬虫带来了太多负外部性，让人怀念以前“舒舒服服的互联网”；也有人直言早在一年前 Google 封禁纯 HTML/无 JS 浏览器时就已彻底转向 DuckDuckGo 等替代品。"
+          ],
+          "comment_quotes": [
+            {
+              "user": "bla3",
+              "stance": "怀念旧网",
+              "zh": "一切都在滑向强制登录，打开网页动辄还得等几秒人机验证，实在令人难过——AI 时代之前的互联网舒服多了。",
+              "en": "It's sad that everything is moving to sign-in, and that many pages have a challenge that takes seconds before the page loads.",
+              "hn": "https://news.ycombinator.com/item?id=50976501",
+              "id": 50976501,
+              "replies": 1
+            },
+            {
+              "user": "duchenne",
+              "stance": "转投替代",
+              "zh": "DuckDuckGo 很好用，我用了好几年，过去五年里偶尔切回 Google 搜没找到的东西，结果也从来没好到哪去。",
+              "en": "DuckDuckGo is awesome. I've been using it for years, and over the last five, whenever I couldn't find what I wanted there and switched to Google, the results were never any better.",
+              "hn": "https://news.ycombinator.com/item?id=50977447",
+              "id": 50977447,
+              "replies": 4
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "id": 50975293,
+          "title": "第 40 届混沌通信大会（40C3）完整日程表正式公布",
+          "title_en": "40C3 – Schedule Calendar",
+          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+          "hn": "https://news.ycombinator.com/item?id=50975293",
+          "points": 214,
+          "comments": 38
+        },
+        {
+          "id": 50977377,
+          "title": "Show HN：整理 51 项常见订阅的直达退订链接与退款争议话术开源清单",
+          "title_en": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+          "url": "https://github.com/hitxueliang/cancel-without-pain",
+          "hn": "https://news.ycombinator.com/item?id=50977377",
+          "points": 137,
+          "comments": 13
+        },
+        {
+          "id": 50935372,
+          "title": "《这个点子太酷了我非试不可》：一段充满手作温度的个人折腾记",
+          "title_en": "The idea was so cool I just had to try it",
+          "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+          "hn": "https://news.ycombinator.com/item?id=50935372",
+          "points": 132,
+          "comments": 27
+        },
+        {
+          "id": 50979301,
+          "title": "独立开发者 Rozz Games 宣布退出游戏业：不满他人用 ChatGPT 克隆其作品",
+          "title_en": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+          "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+          "hn": "https://news.ycombinator.com/item?id=50979301",
+          "points": 80,
+          "comments": 89
+        },
+        {
+          "id": 50934922,
+          "title": "维基百科漫游：公元前 1274 年的卡叠什战役与人类最早和平条约",
+          "title_en": "Battle of Kadesh",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "hn": "https://news.ycombinator.com/item?id=50934922",
+          "points": 75,
+          "comments": 104
+        },
+        {
+          "id": 50974465,
+          "title": "深度探讨：在 AI 疯狂抓取的时代，公共数字档案馆还能继续保持开放吗？",
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+          "hn": "https://news.ycombinator.com/item?id=50974465",
+          "points": 66,
+          "comments": 27
+        },
+        {
+          "id": 50979374,
+          "title": "经典复刻《Lode Runner 2099》更新：现已支持在线对战与合作模式",
+          "title_en": "Lode Runner 2099 (now with online vs/coop play)",
+          "url": "https://loderunner2099.techpique.com",
+          "hn": "https://news.ycombinator.com/item?id=50979374",
+          "points": 58,
+          "comments": 20
+        },
+        {
+          "id": 50940676,
+          "title": "Kent Beck 随笔：如果“AI 神灯精灵”能帮我们重新体会代码之美会怎样？",
+          "title_en": "What if the genie helped us experience beauty in code?",
+          "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+          "hn": "https://news.ycombinator.com/item?id=50940676",
+          "points": 57,
+          "comments": 17
+        },
+        {
+          "id": 50945998,
+          "title": "《Science》探讨艺术真伪与归属：这真是毕加索的作品吗？它属于你吗？",
+          "title_en": "Was It Picasso's Work? Is It Yours?",
+          "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+          "hn": "https://news.ycombinator.com/item?id=50945998",
+          "points": 51,
+          "comments": 25
+        }
+      ],
+      "stats": {
+        "items": 12,
+        "points": 1474,
+        "comments": 605,
+        "top_points": {
+          "id": 50945257,
+          "title": "《我们仍然需要记忆》：在 ChatGPT 随时解答一切的时代，为什么死记硬背并未过时",
+          "value": 298,
+          "comments": 109
+        },
+        "top_comments": {
+          "id": 50945257,
+          "title": "《我们仍然需要记忆》：在 ChatGPT 随时解答一切的时代，为什么死记硬背并未过时",
+          "value": 109
+        },
+        "top_brief": {
+          "id": 50975293,
+          "title": "第 40 届混沌通信大会（40C3）完整日程表正式公布",
+          "value": 214
+        }
+      }
+    }
+  ],
+  "stats": {
+    "snapshot": "2026-12-21T08:14:53+08:00",
+    "front_page_count": 90,
+    "with_numbers": 89,
+    "flagged_or_dupe": 1,
+    "top_points": {
+      "id": 50976255,
+      "title": "开发者发起屏蔽 Anthropic 网站流量项目，登顶 HN 后仓库突然清空",
+      "value": 1361,
+      "comments": 579,
+      "hn": "https://news.ycombinator.com/item?id=50976255"
+    },
+    "top_comments": {
+      "id": 50977627,
+      "title": "Ask HN：你对 2027 年有哪些预测？斩获 796 评论登顶今日最热讨论",
+      "value": 796,
+      "comments": 796,
+      "hn": "https://news.ycombinator.com/item?id=50977627"
+    },
+    "second_comments": {
+      "id": 50978627,
+      "title": "George Hotz 撰文《一切都太晚了》：讽刺 Anthropic 制造恐慌，称轻资产软件与知识产权时代已终结",
+      "value": 650,
+      "comments": 650,
+      "hn": "https://news.ycombinator.com/item?id=50978627"
+    },
+    "over_500": 4,
+    "over_300": 12,
+    "over_100": 31,
+    "show_hn": 6,
+    "total_points": 10999,
+    "total_comments": 5390,
+    "hottest_ratio": {
+      "id": 50977627,
+      "title": "Ask HN：你对 2027 年有哪些预测？斩获 796 评论登顶今日最热讨论",
+      "value": 2.33,
+      "comments": 796,
+      "hn": "https://news.ycombinator.com/item?id=50977627",
+      "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+    }
+  },
+  "quote_of_day": {
+    "user": "oytis",
+    "id": 50979344,
+    "hn": "https://news.ycombinator.com/item?id=50979344",
+    "story_id": 50978627,
+    "story": "George Hotz 撰文《一切都太晚了》：讽刺 Anthropic 制造恐慌，称轻资产软件与知识产权时代已终结",
+    "zh": "我对轻资产公司没什么特别感情，但作为一个“轻资产个人”，眼看着自己技能的价值趋近于零，确实糟透了。",
+    "en": "I don't have strong feelings about asset-light companies, but being an asset-light person seeing the value of your skills going to zero very much sucks"
+  }
+}
