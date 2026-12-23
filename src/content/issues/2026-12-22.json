@@ -1,0 +1,1182 @@
+{
+ "date": "2026-12-22",
+ "published_at": "2026-12-23T08:25:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-22",
+ "schema_version": 2,
+ "lead": {
+  "id": 51002442,
+  "title": "没有“防御权限”，Claude 拒绝帮我完成自家网站的 XSS 安全审计",
+  "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "hn": "https://news.ycombinator.com/item?id=51002442",
+  "points": 1672,
+  "comments": 508,
+  "summary": [
+   "独立开发者 Ian 在 Comentr 论坛发帖吐槽：他在对自己网站做安全审计时，Claude 拒绝完成 XSS 漏洞排查，要求他先申请 Anthropic 的“防御权限”（Defense Access）。",
+   "Ian 解释说，他平时采用测试驱动（TDD）方式排查漏洞——让模型先写代码复现 bug、再修复、再重跑测试验证，因为大模型经常口头坚称某处有漏洞却无法用测试证明。这种“先证明漏洞”的流程似乎触发了 Claude 的安全拦截。",
+   "查看申请表后他发现，条款预设申请者是“替客户做安全审计的团队”，而他只是维护个人网站的独立开发者；最后他还是硬着头皮提交了申请，按要求做了人脸扫描并上传身份证件，才拿到权限通过。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "gnfargbl",
+    "stance": "两难",
+    "zh": "Anthropic 意识到防御和进攻是一体两面，不可能只赋能一方而不赋能另一方。他们试图通过把所有网络安全任务设为“默认拒绝”、再逐案给防御者开白名单来应对这种两用现实。",
+    "en": "Anthropic has realised that defence and offense are two sides of the same coin, and there's no effective way to facilitate one activity without also facilitating the other.",
+    "hn": "https://news.ycombinator.com/item?id=51007122",
+    "id": 51007122,
+    "replies": 97
+   },
+   {
+    "user": "landr0id",
+    "stance": "实测",
+    "zh": "我同时加入了 Anthropic 的 CVP 计划和 OpenAI 的 Daybreak。我在做一个 Xbox 360 内核与虚拟化层的重编译项目，拿 Opus 5.5 扫了一遍代码库，结果并没有给出什么实质性成果。",
+    "en": "I'm in Anthropic's CVP program and OpenAI's Daybreak.",
+    "hn": "https://news.ycombinator.com/item?id=51002659",
+    "id": 51002659,
+    "replies": 69
+   },
+   {
+    "user": "Teknoman117",
+    "stance": "误伤",
+    "zh": "这已经越来越荒唐了。我工作的一部分是给定制硬件写驱动程序并做验证，先是 gpt-6-sol，现在连 Opus 也把这类活判定成需要安全权限。",
+    "en": "First gpt-6-sol, but now Opus both consider that task to require security access.",
+    "hn": "https://news.ycombinator.com/item?id=51007016",
+    "id": 51007016,
+    "replies": 10
+   }
+  ],
+  "kicker": "头条 · AI 权限风波",
+  "tag": "高热讨论"
+ },
+ "side": [
+  {
+   "id": 51012156,
+   "title": "星舰被发射塔接住了：人类首次实现轨道级火箭完整回收",
+   "title_en": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "hn": "https://news.ycombinator.com/item?id=51012156",
+   "points": 876,
+   "comments": 485,
+   "summary": [
+    "12 月 22 日，SpaceX 在得州星舰基地完成第 16 次试飞（Flight 16）的双重着陆回收：在前一天成功回收超重型助推器后，星舰上面级飞船在轨完成 22.5 小时任务、部署 24 颗 Starlink V3 卫星，最终精准落入发射塔“筷子”机械臂。",
+    "这是航天史上首次实现轨道级火箭助推器与飞船双双完整回收。SpaceX 首席执行官埃隆·马斯克在 X 上称两级火箭状态良好、都将再次飞行；亲临现场的 NASA 局长 Jared Isaacman 也称赞这是“太空探索跨过的非凡门槛”。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ChuckMcM",
+     "stance": "里程碑",
+     "zh": "再次祝贺工程团队！这一幕壮观极了，是非常重大的里程碑。社交媒体上曾有人问“亲历历史是什么感觉”，我可以告诉你，今天的里程碑与莱特兄弟在基蒂霍克的首次飞行同样载入史册。",
+     "en": "today's milestone was just as historic as the Wright brothers flying at Kittyhawk for the first time.",
+     "hn": "https://news.ycombinator.com/item?id=51013184",
+     "id": 51013184,
+     "replies": 109
+    },
+    {
+     "user": "Diederich",
+     "stance": "成本账",
+     "zh": "一次完整的星舰加助推器发射大约消耗 100 万美元的甲烷和液氧，这次送了大约 60 吨载荷进近地轨道。单算燃料，每公斤入轨成本只要约 17 美元。接下来的问题是：其余发射成本能压到多低？",
+     "en": "ONLY looking at the fuel, that's about $17/kg to LEO.",
+     "hn": "https://news.ycombinator.com/item?id=51013943",
+     "id": 51013943,
+     "replies": 25
+    },
+    {
+     "user": "GMoromisato",
+     "stance": "逆共识",
+     "zh": "星舰项目从最初的 BFR 构想到今天完整回收轨道火箭，不过 9 年左右。它的设计在很多地方违背传统航空航天共识，甚至连 SpaceX 内部工程师都曾怀疑过，但他们一步步做成了。",
+     "en": "The Starship program is only about 9 years old, from the initial designs of the BFR (sanitized to \"Big Falcon Rocket\") to today's complete recovery of an orbital launcher.",
+     "hn": "https://news.ycombinator.com/item?id=51014298",
+     "id": 51014298,
+     "replies": 16
+    }
+   ],
+   "kicker": "要闻 · 航天历史"
+  },
+  {
+   "id": 51000839,
+   "title": "DeepSeek 的低价是否正迫使 Anthropic 推动政府监管",
+   "title_en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "hn": "https://news.ycombinator.com/item?id=51000839",
+   "points": 1182,
+   "comments": 627,
+   "summary": [
+    "开发者在 mutable.cc 撰文对比主流模型推理成本：在能力接近 Claude Sonnet 5.5 的日常编程任务上，DeepSeek v4.1 Flash 1214 通过 OpenCode Go 订阅的单次请求成本比 Claude Pro 低 3.5 倍，而在 ModelRun、Fireworks 等 API 平台上更是便宜 33 到 56 倍。",
+    "作者认为，面对开源权重模型和更便宜的竞争对手，Anthropic 无法靠单纯降价竞争，于是转向游说监管——呼吁对前沿模型实施 60 到 90 天强制等待期、政府叫停训练与发布的权力，并成为唯一拒签“不要封禁开源模型”联名信的前沿 AI 厂商。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "d5lt5",
+     "stance": "垄断",
+     "zh": "原因未必只是价格，而是为了确保 Anthropic 和 OpenAI 在美国市场的双头主导。开源权重模型伤及他们的商业模式，所以他们会不惜一切手段推动立法，让自家模型成为唯一获准使用的选项。",
+     "en": "Having open-weight models hurts their business model, and they will do everything, including bribing (donations), to make sure there are laws",
+     "hn": "https://news.ycombinator.com/item?id=51005706",
+     "id": 51005706,
+     "replies": 83
+    },
+    {
+     "user": "TrackerFF",
+     "stance": "壁垒",
+     "zh": "最容易预料的事就是 AI 巨头去乞求监管和壁垒。既然中国电动车进不来，中国大模型大概率也会遭遇同样的待遇；目标未必是个人用户，而是让企业很难采用和提供这些模型。",
+     "en": "The most predictable thing ever will be that BigAI will beg for regulations and barriers.",
+     "hn": "https://news.ycombinator.com/item?id=51001254",
+     "id": 51001254,
+     "replies": 105
+    },
+    {
+     "user": "YmiYugy",
+     "stance": "反方",
+     "zh": "我不知道 Anthropic 究竟在想什么，但我认为他们其实不必太担心目前的 DeepSeek 抢走饭碗。跑分接近 Sonnet 是一回事，真实编程工作里更关键的是我能不能信任模型、少花人工审查成本。",
+     "en": "DeepSeek may score similar to Sonnet on benchmarks, but coding real-world work rarely consists of solving verifiable tasks.",
+     "hn": "https://news.ycombinator.com/item?id=51012074",
+     "id": 51012074,
+     "replies": 1
+    }
+   ],
+   "kicker": "要闻 · 商业与监管"
+  },
+  {
+   "id": 51008586,
+   "title": "Mistral 成立 Discovery 研究团队：把前沿 AI 交到科学家手里",
+   "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "hn": "https://news.ycombinator.com/item?id=51008586",
+   "points": 1246,
+   "comments": 254,
+   "summary": [
+    "Mistral AI 宣布成立面向科学发现的新团队 Mistral Discovery，效仿贝尔实验室模式，汇聚十余位领域科学家、AI 研究员与工程师，联合 CNRS、INRIA、CERN 等公共研究机构攻关量子物质、分子材料模拟与药物研发等基础科学难题。",
+    "文章直言不讳地批评当下“少数公司把守科学发现工具大门、决定人们能问什么”的局面，强调科学主权必须建立在开放之上。Mistral 称其 Mistral 5 Flash 与 Nano 在物理与数学基准上领先开源权重模型，且体量比 Kimi K3.1 小 7 倍，Nano 甚至可在单台笔记本电脑上运行。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "rnxrx",
+     "stance": "生态位",
+     "zh": "和这里很多人一样，我是 Mistral 的支持者，正在把新发布的 Nano 当作 Qwen 3.8 Flash Next 的替代品来测。我一直觉得 Mistral 占着一个关键生态位：权重相对开放、产品线扎实。",
+     "en": "I've always seen Mistral as being in a pretty crucial niche - open(ish) weights, very solid lineup",
+     "hn": "https://news.ycombinator.com/item?id=51011033",
+     "id": 51011033,
+     "replies": 50
+    },
+    {
+     "user": "hetspookjee",
+     "stance": "小模型",
+     "zh": "我至今没想明白他们是怎么把这么高的智能塞进这么小一个模型里的，实在令人惊叹。Muse 和 Qwen 也很强，但 Mistral Nano 给我的感觉又高了一个档次。",
+     "en": "I still don’t understand how they’ve managed to get so much intelligence in such a, relatively tiny, model.",
+     "hn": "https://news.ycombinator.com/item?id=51009538",
+     "id": 51009538,
+     "replies": 25
+    }
+   ],
+   "kicker": "要闻 · 开放科学"
+  },
+  {
+   "id": 51004044,
+   "title": "Ask HN：我们能不能多一个不含 AI 内容的首页？",
+   "title_en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=51004044",
+   "points": 1242,
+   "comments": 549,
+   "summary": [
+    "面对当天几乎被 Anthropic 与各类 AI 争议刷屏的 Hacker News 首页，有网友发帖发问：能不能在现有首页之外，额外提供一个“无 AI 版”首页？帖子迅速收获超过 1,200 点赞与 500 多条评论。",
+    "讨论区里，HN 管理员 tomhow 给出最接近的现成入口——“二次机会池”（news.ycombinator.com/pool），专门收录那些不追热点但本身有趣的文章；也有老用户回顾历史上加密货币、NFT 刷屏的周期，认为首页本就是当下技术圈情绪的晴雨表，热潮终会自然退去。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "tomhow",
+     "stance": "官方回应",
+     "zh": "最接近这个需求的页面是“二次机会池”列表（news.ycombinator.com/pool），那里收集的都是因为本身足够有趣而被挑出来的帖子，偏向没那么追当下热点的技术与非技术内容。",
+     "en": "The page that best approximates this is the “second chance pool” list: https://news.ycombinator.com/pool",
+     "hn": "https://news.ycombinator.com/item?id=51009221",
+     "id": 51009221,
+     "replies": 5
+    },
+    {
+     "user": "PaulRobinson",
+     "stance": "周期论",
+     "zh": "HN 隔三差五就会经历这一轮。这至少已经是 AI 疲劳第三次成为热门话题了。之前大家也对 NFT、加密货币、社交媒体讨论烦透了。这些热潮都会随着新鲜感消退而自然降温。",
+     "en": "HN regularly goes through this. I think this is at least the third wave that AI fatigue has featured.",
+     "hn": "https://news.ycombinator.com/item?id=51004910",
+     "id": 51004910,
+     "replies": 178
+    },
+    {
+     "user": "quietfox",
+     "stance": "不同意",
+     "zh": "对我来说，HN 首页本来就是快速感受 AI 圈所有热门和争议的脉搏检查站，我并不介意。它就是当下的时代精神，真要过滤掉，接下来又该争论哪些话题算炒作了。",
+     "en": "It’s part of the current zeitgeist and filtering it out would raise the question which other topics are more of a hype",
+     "hn": "https://news.ycombinator.com/item?id=51004231",
+     "id": 51004231,
+     "replies": 28
+    }
+   ],
+   "kicker": "要闻 · 社区情绪"
+  },
+  {
+   "id": 51006486,
+   "title": "Aurora Silicon 发布测试版：把 Linux 带到苹果 M1 至 M6 芯片",
+   "title_en": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "hn": "https://news.ycombinator.com/item?id=51006486",
+   "points": 715,
+   "comments": 612,
+   "summary": [
+    "基于 Asahi Linux 构建的开源项目 Aurora Silicon 宣布推出 Beta 版本，支持从 M1 到 M6 以及最新搭载 A18 Pro 的 MacBook Neo 等苹果芯片 Mac，屏幕显示、GPU、Vulkan 1.4、Touch ID、音频、摄像头、Wi-Fi 与蓝牙均已可用。",
+    "项目以 Omarchy Mac 作为旗舰发行版，同时提供 Fedora、Arch Linux ARM、Debian、NixOS 及基于 Ubuntu 的安装选项，并预告正在开发让 Windows 直接在苹果芯片上启动的驱动程序。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "erikwb",
+     "stance": "实测好评",
+     "zh": "我在 M1 Air、M4 Air 和 M5 Max MBP 上跑了几个月 Alpha 版，体验非常出色：所有功能都能用，速度快、续航好、深度休眠也正常。为团队付出的努力感到骄傲。",
+     "en": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a couple of months - it's excellent.",
+     "hn": "https://news.ycombinator.com/item?id=51006575",
+     "id": 51006575,
+     "replies": 37
+    },
+    {
+     "user": "frostbyte64",
+     "stance": "排斥 Omarchy",
+     "zh": "一开始很兴奋，结果一看底层是 Omarchy。我绝不碰任何以 Omarchy 为基础的系统，还是等其他更好的分支支持 M5 吧。",
+     "en": "I am not touching anything with omarchy as a base. I will wait for other better forks to come up with M5 support.",
+     "hn": "https://news.ycombinator.com/item?id=51007999",
+     "id": 51007999,
+     "replies": 32
+    },
+    {
+     "user": "abc42",
+     "stance": "路线之争",
+     "zh": "很高兴看到 Omarchy 抬高了硬件支持的门槛。Linux ARM 生态一直被忽视，虽然 Asahi Linux 做了极佳的开拓工作，但他们坚持不允许使用 LLM 生成代码的立场已经让他们落后了。",
+     "en": "Their insistence of not allowing LLM code has already made them fall behind",
+     "hn": "https://news.ycombinator.com/item?id=51009525",
+     "id": 51009525,
+     "replies": 7
+    }
+   ],
+   "kicker": "要闻 · 硬件与系统"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "en": "Artificial Intelligence",
+   "stories": [
+    {
+     "id": 51000756,
+     "title": "月之暗面发布 Kimi K3.2 Flash：主打速度、低价与 100 万上下文",
+     "title_en": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+     "hn": "https://news.ycombinator.com/item?id=51000756",
+     "points": 886,
+     "comments": 173,
+     "summary": [
+      "月之暗面推出首款主打速度与性价比的轻量级模型 Kimi K3.2 Flash，支持 100 万 token 上下文以及原生图像、视频输入，已上线 Kimi Work、Kimi Code 与 App，并计划在未来数周开放 API 与开源模型权重；模型同时完成了华为昇腾 950DT 与平头哥真武 M890 等芯片的适配优化。",
+      "定价方面，API 输入每百万 token 0.30 美元、输出 1.20 美元，缓存输入仅 0.006 美元；官方定位其与 K3.1 Pro 形成“Pro 负责编排与代码审查、Flash 作为子智能体并行执行探索和测试”的协作架构。令社区颇感意外的是，公告第三段就坦承它与 K3.1 Pro 及其他前沿模型仍有性能差距。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "paweladamczuk",
+       "stance": "点赞坦诚",
+       "zh": "原文竟然直接写“K3.2 Flash 与其他前沿模型之间仍存在性能差距”。必须为这种透明度点赞，我完全没想到会在发布公告里看到这句话，更别说就在第三段。",
+       "en": "Big kudos for transparency. I didn't expect such sentence at all in an announcement, let alone in the third paragraph.",
+       "hn": "https://news.ycombinator.com/item?id=51003499",
+       "id": 51003499,
+       "replies": 5
+      },
+      {
+       "user": "pama",
+       "stance": "实测速度",
+       "zh": "目前用起来确实挺快。我在 Kimi Code 里开高推理模式测了一道长科学题：输入 23,638 token（19,200 命中缓存），含推理在内输出 17,816 token，首字延迟 1.91 秒，总生成耗时 109.76 秒。",
+       "en": "Time to first token: 1.91 s Generation time: 109.76 s",
+       "hn": "https://news.ycombinator.com/item?id=51002795",
+       "id": 51002795,
+       "replies": 2
+      }
+     ],
+     "kicker": "AI · 模型发布"
+    },
+    {
+     "id": 50999634,
+     "title": "Simon Willison 评 Claude 5.6：前提是 Anthropic 肯让它们替你干活",
+     "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "hn": "https://news.ycombinator.com/item?id=50999634",
+     "points": 700,
+     "comments": 111,
+     "summary": [
+      "技术博主 Simon Willison 评测了刚发布的 Claude Sonnet 5.6 与 Opus 5.6：两款模型维持前代定价、能力明显提升，且节日期间提供双倍额度与免费重置，但整个发布都被 Anthropic 屏蔽外部 LLM 预训练研究的新政蒙上阴影。",
+      "Willison 指出，Anthropic 联合创始人 Sam McCandlish 坦言自家内部研究模型不受此限制，本质上围绕递归自我改进（RSI）展开；外界普遍将其视作“过河拆桥”，甚至催生了在约 1.1 万个仓库中流传的 MITNC-1.0（“MIT 但排除 Claude”）许可证。评测中他照例让新模型把旧金山机场改造成巨型机甲以检验实际表现。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tristanj",
+       "stance": "能力惊艳",
+       "zh": "在 3D 建模方面，Opus 5.6 似乎比 Astra 6.3 更强，细节更丰富、物理模拟质量更高、整体手感更好。这个用 Opus 5.6 做的纽约骑行演示精细得堪比早期 GTA 游戏。",
+       "en": "In terms of 3D modeling, Opus 5.6 seems to outperform Astra 6.3 with greater detail, higher quality physics simulation, and overall feel.",
+       "hn": "https://news.ycombinator.com/item?id=51000477",
+       "id": 51000477,
+       "replies": 52
+      },
+      {
+       "user": "pglevy",
+       "stance": "两年巨变",
+       "zh": "看完鹈鹕视频后，我回头翻了 Simon 最早那篇《骑自行车的鹈鹕》文章。难以置信那才过去刚刚两年多一点。",
+       "en": "Mind boggling that was just over two years ago.",
+       "hn": "https://news.ycombinator.com/item?id=51007344",
+       "id": 51007344,
+       "replies": 0
+      }
+     ],
+     "kicker": "AI · 评测与争议"
+    },
+    {
+     "id": 51009951,
+     "title": "Claude Opus 5.6 默认开启数据留存，引发隐私与信任质疑",
+     "title_en": "Claude Opus 5.6 requires data retention by default",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "hn": "https://news.ycombinator.com/item?id=51009951",
+     "points": 616,
+     "comments": 266,
+     "summary": [
+      "Anthropic 在更新日志中说明 Opus 5.6 的数据留存规则：消费者订阅（Free/Pro/Max/Ultra 及 Claude Code）不变，但面向自助 Claude Platform API 用户，Opus 5.6 默认由 Anthropic 或云厂商留存数据 30 天，理由是防范跨多轮会话的复杂攻击。",
+      "只有与 Anthropic 或合作云商签约的企业客户才能继续使用零数据留存（ZDR），且官方推荐企业逐步接入由客户自行加密存储、供自动化系统监测滥用的 Enterprise Frontier Safeguards（EFS）。在近期连番限制风波的叠加下，这条公告在评论区引发强烈不满。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Aurornis",
+       "stance": "澄清",
+       "zh": "官网放这么一页挺奇怪的，其实没解释清楚什么。如果你原本就没有企业协议、Bedrock 或其他显式 ZDR 方案，那对你来说什么都没变——标准订阅和 API 本来就有 30 天留存政策。",
+       "en": "If you didn't have an Enterprise agreement, Bedrock, or some other explicit ZDR plan then, as far as I can tell, nothing actually changes for you.",
+       "hn": "https://news.ycombinator.com/item?id=51011589",
+       "id": 51011589,
+       "replies": 3
+      },
+      {
+       "user": "ceroxylon",
+       "stance": "口碑反转",
+       "zh": "这是我见过第一次 Anthropic 发新模型，明明能力更强，却有九成讨论都是负面的。这让我想起以前很喜欢用 Midjourney，直到有一天普通生图也动不动报错说触发安全规则。",
+       "en": "This is the first Anthropic release I've seen where 90% of the buzz is negative, despite the model being better.",
+       "hn": "https://news.ycombinator.com/item?id=51010253",
+       "id": 51010253,
+       "replies": 57
+      },
+      {
+       "user": "droidjj",
+       "stance": "行业拒用",
+       "zh": "作为一名律师兼黑客，我花了很多时间思考如何在保守客户机密的前提下使用 AI。正因为这类破事，我从来没法把 Claude 用于法律工作。",
+       "en": "I’ve never been able to use Claude for legal work because of crap like this.",
+       "hn": "https://news.ycombinator.com/item?id=51010608",
+       "id": 51010608,
+       "replies": 12
+      }
+     ],
+     "kicker": "AI · 隐私政策"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50999227,
+     "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+     "title_en": "“I can't give you that tokenizer”",
+     "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+     "hn": "https://news.ycombinator.com/item?id=50999227",
+     "points": 2819,
+     "comments": 776
+    },
+    {
+     "id": 51002896,
+     "title": "Ask HN：从 Claude Code 撤离后，你换到了哪款工具？",
+     "title_en": "Ask HN: Where did you move to from Claude Code",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51002896",
+     "points": 1254,
+     "comments": 515
+    },
+    {
+     "id": 51002983,
+     "title": "我正在取消自己的 Anthropic Max 订阅",
+     "title_en": "I'm canceling my Anthropic Max subscription",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51002983",
+     "points": 1250,
+     "comments": 348
+    },
+    {
+     "id": 51000903,
+     "title": "Anthropic 与 Opus 5.6 的安全护栏连查自家家谱都会拦截",
+     "title_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51000903",
+     "points": 834,
+     "comments": 130
+    },
+    {
+     "id": 50999499,
+     "title": "数学家吐槽 Opus 5.6 屏蔽了数论与代数几何研究",
+     "title_en": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+     "url": "https://twitter.com/littmath/status/2135122318204526837",
+     "hn": "https://news.ycombinator.com/item?id=50999499",
+     "points": 699,
+     "comments": 141
+    },
+    {
+     "id": 51004152,
+     "title": "Astra 也出现拒绝写代码的情况",
+     "title_en": "Astra refuses to write code",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51004152",
+     "points": 351,
+     "comments": 153
+    },
+    {
+     "id": 51010756,
+     "title": "Ask HN：你打算在工作中停用 Claude 吗？",
+     "title_en": "Ask HN: Are you going to stop using Claude at work?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51010756",
+     "points": 471,
+     "comments": 470
+    },
+    {
+     "id": 51012951,
+     "title": "OpenRouter 推出“经验证零数据留存（Verified ZDR）”",
+     "title_en": "OpenRouter Introduces \"Verified ZDR\"",
+     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+     "hn": "https://news.ycombinator.com/item?id=51012951",
+     "points": 308,
+     "comments": 121
+    },
+    {
+     "id": 51012173,
+     "title": "Google DeepMind 谈 Gemini 重返前沿的后训练幕后",
+     "title_en": "Google got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+     "hn": "https://news.ycombinator.com/item?id=51012173",
+     "points": 200,
+     "comments": 71
+    },
+    {
+     "id": 51014479,
+     "title": "Mistral 推出全新 Max 档位订阅，含 1,800 美元 Vibe 用量",
+     "title_en": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+     "url": "https://mistral.ai/pricing/",
+     "hn": "https://news.ycombinator.com/item?id=51014479",
+     "points": 93,
+     "comments": 16
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 10481,
+    "comments": 3291,
+    "top_points": {
+     "id": 50999227,
+     "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+     "value": 2819,
+     "comments": 776
+    },
+    "top_comments": {
+     "id": 50999227,
+     "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+     "value": 776
+    },
+    "top_brief": {
+     "id": 50999227,
+     "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+     "value": 2819,
+     "comments": 776
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "en": "Development",
+   "stories": [
+    {
+     "id": 51005157,
+     "title": "博世推出官方热泵 API，支持本地只读与远程读写控制",
+     "title_en": "Bosch launches official heat pump APIs for local and remote access",
+     "url": "https://developer.bosch-homecomfortgroup.com/",
+     "hn": "https://news.ycombinator.com/item?id=51005157",
+     "points": 454,
+     "comments": 240,
+     "summary": [
+      "博世舒适科技（Bosch Home Comfort Group）上线官方开发者门户，向个人非商业用户与商业伙伴开放热泵及暖通设备接口：其中 Open Web API 支持远程读写温度、模式与日程（每日上限 1,000 次 REST 调用），Open Local API 则允许在局域网内断网直连、实时读取设备数据。",
+      "门户同时列出了面向智能家居的 Matter 标准、符合德国能源法 §14a EnWG 功率限制的 EEBus 标准，以及面向商业楼宇自动化的 KNX、Modbus RTU 与带 webhook 的合作伙伴接口。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ffritz",
+       "stance": "硬件成本",
+       "zh": "这很酷，我家正在装修、正打算买热泵。不过博世真贵，单一个 WiFi 模块承包商就报价 250 欧元，整机按规格要 7,000 到 11,000 欧元。",
+       "en": "Bosch is expensive though, the WiFi module alone is 250 Euros, at least that's what my contractor quoted.",
+       "hn": "https://news.ycombinator.com/item?id=51005812",
+       "id": 51005812,
+       "replies": 102
+      },
+      {
+       "user": "poisonborz",
+       "stance": "本地优先",
+       "zh": "真不错，真好奇公司内部是谁推成这件事的。但我不会长期依赖厂商云端，真要用的话我会直接断掉设备的外网连接和固件自动更新，只在纯局域网里调用。",
+       "en": "If using it, I'd disable internet access and manufacturer updates for the device",
+       "hn": "https://news.ycombinator.com/item?id=51005861",
+       "id": 51005861,
+       "replies": 3
+      }
+     ],
+     "kicker": "开发 · 物联网"
+    },
+    {
+     "id": 50994523,
+     "title": "Git 2.98 发布：跳号预告 Git 3.0 临近，大仓库推送大幅提速",
+     "title_en": "Git 2.98",
+     "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+     "hn": "https://news.ycombinator.com/item?id=50994523",
+     "points": 264,
+     "comments": 106,
+     "summary": [
+      "开源 Git 项目跳过中间版本号，从 2.56.1 直接发布包含 707 个非合并提交、161 位贡献者参与的 Git 2.98.0，借“2.98 → 2.99 → 3.0”的路线图提前向生态预警 Git 3.0 的破坏性默认变更：新仓库将默认采用 SHA-256 对象哈希与 reftable 引用存储，从源码编译 Git 也将要求具备 Rust 工具链。",
+      "功能方面，Git 2.98 改进了大仓库推送时的连通性检查机制：过去即便一次提交只改了两个文件，服务端仍需扫描父提交的整棵目录树，开销随仓库规模线性增长；新方案则让检查成本与单次推送大小挂钩。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "asveikau",
+       "stance": "迁移担忧",
+       "zh": "一直听说 Git 3.0 要切 SHA-256，查了下发现旧仓库迁移得用 git fast-export 重写整棵提交历史。听起来动静不小，不知道最终有多少老项目真会迁过去。",
+       "en": "I've been hearing about this upcoming sha256 change for git 3.0.",
+       "hn": "https://news.ycombinator.com/item?id=51000144",
+       "id": 51000144,
+       "replies": 25
+      },
+      {
+       "user": "srik",
+       "stance": "跳号说明",
+       "zh": "如果有人也在纳闷为什么直接跳到 2.98：官方解释从 2.56.1 跳到 2.98.0 就是为了释放 Git 3.0 即将到来的信号，因为 3.0 包含需要用户提前感知的重大变更。",
+       "en": "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching.",
+       "hn": "https://news.ycombinator.com/item?id=50998307",
+       "id": 50998307,
+       "replies": 14
+      }
+     ],
+     "kicker": "开发 · 版本控制"
+    },
+    {
+     "id": 50975459,
+     "title": "Ruby 4.1 成为史上最省内存的 Ruby 版本",
+     "title_en": "Ruby 4.1 is the most memory efficient version of Ruby",
+     "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+     "hn": "https://news.ycombinator.com/item?id=50975459",
+     "points": 197,
+     "comments": 113,
+     "summary": [
+      "Rails at Scale 博客作者 Peter Zhu 公布测试数据：在 AI 热潮推高内存价格的“内存末日”背景下，Ruby 4.1.0-preview2 在 railsbench 基准下仅占用 96MB，较 Ruby 4.0 节省 18.4MB，在回溯至 Ruby 1.8 的测试中也创下历史最低内存纪录。",
+      "这 18.4MB 的瘦身主要来自四项底层优化：精简指令序列（instruction sequence）体积一口气省下 13MB；GC 对象槽位从原先 5 档细化为 32 到 1024 字节共 12 档，省下 1.5MB；此外还有哈希表结构改进（省 0.25MB）以及避免为冷门方法分配调用缓存（省 0.2MB）。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "anilgulecha",
+       "stance": "怀旧",
+       "zh": "也许说这话还早，但我已经开始悼念人类亲手写 Ruby 的快乐了。它曾是写给人类的语言巅峰，2015 年我从 Node.js、PHP 和 shell 转过来时，觉得元编程简直像诗一样优雅。",
+       "en": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human language.",
+       "hn": "https://news.ycombinator.com/item?id=51008322",
+       "id": 51008322,
+       "replies": 82
+      },
+      {
+       "user": "NetMageSCW",
+       "stance": "性能追问",
+       "zh": "我没看到文章讨论这些改动对运行性能的影响。2 比特的状态标志虽然省空间，但读取速度未必比 1 字节标志快。",
+       "en": "I didn’t notice any discussion about performance impact of some of these changes.",
+       "hn": "https://news.ycombinator.com/item?id=51010947",
+       "id": 51010947,
+       "replies": 1
+      }
+     ],
+     "kicker": "开发 · 运行时"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50987780,
+     "title": "Show HN：借欧盟 MiFID II 法规推出的免费欧洲与英国股市行情 API",
+     "title_en": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+     "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+     "hn": "https://news.ycombinator.com/item?id=50987780",
+     "points": 321,
+     "comments": 56
+    },
+    {
+     "id": 50999318,
+     "title": "苹果开源容器工具 Apple Container（2025）",
+     "title_en": "Apple Container (2025)",
+     "url": "https://github.com/apple/container",
+     "hn": "https://news.ycombinator.com/item?id=50999318",
+     "points": 257,
+     "comments": 70
+    },
+    {
+     "id": 51000025,
+     "title": "Show HN：仅 0.7MB、600–1200 倍实时速度的蒸馏版 KokoroTTS",
+     "title_en": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+     "url": "https://mesmer.tools/free-tools/tts-generator",
+     "hn": "https://news.ycombinator.com/item?id=51000025",
+     "points": 233,
+     "comments": 53
+    },
+    {
+     "id": 51001491,
+     "title": "Show HN：遇到模型拒答自动切换的 Pi / Claude Code / OpenCode 插件",
+     "title_en": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+     "url": "https://github.com/day50-dev/unrefuse",
+     "hn": "https://news.ycombinator.com/item?id=51001491",
+     "points": 136,
+     "comments": 24
+    },
+    {
+     "id": 51006467,
+     "title": "OpenWrt 25.12.7 发布，修复一处高危漏洞",
+     "title_en": "OpenWrt 25.12.7 fixes critical vulnerability",
+     "url": "https://lwn.net/Articles/1115634/",
+     "hn": "https://news.ycombinator.com/item?id=51006467",
+     "points": 155,
+     "comments": 77
+    },
+    {
+     "id": 51004507,
+     "title": "给开发者的小礼物：命令行邮件工具 Inboxctl",
+     "title_en": "A Little Gift: Inboxctl",
+     "url": "https://xlii.space/eng/little-gift-inboxctl/",
+     "hn": "https://news.ycombinator.com/item?id=51004507",
+     "points": 129,
+     "comments": 52
+    },
+    {
+     "id": 51010508,
+     "title": "Anthropic 新语言 Rattle 谱系审计：70% 来自开源、净新增代码不足 6%？",
+     "title_en": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "hn": "https://news.ycombinator.com/item?id=51010508",
+     "points": 231,
+     "comments": 93
+    },
+    {
+     "id": 51013015,
+     "title": "Blood 编程语言：主打极致速度的通用新语言",
+     "title_en": "The Blood programming language",
+     "url": "https://github.com/anomalyco/blood",
+     "hn": "https://news.ycombinator.com/item?id=51013015",
+     "points": 266,
+     "comments": 133
+    },
+    {
+     "id": 51009012,
+     "title": "W3C 披露 2026 年 12 月 19–20 日安全事件",
+     "title_en": "W3C Security incident of 19–20 December 2026",
+     "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+     "hn": "https://news.ycombinator.com/item?id=51009012",
+     "points": 74,
+     "comments": 13
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2717,
+    "comments": 1030,
+    "top_points": {
+     "id": 51005157,
+     "title": "博世推出官方热泵 API，支持本地只读与远程读写控制",
+     "value": 454,
+     "comments": 240
+    },
+    "top_comments": {
+     "id": 51005157,
+     "title": "博世推出官方热泵 API，支持本地只读与远程读写控制",
+     "value": 240
+    },
+    "top_brief": {
+     "id": 50987780,
+     "title": "Show HN：借欧盟 MiFID II 法规推出的免费欧洲与英国股市行情 API",
+     "value": 321,
+     "comments": 56
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "en": "Science",
+   "stories": [
+    {
+     "id": 51006911,
+     "title": "子宫内膜异位症：一种具有“类癌症”特征的良性疾病",
+     "title_en": "Endometriosis: A cancer-like phenomenon",
+     "url": "https://www.intechopen.com/chapters/1241764",
+     "hn": "https://news.ycombinator.com/item?id=51006911",
+     "points": 479,
+     "comments": 154,
+     "summary": [
+      "发表在 IntechOpen 的跨国综述指出，影响约 10% 人群的子宫内膜异位症及其关联疾病子宫腺肌症虽属良性病变，但在细胞与分子层面却表现出诸多与恶性肿瘤相似的特性——包括细胞凋亡减少、增殖活跃、组织浸润、神经血管新生，以及向邻近器官乃至远处扩散的能力。",
+      "论文强调，传统的经血逆流学说已不足以解释深部浸润型病灶的复杂病理机制；从类癌症视角深入研究病灶细胞与免疫系统及基因突变的关系，有望为这一长期缺乏根治手段的慢性剧痛疾病带来新的临床治疗思路。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "leomos",
+       "stance": "切身经历",
+       "zh": "子宫内膜异位症太折磨人了，患者承受着难以想象的剧痛，而且至少每月发作一次。我和深受其苦的妻子一起做了个追踪症状的应用，试着从中找出规律。",
+       "en": "Endometriosis is awful and people suffering from it really go through some of the worst pain imaginable...and it happens _at least_ once a month.",
+       "hn": "https://news.ycombinator.com/item?id=51007398",
+       "id": 51007398,
+       "replies": 54
+      },
+      {
+       "user": "lofatdairy",
+       "stance": "基因视角",
+       "zh": "我以前在子宫内膜癌领域研究过文中提到的基因之一 ARID1A。虽然我对内异症本身不算权威，但非癌变组织携带所谓“致癌突变”这一现象其实非常值得关注。",
+       "en": "Used to work on one of the cited genes (ARID1A) in the context of endometrial carcinoma.",
+       "hn": "https://news.ycombinator.com/item?id=51011621",
+       "id": 51011621,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 医学"
+    },
+    {
+     "id": 51002321,
+     "title": "科罗拉多团队研发关节再生疗法：一针有望在数周内逆转骨关节炎",
+     "title_en": "A simple shot shows promise to reverse osteoarthritis within weeks",
+     "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+     "hn": "https://news.ycombinator.com/item?id=51002321",
+     "points": 272,
+     "comments": 68,
+     "summary": [
+      "由科罗拉多大学博尔德分校、安舒茨医学校区与科罗拉多州立大学组成的联合团队宣布，其在动物实验中验证了一套可促使老化或受损关节在数周内自我修复的新疗法，涵盖单次关节再生注射以及能招募自体细胞修补软骨缺损的生物材料修复套件。",
+      "美国联邦卫生高级研究计划局（ARPA-H）已批准该团队进入总额最高 3,350 万美元的 NITRO 项目下一阶段。骨关节炎是美国第三大常见疾病，全球 30 岁以上人群中约六分之一受其困扰；团队表示目标是真正终结疾病，而不只是止痛或换关节。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "youngprogrammer",
+       "stance": "成分推测",
+       "zh": "不清楚新闻稿为什么没写出具体分子名称，不过按我的检索推测，注射剂可能是 FDA 早在 2002 年就批准用于骨质疏松的特立帕肽，配合 TGF-β1、TGF-β3 等工程蛋白。",
+       "en": "Not sure why they don't list the actual molecules",
+       "hn": "https://news.ycombinator.com/item?id=51003736",
+       "id": 51003736,
+       "replies": 20
+      },
+      {
+       "user": "genocidicbunny",
+       "stance": "延伸期待",
+       "zh": "很好奇这套疗法能不能用于脊柱椎间盘退行性病变。如果真能修复椎间盘，不知道能让多少受慢性背痛和神经压迫折磨的人解脱。",
+       "en": "I wonder how applicable this is to spinal degenerative disc disease.",
+       "hn": "https://news.ycombinator.com/item?id=51003603",
+       "id": 51003603,
+       "replies": 10
+      }
+     ],
+     "kicker": "科学 · 再生医学"
+    },
+    {
+     "id": 51013474,
+     "title": "新研究：AI 对气候的影响可能比过去估计的更严重",
+     "title_en": "AI is worse for the climate than previously known",
+     "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+     "hn": "https://news.ycombinator.com/item?id=51013474",
+     "points": 210,
+     "comments": 137,
+     "summary": [
+      "Skeptical Science 转载耶鲁气候连线文章称，近期发表在《自然·气候变化》的论文模拟显示，若政府不采取政策引导 AI 与气候目标对齐，未来 15 年 AI 最高可能令全球气候污染增加 11%，最坏情景下相当于每年多出一个美国的排放量。",
+      "文章指出，除得州、怀俄明和俄亥俄等地规划的 10 吉瓦级数据中心正转向离网天然气发电（59 座美国数据中心若全部落地，可令美国电力部门排放增加逾 10%）外，油气企业用定制 AI 加速化石能源开采以及 AI 刺激的经济增长与消费反弹，可能带来远超耗电本身的间接排放。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "zeroonetwothree",
+       "stance": "抠原文",
+       "zh": "论文原文说的是：到 2040 年累计全球二氧化碳排放变化区间在“高于基线 11%”到“低于基线 1.4%”之间，取决于 AI 增速与政策干预。所以这个标题其实极具误导性。",
+       "en": "The paper says “ Our illustrative modelling indicates cumulative global CO2 emissions by 2040 range from 11% above a baseline to 1.4% below without AI impacts, depending on AI growth and policy intervention.”",
+       "hn": "https://news.ycombinator.com/item?id=51014192",
+       "id": 51014192,
+       "replies": 1
+      },
+      {
+       "user": "nl",
+       "stance": "范围争议",
+       "zh": "看标题我以为主要在讲美国数据中心自建离网天然气发电有多糟糕，结果点进去发现文章把二阶甚至三阶的经济连锁效应也都混在一起算了。",
+       "en": "This seems to conflate a lot of things.",
+       "hn": "https://news.ycombinator.com/item?id=51015261",
+       "id": 51015261,
+       "replies": 1
+      }
+     ],
+     "kicker": "科学 · 气候"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 50997015,
+     "title": "GNM：Google 开源全新 3D 数字人头部引擎",
+     "title_en": "GNM – Google's new open-source 3D digital human head engine",
+     "url": "https://google.github.io/GNM/",
+     "hn": "https://news.ycombinator.com/item?id=50997015",
+     "points": 169,
+     "comments": 22
+    },
+    {
+     "id": 50988579,
+     "title": "物理建模打造的数字模拟小提琴（Simulated Violin）",
+     "title_en": "Simulated Violin",
+     "url": "https://www.virtu.is/p/simulated-violin",
+     "hn": "https://news.ycombinator.com/item?id=50988579",
+     "points": 232,
+     "comments": 49
+    },
+    {
+     "id": 51002970,
+     "title": "文献管理工具 Zotero 11 发布",
+     "title_en": "Zotero 11",
+     "url": "https://www.zotero.org/blog/zotero-11/",
+     "hn": "https://news.ycombinator.com/item?id=51002970",
+     "points": 197,
+     "comments": 23
+    },
+    {
+     "id": 50982424,
+     "title": "slean：更快、开箱即用的 Lean 4 替代工具链",
+     "title_en": "slean: A faster, drop-in Lean 4 toolchain that just works",
+     "url": "https://github.com/vjeux/slean",
+     "hn": "https://news.ycombinator.com/item?id=50982424",
+     "points": 71,
+     "comments": 29
+    },
+    {
+     "id": 51001954,
+     "title": "Radiance Sweeping：从零构建实时全局光照",
+     "title_en": "Radiance Sweeping – Building Real-Time Global Illumination",
+     "url": "https://jason.today/radiance-sweeping-post",
+     "hn": "https://news.ycombinator.com/item?id=51001954",
+     "points": 62,
+     "comments": 16
+    },
+    {
+     "id": 50991524,
+     "title": "数理逻辑科普：量词消去（Quantifier Elimination）",
+     "title_en": "Quantifier Elimination",
+     "url": "https://www.strandmark.net/noquant.html",
+     "hn": "https://news.ycombinator.com/item?id=50991524",
+     "points": 80,
+     "comments": 14
+    },
+    {
+     "id": 51001305,
+     "title": "室内天线能“听见”流星划过吗？",
+     "title_en": "Can an indoor antenna hear shooting stars?",
+     "url": "https://eirvane.com/meteores/en/",
+     "hn": "https://news.ycombinator.com/item?id=51001305",
+     "points": 59,
+     "comments": 7
+    },
+    {
+     "id": 50981290,
+     "title": "缀壳螺是如何精挑细选、给自己“穿衣打扮”的",
+     "title_en": "How the carrier snail carefully dresses itself",
+     "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
+     "hn": "https://news.ycombinator.com/item?id=50981290",
+     "points": 36,
+     "comments": 3
+    },
+    {
+     "id": 51014113,
+     "title": "数学家 John Baez 谈“后千禧年难题”",
+     "title_en": "Post-Millennium Problems",
+     "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+     "hn": "https://news.ycombinator.com/item?id=51014113",
+     "points": 29,
+     "comments": 14
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1896,
+    "comments": 536,
+    "top_points": {
+     "id": 51006911,
+     "title": "子宫内膜异位症：一种具有“类癌症”特征的良性疾病",
+     "value": 479,
+     "comments": 154
+    },
+    "top_comments": {
+     "id": 51006911,
+     "title": "子宫内膜异位症：一种具有“类癌症”特征的良性疾病",
+     "value": 154
+    },
+    "top_brief": {
+     "id": 50988579,
+     "title": "物理建模打造的数字模拟小提琴（Simulated Violin）",
+     "value": 232,
+     "comments": 49
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "en": "Society & Culture",
+   "stories": [
+    {
+     "id": 51011848,
+     "title": "“我不同意由 AI 公司来统治我们”",
+     "title_en": "I do not consent to be governed by AI corporations",
+     "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+     "hn": "https://news.ycombinator.com/item?id=51011848",
+     "points": 313,
+     "comments": 108,
+     "summary": [
+      "博客 Human Paradox 发文直指当前 AI 行业的权力集中：随着 Anthropic 成为估值透支未来数十年增长的上市公司，作者认为巨头正试图把所有行业的利润变成自己的生意，并单方面决定“赐福于谁”。",
+      "文章从民主政府的合法性源于“被统治者的同意”出发，正式声明“不同意接受 AI 企业的治理”，并担忧大模型会步转基因技术（GMO）的后尘——原本是人类工程巅峰，却因企业垄断与失信而招致公众长期反感。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Animats",
+       "stance": "历史类比",
+       "zh": "这根本不是 AI 问题，而是垄断问题。1900 年前后美国铁路的商业史就上演过一模一样的剧本：当年铁路对长途运输的垄断程度比今天的 AI 公司狠得多。",
+       "en": "This isn't about AI. This is a monopoly problem. The business history of railroads around 1900 shows the same pattern.",
+       "hn": "https://news.ycombinator.com/item?id=51014533",
+       "id": 51014533,
+       "replies": 28
+      },
+      {
+       "user": "whimsicalism",
+       "stance": "反方思考",
+       "zh": "如果 AI 真的按现在的速度持续狂飙，那我们至少客观上就需要某种系统或机构来强行控制节奏、限制算力无序堆积——而且这件事恐怕不得不带点强制力。",
+       "en": "AT MINIMUM we will absolutely need to be 'governed' in the loose sense by systems/institutions that enforce paced progress",
+       "hn": "https://news.ycombinator.com/item?id=51015767",
+       "id": 51015767,
+       "replies": 7
+      }
+     ],
+     "kicker": "文化 · 科技治理"
+    },
+    {
+     "id": 50998293,
+     "title": "纽约州长否决“隐形爬虫保护法”，开源与公开网络松了口气",
+     "title_en": "New York governor vetoes threat to the open web",
+     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+     "hn": "https://news.ycombinator.com/item?id=50998293",
+     "points": 248,
+     "comments": 51,
+     "summary": [
+      "电子前哨基金会（EFF）发文庆祝纽约州州长 Kathy Hochul 否决了《隐形爬虫保护法》（Stealth Crawler Protection Act）。该法案原本要求任何自动抓取公开网页信息的工具都必须披露背后运营者的身份与用途。",
+      "EFF 与另外 17 家民权组织此前联名致信指出，虽然许多人把“隐形爬虫”与 AI 训练划等号，但学术研究者、调查记者、网络安全人员及隐私倡导者同样高度依赖匿名爬虫来监督公共利益，一刀切立法反而会伤害它声称要保护的独立新闻业与开放互联网。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "rafram",
+       "stance": "肯定否决",
+       "zh": "干得好。Hochul 最近在制衡州议会一些最糟糕的立法冲动方面表现不错。",
+       "en": "Good. Hochul has been a good check on some of the legislature's worst impulses lately",
+       "hn": "https://news.ycombinator.com/item?id=51013305",
+       "id": 51013305,
+       "replies": 26
+      },
+      {
+       "user": "onemoresoop",
+       "stance": "隐忧仍在",
+       "zh": "这项法案确实打击面太宽了，不过我也纳闷这是不是故意的。现在 AI 公司和开放网络都从否决中受益，但 AI 爬虫最终会不会把开放网络彻底拖死，还有待观察。",
+       "en": "It remains to be seen if AI companies kill the open web with their crawlers.",
+       "hn": "https://news.ycombinator.com/item?id=51014008",
+       "id": 51014008,
+       "replies": 3
+      }
+     ],
+     "kicker": "文化 · 互联网政策"
+    },
+    {
+     "id": 51008021,
+     "title": "Ask HN：2026 年你读过最好的一本书是什么？",
+     "title_en": "Ask HN: Best book you read in 2026?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51008021",
+     "points": 178,
+     "comments": 275,
+     "summary": [
+      "岁末之际，HN 传统年终书单帖再次开张。尽管帖子点赞不到 180，评论数却飙升至 275 条，评论/点赞比高达 1.54，成为当天点赞过百帖子中互动最热烈的一帖。",
+      "评论区里读者们踊跃安利今年的心头好，从 Rinker Buck 驾马车重走俄勒冈小道的非虚构纪行《The Oregon Trail》，到轻松硬核的科幻系列《Bobiverse》，再到村上春树的《寻羊冒险记》，跨度极广，在火药味十足的 AI 争论之外留出了一块难得的阅读自留地。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "oregoncurtis",
+       "stance": "非虚构",
+       "zh": "Rinker Buck 的《The Oregon Trail: A New American Journey》——驾着蓬车重走现代俄勒冈小道，穿插大量历史细节与作者自身的经历和挣扎，读完只想把相关资料全看一遍。",
+       "en": "A great travel along the modern Oregon trail (in a prairie schooner) with droves of information about the past.",
+       "hn": "https://news.ycombinator.com/item?id=51016238",
+       "id": 51016238
+      },
+      {
+       "user": "ErrantX",
+       "stance": "科幻",
+       "zh": "不确定算不算年度最佳，但我今年一口气刷完了《Bobiverse》系列。读起来非常过瘾，同时科幻设定也相当写实，至少前两本绝对值得一读。",
+       "en": "I've binged my way through the Bobiverse books this year. They are quite fun, whilst also being reasonably realistic sci fi.",
+       "hn": "https://news.ycombinator.com/item?id=51016233",
+       "id": 51016233
+      },
+      {
+       "user": "treeblah",
+       "stance": "文学",
+       "zh": "《寻羊冒险记》。如果你还没读过村上春树，这是最完美的入门书：幽默、怪诞又私人，书中面对未来不确定性压顶时的挣扎深深戳中了我。",
+       "en": "It’s the perfect introduction to Murakami if you haven’t read any of his books.",
+       "hn": "https://news.ycombinator.com/item?id=51015939",
+       "id": 51015939,
+       "replies": 1
+      }
+     ],
+     "kicker": "文化 · 年终书单",
+     "tag": "热议最高"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51008888,
+     "title": "Tell HN：多去 /newest 页面给有趣的新帖子点点赞吧",
+     "title_en": "Tell HN: Upvote interesting stories on /newest",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51008888",
+     "points": 367,
+     "comments": 45
+    },
+    {
+     "id": 51001011,
+     "title": "美国近四万个更名地名的可视化地图",
+     "title_en": "A map of almost 40k places in the US that have been renamed",
+     "url": "https://www.beautifulpublicdata.com/places-renamed/",
+     "hn": "https://news.ycombinator.com/item?id=51001011",
+     "points": 110,
+     "comments": 138
+    },
+    {
+     "id": 51010557,
+     "title": "Anthropic 正在“速通”信任危机",
+     "title_en": "Anthropic is speedrunning the \"trust\" problem",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51010557",
+     "points": 261,
+     "comments": 141
+    },
+    {
+     "id": 51001448,
+     "title": "盘点与 Anthropic 存在利益关联的在任美国国会议员",
+     "title_en": "Sitting Congress members have ties to Anthropic",
+     "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+     "hn": "https://news.ycombinator.com/item?id=51001448",
+     "points": 275,
+     "comments": 79
+    },
+    {
+     "id": 51002999,
+     "title": "ASML 就《Match Act》发表官方声明",
+     "title_en": "ASML Statement on Match Act",
+     "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+     "hn": "https://news.ycombinator.com/item?id=51002999",
+     "points": 180,
+     "comments": 185
+    },
+    {
+     "id": 50970088,
+     "title": "那位故意不把刀剑打磨到“完工”的日本研师",
+     "title_en": "The Sword Polisher Who Chooses Not to Finish",
+     "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+     "hn": "https://news.ycombinator.com/item?id=50970088",
+     "points": 69,
+     "comments": 19
+    },
+    {
+     "id": 51000559,
+     "title": "在浏览器里骑单车漫游纽约城（Bike Around NYC）",
+     "title_en": "Bike Around NYC",
+     "url": "https://bikenyc.netlify.app/",
+     "hn": "https://news.ycombinator.com/item?id=51000559",
+     "points": 132,
+     "comments": 40
+    },
+    {
+     "id": 51010736,
+     "title": "网络攻击迫使日本三得利暂停酒类与食品发货",
+     "title_en": "Cyberattack forces Japan's Suntory to halt alcohol, food shipments",
+     "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+     "hn": "https://news.ycombinator.com/item?id=51010736",
+     "points": 129,
+     "comments": 42
+    },
+    {
+     "id": 50983819,
+     "title": "服役逾一个世纪，芝加哥最后一批手动公共电梯正式退役",
+     "title_en": "Chicago's last manual public elevators retire",
+     "url": "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/",
+     "hn": "https://news.ycombinator.com/item?id=50983819",
+     "points": 52,
+     "comments": 21
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2314,
+    "comments": 1144,
+    "top_points": {
+     "id": 51008888,
+     "title": "Tell HN：多去 /newest 页面给有趣的新帖子点点赞吧",
+     "value": 367,
+     "comments": 45
+    },
+    "top_comments": {
+     "id": 51008021,
+     "title": "Ask HN：2026 年你读过最好的一本书是什么？",
+     "value": 275
+    },
+    "top_brief": {
+     "id": 51008888,
+     "title": "Tell HN：多去 /newest 页面给有趣的新帖子点点赞吧",
+     "value": 367,
+     "comments": 45
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "ChuckMcM",
+  "id": 51013184,
+  "hn": "https://news.ycombinator.com/item?id=51013184",
+  "story_id": 51012156,
+  "story": "星舰被发射塔接住了：人类首次实现轨道级火箭完整回收",
+  "zh": "社交媒体上曾有人讨论“亲历历史被创造的时刻是什么感觉”，我可以告诉你，今天的里程碑与莱特兄弟在基蒂霍克的首次飞行同样载入史册。",
+  "en": "today's milestone was just as historic as the Wright brothers flying at Kittyhawk for the first time."
+ },
+ "stats": {
+  "snapshot": "2026-12-23T08:15:55+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 50999227,
+   "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+   "value": 2819,
+   "comments": 776
+  },
+  "top_comments": {
+   "id": 50999227,
+   "title": "“我不能给你那个分词器”（当日点赞与评论双榜第一）",
+   "value": 776
+  },
+  "second_comments": {
+   "id": 51000839,
+   "title": "DeepSeek 的低价是否正迫使 Anthropic 推动政府监管",
+   "value": 627
+  },
+  "over_500": 14,
+  "over_300": 22,
+  "over_100": 49,
+  "show_hn": 8,
+  "total_points": 26233,
+  "total_comments": 9873,
+  "hottest_ratio": {
+   "id": 51008021,
+   "title": "Ask HN：2026 年你读过最好的一本书是什么？",
+   "value": 1.54,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
