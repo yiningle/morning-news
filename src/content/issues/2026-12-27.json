@@ -1,0 +1,1270 @@
+{
+ "date": "2026-12-27",
+ "published_at": "2026-12-28T08:15:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-27",
+ "schema_version": 2,
+ "lead": {
+  "id": 51074546,
+  "title": "过河拆桥，锁死未来：当头部 AI 实验室以安全之名收紧模型能力",
+  "title_en": "Pulling Up the Ladder, Locking Down the Future",
+  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "hn": "https://news.ycombinator.com/item?id=51074546",
+  "points": 885,
+  "comments": 403,
+  "summary": [
+   "开发者 Josh Strange 的一篇犀利长文拿下 885 点赞与 403 评论，登顶全天热榜。作者回溯自己高中时模仿写出迷你版 Facebook 的经历，认为技术曾是一种天然的“均衡器”——尽管大公司资源更雄厚，个人至少使用着同源的底层算力与工具。而随着 Anthropic 与 OpenAI 近期接连收紧使用限制，局面正在逆转。",
+   "文章指出，头部 AI 实验室正打着“安全”旗号阻止用户利用模型开展竞争，例如禁止用其辅助预训练新模型、限制安全研究与代码逆向，同时将更少受限的高阶版本留给内部或高价“可信合作伙伴”。作者质疑少数私营企业无权将知识本身界定为危险品，并担忧这种“监管俘获”将彻底拉大巨头与普通人之间的能力鸿沟。",
+   "评论区反响热烈但观点分化：高赞回复提到看到数学家陶哲轩只能用开源模型问数学题的截图倍感沮丧，担心未来不在少数美国大厂任职就无法做前沿研究；也有人反驳称“追求独立性比追求与巨头平等更现实”，应随时做好切换模型的准备；还有观点认为这并非“过河拆桥”，因为当年巨头造出第一代模型靠的是公开研究与开源代码。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "dw_arthur",
+    "stance": "科研垄断隐忧",
+    "zh": "看到陶哲轩坐在那儿用开源模型问数学题的推特截图，我感到很沮丧。未来如果你不是受雇于少数几家美国公司里的特定部门，你可能连科研都做不了了。",
+    "en": "I got depressed seeing that twitter screenshot of Terrance Tao sitting there asking an open model questions about math.  In the future, if you aren't employed in the right department at a handful of American corporations you may no longer be able to do research.",
+    "hn": "https://news.ycombinator.com/item?id=51076087",
+    "id": 51076087,
+    "replies": 133
+   },
+   {
+    "user": "skybrian",
+    "stance": "追求独立而非平等",
+    "zh": "这篇文章隐含了一个“平等是目标”的假设，但我认为这既不现实也不必要。独立性才是更好的目标——比如降低对谷歌的依赖，远比直接和谷歌竞争可行得多。",
+    "en": "This article makes an implicit assumption that equality is a goal and I think that’s unrealistic and unnecessary. Independence seems like a better goal. For example, reducing your dependence on Google is a whole lot more feasible than competing with Google.",
+    "hn": "https://news.ycombinator.com/item?id=51076027",
+    "id": 51076027,
+    "replies": 31
+   },
+   {
+    "user": "michaeldoron",
+    "stance": "质疑拆桥比喻",
+    "zh": "这在我看来不像是“过河拆桥”，更像是别人给了你一件工具后来又收了回去。OpenAI、Anthropic 和 SpaceX 造出第一代大模型时并不需要大模型——它们建立在网上一搜就能找到的开源研究与代码之上。",
+    "en": "This does not feel like ladder pulling to me, but rather like being given a tool that was then taken away. OpenAI, Anthropic, SpaceX etc. did not need LLMs to build their first LLMs - they are based on open source research and code that can easily be found online.",
+    "hn": "https://news.ycombinator.com/item?id=51079195",
+    "id": 51079195,
+    "replies": 18
+   }
+  ],
+  "kicker": "头条 · AI 垄断与开放之争",
+  "tag": "今日最热"
+ },
+ "side": [
+  {
+   "id": 51070087,
+   "title": "史上最大规模犯罪干预元综述：11 种有效策略与 4 种无效手段",
+   "title_en": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "hn": "https://news.ycombinator.com/item?id=51070087",
+   "points": 219,
+   "comments": 434,
+   "summary": [
+    "乔治梅森大学与马里兰大学学者在《Campbell Systematic Reviews》发表迄今最大规模的社区暴力干预元综述，综合 1990 至 2023 年间的 169 项系统综述（覆盖数千项研究），将 58 类干预措施按证据强度与效果分级。研究显示，认知行为干预、早期预防、家庭治疗、精神健康与戒毒治疗、热点区域警务、恢复性司法等 11 类举措具有强正向证据。",
+    "与此同时，单纯的监禁惩罚、惩戒训练营（boot camps）以及宽松隐蔽持枪法和“不退让法”被评为缺乏效果甚至伴随更高再犯率或枪击凶杀率。评论区掀起全天最高讨论热度（434 评论），焦点集中在青少年犯罪的群体传染效应、极少数惯犯占比以及研究界定“社区暴力”时剔除家庭暴力与有组织犯罪的边界。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ninjinxo",
+     "stance": "忽视群体传染",
+     "zh": "这项综述聚焦个体再犯率，很大程度上忽视了犯罪行为的社会传染效应——尤其是在青少年群体中。严重的青少年犯罪大多成群结队发生。",
+     "en": "The review's focus on individual recidivism largely overlooks the social contagion of criminality - especially among adolescents. Serious youth crime mostly occurs in groups.",
+     "hn": "https://news.ycombinator.com/item?id=51071387",
+     "id": 51071387,
+     "replies": 156
+    },
+    {
+     "user": "petermcneeley",
+     "stance": "极少数惯犯占比",
+     "zh": "引用瑞典长期队列研究数据：1% 的人口犯下了全部暴力犯罪定罪案件中的 63%。",
+     "en": "The 1 % of the population accountable for 63 % of all violent crime convictions",
+     "hn": "https://news.ycombinator.com/item?id=51070521",
+     "id": 51070521,
+     "replies": 96
+    },
+    {
+     "user": "k310",
+     "stance": "明确研究边界",
+     "zh": "补充上下文：论文对社区暴力的定义排除了左侧的霸凌、家庭与亲密伴侣暴力，也排除了右侧的有组织犯罪与恐怖主义行为。",
+     "en": "Our definition of community violence excludes bullying, family, and intimate partner forms of violence to the left of it on the continuum.",
+     "hn": "https://news.ycombinator.com/item?id=51070929",
+     "id": 51070929,
+     "replies": 4
+    }
+   ],
+   "kicker": "社会研究 · 公共政策",
+   "tag": "讨论最热"
+  },
+  {
+   "id": 51072023,
+   "title": "日本年度新词「ギュられる」：被 AI 奇点“卷”掉饭碗",
+   "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "hn": "https://news.ycombinator.com/item?id=51072023",
+   "points": 493,
+   "comments": 247,
+   "summary": [
+    "日本辞书出版社三省堂将「ギュられる（gyurareru）」选为 2026 年度新词。该词截取“奇点（singularity）”中的音节「ギュ（gyu）」并接上日语被动语态后缀「られる」，字面意为“被奇点化”，用来形容工作或能力被飞速进步的 AI 甩在身后、惨遭替代的窘境。",
+    "评论区迅速出现两重解读：熟悉日本语境的读者指出，这其实是三省堂词典编辑偏爱的“冷门造词”，日常职场和社交中几乎没人真这么说；也有评论从人口结构切入，认为少子老龄化且不愿大规模引入移民的日本反而乐见 AI 替代劳动力，而印度等依赖人力密集服务的国家冲击会大得多。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ericdykstra",
+     "stance": "实际很少有人用",
+     "zh": "补充一下免得误解：这只是三省堂编辑们自己喜欢的词，并不是真正流行的词汇或概念。我在工作和社交场合从没听人说过 gyurareru。",
+     "en": "this is just a pet word that the editors of Sanseido liked rather than a trending word or idea. I've personally never heard \"gyurareru\" in work or social contexts.",
+     "hn": "https://news.ycombinator.com/item?id=51072436",
+     "id": 51072436,
+     "replies": 38
+    },
+    {
+     "user": "cmiles8",
+     "stance": "人口结构决定态度",
+     "zh": "日本对 AI 替代劳动力其实是乐见的——它劳动力不足、生育率低，而且普遍反对移民。相比之下，在印度这样依赖大量人力的地方，AI 的冲击可能要剧烈得多。",
+     "en": "Japan is keen on AI labor replacement. It’s not got enough people, isn’t having enough kids, and is generally anti-immigration.",
+     "hn": "https://news.ycombinator.com/item?id=51073473",
+     "id": 51073473,
+     "replies": 44
+    },
+    {
+     "user": "Growtika",
+     "stance": "字面含义令人唏嘘",
+     "zh": "按文章解释，gyu 来自 singularity 再加上日语被动语态，基本就是“我被奇点干掉了”。说实话，听着让人有点难过。",
+     "en": "the word is \"gyu\" from \"singularity\" plus the Japanese passive ending, so basically \"I got singularitied\". It makes me sad, I won't lie.",
+     "hn": "https://news.ycombinator.com/item?id=51072058",
+     "id": 51072058,
+     "replies": 17
+    }
+   ],
+   "kicker": "社会 · 语言与职场"
+  },
+  {
+   "id": 51072336,
+   "title": "Asahi Linux 公布 Linux 7.4 进展：M5 设备树起步与音频重采样大改",
+   "title_en": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "hn": "https://news.ycombinator.com/item?id=51072336",
+   "points": 438,
+   "comments": 181,
+   "summary": [
+    "Asahi Linux 团队发布 Linux 7.4 周期进展报告，披露多项内核上游合入动态：开发者已提交苹果 M5 系列设备的初始设备树（足以在帧缓冲中点亮企鹅启动画面），同时为 M3 系列 SoC 提交了 CPU 工作点信息以支持能效感知调度与调频；AVD 驱动、macaudio 与 M3 USB 支持仍在邮件列表持续推进。",
+    "报告还详述了苹果多款扬声器功放芯片（TI TAS2764/TAS2770 及 Cirrus Logic CS42L42）的采样率难题：过去为模仿 macOS 将硬件锁定在 48 kHz 导致不必要的重采样与延迟，团队正着手解除这一桎梏。评论区盛赞 Asahi 的技术博客一贯干货满满，尤其对触控板 Taptic Engine 的拆解叹为观止。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "kamranjon",
+     "stance": "更新日志堪称宝库",
+     "zh": "必须说他们的进展更新一向是知识宝库，他们对苹果触控板的剖析比我见过的任何资料都要深入。",
+     "en": "Just want to say that their updates are always just a treasure trove of information, their breakdown of the Apple trackpad goes further than anything I’ve seen",
+     "hn": "https://news.ycombinator.com/item?id=51073334",
+     "id": 51073334,
+     "replies": 17
+    },
+    {
+     "user": "samemrecebi",
+     "stance": "重度用户力挺",
+     "zh": "Asahi Linux 非常棒，在我的使用场景（M1 Pro 上跑 NixOS）里远比其他方案好用。希望明年看到更多精彩进展！",
+     "en": "Asahi Linux is great and I prefer it far more than aurora silicon for my use case (NixOS on M1 Pro). I hope we will get more great developments next year!",
+     "hn": "https://news.ycombinator.com/item?id=51072730",
+     "id": 51072730,
+     "replies": 61
+    },
+    {
+     "user": "justauserid",
+     "stance": "期待 Touch ID",
+     "zh": "每出一个版本、每看一篇更新日志，我对这个项目的敬意就多一分，虽然我还在等它支持 Touch ID 才打算正式装机。",
+     "en": "My respect for this project increases with every release, and every changelog they post, even though I will hold off installing it until <Touch ID> is supported",
+     "hn": "https://news.ycombinator.com/item?id=51075982",
+     "id": 51075982,
+     "replies": 0
+    }
+   ],
+   "kicker": "开源系统 · 苹果芯片"
+  },
+  {
+   "id": 51075712,
+   "title": "JSON Huang：用前缀扫描和幺半群在 GPU 上并行解析 JSON",
+   "title_en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "hn": "https://news.ycombinator.com/item?id=51075712",
+   "points": 426,
+   "comments": 83,
+   "summary": [
+    "作者启动系列技术长文《JSON Huang》，探讨如何把看似强顺序依赖的 JSON 解析问题拆解为高度并行的 GPU 原语，并借此展示自己用 Rust 编写的 GPU 编程库 pleasant。首篇详细讲解如何通过 map、幺半群（monoid）与前缀扫描（prefix scan）并行运行有限状态机，从而在每个线程仅看单字节的前提下准确判断字符是否处于字符串内部。",
+    "整套算法分六步将原始字节流转化为扁平的 JSON 令牌磁带（tape），涵盖字符串判定、令牌边界识别、嵌套深度计算、父级括号定位以及 RFC 8259 语法校验。评论区对前缀和与状态机结合的清晰讲解赞不绝口，同时务实追问数据传输开销与对比 simdjson 的真实基准线。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "resarytrew",
+     "stance": "关注传输与阈值",
+     "zh": "对小文档来说 GPU 恐怕帮不上忙，启动和拷贝开销会吃掉全部收益。更让人好奇的是大文件和批量处理的收益拐点在哪里，尤其是解析结果留在 GPU 上的场景。",
+     "en": "For small documents, GPU is unlikely to help: the overhead costs will eat up all the gains. It’s more interesting to see where the threshold lies for large files and batches, especially if the result remains on the GPU.",
+     "hn": "https://news.ycombinator.com/item?id=51076317",
+     "id": 51076317,
+     "replies": 15
+    },
+    {
+     "user": "ashvardanian",
+     "stance": "StringZilla 已有实践",
+     "zh": "如果有人对 GPU 解析 JSON 的性能好奇，我其实有这个需求很久了，StringZilla v6 候选版的主分支过去几个月就已经同时支持 SIMD CPU 和三家 GPU 后端。",
+     "en": "For anyone curious about the performance of GPU-based JSON parsing, I've actually had a use case for it for a while now, and the StringZilla v6 \"release candidate\" [0] on the main branch has had both SIMD CPU and GPU (NVIDIA, AMD, Apple) backends",
+     "hn": "https://news.ycombinator.com/item?id=51077113",
+     "id": 51077113,
+     "replies": 0
+    },
+    {
+     "user": "halflife",
+     "stance": "原理讲解极佳",
+     "zh": "这是我读过关于并行计算中前缀和的极佳解释，把它套用到状态机的单子/幺半群结构上实在太酷了！",
+     "en": "This is a very good explanation of prefix sum, for parallel computation, which I never knew about.",
+     "hn": "https://news.ycombinator.com/item?id=51078625",
+     "id": 51078625,
+     "replies": 0
+    }
+   ],
+   "kicker": "底层算法 · GPU 计算"
+  },
+  {
+   "id": 51073598,
+   "title": "Epoch AI 估算：英伟达 AI 芯片消耗全球 6%–9% 的 EUV 光刻产能",
+   "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "hn": "https://news.ycombinator.com/item?id=51073598",
+   "points": 339,
+   "comments": 267,
+   "summary": [
+    "研究机构 Epoch AI 发布数据洞察指出，2026 年生产英伟达 AI 芯片（含逻辑芯片与高带宽内存 HBM）已占去全球极紫外（EUV）光刻机总产能的 6% 至 9%，较 2023 年约 1% 的占比大幅攀升。由于全球唯有荷兰 ASML 一家能够制造 EUV 光刻机，AI 算力的扩张上限正越来越直接地受制于全球 EUV 装机增速。",
+    "评论区由此展开对半导体供应链脆弱性的热议：不少人感叹整条全球 AI 产业链系于一家荷兰公司之手实在惊人；也有人好奇剩下的九成多 EUV 产能究竟流向了哪些芯片（手机 SoC、桌面 CPU 与高端存储等），以及未来当硅片制造逼近物理与经济极限后，算力瓶颈将如何转向能源与散热。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "waynecochran",
+     "stance": "单点依赖惊人",
+     "zh": "全球只有一家荷兰公司能造出这玩意儿，听起来实在疯狂。这显得非常脆弱……只要瘫痪这一家公司就能拖慢整个 AI 进程。",
+     "en": "Seems wild that only one Dutch company can do this. Seems like a vulnerable spot … one could slow AI down by taking out a single company.",
+     "hn": "https://news.ycombinator.com/item?id=51075462",
+     "id": 51075462,
+     "replies": 53
+    },
+    {
+     "user": "01100011",
+     "stance": "终极瓶颈在散热",
+     "zh": "脑洞一下：如果遥远的未来硅片掺杂与光刻成本趋近于零，计算的瓶颈只剩下能源和散热，我们会不会造出大量大部分时间闲置的专用硬件？",
+     "en": "what happens in some far future scenario where the price of doped and etched silicon goes to nearly zero, and the bottlenecks of computation are simply energy and heat dissipation?",
+     "hn": "https://news.ycombinator.com/item?id=51076175",
+     "id": 51076175,
+     "replies": 58
+    },
+    {
+     "user": "londons_explore",
+     "stance": "其余 91% 去哪了",
+     "zh": "剩下的 91% 产能到底用在哪儿了？我一直以为只有 CPU、GPU 和比特币矿机才会用最先进的制程。",
+     "en": "What on earth uses the other 91%? CPU's, GPU's and bitcoin miners are the only things I thought used leading edge silicon facilities",
+     "hn": "https://news.ycombinator.com/item?id=51079173",
+     "id": 51079173,
+     "replies": 2
+    }
+   ],
+   "kicker": "硬件供应链 · 算力"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "tag": "安全护栏、推理硬件与立法",
+   "stories": [
+    {
+     "id": 51074534,
+     "title": "Google DeepMind 为 Gemini 上线专门的密码分析安全护栏",
+     "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "hn": "https://news.ycombinator.com/item?id=51074534",
+     "points": 166,
+     "comments": 188,
+     "summary": [
+      "Google DeepMind 宣布更新生成式 AI 禁止使用政策，并在最新 Gemini 模型（Carbon 与 Neon）上部署专门的密码分析安全护栏，禁止利用模型破解广泛使用的加密方案、削弱密码学困难性假设，或“以影响密码学的方式缩小计算复杂性类之间的差距”。",
+      "DeepMind 称此举源于与美国政府及安全防御方的深入沟通，并呼应 12 月 2 日 NSA、CISA 等机构敦促加速迁移至后量子加密的联合公告；同时强调教学科普、后量子迁移与形式化验证等防御性用途仍被允许。评论区对“禁止缩小复杂性类差距”的表述尤为震惊，也质疑美国政府介入后究竟谁掌握最终话语权。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "zx-81",
+       "stance": "复杂性类禁令意义重大",
+       "zh": "“防止利用 Gemini 以影响密码学的方式缩小计算复杂性类差距”——这事大了。缩小复杂性类就意味着为困难问题找到更快算法，而几乎所有困难问题都可能和密码学沾边。",
+       "en": "Reducing complexity classes = finding faster algorithms for hard problems. Almost every hard problem could also be used for crypt",
+       "hn": "https://news.ycombinator.com/item?id=51075726",
+       "id": 51075726,
+       "replies": 5
+      },
+      {
+       "user": "bradleyjg",
+       "stance": "质疑靠隐匿保安全",
+       "zh": "靠隐匿换取安全根本算不上安全（Security through obscurity is not security）。",
+       "en": "Security through obscurity is not security.",
+       "hn": "https://news.ycombinator.com/item?id=51074686",
+       "id": 51074686,
+       "replies": 13
+      },
+      {
+       "user": "lousken",
+       "stance": "警惕政府主导权",
+       "zh": "考虑到美国政府介入了这件事，我开始怀疑到底是谁在这一切背后拥有最终拍板权。",
+       "en": "Considering US gov was involved I am starting to wonder who has the final say in all this",
+       "hn": "https://news.ycombinator.com/item?id=51074749",
+       "id": 51074749,
+       "replies": 18
+      }
+     ],
+     "kicker": "AI 安全 · 密码学"
+    },
+    {
+     "id": 51070459,
+     "title": "英特尔发布 GPU D270 软件栈详情：最高 480GB 内存瞄准长上下文推理",
+     "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+     "hn": "https://news.ycombinator.com/item?id=51070459",
+     "points": 140,
+     "comments": 68,
+     "summary": [
+      "英特尔撰文介绍即将推出的 Intel GPU D270 及其面向前沿 AI 模型的软件就绪情况。该卡基于 Xe3P 架构，主打高达 480GB 的 LPDDR5X 大容量内存，专为大参数模型、超长上下文窗口与高并发 Agent 推理场景设计，强调依托开源软件生态实现新模型架构的快速适配。",
+      "评论区反响颇为务实：有本地部署用户分享称自己正用 Intel Arc Pro B70 跑本地推理服务器，能效和跑大 MoE 模型的表现甚至优于 128GB 内存的 M4 Max；更多人紧盯 480GB LPDDR5X 的定价与带宽，认为若价格和速度到位，D270 将成为本地与中小集群推理的有力竞争者。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "kamranjon",
+       "stance": "Arc Pro 实战好评",
+       "zh": "我正用 Intel Arc Pro B70 做主力本地推理服务器——它的能效高得惊人，性能甚至超过了我的 128GB 内存 M4 Max，跑大型 MoE 模型表现很棒。",
+       "en": "I use Intel Arc Pro B70 for my main local inference server - it’s surprisingly power efficient and more performant than my M4 Max machine with 128gb of memory.",
+       "hn": "https://news.ycombinator.com/item?id=51073431",
+       "id": 51073431,
+       "replies": 4
+      },
+      {
+       "user": "bestouff",
+       "stance": "紧盯价格与带宽",
+       "zh": "480GB 的 LPDDR5X 绝非易事。我很好奇它最终卖多少钱、速度有多快——如果数据好看，这会是个极具竞争力的选手。",
+       "en": "480GB of LPDDR5X is no small feat. I wonder how much that will cost and how speedy it will be. If they manage good numbers this may be a great contender.",
+       "hn": "https://news.ycombinator.com/item?id=51071422",
+       "id": 51071422,
+       "replies": 4
+      },
+      {
+       "user": "Melatonic",
+       "stance": "呼吁可插槽 GPU 主板",
+       "zh": "我们真的需要能像大号 CPU 一样插在主板插槽里的 GPU，配上高带宽互联，并在主板正反面插满 LPCAMM 内存条。",
+       "en": "We really need motherboards with a GPU that can be socketed in like a large CPU is with a proper CPU bandwith interconnect",
+       "hn": "https://news.ycombinator.com/item?id=51071546",
+       "id": 51071546,
+       "replies": 16
+      }
+     ],
+     "kicker": "AI 硬件 · 推理生态"
+    },
+    {
+     "id": 51068225,
+     "title": "美国跨党派法案 TRACE Act 拟要求下载特定 AI 模型前核验身份",
+     "title_en": "US bill would require identity checks to download certain AI models",
+     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "hn": "https://news.ycombinator.com/item?id=51068225",
+     "points": 136,
+     "comments": 73,
+     "summary": [
+      "Biometric Update 报道，美国众议院两名跨党派议员于 12 月 9 日提出 TRACE Act 法案，拟强制 Hugging Face、GitHub 等平台在允许用户上传或下载源自“受关注外国实体”的特定 AI 模型与 Agent 工具前，先收集并留存用户的个人身份信息。",
+      "两项数字权利倡议组织随即发起反对行动，批评该法案不仅会催生敏感个人数据集中库、打击匿名开源研究，还会让闭源商业 AI 巨头相对开源模型获得不正当竞争优势。评论区一边倒吐槽该思路逻辑不通——“既然你觉得开源模型像核武器，怎么不是禁掉而是登记一份名单？”，并预言这将加速社区向去中心化分发协议迁移。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ks2048",
+       "stance": "逻辑自相矛盾",
+       "zh": "就算站在那些宣称“开源前沿模型像核武器一样危险”的人的角度，我也看不懂这法案。如果你真觉得它像核武或生化武器，你会直接禁掉，而不是只留一份使用者名单。",
+       "en": "If you believe it is like nukes or bioweapons - you'd just say \"ban it\", not just keep a list of who is using it (i.e. still no sense of oversight).",
+       "hn": "https://news.ycombinator.com/item?id=51069125",
+       "id": 51069125,
+       "replies": 35
+      },
+      {
+       "user": "Cameri",
+       "stance": "倒逼去中心化迁移",
+       "zh": "这只会加速大家迁移到他们无法控制的平台或协议上去。我举双手赞成这种迁移！",
+       "en": "This will expedite the migration to platforms or protocols outside their control. I am up for it!",
+       "hn": "https://news.ycombinator.com/item?id=51074929",
+       "id": 51074929,
+       "replies": 0
+      },
+      {
+       "user": "b112",
+       "stance": "考虑提前囤模型",
+       "zh": "仔细想想我平时用的都是小模型而不是 1TB 级前沿开源模型。真该弄清楚哪些模型值得提前下载囤着以备不时之需，几年后我们都能在本地跑起来。",
+       "en": "It would be good to know what to download, store for a rainy day. In a few years, we'll all be able to run such models, if we keep them until then.",
+       "hn": "https://news.ycombinator.com/item?id=51069241",
+       "id": 51069241,
+       "replies": 4
+      }
+     ],
+     "kicker": "AI 监管 · 开源自由"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51070257,
+     "title": "开源 AI 安全防御倡议 OSAI Defense 发布",
+     "title_en": "OSAI Defense",
+     "url": "https://osaidefense.org/",
+     "hn": "https://news.ycombinator.com/item?id=51070257",
+     "points": 160,
+     "comments": 50
+    },
+    {
+     "id": 51077249,
+     "title": "金融时报：AI 债务违约保险成本飙升至历史新高",
+     "title_en": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "hn": "https://news.ycombinator.com/item?id=51077249",
+     "points": 152,
+     "comments": 81
+    },
+    {
+     "id": 51073170,
+     "title": "《再见，世界》：一场献给手写编程的葬礼",
+     "title_en": "\"Goodbye, World \" A funeral for coding",
+     "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+     "hn": "https://news.ycombinator.com/item?id=51073170",
+     "points": 114,
+     "comments": 129
+    },
+    {
+     "id": 51070392,
+     "title": "WorldFlow：在表征空间实现大规模文生视频生成",
+     "title_en": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+     "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+     "hn": "https://news.ycombinator.com/item?id=51070392",
+     "points": 110,
+     "comments": 10
+    },
+    {
+     "id": 51077159,
+     "title": "2027 年 AI 依然做不到的那些事",
+     "title_en": "Things AI won't do in 2027",
+     "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+     "hn": "https://news.ycombinator.com/item?id=51077159",
+     "points": 97,
+     "comments": 93
+    },
+    {
+     "id": 51073219,
+     "title": "为什么你仍然应该招聘人类工程师",
+     "title_en": "Why you should still hire human engineers",
+     "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+     "hn": "https://news.ycombinator.com/item?id=51073219",
+     "points": 59,
+     "comments": 67
+    },
+    {
+     "id": 51078365,
+     "title": "Apollo 报告：美国 AI 算力规模到 2028 年将增长超五倍",
+     "title_en": "US AI Compute to More Than Quintuple by 2028",
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+     "hn": "https://news.ycombinator.com/item?id=51078365",
+     "points": 57,
+     "comments": 48
+    },
+    {
+     "id": 51067754,
+     "title": "AI 能帮你报税吗？实测结果：目前还不太行",
+     "title_en": "Can AI do your taxes? Not quite yet",
+     "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+     "hn": "https://news.ycombinator.com/item?id=51067754",
+     "points": 33,
+     "comments": 73
+    },
+    {
+     "id": 51077889,
+     "title": "史上最小 MNIST 分类器：含权重仅 154 字节达到 95% 准确率",
+     "title_en": "The smallest MNIST classifier (95% in 154 bytes, weights included)",
+     "url": "https://twitter.com/MilesCranmer/status/2137236204248764563",
+     "hn": "https://news.ycombinator.com/item?id=51077889",
+     "points": 20,
+     "comments": 5
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1244,
+    "comments": 885,
+    "top_points": {
+     "id": 51074534,
+     "title": "Google DeepMind 为 Gemini 上线专门的密码分析安全护栏",
+     "value": 166,
+     "comments": 188
+    },
+    "top_comments": {
+     "id": 51074534,
+     "title": "Google DeepMind 为 Gemini 上线专门的密码分析安全护栏",
+     "value": 188
+    },
+    "top_brief": {
+     "id": 51070257,
+     "title": "开源 AI 安全防御倡议 OSAI Defense 发布",
+     "value": 160,
+     "comments": 50
+    }
+   }
+  },
+  {
+   "id": "dev",
+   "name": "开发",
+   "tag": "反爬虫、编解码与新语言",
+   "stories": [
+    {
+     "id": 51035710,
+     "title": "我花了 4 天试图伪造“人类鼠标”，结果挖出浏览器底层事件真相",
+     "title_en": "I spent 4 days trying to fake a human mouse",
+     "url": "https://sylvestre.dev/blog/human-mouse-movement",
+     "hn": "https://news.ycombinator.com/item?id=51035710",
+     "points": 335,
+     "comments": 97,
+     "summary": [
+      "开发者 Sylvestre Graziani 记录了自己耗时四天对抗网站反自动化检测的实验历程：同一个浏览器窗口，自己手动点按钮畅通无阻，换成自动化脚本点击立刻被拦。作者从轨迹曲线、移动速度一路排查到开源拟人鼠标库，最终深入浏览器底层事件才发现真正露馅的细节。",
+      "文章揭露了多个鲜为人知的指纹特征：旧版 Chrome 通过 CDP 触发点击时曾把 iframe 内坐标直接抄进 screenX/Y；W3C 规范下真实鼠标按下时 pointerdown 的 pressure 恒为 0.5，而未传 force 参数的 CDP 或 Puppeteer 会发出 0；此外，高回报率鼠标在 144Hz 屏幕上会触发 Chrome 的事件合并，真实用户每次 pointermove 经 getCoalescedEvents() 可读出约 3.86 个采样点，纯脚本极难蒙混过关。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Lean-Andre",
+       "stance": "Agent 时代的反爬意义",
+       "zh": "我很好奇未来检测这些还有多大意义。我觉得未来 12 个月 Agent 之间互相交互会爆发式增长，分辨对面是不是真人类可能越来越不重要了。",
+       "en": "I wonder how much detecting this is gonna matter in the future. I think in the next twelve months we're gonna see a huge amount of growth in agents talking to agents.",
+       "hn": "https://news.ycombinator.com/item?id=51077163",
+       "id": 51077163,
+       "replies": 13
+      },
+      {
+       "user": "alembic_fumes",
+       "stance": "键盘鼠标党频遭误杀",
+       "zh": "我喜欢用 keyd、keynav 或键盘内置鼠标层来操控光标，我发誓每次用这些工具浏览网页，撞上“你是人类吗”验证码的频率都高得多。",
+       "en": "I like to use various keyboard-based mouse input methods like keyd (warpd), keynav, and having a dedicated mouse layer programmed into my keyboard, etc. and I swear that whenever I use these to navigate websites I encounter way more of those \"Are you a human?\"",
+       "hn": "https://news.ycombinator.com/item?id=51072669",
+       "id": 51072669,
+       "replies": 11
+      },
+      {
+       "user": "reassess_blind",
+       "stance": "网游反外挂早已探索几十年",
+       "zh": "《RuneScape》的脚本作者几十年前就在攻克这个问题了，不过我确信如今他们有了手游端之后，反外挂系统几乎已经不怎么看鼠标轨迹了。",
+       "en": "Runescape bot creators have been trying to solve this problem for decades, although I'm convinced Runescape's anti-bot measures barely consider mouse movements at all these days",
+       "hn": "https://news.ycombinator.com/item?id=51072716",
+       "id": 51072716,
+       "replies": 9
+      }
+     ],
+     "kicker": "浏览器底层 · 反自动化"
+    },
+    {
+     "id": 51071146,
+     "title": "dav1d 1.6.0 “协和号”发布：无锁调度器让 64 核解码暴涨 40%",
+     "title_en": "Dav1d 1.6.0 Concorde",
+     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+     "hn": "https://news.ycombinator.com/item?id=51071146",
+     "points": 255,
+     "comments": 52,
+     "summary": [
+      "VideoLAN 社区发布 AV1 软件解码器 dav1d 1.6.0（代号 Concorde），包含 137 次提交，其中逾百次来自 Henrik Gramner。与上月偏重汇编优化的 1.5.5 不同，1.6.0 刀刃向内重构了 C 语言层的线程池调度器，彻底解决高核数下“线程互相唤醒、抢锁空转再休眠”的顽疾。",
+      "新调度器改用近乎无锁的任务栈并移除逐帧互斥锁，在 64 线程下将上下文切换锐减 20 倍，1080p 解码速度较旧版提升约 40%（32 线程提速约 12%，4–8 线程也白赚 2%–3%）；同时将环路滤波掩码生成从串行第一阶段挪至并行第二阶段，并把块级中间缓冲区内存占用压缩为原来的四分之一。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "JoelJacobson",
+       "stance": "PostgreSQL 也有同款难题",
+       "zh": "“每当一个线程领走任务就唤醒另一个线程，后者抢锁一看队列是空的又回去睡了。”有意思，我们在 PostgreSQL 的 LISTEN/NOTIFY 里遇到的是完全一样的问题和解法。",
+       "en": "Fun, this is the same problem/solution we had in PostgreSQL's LISTEN/NOTIFY.",
+       "hn": "https://news.ycombinator.com/item?id=51072551",
+       "id": 51072551,
+       "replies": 2
+      },
+      {
+       "user": "blakeashleyjr",
+       "stance": "编解码器发烧友共鸣",
+       "zh": "我只是个普通玩家，但莫名对更优秀的视频编解码器有执念。用最小的文件体积换取最高画质总能给我带来一种踏实温暖的满足感。",
+       "en": "I am a total casual but somehow have an obsession with better codecs. I get a warm and fuzzy feeling inside having the highest quality video possible in the smallest amount of size.",
+       "hn": "https://news.ycombinator.com/item?id=51071902",
+       "id": 51071902,
+       "replies": 15
+      },
+      {
+       "user": "parallax_error",
+       "stance": "逼近理论极限了吗",
+       "zh": "我很好奇像这样的代码如果每一行都做到极致，距离所谓“理论最高”解码速度还有多远。",
+       "en": "I wonder how close code like this is to some “theoretical maximum” decoding speed if every line of code was perfect",
+       "hn": "https://news.ycombinator.com/item?id=51071625",
+       "id": 51071625,
+       "replies": 11
+      }
+     ],
+     "kicker": "开源多媒体 · 性能工程"
+    },
+    {
+     "id": 51070142,
+     "title": "Dither：面向创意编程、可直编着色器的新语言",
+     "title_en": "Dither is a programming language for creative coding",
+     "url": "https://dither-lang.netlify.app/",
+     "hn": "https://news.ycombinator.com/item?id=51070142",
+     "points": 187,
+     "comments": 48,
+     "summary": [
+      "新开源的创意编程语言 Dither 亮相，主打“写一次，跨 CPU/GPU 与桌面/Web 运行”：开发阶段可走解释执行快速迭代，定稿后再编译以获得高性能，并支持在语言内直接把代码嵌入编译为 GPU 着色器（shader）。",
+      "Dither 内置自动类型推断以及原生的向量与矩阵运算语法，标准库以“尽快把像素送上屏幕、把声音送到扬声器”为第一目标，官网直接提供可实时编辑运行的交互示例。评论区将其与 Processing 和 p5.js 对照，有人赞叹官网交互示例极其丝滑，也有人感慨在 LLM 时代手写代码是否正演变为一门纯粹的艺术。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "pan69",
+       "stance": "对比 Processing 与 p5.js",
+       "zh": "这让我想起 Processing 和 p5.js。Dither 在哪些方面与它们截然不同或特别出彩？",
+       "en": "This reminds me of Processing and p5.js. Is there anything in Dither that would make it very different or stand out against those?",
+       "hn": "https://news.ycombinator.com/item?id=51071287",
+       "id": 51071287,
+       "replies": 8
+      },
+      {
+       "user": "skrebbel",
+       "stance": "官网交互体验惊艳",
+       "zh": "我很喜欢官网的示例可以直接在浏览器里修改运行。快去试试！我轻轻松松就让那棵树的示例“随风摇曳”起来了。",
+       "en": "I love that the homepage examples can be edited and run in the browser. Try it! I just got the tree example to \"wave in the wind\" with impressive ease.",
+       "hn": "https://news.ycombinator.com/item?id=51072573",
+       "id": 51072573,
+       "replies": 0
+      },
+      {
+       "user": "LarsDu88",
+       "stance": "手写代码会变成艺术吗",
+       "zh": "随着编程被大模型商品化，人类手写代码会不会单纯变成像绘画一样的艺术形式？而且大模型也能用代码创作艺术，那下一代孩子又靠什么动力去学编程呢？",
+       "en": "As coding becomes commodified by LLMs, will human coding simply turn into an artform? Like painting?",
+       "hn": "https://news.ycombinator.com/item?id=51071935",
+       "id": 51071935,
+       "replies": 9
+      }
+     ],
+     "kicker": "编程语言 · 图形创意"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51072633,
+     "title": "密码学新进展：针对 SHA-512 的最新碰撞攻击论文发布",
+     "title_en": "New Collision Attacks on SHA-512",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "hn": "https://news.ycombinator.com/item?id=51072633",
+     "points": 528,
+     "comments": 165
+    },
+    {
+     "id": 51073734,
+     "title": "Tinyapps.org：收录小于 1.44MB 软盘体积的 Windows 与 Mac 极简软件目录",
+     "title_en": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
+     "hn": "https://news.ycombinator.com/item?id=51073734",
+     "points": 308,
+     "comments": 58
+    },
+    {
+     "id": 51035138,
+     "title": "Tarsnap 创始人 Colin Percival 访谈：你无法强迫别人去修复漏洞",
+     "title_en": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+     "hn": "https://news.ycombinator.com/item?id=51035138",
+     "points": 171,
+     "comments": 81
+    },
+    {
+     "id": 51075782,
+     "title": "IBM OS/2 v2.x 内置版 Windows 3.1 源代码在 Archive.org 泄露",
+     "title_en": "Windows 3.1 source code leaked",
+     "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+     "hn": "https://news.ycombinator.com/item?id=51075782",
+     "points": 141,
+     "comments": 28
+    },
+    {
+     "id": 51036693,
+     "title": "Tailremote：体积小到能塞进软盘的 WebRTC 远程桌面串流工具",
+     "title_en": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "hn": "https://news.ycombinator.com/item?id=51036693",
+     "points": 121,
+     "comments": 38
+    },
+    {
+     "id": 51033495,
+     "title": "重温 1991 年 4 月的早期 Windows NT 内部构建版本",
+     "title_en": "Revisiting Windows NT circa April 1991",
+     "url": "https://www.pcjs.org/blog/2026/12/21/",
+     "hn": "https://news.ycombinator.com/item?id=51033495",
+     "points": 106,
+     "comments": 45
+    },
+    {
+     "id": 51047491,
+     "title": "把 Linux 桌面重新构想为一个终端复用器",
+     "title_en": "Rethinking the Linux desktop as a terminal multiplexer",
+     "url": "https://ratspace.io/",
+     "hn": "https://news.ycombinator.com/item?id=51047491",
+     "points": 97,
+     "comments": 49
+    },
+    {
+     "id": 51071138,
+     "title": "什么是变异测试（Mutation Testing）？用故意注入的 Bug 检验测试套件质量",
+     "title_en": "What is mutation testing?",
+     "url": "https://stryker-mutator.io/docs/",
+     "hn": "https://news.ycombinator.com/item?id=51071138",
+     "points": 81,
+     "comments": 60
+    },
+    {
+     "id": 51062572,
+     "title": "深入解析平衡路由表算法 BART 的工作原理",
+     "title_en": "How BART (Balanced Routing Tables) works",
+     "url": "https://gaissmai.github.io/bart/",
+     "hn": "https://news.ycombinator.com/item?id=51062572",
+     "points": 64,
+     "comments": 27
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2394,
+    "comments": 748,
+    "top_points": {
+     "id": 51072633,
+     "title": "密码学新进展：针对 SHA-512 的最新碰撞攻击论文发布",
+     "value": 528,
+     "comments": 165
+    },
+    "top_comments": {
+     "id": 51072633,
+     "title": "密码学新进展：针对 SHA-512 的最新碰撞攻击论文发布",
+     "value": 165
+    },
+    "top_brief": {
+     "id": 51072633,
+     "title": "密码学新进展：针对 SHA-512 的最新碰撞攻击论文发布",
+     "value": 528,
+     "comments": 165
+    }
+   }
+  },
+  {
+   "id": "science",
+   "name": "科学",
+   "tag": "计算几何、医疗筛查与电池",
+   "stories": [
+    {
+     "id": 51065904,
+     "title": "MIT 媒体实验室新算法：用互不重叠的程序化花卉纹样填满任意图形",
+     "title_en": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+     "hn": "https://news.ycombinator.com/item?id=51065904",
+     "points": 583,
+     "comments": 46,
+     "summary": [
+      "MIT 媒体实验室的黄令东（Lingdong Huang）展示了一套生成式装饰艺术算法，能将繁复优雅、互不重叠的花卉藤蔓纹样严丝合缝地填充进任意几何轮廓与字母排版中，全天斩获 583 点赞（高居今日点赞榜第二）。",
+      "算法先通过泊松盘采样生成均匀分布的花叶锚点并构建 Voronoi 图划定互不重叠的边界；为让连接花叶的藤蔓绕着单元轮廓生长而不穿模，且避免原始顶点疏密不均造成生硬折角，作者巧妙地以 Voronoi 顶点为新站点再构造一层“Voronoi 套 Voronoi”并执行 Lloyd 松弛，让多边形边长自然匀称。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "animal531",
+       "stance": "类似地图生成技法",
+       "zh": "这本质上与 Oskar Stallberg 的工作有异曲同工之妙。我以前也自己实现过一个改版，一直拿它来做游戏地图生成。",
+       "en": "This is basically a re-invention of Oskar Stallberg's work. I implemented my own copy of it at some point (with some modifications) and I've been using it constantly in map generation.",
+       "hn": "https://news.ycombinator.com/item?id=51071303",
+       "id": 51071303,
+       "replies": 9
+      },
+      {
+       "user": "Kauhentus",
+       "stance": "作者过往作品圈粉",
+       "zh": "好久没看到他的新作了，一直是他的铁杆粉丝。这让我想起他以前做过的一个 3D 玫瑰球项目。",
+       "en": "It's been a while since I've seen his work, always a huge fan. Reminds me of one of his past projects: 3D rose ball",
+       "hn": "https://news.ycombinator.com/item?id=51070716",
+       "id": 51070716,
+       "replies": 0
+      },
+      {
+       "user": "sweetdingoes",
+       "stance": "LaTeX 留白神器",
+       "zh": "分享一个类似的 LaTeX 页面留白花卉填充工具：florilegium。",
+       "en": "For LaTeX empty space https://github.com/kevinraymond/florilegium",
+       "hn": "https://news.ycombinator.com/item?id=51071011",
+       "id": 51071011,
+       "replies": 6
+      }
+     ],
+     "kicker": "计算美学 · 算法艺术",
+     "tag": "视觉惊艳"
+    },
+    {
+     "id": 51076855,
+     "title": "日内瓦大学新粪便检测法：借助肠道菌群机器学习检出 90% 结直肠癌",
+     "title_en": "New stool test detects 90% of colorectal cancer cases",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "hn": "https://news.ycombinator.com/item?id=51076855",
+     "points": 225,
+     "comments": 87,
+     "summary": [
+      "ScienceDaily 报道，瑞士日内瓦大学（UNIGE）研究团队利用机器学习构建了迄今最精细的人类肠道细菌亚群图谱，仅凭普通粪便样本分析菌群细微差异，即可检出高达 90% 的结直肠癌病例，有望以更低廉、无创的方式推动早期筛查。",
+      "不过 HN 评论区迅速开启“严格审稿”模式：有读者指出现有市售居家检测 Cologuard 的灵敏度已达约 94%，而且无论如何都不如肠镜直观且能顺手切除息肉；还有技术读者直接翻出论文对应的 GitHub 仓库自行重算，吐槽报道和论文都避谈了假阳性率与特异度。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tptacek",
+       "stance": "对比现有手段仍选肠镜",
+       "zh": "这数字看起来还不如已经广泛普及的 Cologuard（灵敏度约 94%）。作为一个到了该查年纪的人，我宁愿直接做肠镜。",
+       "en": "This number looks worse than Cologuard, which is already in widespread use (Cologuard is at ~94% sensitivity). As someone at the age where this matters: I'd rather just get the scope.",
+       "hn": "https://news.ycombinator.com/item?id=51077097",
+       "id": 51077097,
+       "replies": 25
+      },
+      {
+       "user": "AnotherGoodName",
+       "stance": "各国公费邮寄筛查",
+       "zh": "我们政府会在你 50 岁生日时主动寄一套粪便采样盒，之后每两年寄一次。放进回邮信封寄回去，有异常就会通知你，非常省心。",
+       "en": "My government sends you a poo kit for your 50th birthday and then every 2 years after that unsolicited.",
+       "hn": "https://news.ycombinator.com/item?id=51077272",
+       "id": 51077272,
+       "replies": 43
+      },
+      {
+       "user": "sxg",
+       "stance": "追问假阳性率",
+       "zh": "我找到了对应的 GitHub 仓库自己重算了指标，因为报道和原论文都没有报告特异度或假阳性率。",
+       "en": "I found the GitHub repo (https://github.com/trajkovski-lab/humsub) and recalculated these stats myself since neither the linked article nor the underlying paper report the specificity or false positive rate.",
+       "hn": "https://news.ycombinator.com/item?id=51077279",
+       "id": 51077279,
+       "replies": 3
+      }
+     ],
+     "kicker": "生物医学 · 癌症筛查"
+    },
+    {
+     "id": 51068653,
+     "title": "丰田称全固态电动车电池已迈过研发阶段，目标 2027 或 2028 年落地",
+     "title_en": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+     "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+     "hn": "https://news.ycombinator.com/item?id=51068653",
+     "points": 124,
+     "comments": 96,
+     "summary": [
+      "Electrek 报道，丰田在近期技术简报会上表示，其筹备多年的全固态电池已走出实验室研发阶段、转入量产筹备，计划最快于 2027 至 2028 年推向市场，预期可带来最高约 745 英里（约 1,200 公里）续航。丰田称工程师已通过专有材料与结构设计，在攻克充放电膨胀开裂导致的寿命衰减难题上取得关键突破，但会上并未公布具体新参数。",
+      "评论区对丰田“年年喊固态”的传统开启群嘲模式：高赞调侃称“必须佩服丰田的克制——马斯克总承诺年底前实现自动驾驶，丰田则稳健地坚持每年都承诺固态电池就在三年后”；也有人指出磷酸铁锂（LFP）与钠离子电池已经填补了眼下高性价比与长寿命的中间地带。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "simondotau",
+       "stance": "辛辣调侃“永远三年后”",
+       "zh": "你不得不佩服丰田的克制。不像马斯克总承诺“今年底”实现自动驾驶，丰田很有分寸地一直承诺固态电池将在三年后到来——用体面得多的方式每隔几年重复同一条新闻。",
+       "en": "You have to admire Toyota's restraint. Unlike Elon, who always promises self-driving \"by the end of the year\", Toyota has the good sense to keep promising solid-state batteries three years from now.",
+       "hn": "https://news.ycombinator.com/item?id=51069940",
+       "id": 51069940,
+       "replies": 27
+      },
+      {
+       "user": "ece",
+       "stance": "LFP 与钠电池已占中路",
+       "zh": "看起来磷酸铁锂（LFP）和钠离子电池已经构成了现实中的中间方案，在寿命与能量密度之间站稳了脚跟。",
+       "en": "It seems like LFP and sodium ion is the middle ground that already exists between high density lithium chemistries and solid state",
+       "hn": "https://news.ycombinator.com/item?id=51071435",
+       "id": 51071435,
+       "replies": 5
+      }
+     ],
+     "kicker": "新能源 · 电池技术"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51023882,
+     "title": "极客自制仿人眼工作原理的相机镜头 [视频]",
+     "title_en": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+     "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+     "hn": "https://news.ycombinator.com/item?id=51023882",
+     "points": 139,
+     "comments": 13
+    },
+    {
+     "id": 51072320,
+     "title": "开源仓库宣称给出完整 BSD 猜想证明，引发数学社区围观审视",
+     "title_en": "Full Birch and Swinnerton-Dyer Conjecture",
+     "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+     "hn": "https://news.ycombinator.com/item?id=51072320",
+     "points": 103,
+     "comments": 28
+    },
+    {
+     "id": 51045308,
+     "title": "算术张量几何入门长文：我所知道的一切",
+     "title_en": "Everything I know about arithmetic tensor geometry",
+     "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+     "hn": "https://news.ycombinator.com/item?id=51045308",
+     "points": 96,
+     "comments": 26
+    },
+    {
+     "id": 51069573,
+     "title": "Show HN：基于 ESP32 打造的自定义汽车仪表盘",
+     "title_en": "Show HN: An ESP32 Car Gauge",
+     "url": "https://github.com/zhengnanli/round-gauge",
+     "hn": "https://news.ycombinator.com/item?id=51069573",
+     "points": 68,
+     "comments": 30
+    },
+    {
+     "id": 51069721,
+     "title": "美国化学安全委员会报告：屏幕刷新延迟致工程师误开阀门，引发 9,500 万美元壳牌化工厂爆炸",
+     "title_en": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+     "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+     "hn": "https://news.ycombinator.com/item?id=51069721",
+     "points": 63,
+     "comments": 34
+    },
+    {
+     "id": 51036435,
+     "title": "铠侠研发面向轨道卫星的固件级 SSD 抗辐射纠错恢复技术",
+     "title_en": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+     "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+     "hn": "https://news.ycombinator.com/item?id=51036435",
+     "points": 52,
+     "comments": 8
+    },
+    {
+     "id": 51024725,
+     "title": "深入剖析 AMD Zen 3 架构的预测性存储转发机制",
+     "title_en": "Predictive store forwarding on Zen 3",
+     "url": "https://hexrat.cc/pages/blog/2026_12_23",
+     "hn": "https://news.ycombinator.com/item?id=51024725",
+     "points": 50,
+     "comments": 12
+    },
+    {
+     "id": 51047217,
+     "title": "为 Lean 证明检查器 Doppio 实现经过形式化验证的优化",
+     "title_en": "Verified optimization for Doppio, a Lean proof checker",
+     "url": "https://leanprover.github.io/doppio/",
+     "hn": "https://news.ycombinator.com/item?id=51047217",
+     "points": 40,
+     "comments": 4
+    },
+    {
+     "id": 51034370,
+     "title": "研究揭开鸟类羽毛虹彩结构色的物理成因",
+     "title_en": "Unraveling the Iridescence of Bird Feathers",
+     "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+     "hn": "https://news.ycombinator.com/item?id=51034370",
+     "points": 33,
+     "comments": 6
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1576,
+    "comments": 390,
+    "top_points": {
+     "id": 51065904,
+     "title": "MIT 媒体实验室新算法：用互不重叠的程序化花卉纹样填满任意图形",
+     "value": 583,
+     "comments": 46
+    },
+    "top_comments": {
+     "id": 51068653,
+     "title": "丰田称全固态电动车电池已迈过研发阶段，目标 2027 或 2028 年落地",
+     "value": 96
+    },
+    "top_brief": {
+     "id": 51023882,
+     "title": "极客自制仿人眼工作原理的相机镜头 [视频]",
+     "value": 139,
+     "comments": 13
+    }
+   }
+  },
+  {
+   "id": "society",
+   "name": "文化",
+   "tag": "智识之美、深度调查与互联网生态",
+   "stories": [
+    {
+     "id": 51073273,
+     "title": "Ask HN：你最喜欢哪个深刻、优雅或绝妙的解释？",
+     "title_en": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51073273",
+     "points": 354,
+     "comments": 366,
+     "summary": [
+      "一条高质量 Ask HN 帖在周末午后引发 354 点赞与 366 评论，全球极客纷纷亮出自己心中最令人拍案叫绝的跨学科经典解释。高赞回答横跨物理、经济学、生物学与计算机科学：从“磁力本质上是电场加上狭义相对论长度收缩的必然结果”，到 28 岁的乔布斯 1983 年向设计师解释计算机的魔力，再到科斯用交易成本解释“企业为何存在”、道金斯的“自私的基因”与柯尔莫哥洛夫复杂度。",
+      "整栋楼几乎没有口水仗，宛如一场微型百科沙龙，成为今天最具收藏价值的阅读帖之一。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "xelananv",
+       "stance": "磁力即相对论效应",
+       "zh": "磁力其实是狭义相对论的产物。过去大家总把磁力当成一种凭空存在的力，实际上它在很大程度上就是普通电场加上相对论修正后的结果。",
+       "en": "Magnetism being a consequence of special relativity Over and over again magnetism was explained to me as just a thing that exists and does XYZ In reality it's, to a degree, the same thing as normal electric fields with corrections for relativity.",
+       "hn": "https://news.ycombinator.com/item?id=51074597",
+       "id": 51074597,
+       "replies": 17
+      },
+      {
+       "user": "obastani",
+       "stance": "科斯解释企业起源",
+       "zh": "科斯对“企业为何存在”的解释，解释了一件我以前甚至没意识到需要解释的事。在完全高效的市场里本不该有企业，但签约存在交易成本，企业便由此而生。",
+       "en": "Coase's explanation of why firms exist [1]. It explained something I didn't even realize needed explaining. In a perfectly efficient market, firms should not exist; individuals simply contract with one another.",
+       "hn": "https://news.ycombinator.com/item?id=51074200",
+       "id": 51074200,
+       "replies": 14
+      },
+      {
+       "user": "saisundar",
+       "stance": "自私的基因视角",
+       "zh": "《自私的基因》：适者生存并非关乎最强壮的物种或个体，而是关乎哪个基因最擅长自我复制，并借由生物体演化出形态。",
+       "en": "The selfish gene. Survival of the fittest isn't about the strongest species or the fittest animal, its about which gene best replicates itself",
+       "hn": "https://news.ycombinator.com/item?id=51074075",
+       "id": 51074075,
+       "replies": 26
+      }
+     ],
+     "kicker": "Ask HN · 智识沙龙"
+    },
+    {
+     "id": 51072509,
+     "title": "普利策中心深度调查：全球头号通缉犯之一，如何“买下”一个西非国家",
+     "title_en": "He was one of the world’s most wanted men, so he bought a west African country",
+     "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+     "hn": "https://news.ycombinator.com/item?id=51072509",
+     "points": 289,
+     "comments": 146,
+     "summary": [
+      "普利策中心刊发记者 Alexander Clapp 的长篇调查，揭露荷兰籍欧洲头号通缉毒枭 Jos Leijdekkers（外号 Bolle Jos）化名“土耳其投资客 Omar Sheriff”潜逃塞拉利昂首都弗里敦的离奇经历：他开着黑色奔驰大 G 巡游海岸、向渔村派发数百美元现金与大米，并频繁在海滨酒店套房接见政府部长，将这个西非国家打造成拉美可卡因输往欧洲的中转天堂。",
+      "评论区迅速补充了 9 月原文发表后的最新动态：荷兰警方对他的悬赏已提高至 200 万欧元，塞拉利昂总统本月也近乎公开承认了他在境内的存在；也有读者感叹荷兰司法体系对重罪与洗钱案的量刑宽松得令人震惊。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "namenotrequired",
+       "stance": "最新悬赏升至两百万欧",
+       "zh": "注：原文写于今年 9 月。目前抓捕他的悬赏金额已经提高到 200 万欧元，塞拉利昂总统本月初也几乎公开承认了 Jos 身在境内。",
+       "en": "Note, the article is from September. The reward for helping catch him has since increased to two million euros [1]. The president of Sierra Leone has also more or less acknowledged Jos’ presence earlier this month",
+       "hn": "https://news.ycombinator.com/item?id=51073672",
+       "id": 51073672,
+       "replies": 6
+      },
+      {
+       "user": "pythonic_hell",
+       "stance": "引发争议的“经济视角”",
+       "zh": "说个有争议的观点：文章听起来倒像是他给这个国家带来了某种经济与社会稳定。把这种量级的外部资金注入困境国家会发生什么，算是个颇具讽刺意味的案例研究。",
+       "en": "My controversial take is that the article appears to saying that he has brought economic and social stability to the country.",
+       "hn": "https://news.ycombinator.com/item?id=51074234",
+       "id": 51074234,
+       "replies": 62
+      },
+      {
+       "user": "jacquesm",
+       "stance": "吐槽洗钱案量刑过轻",
+       "zh": "他的家人刚被判洗钱罪成立，却根本不用坐牢。这简直树立了一个极其糟糕的榜样。",
+       "en": "His family was just found guilty of money laundering but they won't go to jail for that.",
+       "hn": "https://news.ycombinator.com/item?id=51074246",
+       "id": 51074246,
+       "replies": 10
+      }
+     ],
+     "kicker": "深度调查 · 地缘犯罪"
+    },
+    {
+     "id": 51077295,
+     "title": "挡在网站门口的二次元少女：Anubis 反爬虫工具的前世今生与争议",
+     "title_en": "The anime girl blocking bots from websites",
+     "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+     "hn": "https://news.ycombinator.com/item?id=51077295",
+     "points": 106,
+     "comments": 112,
+     "summary": [
+      "作者 Jack Smith 撰文科普近来频频现身各大开源与极客网站的“二次元蓝发少女”拦截页——开源反爬虫软件 Anubis。面对 AI 爬虫海啸与传统图形验证码（CAPTCHA）对人类用户的“羞辱式折磨”，Anubis 改用浏览器端工作量证明（PoW）机制，要求访问者在后台完成算力计算后再放行，以此抬高批量抓取成本。",
+      "评论区对 Anubis 的实际效果展开激烈交锋：知名安全工程师 tptacek 质疑根本没有证据表明 PoW 本身起了多大作用，真正起效的或许只是加了一层拦截网关；也有人引用公开数据指出，某站点挂上 Anubis 后日均 610 万请求中仍有 210 万放行、其中真实人类仅 11.7 万，质疑这笔体验账划不划算。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tptacek",
+       "stance": "质疑 PoW 实际效力",
+       "zh": "关于 Anubis 的讨论最让我郁闷的一点是：我不确定有任何证据表明这套工作量证明机制真的起了作用。在网站和爬虫之间加一层标准拦截件本身是好主意。",
+       "en": "What's frustrating about Anubis discourse is that I'm not sure there's any evidence the proof-of-work system is doing anything. Having a de facto standard piece of software to interpose between websites and bots is a very good idea!",
+       "hn": "https://news.ycombinator.com/item?id=51078809",
+       "id": 51078809,
+       "replies": 2
+      },
+      {
+       "user": "InsidiousWombat",
+       "stance": "拿真实放行率算账",
+       "zh": "按披露数据，网站日均 610 万请求里有 210 万（33.6%）通过了 Anubis，而其中预计只有 11.7 万是真实用户。为了这点拦截率把真用户都烦一遍，这效率实在不高。",
+       "en": "the stats shared put the website at around 6.1 million requests per day, with 2.1M (33.6% of) requests making it past Anubis, of which 117 thousand are expected to be real users.",
+       "hn": "https://news.ycombinator.com/item?id=51077909",
+       "id": 51077909,
+       "replies": 11
+      },
+      {
+       "user": "rickydroll",
+       "stance": "对比早期 Hashcash",
+       "zh": "我在 2000 年代中期花过不少时间研究反垃圾邮件系统 Hashcash，Anubis 踩中了早期朴素实现里几乎一模一样的坑。",
+       "en": "I spent a lot of time in the mid-2000s working on Hashcash as an anti-spam system, and Anubis suffers many of the same flaws as the naive implementations.",
+       "hn": "https://news.ycombinator.com/item?id=51078284",
+       "id": 51078284,
+       "replies": 0
+      }
+     ],
+     "kicker": "互联网文化 · 反 AI 爬虫"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51074580,
+     "title": "第 40 届混沌通信大会（40C3）开幕，主题定为「Model_Citizens」",
+     "title_en": "Model_Citizens: 40th Chaos Communication Congress",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "hn": "https://news.ycombinator.com/item?id=51074580",
+     "points": 211,
+     "comments": 100
+    },
+    {
+     "id": 51069669,
+     "title": "Ask HN：如果 AI 有嗅觉，它会如何感知气味？",
+     "title_en": "Ask HN: How Would AI Smell?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51069669",
+     "points": 75,
+     "comments": 87
+    },
+    {
+     "id": 51068052,
+     "title": "德式圆形柴垛「Holzhausen」的堆砌艺术",
+     "title_en": "The Art of the Holzhausen",
+     "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+     "hn": "https://news.ycombinator.com/item?id=51068052",
+     "points": 71,
+     "comments": 16
+    },
+    {
+     "id": 51075346,
+     "title": "40C3 演讲：朝鲜 IT 劳工日常使用的软件生态「Jucheware」[视频]",
+     "title_en": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+     "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+     "hn": "https://news.ycombinator.com/item?id=51075346",
+     "points": 71,
+     "comments": 9
+    },
+    {
+     "id": 51067585,
+     "title": "Ask HN：你买的 3D 打印机真的值回投入的时间和金钱吗？",
+     "title_en": "Ask HN: Is your 3D printer worth the time and money?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51067585",
+     "points": 66,
+     "comments": 106
+    },
+    {
+     "id": 51073954,
+     "title": "Ask HN：如今还有哪些软件依然是纯人类手写的？",
+     "title_en": "Ask HN: What software is made by humans?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51073954",
+     "points": 58,
+     "comments": 67
+    },
+    {
+     "id": 51067587,
+     "title": "Ask HN：2027 年你最想培养或精进哪些技能？",
+     "title_en": "Ask HN: What skills do you want to develop or improve in 2027?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51067587",
+     "points": 57,
+     "comments": 67
+    },
+    {
+     "id": 51071514,
+     "title": "知名 BT 站点 EZTV 遭黑客入侵，剧集种子被替换为 Windows 恶意软件",
+     "title_en": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware",
+     "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+     "hn": "https://news.ycombinator.com/item?id=51071514",
+     "points": 57,
+     "comments": 3
+    },
+    {
+     "id": 51070001,
+     "title": "CNN：中国高校近年撤销数千个本科专业点，主要集中在艺术与人文社科领域",
+     "title_en": "China eliminates thousands of degrees, primarily in the arts and humanities",
+     "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+     "hn": "https://news.ycombinator.com/item?id=51070001",
+     "points": 29,
+     "comments": 6
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1444,
+    "comments": 1085,
+    "top_points": {
+     "id": 51073273,
+     "title": "Ask HN：你最喜欢哪个深刻、优雅或绝妙的解释？",
+     "value": 354,
+     "comments": 366
+    },
+    "top_comments": {
+     "id": 51073273,
+     "title": "Ask HN：你最喜欢哪个深刻、优雅或绝妙的解释？",
+     "value": 366
+    },
+    "top_brief": {
+     "id": 51074580,
+     "title": "第 40 届混沌通信大会（40C3）开幕，主题定为「Model_Citizens」",
+     "value": 211,
+     "comments": 100
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "dw_arthur",
+  "id": 51076087,
+  "hn": "https://news.ycombinator.com/item?id=51076087",
+  "story_id": 51074546,
+  "story": "过河拆桥，锁死未来：当头部 AI 实验室以安全之名收紧模型能力",
+  "zh": "未来如果你不是受雇于少数几家美国公司里的特定部门，你可能连科研都做不了了。",
+  "en": "In the future, if you aren't employed in the right department at a handful of American corporations you may no longer be able to do research."
+ },
+ "stats": {
+  "snapshot": "2026-12-28T08:11:06+08:00",
+  "front_page_count": 90,
+  "with_numbers": 84,
+  "flagged_or_dupe": 6,
+  "top_points": {
+   "id": 51074546,
+   "title": "过河拆桥，锁死未来：当头部 AI 实验室以安全之名收紧模型能力",
+   "value": 885,
+   "comments": 403
+  },
+  "top_comments": {
+   "id": 51070087,
+   "title": "史上最大规模犯罪干预元综述：11 种有效策略与 4 种无效手段",
+   "value": 434
+  },
+  "second_comments": {
+   "id": 51074546,
+   "title": "过河拆桥，锁死未来：当头部 AI 实验室以安全之名收紧模型能力",
+   "value": 403
+  },
+  "over_500": 3,
+  "over_300": 10,
+  "over_100": 31,
+  "show_hn": 1,
+  "total_points": 10320,
+  "total_comments": 5105,
+  "hottest_ratio": {
+   "id": 51070087,
+   "title": "史上最大规模犯罪干预元综述：11 种有效策略与 4 种无效手段",
+   "value": 1.98,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
