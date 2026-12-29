@@ -1,0 +1,1134 @@
+{
+ "date": "2026-12-28",
+ "published_at": "2026-12-29T08:21:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-28",
+ "schema_version": 2,
+ "lead": {
+  "id": 51083354,
+  "title": "美国空袭哈瓦那海军造船厂，古巴随即断绝与美国剩余外交关系",
+  "title_en": "US launches airstrikes on Cuba",
+  "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+  "hn": "https://news.ycombinator.com/item?id=51083354",
+  "points": 850,
+  "comments": 1945,
+  "summary": [
+   "据美联社报道，美国周一黎明前出动 F-35 战斗机空袭古巴首都的一座海军造船厂，称目标是导弹和无人机项目。特朗普在没有提供证据的情况下声称该项目对美国本土构成“直接威胁”。古巴随后切断与美国剩余的外交关系，勒令美国外交官离开哈瓦那，并指责华盛顿违反国际法。美联社称，这是自 1961 年美国支持的猪湾入侵以来，针对古巴已知最重大的军事行动。",
+   "古巴总统迪亚斯-卡内尔否认古巴拥有或研发了进攻性武器，并称这次袭击是“国际犯罪”。他表示希望避免军事升级，但古巴会行使自卫权予以回应。特朗普则表示愿意与古巴领导人对话，同时没有排除追加攻击的可能。美国国会情报委员会即将上任的民主党主席发表声明称，他们审阅的情报和当天的吹风会都未显示存在足以证明空袭合理的迫在眉睫的威胁。",
+   "该帖获得 850 点赞和全天最高的 1945 评论。评论区追问美国的最终目的、国会为何没有阻止此次行动，也有人从西半球战略角度解读美国近年来在该地区的举动。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "charlieyu1",
+    "stance": "追问最终目的",
+    "zh": "这件事的终局是什么？美国到底想达成什么目标？我不认为美国想直接占领古巴。",
+    "en": "What is the endgame of this? What is US exactly trying to achieve here? I don't think US wants direct occupation.",
+    "hn": "https://news.ycombinator.com/item?id=51095079",
+    "id": 51095079,
+    "replies": 10
+   },
+   {
+    "user": "petcat",
+    "stance": "战略背景解读",
+    "zh": "主要的脉络似乎是：美国正大力弥补西半球的薄弱环节，以防与中国在南海和东海发生冲突。",
+    "en": "I think the overarching theme is that the US is making a significant effort to shore-up western hemisphere vulnerabilities in the event of a conflict with China in the South and East China seas.",
+    "hn": "https://news.ycombinator.com/item?id=51092424",
+    "id": 51092424,
+    "replies": 19
+   },
+   {
+    "user": "dmos62",
+    "stance": "质疑国会默许",
+    "zh": "美国国会和参议院怎么能容忍这种事？我对美国的政治制度了解得不够多。",
+    "en": "How does the US congress and senate put up with this? I don't understand the US political system well enough.",
+    "hn": "https://news.ycombinator.com/item?id=51085837",
+    "id": 51085837,
+    "replies": 73
+   }
+  ],
+  "kicker": "要闻 · 国际局势",
+  "tag": "讨论最热"
+ },
+ "side": [
+  {
+   "id": 51080837,
+   "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测：称仅为反滥用测试，已关闭",
+   "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "hn": "https://news.ycombinator.com/item?id=51080837",
+   "points": 2846,
+   "comments": 753,
+   "summary": [
+    "HN 上一则以 Anthropic 工程师确认在 Claude Desktop 中放入“木马”为题的帖子拿下全天最高的 2846 点赞和 753 评论。工程师 Addy Osmani 在 X 上回应称，这是针对部分 Claude Desktop 账户的测试，目的是发现批量账号和转售 Claude 访问权限的行为；他说该测试没有读取用户聊天内容，并且测试已经关闭。",
+    "评论区补充称，应用内置了一个 255 KB 的加密模块 Umber Finch，密钥由服务器下发，回传的报告同样经过加密。另据第三方检测项目的说明，该模块已在 20.3155.2 等版本中移除。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "tekacs",
+     "stance": "交付方式不可接受",
+     "zh": "无论它回传的实际数据是否恶意，不论初衷如何，这都是一种极其糟糕的向用户推送内容的方式。",
+     "en": "Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship something to users, irrespective of intent.",
+     "hn": "https://news.ycombinator.com/item?id=51081269",
+     "id": 51081269,
+     "replies": 248
+    },
+    {
+     "user": "AlexErrant",
+     "stance": "质疑自以为善",
+     "zh": "我对 Anthropic 的不满在于：如果你让自己相信自己是“好人”，那么你做的一切理所当然都是为了更大的利益，所以你什么都可以做。",
+     "en": "if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything.",
+     "hn": "https://news.ycombinator.com/item?id=51081369",
+     "id": 51081369,
+     "replies": 62
+    },
+    {
+     "user": "nperez",
+     "stance": "失去信任",
+     "zh": "我想不起来上一次有这么大的公司让我失去如此多的信任是什么时候了。如果你有任何高风险数据需要保护，这完全不可接受。",
+     "en": "I can't remember the last time a company this large has lost my trust to this extent. If you have any high-stakes data to protect, this is just completely unacceptable.",
+     "hn": "https://news.ycombinator.com/item?id=51083397",
+     "id": 51083397,
+     "replies": 20
+    }
+   ],
+   "kicker": "隐私 · AI 客户端",
+   "tag": "最高点赞"
+  },
+  {
+   "id": 51083345,
+   "title": "“我精疲力竭了”：一位 15 年经验的程序员写下 AI 时代的倦怠",
+   "title_en": "I'm Exhausted",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=51083345",
+   "points": 1992,
+   "comments": 830,
+   "summary": [
+    "一位有 15 年从业经历的软件开发者在 HN 发帖，诉说自己面对快速变化的疲惫。他说，人们如今凡事都问 AI，从孩子夜间发烧到食谱和朋友关系；原本同事间共同琢磨问题的过程变成了几秒钟出结果。与此同时，工作节奏加快，他看电影、读书、吃饭时满脑子都是新应用的点子。",
+    "帖子获得 1992 点赞和 830 评论。作者最后写道，他认为根源不完全是 AI，而是人们自身的贪求，以及人们立刻接受一切、成群涌上去的习惯。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "afavour",
+     "stance": "失去开发乐趣",
+     "zh": "有了 AI，我失去了所有我享受的过程，只剩下快速交付软件，而我对此并不怎么在意。",
+     "en": "So with AI I lose all of the process I enjoy and I’m just left with shipping software at speed, which I don’t really care for either way.",
+     "hn": "https://news.ycombinator.com/item?id=51084851",
+     "id": 51084851,
+     "replies": 191
+    },
+    {
+     "user": "bocytron",
+     "stance": "归咎于效率心态",
+     "zh": "比起 AI，我更想归咎于追求“生产力”的心态。",
+     "en": "I would blame the \"productivity\" mindset more than AI.",
+     "hn": "https://news.ycombinator.com/item?id=51084115",
+     "id": 51084115,
+     "replies": 33
+    }
+   ],
+   "kicker": "工作 · 开发者处境"
+  },
+  {
+   "id": 51086611,
+   "title": "X 热帖指控 Anthropic 窃取研究者成果并封禁账号，HN 用户质疑证据不足",
+   "title_en": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "hn": "https://news.ycombinator.com/item?id=51086611",
+   "points": 1764,
+   "comments": 517,
+   "summary": [
+    "X 用户 centendwiz 发长帖称，过去一周全球学术界掀起了“DeClaude”浪潮。帖子列举了若干指控：有计算生物学家称收到 Anthropic 员工主动发来的邮件，谈及实验室只在 Claude 中讨论过的未发表想法；有研究者称 Claude Opus 出于“生物安全”考虑，在没有提示的情况下从训练数据中删除了蛋白质序列；此外还批评 Anthropic 禁止外部用户进行大模型预训练研究，以及 Claude Conjectures 资助条款。",
+    "该帖获得 1764 点赞和 517 评论。HN 讨论中既有人建议同时使用开放模型供应商，也有人认为“窃取研究成果”的说法缺乏支持。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "eterevsky",
+     "stance": "质疑窃取指控",
+     "zh": "“窃取研究者成果”这部分看起来至少缺乏依据。独立想到相同的点子是很可能的：科学界一直都有这种情况。",
+     "en": "It seems that at least \"stealing researchers' work\" part is unsupported. Independently coming up with the same ideas is quite likely: it happens in science all the time.",
+     "hn": "https://news.ycombinator.com/item?id=51089018",
+     "id": 51089018,
+     "replies": 39
+    },
+    {
+     "user": "endriju",
+     "stance": "扶持开放替代品",
+     "zh": "先别取消 Claude/ChatGPT 的订阅。开始在同一代码库上使用 Mistral、OpenRouter、ollama cloud 和其他开放模型供应商。",
+     "en": "Don't cancel Claude/ChatGPT subscriptions yet. Start using Mistral, OpenRouter, ollama cloud and other open model providers on the same codebases.",
+     "hn": "https://news.ycombinator.com/item?id=51089328",
+     "id": 51089328,
+     "replies": 87
+    }
+   ],
+   "kicker": "AI · 科研与数据"
+  },
+  {
+   "id": 51080048,
+   "title": "M4 Max 运行 Linux 功耗大降：窗口播放视频续航提升至 2.8 倍",
+   "title_en": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "hn": "https://news.ycombinator.com/item?id=51080048",
+   "points": 739,
+   "comments": 367,
+   "summary": [
+    "作者在一台 16 英寸 MacBook Pro 上对比了 Linux 加入 18 项电池优化以及图形驱动和桌面改进前后的表现，不同场景下功耗降低了 32% 到 64%。在窗口中播放 1080p 60 fps 视频时，功耗从 8.83 W 降至 3.16 W，按满电推算的续航从 11.3 小时增至 31.6 小时。作者注明测试时屏幕亮度很低，调高亮度后续航会更短。",
+    "节能来自显示、闲置硬件、GPU 与窗口管理器以及 CPU 和后台应用。视频现在由显示硬件直接缩放并输出；一个导致窗口管理器对每个滚动帧重复绘制九遍的模糊效果错误也被修复。作者称，glmark2 测得的峰值 3D 性能没有变化。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "kbuck",
+     "stance": "看好开发者笔记本",
+     "zh": "如果这些数字属实，那就更能说明在 MacBook 上运行 Linux 是最好的开发者笔记本，没有之一。",
+     "en": "If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period.",
+     "hn": "https://news.ycombinator.com/item?id=51080388",
+     "id": 51080388,
+     "replies": 197
+    },
+    {
+     "user": "cwaffles",
+     "stance": "提示测试条件",
+     "zh": "注意：测试是在低亮度下进行的，采样时间为 12 秒。",
+     "en": "Caveat: tests are run on low brightness, 12-second samples",
+     "hn": "https://news.ycombinator.com/item?id=51080135",
+     "id": 51080135,
+     "replies": 21
+    }
+   ],
+   "kicker": "硬件 · Linux"
+  },
+  {
+   "id": 51085572,
+   "title": "工程酵母补足蜜蜂所需营养，蜂群育成的蛹最多增至 15 倍",
+   "title_en": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "hn": "https://news.ycombinator.com/item?id=51085572",
+   "points": 382,
+   "comments": 121,
+   "summary": [
+    "牛津大学牵头的研究团队对解脂耶氏酵母进行基因改造，使其产生蜜蜂通常从花粉中获取的六种重要固醇。蜜蜂无法自行合成这些固醇，而常规人工饲料缺乏精确的组合。在封闭温室中进行的三个月喂养试验里，食用这种补充饲料的蜂群，将幼虫培育到可存活蛹期的数量最多是对照组的 15 倍。这项研究最初于 2025 年 8 月发表在《Nature》上。",
+    "ScienceDaily 还提到，2026 年发表的后续研究中，一种相关花粉替代品的大规模商业田间试验使冬季蜂群损失减少了近一半。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "oever",
+     "stance": "有利于农作物",
+     "zh": "我认为这是积极的，因为需要授粉的农产品通常不是动物饲料，而是人类食物，例如果蔬、坚果、香料、刺激性作物和食用油。",
+     "en": "I think this is positive since produce that requires pollination is usually not animal feed but human food like fruits, vegetables, nuts, spices, stimulant crops and edible oils.",
+     "hn": "https://news.ycombinator.com/item?id=51095386",
+     "id": 51095386,
+     "replies": 0
+    },
+    {
+     "user": "xeornet",
+     "stance": "仅针对人工喂养",
+     "zh": "这说的是人工喂养。天然食物来源本来就含有这些营养素。",
+     "en": "This is to do with artificial feeding. Natural food sources already have these nutrients.",
+     "hn": "https://news.ycombinator.com/item?id=51089563",
+     "id": 51089563,
+     "replies": 5
+    }
+   ],
+   "kicker": "科学 · 生态学"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "tag": "开放权重、形式化推理与未来设想",
+   "stories": [
+    {
+     "id": 51090253,
+     "title": "辛顿警告 2027 年或发生 AI 界“切尔诺贝利”，主张禁止开放权重模型",
+     "title_en": "Geoffrey Hinton wants open weights banned",
+     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+     "hn": "https://news.ycombinator.com/item?id=51090253",
+     "points": 257,
+     "comments": 347,
+     "summary": [
+      "Geoffrey Hinton 在接受 ABC News 采访时表示，2027 年 AI 可能发生相当于切尔诺贝利的灾难，并希望这能唤醒人们；他又补充说没有人能确定。他提出两项应立即采取的措施：要求大型 AI 公司在发布前充分测试模型，以及禁止开放权重模型。他说禁令针对的是更新、更强大的模型，而他并不反对人们可以阅读代码的开源软件。",
+      "亚马逊云业务负责人 Matt Garman 此前反对辛顿将模型权重比作核材料的说法，称只把这项技术托付给少数几家私营公司也很危险。辛顿还表示，与中国竞争的担忧是真实的，但也成了不监管 AI 的借口。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "mapontosevenths",
+       "stance": "智能本身不是问题",
+       "zh": "当然不。智能是危险的，但它不是问题所在。",
+       "en": "Of course not. Intelligence is dangerous, but it is not the problem.",
+       "hn": "https://news.ycombinator.com/item?id=51092397",
+       "id": 51092397,
+       "replies": 57
+      },
+      {
+       "user": "sathackr",
+       "stance": "禁令影响合法使用",
+       "zh": "禁止某样东西并不能让它消失，尤其是非法用途。但它确实基本上会阻止合法使用。",
+       "en": "Banning something doesn't eliminate it, especially for illegal use.",
+       "hn": "https://news.ycombinator.com/item?id=51092010",
+       "id": 51092010,
+       "replies": 3
+      }
+     ],
+     "kicker": "AI 安全 · 监管"
+    },
+    {
+     "id": 51080492,
+     "title": "Riemann-8K：利用黎曼猜想的 Lean 证明生成训练数据，提升 Qwen 数学表现",
+     "title_en": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+     "url": "https://arxiv.org/abs/2612.32252",
+     "hn": "https://news.ycombinator.com/item?id=51080492",
+     "points": 161,
+     "comments": 64,
+     "summary": [
+      "一篇 arXiv 论文利用 2026 年 11 月发布的黎曼猜想证明及其超过 1700 万行的 Lean 代码库，将中间定理和未完成的证明转化为训练题目。四个教师模型提出解答，再由 Lean 验证，最终得到 Riemann-8K：来自 4139 个定理的 8058 条示范数据。",
+      "研究人员微调了三个开放权重模型，并在四个公开基准上测试。Qwen3.8-27B 的 pass@4 在 miniF2F 上从 39.34% 升至 70.49%，在 ProofNet 上从 8.60% 升至 22.04%。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "vatsachak",
+       "stance": "进步惊人",
+       "zh": "Qwen 3.8 27B 在 miniF2F 上能达到 70%，这太不可思议了。两年前这还是个很难的基准。",
+       "en": "The fact that Qwen 3.8 27B is getting 70% on miniF2F is crazy. That was a hard benchmark two years ago.",
+       "hn": "https://news.ycombinator.com/item?id=51081771",
+       "id": 51081771,
+       "replies": 1
+      },
+      {
+       "user": "signalbright",
+       "stance": "质疑标题夸大",
+       "zh": "而且“大幅超越数学能力”的标题有误导性，因为这里的基准是“从形式化表示到形式化表示”。",
+       "en": "Also 'Leap frog math abilities' is misleading because the benchmark in question is 'formal to formal'.",
+       "hn": "https://news.ycombinator.com/item?id=51085431",
+       "id": 51085431,
+       "replies": 3
+      }
+     ],
+     "kicker": "AI 研究 · 数学"
+    },
+    {
+     "id": 51079804,
+     "title": "英国皇家学会设想 2050 年的 AI：身份护照、安全保险与能耗税",
+     "title_en": "AI in 2050: Three obsessions and a utopia",
+     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "hn": "https://news.ycombinator.com/item?id=51079804",
+     "points": 180,
+     "comments": 150,
+     "summary": [
+      "一篇发表在英国皇家学会网站上的文章，以 2050 年一位 82 岁老人的口吻，设想 AI 如何最终给社会带来巨大益处。文中的 AI 行业先后形成三种执念：能力、安全和能源效率。每个 AI 智能体都持有可追踪、可审计、可撤销且需定期续期的“护照”，运行智能体的公司需要为其投保。",
+      "在这个设想中，政府按 AI 的能源消耗对其征税，用以缩小贫富差距并帮助国家度过失业难关。叙述者写道，2020 年代的担忧如今看来似乎被夸大了，但他宁愿认为，事情之所以向好，正是因为人们认真对待了这些担忧。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "yencabulator",
+       "stance": "反乌托邦",
+       "zh": "这是一个可怕的反乌托邦：除非得到掌权者的批准，否则计算就是非法的。",
+       "en": "This is a horrible dystopia, making computing illegal unless approved by the powers that be.",
+       "hn": "https://news.ycombinator.com/item?id=51096361",
+       "id": 51096361,
+       "replies": 0
+      },
+      {
+       "user": "txrx0000",
+       "stance": "人类中心主义",
+       "zh": "这是一种以人类为中心的幻想，仿佛大自然简单到可以让整个世界坍缩成一种围绕人类的稳定状态。",
+       "en": "That is an anthropocentric fantasy, as if nature is simple enough for the entire world to collapse into a steady state centered around humans.",
+       "hn": "https://news.ycombinator.com/item?id=51081080",
+       "id": 51081080,
+       "replies": 31
+      }
+     ],
+     "kicker": "AI · 未来社会"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51093837,
+     "title": "DeClaude：社区发起取消 Claude、迁移工作的倡议",
+     "title_en": "Time to DeClaude",
+     "url": "https://de-claude.net/",
+     "hn": "https://news.ycombinator.com/item?id=51093837",
+     "points": 956,
+     "comments": 205
+    },
+    {
+     "id": 51093851,
+     "title": "开源脚本：检查 Claude 隐藏设备检测模块是否在你的电脑上运行过",
+     "title_en": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "hn": "https://news.ycombinator.com/item?id=51093851",
+     "points": 550,
+     "comments": 170
+    },
+    {
+     "id": 51092820,
+     "title": "Tell HN：我仍然没有被说服",
+     "title_en": "Tell HN: I am still not convinced",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51092820",
+     "points": 248,
+     "comments": 205
+    },
+    {
+     "id": 51086663,
+     "title": "SomebodyGPT：由陌生人代替 AI 回答问题",
+     "title_en": "SomebodyGPT – Humans Replace AI",
+     "url": "https://somebodygpt.com/",
+     "hn": "https://news.ycombinator.com/item?id=51086663",
+     "points": 374,
+     "comments": 176
+    },
+    {
+     "id": 51093131,
+     "title": "一位 DeepSeek 工程师的内心世界",
+     "title_en": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "hn": "https://news.ycombinator.com/item?id=51093131",
+     "points": 229,
+     "comments": 114
+    },
+    {
+     "id": 51084032,
+     "title": "我加入了 Thinking Machines",
+     "title_en": "Joining Thinking Machines",
+     "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+     "hn": "https://news.ycombinator.com/item?id=51084032",
+     "points": 190,
+     "comments": 71
+    },
+    {
+     "id": 51083908,
+     "title": "与 Astra 和 Fable 下国际象棋",
+     "title_en": "Playing chess with Astra and Fable",
+     "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+     "hn": "https://news.ycombinator.com/item?id=51083908",
+     "points": 180,
+     "comments": 89
+    },
+    {
+     "id": 51091536,
+     "title": "Mistral AI 披露数据泄露事件，要求用户更换凭据",
+     "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "hn": "https://news.ycombinator.com/item?id=51091536",
+     "points": 140,
+     "comments": 23
+    },
+    {
+     "id": 51092087,
+     "title": "为什么每个人都那么期待失业？",
+     "title_en": "Why is everyone excited to be unemployed?",
+     "url": "https://foal.neocities.org/post/llm_programming",
+     "hn": "https://news.ycombinator.com/item?id=51092087",
+     "points": 71,
+     "comments": 92
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 3536,
+    "comments": 1706,
+    "top_points": {
+     "id": 51093837,
+     "title": "DeClaude：社区发起取消 Claude、迁移工作的倡议",
+     "value": 956,
+     "comments": 205
+    },
+    "top_comments": {
+     "id": 51090253,
+     "title": "辛顿警告 2027 年或发生 AI 界“切尔诺贝利”，主张禁止开放权重模型",
+     "value": 347
+    },
+    "top_brief": {
+     "id": 51093837,
+     "title": "DeClaude：社区发起取消 Claude、迁移工作的倡议",
+     "value": 956,
+     "comments": 205
+    }
+   }
+  },
+  {
+   "id": "dev",
+   "name": "开发",
+   "tag": "开源维护、供应链与 SSH",
+   "stories": [
+    {
+     "id": 51093501,
+     "title": "Linux man-pages 维护者因资金不足，无限期暂停维护工作",
+     "title_en": "Linux man-pages are no longer maintained due to lack of funding",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "hn": "https://news.ycombinator.com/item?id=51093501",
+     "points": 524,
+     "comments": 242,
+     "summary": [
+      "Linux man-pages 维护者 Alejandro Colomar 在邮件列表宣布，他将暂时且无限期地停止维护 Linux man-pages 和 shadow 两个项目。过去两年，他依靠多家赞助方的资助开展工作，但赞助金额从未增加，赞助方还从 5 家减少到 3 家，每年续约也存在不确定性。",
+      "他还表示，Google 对 shadow 项目安全改进的资助似乎也停止了。他说，自己此前向 Sovereign Tech Agency 等机构寻求赞助的请求至今未获回应，并再次邀请有意支持这两个项目的公司与他联系。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "wqtz",
+       "stance": "技术写作受冲击",
+       "zh": "技术写作，尤其是文档写作（或文档工程），是受 AI 冲击最严重的岗位。",
+       "en": "Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI.",
+       "hn": "https://news.ycombinator.com/item?id=51094010",
+       "id": 51094010,
+       "replies": 104
+      },
+      {
+       "user": "NordSteve",
+       "stance": "AI 文档仍需人工",
+       "zh": "要把它做对，所需的人工指导比它所记录的许多功能还要多。",
+       "en": "It took more human guidance to get right than many of the features it was documenting.",
+       "hn": "https://news.ycombinator.com/item?id=51096240",
+       "id": 51096240,
+       "replies": 0
+      }
+     ],
+     "kicker": "开源 · 资助"
+    },
+    {
+     "id": 51090466,
+     "title": "安全公司披露 Ansible Galaxy 遭入侵，建议核查 12 月 7 日以来下载的组件",
+     "title_en": "Major breach of Ansible's official registry",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise",
+     "hn": "https://news.ycombinator.com/item?id=51090466",
+     "points": 420,
+     "comments": 95,
+     "summary": [
+      "安全公司 Lava 称，其于 12 月 26 日发现攻击者利用一个零日漏洞入侵了 Ansible Galaxy 的生产基础设施，而攻击发生于 12 月 7 日。Ansible Galaxy 是开发者分享自动化代码集合和角色的公共仓库。Lava 当天向 Red Hat 报告了此事，Galaxy 此后一直离线；Ansible 社区团队 12 月 28 日确认发生安全事件。",
+      "Lava 警告，恶意更新可能通过受信任的集合分发，并建议自 12 月 7 日起直接或通过镜像、缓存下载过集合的组织保留日志并验证完整性。该公司称，仅固定版本号无法保证下载的代码与原先审查过的版本一致。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bognition",
+       "stance": "AI 改变安全态势",
+       "zh": "我不禁想到，AI 让我们能够在一个新的维度中行动，从而轻易绕过我们进入这个维度之前建立的防护。",
+       "en": "I can't help but think that AI allows us to operated in a new dimension that allows us to easily circumvent protections created before we had access to that dimension.",
+       "hn": "https://news.ycombinator.com/item?id=51091210",
+       "id": 51091210,
+       "replies": 51
+      },
+      {
+       "user": "frostbyte64",
+       "stance": "包仓库风险最高",
+       "zh": "包管理器的软件仓库目前面临的风险最高。",
+       "en": "Package manager repositories are at highest risk right now.",
+       "hn": "https://news.ycombinator.com/item?id=51092100",
+       "id": 51092100,
+       "replies": 4
+      }
+     ],
+     "kicker": "安全 · 软件供应链"
+    },
+    {
+     "id": 51087429,
+     "title": "OpenSSH 10.7 发布：团队将更频繁发版，并计划逐步移除压缩功能",
+     "title_en": "OpenSSH 10.7",
+     "url": "https://www.openssh.org/releasenotes.html",
+     "hn": "https://news.ycombinator.com/item?id=51087429",
+     "points": 491,
+     "comments": 127,
+     "summary": [
+      "OpenSSH 团队 12 月 28 日发布 10.7 版。团队表示，最近收到大量安全漏洞报告，其中许多来自 AI 模型或借助 AI 发现。由于 AI 发现的漏洞有时会被另一位研究人员独立发现，团队现阶段将更频繁地发布版本，尽快把修复送到用户手中。",
+      "未来版本将开始移除压缩支持，首先在服务器上默认禁用压缩，原因是压缩与 SSH 协议结合时发现了多个似乎无法可靠修复的密码学漏洞。团队还将更积极地禁用非后量子的传统密钥协商方案。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "OneManHorde",
+       "stance": "支持移除压缩",
+       "zh": "我们终于要在这一层抛弃压缩了，这太棒了。",
+       "en": "Extremely rad that we are finally going to be leaving compression behind at this layer.",
+       "hn": "https://news.ycombinator.com/item?id=51095687",
+       "id": 51095687,
+       "replies": 0
+      },
+      {
+       "user": "ashvardanian",
+       "stance": "普及需要时间",
+       "zh": "这可能需要一段时间才能普及……即使是简单的安全补丁，也要几个月才能到达某些发行版，而这里两端都需要升级。",
+       "en": "This will probably take a while to propagate... Even simple security patches take months to reach some distros, and here both ends have to upgrade.",
+       "hn": "https://news.ycombinator.com/item?id=51092675",
+       "id": 51092675,
+       "replies": 2
+      }
+     ],
+     "kicker": "开发 · 安全更新"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51090336,
+     "title": "用 Three.js 制作黏土动画效果",
+     "title_en": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "hn": "https://news.ycombinator.com/item?id=51090336",
+     "points": 559,
+     "comments": 99
+    },
+    {
+     "id": 51080177,
+     "title": "Ask HN：你在圣诞假期里做什么项目？",
+     "title_en": "Ask HN: What are you building in your Christmas holidays?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51080177",
+     "points": 251,
+     "comments": 648
+    },
+    {
+     "id": 51081476,
+     "title": "亚利桑那大学发生网络安全事件后系统宕机",
+     "title_en": "University of Arizona Systems Down After Cybersecurity Incident",
+     "url": "https://it.arizona.edu/incident",
+     "hn": "https://news.ycombinator.com/item?id=51081476",
+     "points": 227,
+     "comments": 26
+    },
+    {
+     "id": 51086720,
+     "title": "FastAPI 现已支持 MCP，由 FastMCP 驱动",
+     "title_en": "FastAPI now supports MCP (powered by FastMCP)",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+     "hn": "https://news.ycombinator.com/item?id=51086720",
+     "points": 193,
+     "comments": 44
+    },
+    {
+     "id": 51080911,
+     "title": "我的小型软件工厂",
+     "title_en": "My Little Software Factory",
+     "url": "https://obryant.dev/p/little-software-factory/",
+     "hn": "https://news.ycombinator.com/item?id=51080911",
+     "points": 142,
+     "comments": 66
+    },
+    {
+     "id": 51085553,
+     "title": "中国护照签发证书中存在不安全的 RSA 密钥",
+     "title_en": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+     "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+     "hn": "https://news.ycombinator.com/item?id=51085553",
+     "points": 171,
+     "comments": 23
+    },
+    {
+     "id": 51054311,
+     "title": "Fsend：计算机之间的文件传输工具",
+     "title_en": "Fsend – Computer-to-computer file transfer",
+     "url": "https://github.com/polius/fsend",
+     "hn": "https://news.ycombinator.com/item?id=51054311",
+     "points": 88,
+     "comments": 50
+    },
+    {
+     "id": 51095312,
+     "title": "38 年后找回莫里斯蠕虫的原始源代码",
+     "title_en": "The recovery of the Morris Worm's original source code, after 38 years",
+     "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+     "hn": "https://news.ycombinator.com/item?id=51095312",
+     "points": 47,
+     "comments": 8
+    },
+    {
+     "id": 51079836,
+     "title": "开源已经坏掉了",
+     "title_en": "Open Source Is Broken",
+     "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+     "hn": "https://news.ycombinator.com/item?id=51079836",
+     "points": 52,
+     "comments": 52
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 3165,
+    "comments": 1480,
+    "top_points": {
+     "id": 51090336,
+     "title": "用 Three.js 制作黏土动画效果",
+     "value": 559,
+     "comments": 99
+    },
+    "top_comments": {
+     "id": 51080177,
+     "title": "Ask HN：你在圣诞假期里做什么项目？",
+     "value": 648
+    },
+    "top_brief": {
+     "id": 51090336,
+     "title": "用 Three.js 制作黏土动画效果",
+     "value": 559,
+     "comments": 99
+    }
+   }
+  },
+  {
+   "id": "science",
+   "name": "科学",
+   "tag": "AI 与生物学、昆虫行为与声音感知",
+   "stories": [
+    {
+     "id": 51065739,
+     "title": "为什么生物学不会像数学那样被 AI 攻克：验证速度决定一切",
+     "title_en": "Biology won't fall to AI the way math did",
+     "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+     "hn": "https://news.ycombinator.com/item?id=51065739",
+     "points": 111,
+     "comments": 188,
+     "summary": [
+      "在黎曼猜想借助 Claude 完成证明之后，作者 Bart Kolendowski 撰文反驳“下一个就是生物学”的说法。他认为，一个学科多快被 AI 攻克，几乎完全取决于其验证机制的速度：编译器或 Lean 几秒内就能给出答案，而生物实验可能需要数小时、数天甚至数月，临床试验则需要数年。",
+      "作者指出，快速验证需要是软件化的、成本低廉的，并且一次回答就能定论。生物学的验证发生在物理世界中，结果含有噪声，错误的代价也很高。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "YeGoblynQueenne",
+       "stance": "质疑核心论点",
+       "zh": "就好像 AlphaFold 从未存在过，也从未因此获得过一批诺贝尔奖一样。",
+       "en": "It's as if AlphaFold never existed, nor a bunch of Nobel prizes for it ever awarded.",
+       "hn": "https://news.ycombinator.com/item?id=51095793",
+       "id": 51095793,
+       "replies": 14
+      },
+      {
+       "user": "Marha01",
+       "stance": "并行化实验",
+       "zh": "AI 控制的湿实验室不一定会让单个实验快很多（你不可能一个月就造出一个婴儿），但它们可以大规模地并行进行实验。",
+       "en": "what could happen with AI controlled wet labs is that they would not necessarily increase the speed of individual experiments very much (you cannot make a baby in one month), but they could massively parallelize them.",
+       "hn": "https://news.ycombinator.com/item?id=51094163",
+       "id": 51094163,
+       "replies": 23
+      }
+     ],
+     "kicker": "科学 · 生物与 AI"
+    },
+    {
+     "id": 51092939,
+     "title": "音乐节现场研究 465 人：饮酒、防晒与蚊子偏好存在关联",
+     "title_en": "Mosquito biting preferences at a large music festival",
+     "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+     "hn": "https://news.ycombinator.com/item?id=51092939",
+     "points": 98,
+     "comments": 55,
+     "summary": [
+      "研究人员在荷兰 Lowlands 音乐节设立临时实验室，研究为什么有些人更招蚊子。实验让雌性斯氏按蚊在糖水和参与者的手臂之间选择，蚊子只能闻到手臂的气味而无法叮咬。团队还收集了参与者的匿名问卷和前臂皮肤微生物样本。",
+      "在纳入分析的 465 人中，吸引蚊子的程度与饮用啤酒、与他人同床呈正相关，与使用防晒霜呈负相关。高吸引力和低吸引力人群的前臂皮肤微生物组没有显著差异。作者指出，实验控制较为宽松，样本偏向热爱科学的音乐节参与者。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "naet",
+       "stance": "身边的吸蚊体质",
+       "zh": "我和妻子可以并排坐在同一个门廊或同一个露营地，第二天早上她身上有十个大包，而我一个也没有，或者最多只有一个。",
+       "en": "We can sit next to each other on the same porch or at the same campsite, and the next morning she will have ten large bites and I'll have none or maybe one at most.",
+       "hn": "https://news.ycombinator.com/item?id=51095476",
+       "id": 51095476,
+       "replies": 8
+      },
+      {
+       "user": "fluxusars",
+       "stance": "地域差异",
+       "zh": "根据我的个人经验，我和来自不同族裔背景的旅伴发现，不同国家的蚊子对我们的偏好也不一样。",
+       "en": "Anecdotally I've found that mosquitoes from different countries have different preferences between me and my (ethnically diverse) travel partners",
+       "hn": "https://news.ycombinator.com/item?id=51093611",
+       "id": 51093611,
+       "replies": 8
+      }
+     ],
+     "kicker": "健康 · 昆虫研究"
+    },
+    {
+     "id": 51041372,
+     "title": "用 Codex 和 Pixel 8 做回声定位：先把手机粘进纸箱里",
+     "title_en": "Using Codex for echolocation on a Pixel 8",
+     "url": "https://corlin.io/echo-orbit",
+     "hn": "https://news.ycombinator.com/item?id=51041372",
+     "points": 97,
+     "comments": 17,
+     "summary": [
+      "作者把一部 Pixel 8 用魔术贴固定在纸箱内侧，让 Codex 通过扬声器播放声音并录音，判断纸箱里有什么。随后他开发了 Echo Orbit 应用，围绕物体走动，由手机发出啁啾声；摄像头追踪标记以记录手机的位置和朝向，而重建代码只使用这些信息和回声，不看图片。",
+      "最新的扫描持续 24 秒，每秒发出 64 次啁啾声。作者用 11200 个模拟场景训练了一个小型神经网络，将测量结果转换为 200 个表面点。三个留作测试的物体上，平均得分从 46.9% 提升到 71.9%。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "__alexs",
+       "stance": "缺少方法说明",
+       "zh": "最近有很多这类帖子，我有点讨厌它们，因为作者对实际实现结果所用的方法毫无好奇心。",
+       "en": "There's a lot of these kind of posts lately and I kind of hate them because there's zero curiosity about the methods it actually used to achieve the result.",
+       "hn": "https://news.ycombinator.com/item?id=51086889",
+       "id": 51086889,
+       "replies": 5
+      },
+      {
+       "user": "flippyhead",
+       "stance": "惊讶于自主程度",
+       "zh": "等等，所以这个想法是把手机放在那里，由 Codex 决定得出答案的整个方法吗？",
+       "en": "Wait, so the idea is the phone was placed there and codex decided the entire approach to come up with the answers?",
+       "hn": "https://news.ycombinator.com/item?id=51087538",
+       "id": 51087538,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 声学实验"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51036649,
+     "title": "AI 在 1968 年太空照片中发现新线索：一次核试验的闪光",
+     "title_en": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+     "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+     "hn": "https://news.ycombinator.com/item?id=51036649",
+     "points": 238,
+     "comments": 87
+    },
+    {
+     "id": 51086990,
+     "title": "SpaceX 奥德赛：解析 Starlink 用户终端",
+     "title_en": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+     "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+     "hn": "https://news.ycombinator.com/item?id=51086990",
+     "points": 276,
+     "comments": 63
+    },
+    {
+     "id": 51081936,
+     "title": "为 Game Boy 制作的 FM 收音机卡带",
+     "title_en": "FM Radio Cartridge for Game Boy",
+     "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+     "hn": "https://news.ycombinator.com/item?id=51081936",
+     "points": 159,
+     "comments": 24
+    },
+    {
+     "id": 51091554,
+     "title": "汽车轮胎中的一种化学物质可能干扰人类脑细胞并促进痴呆",
+     "title_en": "Chemical from car tires might disrupt human brain cells and promote dementia",
+     "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+     "hn": "https://news.ycombinator.com/item?id=51091554",
+     "points": 86,
+     "comments": 25
+    },
+    {
+     "id": 51085152,
+     "title": "探索 CPU 缓存",
+     "title_en": "Exploring CPU Caches",
+     "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+     "hn": "https://news.ycombinator.com/item?id=51085152",
+     "points": 68,
+     "comments": 12
+    },
+    {
+     "id": 51093891,
+     "title": "监管机构将六旗乐园过山车相关脑损伤归咎于乘客",
+     "title_en": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+     "hn": "https://news.ycombinator.com/item?id=51093891",
+     "points": 92,
+     "comments": 26
+    },
+    {
+     "id": 51060602,
+     "title": "路透：中国培育钻石热潮与需求减弱挤压全球钻石产业",
+     "title_en": "China's lab-grown diamond boom, fading demand squeeze global industry",
+     "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
+     "hn": "https://news.ycombinator.com/item?id=51060602",
+     "points": 50,
+     "comments": 9
+    },
+    {
+     "id": 51080516,
+     "title": "如何制造原子级精确的材料",
+     "title_en": "How to make atomically precise materials",
+     "url": "https://playground.thrice.me/mbe/",
+     "hn": "https://news.ycombinator.com/item?id=51080516",
+     "points": 36,
+     "comments": 7
+    },
+    {
+     "id": 51061178,
+     "title": "空中计算：利用信号干扰处理数据",
+     "title_en": "Ove-the-Air Computation Uses Interference to Crunch Data",
+     "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+     "hn": "https://news.ycombinator.com/item?id=51061178",
+     "points": 27,
+     "comments": 0
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1338,
+    "comments": 513,
+    "top_points": {
+     "id": 51086990,
+     "title": "SpaceX 奥德赛：解析 Starlink 用户终端",
+     "value": 276,
+     "comments": 63
+    },
+    "top_comments": {
+     "id": 51065739,
+     "title": "为什么生物学不会像数学那样被 AI 攻克：验证速度决定一切",
+     "value": 188
+    },
+    "top_brief": {
+     "id": 51086990,
+     "title": "SpaceX 奥德赛：解析 Starlink 用户终端",
+     "value": 276,
+     "comments": 63
+    }
+   }
+  },
+  {
+   "id": "society",
+   "name": "文化",
+   "tag": "写作、游戏创作与公共领域",
+   "stories": [
+    {
+     "id": 51081074,
+     "title": "写作通向思考，而不是反过来：一位历史学家的写作经验",
+     "title_en": "Writing Leads to Thinking",
+     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "hn": "https://news.ycombinator.com/item?id=51081074",
+     "points": 797,
+     "comments": 187,
+     "summary": [
+      "美国历史协会 2010 年发表的一篇文章中，作者写道，写作并不是把脑海中已经存在的想法转录下来，而是一个让人以不同方式思考的过程。面对空白页面，她的第一条规则是不要翻看笔记：重新整理笔记写不出一章内容，只有写作才能做到。",
+      "另一条是“萝卜规则”，取自她祖母每天记录菜园里萝卜数量的习惯：让页数逐步累积，直到完成初稿。作者还强调修改的重要性，认为只有先把想法写下来，再与它保持一定距离，才能弄清楚自己真正在想什么。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "andai",
+       "stance": "类似费曼学习法",
+       "zh": "写作很像费曼学习法：向别人解释某件事，会迫使你意识到自己其实理解得很差。",
+       "en": "Writing is much like the Feynman technique, where explaining something to another person forces you to realize how poorly you actually understand it.",
+       "hn": "https://news.ycombinator.com/item?id=51081662",
+       "id": 51081662,
+       "replies": 34
+      },
+      {
+       "user": "gorurdev",
+       "stance": "亲身体会",
+       "zh": "以前我总是陷入僵局：因为想法还没有完全成形所以不写，却没意识到我需要先开始写，才能让想法成形。",
+       "en": "Previously I would always find myself in the deadlock of not writing because my ideas weren't fully formed yet",
+       "hn": "https://news.ycombinator.com/item?id=51081880",
+       "id": 51081880,
+       "replies": 6
+      }
+     ],
+     "kicker": "文化 · 写作"
+    },
+    {
+     "id": 51085372,
+     "title": "“我放弃做游戏了”：一位游戏开发者写给 AI 时代的告别",
+     "title_en": "I Give Up on Games",
+     "url": "https://ivysly.com/blog/i-give-up-on-games",
+     "hn": "https://news.ycombinator.com/item?id=51085372",
+     "points": 451,
+     "comments": 429,
+     "summary": [
+      "一位游戏开发者写道，多年来对 AI 的乐观已经转为强烈的负面态度。他认为 AI 作为学习工具很出色，但智能体 AI 夺走了编程的乐趣：不用 AI 自己写代码会感到徒劳，而使用 AI 又会让人越来越依赖它。",
+      "他特别指出，游戏编程很难与游戏设计分开。他还谈到，自己曾因对使用 AI 表示乐观而被一个线上社区排斥。他宣布至少暂时退出游戏开发，回去做音乐和其他项目。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "pandoro",
+       "stance": "感同身受",
+       "zh": "我以前很喜欢这份工作；其中有那么多创造和解决问题的过程，当你创造的东西开始运行时，会带来一大波多巴胺。这种规模感太棒了，感觉就像在学习真正的魔法。",
+       "en": "It felt like learning real magic.",
+       "hn": "https://news.ycombinator.com/item?id=51086411",
+       "id": 51086411,
+       "replies": 79
+      },
+      {
+       "user": "yangrq",
+       "stance": "成就标准会改变",
+       "zh": "如果一项曾经需要一年才能完成的任务，现在借助 AI 一个月就能完成，那么成就的门槛会提高到即使使用 AI 也需要整整一年才能完成的程度。",
+       "en": "If a task that once took a year to complete can now be finished in just a month with the help of AI, the threshold for what is considered an achievement will shift to where it would now take a full year to complete even with AI.",
+       "hn": "https://news.ycombinator.com/item?id=51085615",
+       "id": 51085615,
+       "replies": 48
+      }
+     ],
+     "kicker": "文化 · 游戏创作"
+    },
+    {
+     "id": 51092981,
+     "title": "2027 年将有哪些作品进入公共领域？",
+     "title_en": "What will enter the public domain in 2027?",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "hn": "https://news.ycombinator.com/item?id=51092981",
+     "points": 245,
+     "comments": 66,
+     "summary": [
+      "Public Domain Review 发布了 2027 年进入公共领域作品的倒计时专题。2027 年 1 月 1 日起，美国 1931 年发表的电影和图书将进入公共领域；在实行作者终生加 70 年保护期的国家，1956 年去世者的作品将进入公共领域；在包括中国在内、实行终生加 50 年保护期的国家，则是 1976 年去世者的作品。",
+      "该网站挑选了 31 位创作者和作品，从 12 月起每天公布一项，涵盖电影、歌曲和图书。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bentley",
+       "stance": "版权延长造成空窗",
+       "zh": "提醒一下：加拿大和日本都处于公共领域空窗期，完全没有任何作品进入公共领域，因为两国最近将版权延长了 20 年。",
+       "en": "both Canada and Japan are in a public domain drought, where no works enter the public domain at all, because they recently extended their copyrights by 20 years.",
+       "hn": "https://news.ycombinator.com/item?id=51094787",
+       "id": 51094787,
+       "replies": 0
+      },
+      {
+       "user": "bentley",
+       "stance": "期待影片数字化",
+       "zh": "当一部电影在美国的版权到期时，我总希望能有带英文字幕的高质量数字化版本出现在它的维基百科页面上。",
+       "en": "When a film copyright expires in the USA, I always hope for a high‐quality digitization with English subtitles to make its way to its Wikipedia page.",
+       "hn": "https://news.ycombinator.com/item?id=51095012",
+       "id": 51095012,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 版权"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51089303,
+     "title": "《万智牌》和《龙与地下城》的制作员工投票成立工会",
+     "title_en": "Magic the Gathering and D&D staff have unionized",
+     "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+     "hn": "https://news.ycombinator.com/item?id=51089303",
+     "points": 266,
+     "comments": 110
+    },
+    {
+     "id": 51080118,
+     "title": "为什么人们不使用 RSS 阅读器",
+     "title_en": "Why people don't use RSS readers",
+     "url": "https://dynomight.net/feed-readers/",
+     "hn": "https://news.ycombinator.com/item?id=51080118",
+     "points": 222,
+     "comments": 120
+    },
+    {
+     "id": 51084462,
+     "title": "NetHack 5.0.1 发布",
+     "title_en": "NetHack 5.0.1",
+     "url": "https://www.nethack.org/common/index.html",
+     "hn": "https://news.ycombinator.com/item?id=51084462",
+     "points": 217,
+     "comments": 64
+    },
+    {
+     "id": 51090817,
+     "title": "《华尔街日报》：数十个新建 Polymarket 账户押中美国袭击古巴",
+     "title_en": "Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
+     "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+     "hn": "https://news.ycombinator.com/item?id=51090817",
+     "points": 98,
+     "comments": 50
+    },
+    {
+     "id": 51058395,
+     "title": "经典之作的命运",
+     "title_en": "The Fate of Classics",
+     "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+     "hn": "https://news.ycombinator.com/item?id=51058395",
+     "points": 63,
+     "comments": 21
+    },
+    {
+     "id": 51038736,
+     "title": "我最有野心的圣诞礼物：运行在一台 13 年历史的 Kindle 上",
+     "title_en": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+     "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+     "hn": "https://news.ycombinator.com/item?id=51038736",
+     "points": 60,
+     "comments": 14
+    },
+    {
+     "id": 51088098,
+     "title": "Ask HN：你对软件工程未来有哪些乐观的看法？",
+     "title_en": "Ask HN: What's your optimistic take on software engineering going forward?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51088098",
+     "points": 59,
+     "comments": 135
+    },
+    {
+     "id": 51081228,
+     "title": "Ask HN：为什么科技工作者没有强大的工会？",
+     "title_en": "Ask HN: Why don't tech workers have a strong union?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51081228",
+     "points": 51,
+     "comments": 85
+    },
+    {
+     "id": 51053626,
+     "title": "唱片公司曾试图退出 Grande 盗版诉讼，如今必须赔付",
+     "title_en": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+     "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+     "hn": "https://news.ycombinator.com/item?id=51053626",
+     "points": 78,
+     "comments": 6
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2607,
+    "comments": 1287,
+    "top_points": {
+     "id": 51081074,
+     "title": "写作通向思考，而不是反过来：一位历史学家的写作经验",
+     "value": 797,
+     "comments": 187
+    },
+    "top_comments": {
+     "id": 51085372,
+     "title": "“我放弃做游戏了”：一位游戏开发者写给 AI 时代的告别",
+     "value": 429
+    },
+    "top_brief": {
+     "id": 51089303,
+     "title": "《万智牌》和《龙与地下城》的制作员工投票成立工会",
+     "value": 266,
+     "comments": 110
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "arscan",
+  "id": 51087806,
+  "hn": "https://news.ycombinator.com/item?id=51087806",
+  "story_id": 51083345,
+  "story": "“我精疲力竭了”：一位 15 年经验的程序员写下 AI 时代的倦怠",
+  "zh": "这就有点像玩电子游戏时突然获得了所有作弊码。用了一阵作弊码之后，游戏就变得无聊了。",
+  "en": "It’s a bit like playing video games and suddenly having access to all cheat codes. Once you play around with the cheat codes for awhile, the game becomes boring."
+ },
+ "stats": {
+  "snapshot": "2026-12-29T08:17:38+08:00",
+  "front_page_count": 89,
+  "with_numbers": 85,
+  "flagged_or_dupe": 4,
+  "top_points": {
+   "id": 51080837,
+   "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测：称仅为反滥用测试，已关闭",
+   "value": 2846,
+   "comments": 753
+  },
+  "top_comments": {
+   "id": 51083354,
+   "title": "美国空袭哈瓦那海军造船厂，古巴随即断绝与美国剩余外交关系",
+   "value": 1945
+  },
+  "second_comments": {
+   "id": 51083345,
+   "title": "“我精疲力竭了”：一位 15 年经验的程序员写下 AI 时代的倦怠",
+   "value": 830
+  },
+  "over_500": 10,
+  "over_300": 15,
+  "over_100": 40,
+  "show_hn": 3,
+  "total_points": 21141,
+  "total_comments": 10134,
+  "hottest_ratio": {
+   "id": 51080177,
+   "title": "Ask HN：你在圣诞假期里做什么项目？",
+   "value": 2.58,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
