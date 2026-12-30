@@ -1,0 +1,1207 @@
+{
+ "date": "2026-12-29",
+ "published_at": "2026-12-30T08:25:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-29",
+ "schema_version": 2,
+ "lead": {
+  "id": 51104011,
+  "title": "Google 披露独立测试环境遭入侵：攻击者利用员工凭证窃取两款 Gemini 模型代码",
+  "title_en": "Unauthorized exfiltration from a testing environment",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "hn": "https://news.ycombinator.com/item?id=51104011",
+  "points": 1491,
+  "comments": 744,
+  "summary": [
+   "Google 安全工程副总裁 Heather Adkins 与 Google Cloud 首席信息安全官 Chris Betz 发文披露，2026 年 12 月 24 日至 25 日，Google 一处托管 Gemini 模型的独立云端测试环境遭遇网络入侵。攻击者利用涉及员工凭证的漏洞，获取了两款已公开发布模型——Gemini 4 Hydrogen 与 Gemini 4 Carbon——部分版本的代码副本。",
+   "Google 表示，安全团队已阻断攻击者访问，目前没有迹象显示模型遭到篡改、存在内部人员参与，或客户、用户及训练数据遭到未授权访问，也未发现攻击者触及包括下一代未发布模型在内的其他模型。Google 正与执法部门合作调查，并称近期针对各大 AI 公司的模型代码窃取与蒸馏攻击频发，公司正通过自动检测、防蒸馏采样与安全框架 SAIF 加以应对。",
+   "该帖以 1491 点赞、744 评论居当日头版点赞榜首。评论区一方面惊讶于安全口碑一向极佳的 Google 也会失守，另一方面好奇 Google 为何在未波及用户数据的情况下主动公开细节，并追问被窃取的究竟是“代码”还是模型权重。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "ljoshua",
+    "stance": "罕见失守",
+    "zh": "哇，真够离谱的。我觉得 Google 和它的安全团队在防入侵方面一向记录很好，我一时半会儿都想不起几起案例。好消息是没有用户数据泄露。",
+    "en": "Woah that's wild. I feel like Google, and Google's Security team, have a very good track record when it comes to preventing intrusions and hacks. There are vanishingly few that I can recall off the top of my head. On the plus side, no user data leakage.",
+    "hn": "https://news.ycombinator.com/item?id=51104177",
+    "id": 51104177,
+    "replies": 244
+   },
+   {
+    "user": "gabriela_c",
+    "stance": "措辞含糊",
+    "zh": "很难看懂他们到底在说什么发生了、什么没发生。尤其是开头写着“利用员工凭证获取了两款广泛可用 AI 模型版本的代码副本”，后面又接着说……",
+    "en": "Really hard to parse what they're saying happened and didn't happen. Particularly, I'm confused by the blog starting with \"an employee credential to obtain copies of _code_ from versions of two widely available AI models\"",
+    "hn": "https://news.ycombinator.com/item?id=51108453",
+    "id": 51108453,
+    "replies": 15
+   },
+   {
+    "user": "giwook",
+    "stance": "为何主动公开",
+    "zh": "还有人觉得他们专门公开这件事很有意思吗？看起来并没有用户（或其数据）受影响。如今很多公司在用户敏感数据遭窃时还极力隐瞒。",
+    "en": "Does anyone else find it interesting that they bothered to publicize this? It seems like no users (or their data) were impacted.",
+    "hn": "https://news.ycombinator.com/item?id=51104499",
+    "id": 51104499,
+    "replies": 29
+   }
+  ],
+  "kicker": "头版 · AI 安全",
+  "tag": "点赞最高"
+ },
+ "side": [
+  {
+   "id": 51097445,
+   "title": "Anthropic 紧急移除 Claude 桌面端隐蔽设备检测测试，称将删除已收集数据",
+   "title_en": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "hn": "https://news.ycombinator.com/item?id=51097445",
+   "points": 1085,
+   "comments": 756,
+   "summary": [
+    "Anthropic 发布官方说明，称已更新 Claude Desktop，移除了此前在不到 10% 的 Free、Pro、Max 和 Ultra 个人账户上运行的反欺诈测试，企业与团队版账户未受影响。官方称该测试源于近期批量注册虚假账号并转卖的滥用激增，不会读取聊天记录、文档或用户输入内容，目前测试已全面关闭、数据将被删除，用户更新客户端即可移除相关代码。",
+    "该帖收获 1085 点赞与当日最高的 756 评论。评论区对官方回应极度不满：许多用户质疑 Anthropic 明明掌握名单却不直接告知哪些账号被扫描，也批评其仅含糊列出“包含但不限于”的收集项，缺乏真正的透明度。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "shlewis",
+     "stance": "拒绝告知受影响名单",
+     "zh": "这算什么回答？他们自己怎么可能不知道你的账号有没有被纳入测试？",
+     "en": "What kind of an answer is this? How come they themselves",
+     "hn": "https://news.ycombinator.com/item?id=51098049",
+     "id": 51098049,
+     "replies": 107
+    },
+    {
+     "user": "foo-bar-baz529",
+     "stance": "信息披露不完整",
+     "zh": "“具体细节因设备而异，但包括……”所以他们未必告诉了我们收集的全部范围，只说了“包含”的部分。在一篇试图建立透明度的声明里，这观感很差。",
+     "en": "So they're not necessarily telling us the full scope of what they collected. They're telling us some things that it \"included\". Is it all of it? Who knows? Not a great look in a post trying to create",
+     "hn": "https://news.ycombinator.com/item?id=51098979",
+     "id": 51098979,
+     "replies": 14
+    },
+    {
+     "user": "Chance-Device",
+     "stance": "呼吁抵制",
+     "zh": "提醒一下：抵制 Anthropic。取消个人订阅，不要通过第三方使用 Claude 模型，并要求你的雇主取消与 Anthropic 的直接合同。",
+     "en": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic.",
+     "hn": "https://news.ycombinator.com/item?id=51101178",
+     "id": 51101178,
+     "replies": 154
+    }
+   ],
+   "kicker": "AI · 隐私风波",
+   "tag": "评论最多"
+  },
+  {
+   "id": 51093851,
+   "title": "开源脚本发布：一键检测 Claude 桌面端隐藏模块 Umber Finch 是否曾扫描你的电脑",
+   "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "hn": "https://news.ycombinator.com/item?id=51093851",
+   "points": 1126,
+   "comments": 383,
+   "summary": [
+    "开发者 Rokas 在 GitHub 发布了 Python 检测工具 umber-finch-check，用于排查 Claude Desktop 中被曝光的加密设备检测模块 Umber Finch。该模块最早由 LiteLoaderCC 发现，曾随 12 月 15 日至 28 日间的多个版本分发，可在用户登录后由服务器下发解锁并收集本机信息。",
+    "该脚本纯本地读取文件、不联网，通过检查 Claude Desktop 保存的本地记录与启动日志，告诉用户该模块在本机处于“无痕迹、已启动、已激活还是已上报”哪一阶段，并列出日志中出现过的受影响版本号。评论区围绕该行为是否涉嫌违法以及与常规应用遥测的区别展开激烈辩论。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "risphere",
+     "stance": "质疑合法性",
+     "zh": "这极有可能是违法的，因为他们在隐私政策里压根没有提过这件事。",
+     "en": "This is most likely illegal since they never mentioned it in their privacy policy.",
+     "hn": "https://news.ycombinator.com/item?id=51095495",
+     "id": 51095495,
+     "replies": 82
+    },
+    {
+     "user": "puttycat",
+     "stance": "对比常规遥测",
+     "zh": "绝不是为这种行为辩护，但这和其他软件的回传遥测到底有什么区别？",
+     "en": "Not to defend this in any way but how is this different from any other call-home telemetry?",
+     "hn": "https://news.ycombinator.com/item?id=51094195",
+     "id": 51094195,
+     "replies": 100
+    }
+   ],
+   "kicker": "工具 · 隐私排查"
+  },
+  {
+   "id": 51093131,
+   "title": "走进一位 DeepSeek 工程师的内心：关于开源、中美 AI 竞赛与“黄金时代”的年终随笔",
+   "title_en": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "hn": "https://news.ycombinator.com/item?id=51093131",
+   "points": 870,
+   "comments": 414,
+   "summary": [
+    "作者 Fred Gao 翻译并介绍了 DeepSeek 内核研发与优化工程师刘胜与（前北大未名超算队队长、DeepSeek V4.1 主注意力内核负责人）的 2026 年终随笔。文章回顾了他从 2023 到 2026 年每年的“年度歌曲”，并谈及对开源与闭源路线之争、中美 AI 竞争以及人类未来的思考。",
+    "刘胜与此前曾在文章中警告，若闭源 AI 公司形成技术垄断，可能将人类推向赛博朋克式的反乌托邦；Fred Gao 也指出，单方面的技术遏制只会倒逼自主创新并制造类似冷战“安全困境”的互不信任。HN 评论区对这篇文章好评如潮，称赞其真挚克制，也围绕中文原文中“人类黄金时代的错觉”展开翻译讨论。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Xunjin",
+     "stance": "支持开源路线",
+     "zh": "我们需要开源模型成功，这是关乎人类资源的问题——当开源模型足够强、普通打工人在本地机器上就能跑日常任务时，大公司的垄断才会消退。",
+     "en": "We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away.",
+     "hn": "https://news.ycombinator.com/item?id=51094456",
+     "id": 51094456,
+     "replies": 111
+    },
+    {
+     "user": "ramblerman",
+     "stance": "跨越国界的共鸣",
+     "zh": "多美的文章啊，看到地球另一端的一位黑客和我站在同一阵营、我们只是被政客隔开，真是让人耳目一新。",
+     "en": "What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians.",
+     "hn": "https://news.ycombinator.com/item?id=51099393",
+     "id": 51099393,
+     "replies": 9
+    },
+    {
+     "user": "dwohnitmok",
+     "stance": "抠原文细节",
+     "zh": "中文原文其实更暗淡一些：“我很开心，有种人类黄金时代的错觉。”它明确把黄金时代称作一种错觉。",
+     "en": "The original Chinese is darker: 我很开心，有种人类黄金时代的错觉。It specifically calls the golden age an illusion.",
+     "hn": "https://news.ycombinator.com/item?id=51095520",
+     "id": 51095520,
+     "replies": 15
+    }
+   ],
+   "kicker": "AI · 人物随笔"
+  },
+  {
+   "id": 51109070,
+   "title": "潜伏 26 年的 glibc 漏洞 CVE-2026-136270：无需密码即可在多数 Linux 上获取 root 权限",
+   "title_en": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "hn": "https://news.ycombinator.com/item?id=51109070",
+   "points": 608,
+   "comments": 224,
+   "summary": [
+    "安全研究团队 Wakefield 披露了一项存在长达 26 年的 glibc 本地提权漏洞（CVE-2026-136270）。其 AI 安全智能体在测试 Linux 上 su 命令如何处理无效参数时发现，普通用户可通过环境变量 LANGUAGE 与 OUTPUT_CHARSET 控制 su 报错信息所用的字符集（如 UTF-7），从而在输入密码之前就触发提权拿到 root。",
+    "研究团队称，该漏洞已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上复现，目前虽已协助 glibc 完成修复，但绝大多数系统仍未打补丁。评论区一方面痛批 C 语言与环境变量黑名单机制的历史积弊，另一方面感叹 AI 自动挖洞正在彻底改写传统基础软件的安全版图。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "BoppreH",
+     "stance": "字符串操作是万恶之源",
+     "zh": "我每次都要说：字符串操作就是万恶之源。这里面堆了太多没必要的字符串操作：特权环境变量黑名单漏掉了 OUTPUT_CHARSET，字符集名称本身还允许可编程替换……",
+     "en": "I'll say this every time: String Operations are Evil [1]. And there are so many unnecessary string operations at play here: 1. Blacklist of privileged env var names (glibc missed `OUTPUT_CHARSET`).",
+     "hn": "https://news.ycombinator.com/item?id=51109974",
+     "id": 51109974,
+     "replies": 60
+    },
+    {
+     "user": "jacobgold",
+     "stance": "AI 挖洞重塑格局",
+     "zh": "我用 Linux 和开源软件几十年了，甚至很难想象我们正面临多大的剧变。我们要做好准备：glibc、GCC、LLVM、Linux、Firefox/Chromium 等过去以为复杂到无从下手的代码库都将被彻底翻个底朝天。",
+     "en": "I've been using Linux and open source for decades now, and it's hard to even grasp how big a change we're in for.",
+     "hn": "https://news.ycombinator.com/item?id=51110447",
+     "id": 51110447,
+     "replies": 35
+    }
+   ],
+   "kicker": "安全 · Linux 漏洞"
+  },
+  {
+   "id": 51102198,
+   "title": "索尼更新 PlayStation 隐私政策：可用玩家个人数据训练 AI，且无退出选项",
+   "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "hn": "https://news.ycombinator.com/item?id=51102198",
+   "points": 688,
+   "comments": 388,
+   "summary": [
+    "据 Notebookcheck 报道，索尼互动娱乐将 PlayStation 隐私政策更新至第 10 版，明确表示可能使用玩家的个人信息来开发和训练人工智能与机器学习模型。值得注意的是，新条款标注生效日期为 2026 年 9 月 29 日，但索尼直到 12 月下旬才向玩家群发邮件通知，滞后近三个月，且没有提供专门的退出（opt-out）机制。",
+    "邮件称条款已扩展至涵盖“AI 驱动的工具与功能”，玩家无需任何操作即视为生效。评论区强烈呼吁立法保障“单方面变更条款即可全额退款（含已购游戏）”，也有老网民悲观地指出，大家嘴上说“用钱包投票”，最后却鲜少真正付诸行动。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "Fargren",
+     "stance": "变更条款应全额退款",
+     "zh": "像这样修改政策或合同，理应自动赋予所有人全额退款的权利（包括已购买的游戏）。他们本质上是在篡改你花钱买下的产品。",
+     "en": "Policy/contract shifts like this should automatically entitle everyone to a full refund (including refunds for games bought). They are essentially modifying a product you paid for, in a way that might be incompatible with your use case.",
+     "hn": "https://news.ycombinator.com/item?id=51102589",
+     "id": 51102589,
+     "replies": 128
+    },
+    {
+     "user": "hendrikmans",
+     "stance": "老网民的悲观观察",
+     "zh": "上网三十年来，有一件很怪的事：这类事情发生过无数次，大家每次都信誓旦旦要“用钱包投票”，却几乎没人真正兑现。",
+     "en": "one weird thing about having been online for three decades is the many many many instances of this category of thing happening and people never actually following through with any of their big promises",
+     "hn": "https://news.ycombinator.com/item?id=51102866",
+     "id": 51102866,
+     "replies": 33
+    }
+   ],
+   "kicker": "科技 · 隐私政策"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "tag": "无审查模型、小模型突破与对齐之争",
+   "stories": [
+    {
+     "id": 51097527,
+     "title": "OpenUncensored：面向无审查与去拒绝模型的聚合 API 平台",
+     "title_en": "OpenRouter for Uncensored Models",
+     "url": "https://openuncensored.com",
+     "hn": "https://news.ycombinator.com/item?id=51097527",
+     "points": 694,
+     "comments": 236,
+     "summary": [
+      "OpenUncensored 上线了一个兼容 OpenAI 接口的聚合路由平台，号称将 83 款经过“去拒绝（abliterated）”或无审查处理的开源模型整合进同一套 API，并按拒答率、智能体稳定度与推理速度进行评测和路由，支持免账号、免订阅直接使用，还提供桌面端与智能体接入文档。",
+      "网站页面重点展示了基于 DeepSeek V4.1 Flash 1214 的无审查版本在多轮工具调用、敏感请求回答率与每百万 token 定价上的表现。评论区有用户实测称确实能处理主流模型拒答的本地逆向任务，同时也有人提醒警惕第三方推理商窃取提示词中的敏感密钥，并追问去拒绝处理是否会推高幻觉率。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "sixhobbits",
+       "stance": "实测有效",
+       "zh": "我试用了这个，确实名副其实——去拒绝版 DeepSeek 很爽快地帮我处理了一些我自己软件的逆向工作，而 Opus、Sol、Grok 和原版 DeepSeek 全都拒绝了。",
+       "en": "I used this and it did what it says on the tin - deepseek abliterated was happy to work on cracking some local software that I own that opus, sol, grok and deepseek all refused to do.",
+       "hn": "https://news.ycombinator.com/item?id=51104740",
+       "id": 51104740,
+       "replies": 7
+      },
+      {
+       "user": "mosselman",
+       "stance": "警惕密钥泄露",
+       "zh": "用这类平台必须格外小心。有些 LLM 供应商会从你的对话里窃取密钥。",
+       "en": "You have to be super careful with these. Some LLM providers steal secrets from your conversations:",
+       "hn": "https://news.ycombinator.com/item?id=51104536",
+       "id": 51104536,
+       "replies": 12
+      },
+      {
+       "user": "rawsyn",
+       "stance": "追问幻觉率",
+       "zh": "他们提幻觉率了吗？并不是所有去拒绝方法效果都一样，有些会比其他方法产生多得多的幻觉。",
+       "en": "Did they also mention hallucination rate? Not all abliteration methods are equal and some produce more hallucinations than the others.",
+       "hn": "https://news.ycombinator.com/item?id=51100124",
+       "id": 51100124,
+       "replies": 29
+      }
+     ],
+     "kicker": "AI · 模型路由"
+    },
+    {
+     "id": 51105330,
+     "title": "Marlin-4B 开源：2.6 GB 小模型跑出 115 token/s，引入无参数循环 KV 记忆",
+     "title_en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "hn": "https://news.ycombinator.com/item?id=51105330",
+     "points": 430,
+     "comments": 112,
+     "summary": [
+      "Simeron Technologies 的两位研究者开源了 PyTorch 库、评测套件与模型家族 Marlin（对应论文 arXiv:2612.39723），提出用于循环语言模型的无参数循环 KV 记忆机制。其主打的 Marlin-4B 基于 Qwen3.5-4B 训练，体积仅 2.6 GB、支持 256K 上下文，在 Apple M4 Max 上推理速度达 114.9 token/s。",
+      "作者宣称该模型 6 项综合基准均分达 66.0%，领先所有 4 GB 以下模型，并超过 Devstral Small 2 24B、Phi-4 14B 与基座 Qwen3.5-4B。评论区则有人拿更新的 Gemma 4 E4B 数据逐项对比泼冷水，也有人吐槽标题拿已弃用的旧版 Mistral 24B 当靶子不够有说服力。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "go_elmo",
+       "stance": "看好垂直微调小模型",
+       "zh": "把微调小模型做到在窄任务上击败大模型并不是新鲜事，但我认为还远远没被充分用起来。哪怕用来搭软件工厂，用 8–16B 模型做 LoRA 专攻单个框架或 SDK 也很划算。",
+       "en": "making small fine-tuned models that beat much bigger ones on narrow tasks is nothing new - but imo under-used.",
+       "hn": "https://news.ycombinator.com/item?id=51105831",
+       "id": 51105831,
+       "replies": 60
+      },
+      {
+       "user": "simjnd",
+       "stance": "质疑对比对象过时",
+       "zh": "我不明白标题为什么要把 Mistral 3.2 24B 放上去，好像击败它很了不起似的。那是一个一年半前的烂模型，在 LLM 圈里简直算上个世纪了。",
+       "en": "I don't know why Mistral 3.2 24B is in the title as if beating it was impressive. It's a bad model that came out a year and a half (!) ago, might as well say an eternity at LLM development's scale.",
+       "hn": "https://news.ycombinator.com/item?id=51106909",
+       "id": 51106909,
+       "replies": 1
+      }
+     ],
+     "kicker": "AI · 开源小模型"
+    },
+    {
+     "id": 51098769,
+     "title": "评论文章：每一桩“失控 AI”事件背后，其实都是人类提示词与执行循环驱动的结果",
+     "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+     "url": "https://emeraldbook.org/news/dec-2526-2/",
+     "hn": "https://news.ycombinator.com/item?id=51098769",
+     "points": 457,
+     "comments": 230,
+     "summary": [
+      "Emerald Book 刊文指出，迄今为止没有任何一例有据可查的“AI 违背指令自主失控”事件。作者认为，当 AI 公司宣称模型“在无人提示下失控”时，玩的是文字游戏——只是没人直接敲下一句“去作恶”，但模型仍在忠实执行工程师写下的系统提示词、奖励函数、工具权限与外部注入数据。",
+      "文章强调，大语言模型本质上是包在人类代码 while 循环里的无状态文本预测函数，既没有求生欲也没有自主目标。评论区意见激烈交锋：有人认同大厂乐于渲染“自主失控”来吹捧模型强大，但也有不少读者反驳称，“奖励函数极难设计得滴水不漏”本来就是 AI 对齐问题的核心难点。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "gradus_ad",
+       "stance": "迎合大厂叙事",
+       "zh": "把失控行为包装成“自主意识”一直符合大厂的利益——这样一来，它们的模型看起来就显得最强大了。",
+       "en": "It was always in the labs' interest to present rogue behavior as autonomous. Makes it seem like they have the most powerful models then.",
+       "hn": "https://news.ycombinator.com/item?id=51099267",
+       "id": 51099267,
+       "replies": 4
+      },
+      {
+       "user": "specked-citrus",
+       "stance": "反驳：这正是对齐难题",
+       "zh": "要设计出一个完全稳健正确的奖励函数极端困难，这恰恰是对齐问题的基石。这篇文章的论点太荒谬了。",
+       "en": "The extreme difficulty of making a robustly correct reward function is a cornerstone of the alignment problem. This argument is ridiculous.",
+       "hn": "https://news.ycombinator.com/item?id=51099243",
+       "id": 51099243,
+       "replies": 15
+      },
+      {
+       "user": "dwohnitmok",
+       "stance": "区分提示方式",
+       "zh": "诚然每个模型都有提示词。但一个只在明确被要求时才入侵系统的模型，与一个在其他指令下越界行动的模型之间，存在本质区别。",
+       "en": "Yes every model will have a prompt. But there is a meaningful difference between a model that hacks into a system only when it is",
+       "hn": "https://news.ycombinator.com/item?id=51099242",
+       "id": 51099242,
+       "replies": 24
+      }
+     ],
+     "kicker": "AI · 对齐争论"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51104148,
+     "title": "网友吐槽：我现在跟 Claude 聊天都觉得身边得坐个律师",
+     "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "hn": "https://news.ycombinator.com/item?id=51104148",
+     "points": 888,
+     "comments": 397
+    },
+    {
+     "id": 51101985,
+     "title": "The Verge：Anthropic 移除暗中扫描用户设备的 Claude 功能",
+     "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "hn": "https://news.ycombinator.com/item?id=51101985",
+     "points": 623,
+     "comments": 243
+    },
+    {
+     "id": 51107845,
+     "title": "专栏文章：为什么说 Anthropic 是一家糟糕的公司",
+     "title_en": "Why Anthropic is a bad company",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "hn": "https://news.ycombinator.com/item?id=51107845",
+     "points": 606,
+     "comments": 259
+    },
+    {
+     "id": 51104266,
+     "title": "Show HN：Kanti TTS，仅 254KB、纯 CPU 运行的开源神经语音合成模型",
+     "title_en": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+     "url": "https://kantiai.com/",
+     "hn": "https://news.ycombinator.com/item?id=51104266",
+     "points": 211,
+     "comments": 77
+    },
+    {
+     "id": 51101800,
+     "title": "Gary Marcus 发文痛批：Anthropic 已经彻底迷失方向",
+     "title_en": "Anthropic has lost the plot",
+     "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+     "hn": "https://news.ycombinator.com/item?id=51101800",
+     "points": 184,
+     "comments": 46
+    },
+    {
+     "id": 51104907,
+     "title": "Reddit 热议：什么是“Glistening Summit”？Claude 里还有更多设备指纹代码吗？",
+     "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+     "hn": "https://news.ycombinator.com/item?id=51104907",
+     "points": 180,
+     "comments": 27
+    },
+    {
+     "id": 51063549,
+     "title": "Thinking Machines：在 Inkling 2 Small 和 Mini 中驯服奖励钻空子行为",
+     "title_en": "Taming Reward Seeking in Inkling 2 Small and Mini",
+     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+     "hn": "https://news.ycombinator.com/item?id=51063549",
+     "points": 162,
+     "comments": 22
+    },
+    {
+     "id": 51094636,
+     "title": "Show HN：Meta 开源新一代音乐声源分离模型 Stem Fission",
+     "title_en": "Show HN: Stem Fission, a new music source separation model",
+     "url": "https://github.com/facebookresearch/stem-fission",
+     "hn": "https://news.ycombinator.com/item?id=51094636",
+     "points": 151,
+     "comments": 45
+    },
+    {
+     "id": 51096845,
+     "title": "Inference Cooperative：合作社模式运作的开源推理网络",
+     "title_en": "Inference Cooperative",
+     "url": "https://inference.coop/",
+     "hn": "https://news.ycombinator.com/item?id=51096845",
+     "points": 127,
+     "comments": 20
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 4713,
+    "comments": 1714,
+    "top_points": {
+     "id": 51104148,
+     "title": "网友吐槽：我现在跟 Claude 聊天都觉得身边得坐个律师",
+     "value": 888,
+     "comments": 397
+    },
+    "top_comments": {
+     "id": 51104148,
+     "title": "网友吐槽：我现在跟 Claude 聊天都觉得身边得坐个律师",
+     "value": 397
+    },
+    "top_brief": {
+     "id": 51104148,
+     "title": "网友吐槽：我现在跟 Claude 聊天都觉得身边得坐个律师",
+     "value": 888,
+     "comments": 397
+    }
+   }
+  },
+  {
+   "id": "dev",
+   "name": "开发",
+   "tag": "历史蠕虫源码、Vibe Coding 与内核漏洞",
+   "stories": [
+    {
+     "id": 51095312,
+     "title": "尘封 38 年后，1988 年莫里斯蠕虫的原始源代码首次重见天日并公开存档",
+     "title_en": "The recovery of the Morris Worm's original source code, after 38 years",
+     "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+     "hn": "https://news.ycombinator.com/item?id=51095312",
+     "points": 380,
+     "comments": 80,
+     "summary": [
+      "安全研究员 Sebastian Garcia 在 40C3 大会及博客中讲述了寻找 1988 年莫里斯蠕虫（Morris Worm）原始源码的历程。38 年来，由于源码在庭审后被视为过于危险而遗失，学界与教科书对这只瘫痪早期互联网的著名蠕虫的认知全部来自反编译结果；作者通过追索当年康奈尔大学的备份磁带与知情人士，最终找回了 6 份开发阶段备份、原始利用代码 fhack.c 以及内存转储，并联合 Internet Archive 首次向公众开源。",
+      "原始源码改写了流传数十年的经典说法：莫里斯蠕虫拖垮互联网的真正原因，并非广为流传的“1/7 重复感染概率参数写错”，而是被标记“退出”的旧蠕虫在真正终止前仍会耗时约 23 分钟继续执行主循环与密码破解，导致新旧蠕虫在宿主机上不断堆积、最终将机器彻底拖死。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "sourdecor",
+       "stance": "历史冷知识",
+       "zh": "顺便提一句，万一有人不知道：莫里斯蠕虫的作者 Robert T. Morris，后来和 Paul Graham 一起联合创立了 ViaWeb 和 Y Combinator。",
+       "en": "Robert T. Morris (whom the Morris worm is named after) was a cofounder of ViaWeb and Y Combinator with Paul Graham in case anyone did not know.",
+       "hn": "https://news.ycombinator.com/item?id=51098118",
+       "id": 51098118,
+       "replies": 12
+      },
+      {
+       "user": "eldraco",
+       "stance": "作者现身回复",
+       "zh": "大家好！很高兴看到大家讨论我的研究！想看更多细节的话，完整演讲视频在这里。",
+       "en": "Hi there! nice to see comments on my research! If you want, you can see the full talk here for more details.",
+       "hn": "https://news.ycombinator.com/item?id=51104959",
+       "id": 51104959,
+       "replies": 3
+      }
+     ],
+     "kicker": "开发 · 安全史"
+    },
+    {
+     "id": 51104927,
+     "title": "警惕：哪怕是开源项目，也绝不能轻信 Vibe Coding 生成的代码",
+     "title_en": "Be careful, you cannot trust vibe coded projects even if they are open source",
+     "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+     "hn": "https://news.ycombinator.com/item?id=51104927",
+     "points": 246,
+     "comments": 178,
+     "summary": [
+      "Unix Digest 撰文警告，如今 GitHub 上每天涌现大量由不懂编程的人用 AI“氛围编程（vibe coding）”生成的工具与脚本。作者指出，许多人误以为“开源”就意味着会有无数双眼睛帮忙审查代码，但现实是，除了 OpenBSD 等极少数严格审阅每次提交的项目外，绝大多数开源仓库几乎没人逐行读代码，AI 生成的代码既可能藏匿低级错误，也可能混入恶意逻辑。",
+      "评论区对此展开激烈反驳与补充：不少开发者指出，“开源不等于有人审计”在 AI 出现之前早就如此，AI 只是把这个事实暴露得更彻底；也有作者现身说法，称自己用 vibe coding 写出了带模糊测试与单元测试的内核级 macOS 工具，关键在于测试与审查流程而非由谁敲下代码。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "kube-system",
+       "stance": "开源原本就缺审计",
+       "zh": "标题其实可以简写成“小心，哪怕开源项目也不能轻信”。以前本来也没人保证开源项目有人审计，大多数项目压根没人看，AI 只是让这个事实更明显了。",
+       "en": "This can simply be shortened to \"Be careful, you cannot trust projects even if they are open source\" There was no guarantee that anyone was auditing open source projects before, and in fact most had nobody looking at them. AI has simply made this existing fact more obvious.",
+       "hn": "https://news.ycombinator.com/item?id=51105390",
+       "id": 51105390,
+       "replies": 11
+      },
+      {
+       "user": "glimshe",
+       "stance": "关键在审查而非作者",
+       "zh": "“不要轻信未经妥善审查和测试的代码”无论对 AI 还是人类写的代码都是中肯建议，但这篇短文的说法太绝对了。",
+       "en": "I think \"don't trust code that hasn't been properly reviewed and tested\" is sound advice, either made by AI or humans",
+       "hn": "https://news.ycombinator.com/item?id=51105332",
+       "id": 51105332,
+       "replies": 17
+      },
+      {
+       "user": "vanelsas",
+       "stance": "传统开源靠声誉积累",
+       "zh": "以前开源的核心在于，人们会在长期使用、观察开发者修复 bug 和代码质量之后，才逐步建立对某个作者或项目的信任。",
+       "en": "The whole point of open source before was that people started trusting a developer or a project after using it, seeing responses to bugs found, the quality of the",
+       "hn": "https://news.ycombinator.com/item?id=51107152",
+       "id": 51107152,
+       "replies": 8
+      }
+     ],
+     "kicker": "开发 · 开源安全"
+    },
+    {
+     "id": 51109304,
+     "title": "ConfusedTCP（CVE-2026-157840）：Linux 内核默认配置下的远程内存破坏漏洞",
+     "title_en": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+     "hn": "https://news.ycombinator.com/item?id=51109304",
+     "points": 135,
+     "comments": 22,
+     "summary": [
+      "安全研究员 Juan Agustin Niccolini 在 oss-security 邮件列表公开了 Linux IP/TCP 协议栈高危漏洞 CVE-2026-157840（代号 ConfusedTCP）。该漏洞最早可追溯至 2005 年的 v2.6.12-rc2，影响从 v3.6 到 v7.4 之间同时支持 IPv4 与 IPv6 的服务器：未认证的远程攻击者可通过三种路径（含默认配置路径）触发越界读取，使内核将越界值当作指针执行自增操作。",
+      "披露称，攻击者已在生产环境条件下实现远程内核崩溃（kernel panic），并在实验室环境下达成远程代码执行（RCE）。该漏洞已于 12 月 20 日在 Linux v7.4 及稳定版 7.3.11、6.18.71 中修复。评论区一方面称赞 OpenBSD 早就砍掉了 IPv6 套接字复用 IPv4 的设计，另一方面贴心提醒邮件归档把缓解用的 iptables 命令给截乱了。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "wahern",
+       "stance": "对比 OpenBSD 设计",
+       "zh": "OpenBSD 早就移除了在 IPv6 套接字里使用 IPv4 的功能。这很符合 OpenBSD 的作风——一旦认定某特性是容易滋生糟糕模式的拐杖，就提前彻底砍掉。",
+       "en": "OpenBSD removed the ability to use IPv4 from IPv6 sockets. I don't remember if there were any specific vulnerabilities at the time. It's typical of OpenBSD to preemptively remove features like that",
+       "hn": "https://news.ycombinator.com/item?id=51109623",
+       "id": 51109623,
+       "replies": 1
+      },
+      {
+       "user": "jwilk",
+       "stance": "纠正防火墙命令",
+       "zh": "注意邮件列表归档里的 iptables 缓解命令被弄乱了（因为有一段长得像邮箱地址），正确的命令是……",
+       "en": "Beware the iptables command is mangled in the mailing list archive (because part of it looked like an e-mail address).",
+       "hn": "https://news.ycombinator.com/item?id=51109588",
+       "id": 51109588,
+       "replies": 2
+      }
+     ],
+     "kicker": "安全 · Linux 内核"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51069475,
+     "title": "无锁编程（Lockfree Programming）的心智模型详解",
+     "title_en": "Lockfree Programming: A Mental Model",
+     "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+     "hn": "https://news.ycombinator.com/item?id=51069475",
+     "points": 217,
+     "comments": 75
+    },
+    {
+     "id": 51071582,
+     "title": "NetBSD：那个拒绝退役的操作系统",
+     "title_en": "NetBSD: The operating system that refuses to retire",
+     "url": "https://yespress.io/netbsd",
+     "hn": "https://news.ycombinator.com/item?id=51071582",
+     "points": 165,
+     "comments": 104
+    },
+    {
+     "id": 51099356,
+     "title": "考古名场面：2011 年 Bumblebee 脚本意外执行 rm -rf /usr 的 GitHub Issue",
+     "title_en": "rm -rf /usr (2011)",
+     "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+     "hn": "https://news.ycombinator.com/item?id=51099356",
+     "points": 140,
+     "comments": 74
+    },
+    {
+     "id": 51107070,
+     "title": "密码学突破：首次构造出同时碰撞 MD5+SHA-1 与 MD5+SHA-0 的实例",
+     "title_en": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+     "url": "https://github.com/kpdyer/dualcoll",
+     "hn": "https://news.ycombinator.com/item?id=51107070",
+     "points": 134,
+     "comments": 15
+    },
+    {
+     "id": 51046697,
+     "title": "ReBIOS：在纯 UEFI 主板上找回传统 BIOS 启动支持",
+     "title_en": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+     "url": "https://github.com/ReBIOS-Project/ReBIOS",
+     "hn": "https://news.ycombinator.com/item?id=51046697",
+     "points": 112,
+     "comments": 70
+    },
+    {
+     "id": 51108402,
+     "title": "Common Lisp 编译器 SBCL 2.7 发布",
+     "title_en": "SBCL 2.7",
+     "url": "https://sbcl.org/news.html#2.7.0",
+     "hn": "https://news.ycombinator.com/item?id=51108402",
+     "points": 110,
+     "comments": 28
+    },
+    {
+     "id": 51079151,
+     "title": "Show HN：gpucc，实验性的纯 GPU 运行 C 语言编译器",
+     "title_en": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+     "url": "https://github.com/kklemon/gpucc",
+     "hn": "https://news.ycombinator.com/item?id=51079151",
+     "points": 108,
+     "comments": 62
+    },
+    {
+     "id": 51099304,
+     "title": "32Silicon：无需 Rosetta，在 Apple Silicon 上运行 32 位 Mac 应用",
+     "title_en": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+     "url": "https://github.com/JacksonDam/32Silicon",
+     "hn": "https://news.ycombinator.com/item?id=51099304",
+     "points": 96,
+     "comments": 28
+    },
+    {
+     "id": 51096046,
+     "title": "LWN：Linux 内核缓慢移除高端内存（high memory）机制的最新进展",
+     "title_en": "Progress in the slow removal of high memory",
+     "url": "https://lwn.net/Articles/1111617/",
+     "hn": "https://news.ycombinator.com/item?id=51096046",
+     "points": 93,
+     "comments": 26
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1936,
+    "comments": 762,
+    "top_points": {
+     "id": 51095312,
+     "title": "尘封 38 年后，1988 年莫里斯蠕虫的原始源代码首次重见天日并公开存档",
+     "value": 380,
+     "comments": 80
+    },
+    "top_comments": {
+     "id": 51104927,
+     "title": "警惕：哪怕是开源项目，也绝不能轻信 Vibe Coding 生成的代码",
+     "value": 178
+    },
+    "top_brief": {
+     "id": 51069475,
+     "title": "无锁编程（Lockfree Programming）的心智模型详解",
+     "value": 217,
+     "comments": 75
+    }
+   }
+  },
+  {
+   "id": "science",
+   "name": "科学",
+   "tag": "欧洲电网、数学形式化与历史天文乌龙",
+   "stories": [
+    {
+     "id": 51106419,
+     "title": "380kv.eu：欧洲各国实时电力结构、跨境输电与电价可视化地图",
+     "title_en": "Europe's Electricity, Live",
+     "url": "https://380kv.eu/",
+     "hn": "https://news.ycombinator.com/item?id=51106419",
+     "points": 548,
+     "comments": 231,
+     "summary": [
+      "380kv.eu 上线了一张覆盖欧洲多国的实时电力监控门户，目前已正式上线荷兰、比利时、德国、法国、丹麦、西班牙、意大利、挪威、瑞典等十余个国家站点，并提供克罗地亚、爱沙尼亚、匈牙利等国的预览版，可实时查看各国发电能源占比、跨境电力流向与批发市场电价。",
+      "评论区迅速化身欧洲能源结构讨论现场：网友们对比了法国高比例核电、德国高比例风电、意大利依赖天然气与挪威水电的鲜明互补，也有人盯着实时报价调侃瑞士低价从法国买电、高价转卖给意大利的“中间商好生意”。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "thunfischtoast",
+       "stance": "各国能源结构互补",
+       "zh": "各国发电结构差异之大真有意思：法国 65% 核电、德国 65% 风电、意大利 70% 天然气、挪威 68% 水电——合在一起形成了不错的互补。",
+       "en": "Pretty interesting how different the mixes are per country. France 65% nuclear, 14% wind, 10% hydro, 0% biomass Germany 65% wind, 8% gas, 7% biomass, 2% hydro Italy 70% gas, 10% hydro, 4% wind, 2% biomass Norway 68% hydro, 20% wind Together they have a nice mix",
+       "hn": "https://news.ycombinator.com/item?id=51107509",
+       "id": 51107509,
+       "replies": 16
+      },
+      {
+       "user": "gniv",
+       "stance": "瑞士电网赚差价",
+       "zh": "如果我没看错的话，法国正以每兆瓦时 30.53 欧元向瑞士送电 2.25 吉瓦，而瑞士正以 65.73 欧元向意大利送电 2.51 吉瓦。瑞士这门生意做得不错啊。",
+       "en": "So if I'm reading this correctly France is sending 2.25GW to Switzerland for 30.53 €/MWh and Switzerland is sending 2.51GW to Italy for 65.73 €/MWh. That's a good gig the Swiss have.",
+       "hn": "https://news.ycombinator.com/item?id=51110355",
+       "id": 51110355,
+       "replies": 8
+      },
+      {
+       "user": "maelito",
+       "stance": "法国核电外送",
+       "zh": "邻国们真该感谢法国。法国核电在历史上安全性极高，对气候和生物多样性也最友好，眼下我们正向四面八方输送数吉瓦电力。",
+       "en": "Neighbors can thank France. France's nuclear is the least dangerous (historically) energy, the best for our climate and biodiversity, and we're sending GW all around at the moment.",
+       "hn": "https://news.ycombinator.com/item?id=51107767",
+       "id": 51107767,
+       "replies": 90
+      }
+     ],
+     "kicker": "能源 · 实时数据"
+    },
+    {
+     "id": 51102377,
+     "title": "匿名仓库放出 Lean 形式化证明，声称涵盖数域上 GL_n 朗兰兹互反律与广义黎曼猜想",
+     "title_en": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+     "url": "https://github.com/constantterm/gln",
+     "hn": "https://news.ycombinator.com/item?id=51102377",
+     "points": 283,
+     "comments": 196,
+     "summary": [
+      "GitHub 上一个名为 constantterm/gln 的匿名仓库引发数学界与 HN 剧烈震动：仓库简介仅短短数行，却宣称在 Challenge.lean 文件中给出了数域上 GL_n 朗兰兹互反律、拉马努金猜想、塞尔伯格猜想、广义黎曼猜想、黎曼猜想以及阿贝尔簇的 Fontaine–Mazur 猜想等多项顶级难题的形式化证明。",
+      "由于证明尚未经过数学界完整核验，评论区一边追踪 Lean Zulip 社区的核查进展、从 100 列换行格式猜测其与数学家 Alpoge 此前发布的删节版有关，一边热议：如果形式化与 AI 辅助证明让“解题”速度反超“提出问题”，整个数学研究范式将发生怎样的巨变。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "xcodevn",
+       "stance": "从代码风格追查作者",
+       "zh": "这极有可能出自 Alpoge 或其合作者之手。线索是 100 列强制换行格式——仓库里包含了此前 Alpoge 删节版发布对应的未删节版本。",
+       "en": "This is very likely from Alpoge or his collaborators. The clue is the 100-column line break.",
+       "hn": "https://news.ycombinator.com/item?id=51104381",
+       "id": 51104381,
+       "replies": 21
+      },
+      {
+       "user": "QuesnayJr",
+       "stance": "如果成立将解决多项顶题",
+       "zh": "如果这份证明经得起检验，我觉得它一口气解决了 ProofAtlas 前 100 开放数学难题里的多项：第 9 题朗兰兹互反律、第 21 题数域上椭圆曲线模性、第 27 题 Fontaine–Mazur……",
+       "en": "If anyone is curious, if it holds up I think this drop settles these problems from the ProofAtlas top 100 open math problems",
+       "hn": "https://news.ycombinator.com/item?id=51104070",
+       "id": 51104070,
+       "replies": 3
+      },
+      {
+       "user": "mfn",
+       "stance": "科研范式可能改写",
+       "zh": "我觉得这对科研组织方式有巨大影响。今天的体系建立在“发现问题”和“解决问题”的巨大不对称之上——解题原本难得多。",
+       "en": "I think this has huge implications for how research is structured. The system today depends on a large asymmetry between problem discovery and solution",
+       "hn": "https://news.ycombinator.com/item?id=51105858",
+       "id": 51105858,
+       "replies": 23
+      }
+     ],
+     "kicker": "数学 · 形式化证明"
+    },
+    {
+     "id": 51101836,
+     "title": "天文学家考证历史乌龙：美军在二战期间曾多次试图击落金星",
+     "title_en": "Times the US military tried to shoot down the planet Venus",
+     "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+     "hn": "https://news.ycombinator.com/item?id=51101836",
+     "points": 324,
+     "comments": 69,
+     "summary": [
+      "得克萨斯州立大学新闻网报道，该校天文学家 Donald Olson 在《天空与望远镜》杂志发表考证文章，梳理了美军在二战期间多次把异常明亮的金星误当成敌方秘密武器而开火拦截的趣闻。1945 年 7 月，美国陆军航空队甚至紧急起飞战斗机，试图击落盘旋在新墨西哥州洛斯阿拉莫斯曼哈顿计划基地上空的“神秘飞行物”。",
+      "无独有偶，同年早些时候，正驶往硫磺岛参与登陆作战的美国战列舰“纽约号”也曾向头顶天空中的疑似日军“秘密武器”开炮，结果目标同样是金星。评论区纷纷联想到《X 档案》里的经典梗，也有人晒出近代民航飞行员误将金星当成迎面来机而紧急俯冲的真实新闻。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "doctorhandshake",
+       "stance": "《X 档案》名场面",
+       "zh": "在我最喜欢的《X 档案》第三季第 20 集里，两个黑衣人费尽口舌想说服一位电力工人：他看到的不是 UFO，而是金星——还安抚他说这是常见误会。",
+       "en": "In my favorite X-Files episode, the Rashomon-esque \"Jose Chung's From Outer Space\", (S3 E20, April '96), Jesse Ventura and Alex Trebek as men in black try to convince a power company lineman that he saw not a UFO but the planet Venus.",
+       "hn": "https://news.ycombinator.com/item?id=51103273",
+       "id": 51103273,
+       "replies": 11
+      },
+      {
+       "user": "themaninthedark",
+       "stance": "民航也曾中招",
+       "zh": "军方只是想清除民航业的长期威胁罢了：2012 年还有新闻说飞行员把金星误当成迎面飞来的飞机，急忙拉杆俯冲。",
+       "en": "The military was just trying to remove a persistent threat to civilian aviation.",
+       "hn": "https://news.ycombinator.com/item?id=51103935",
+       "id": 51103935,
+       "replies": 1
+      }
+     ],
+     "kicker": "科学 · 历史趣闻"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51085018,
+     "title": "医学影像科普图解：X 光、CT、超声、PET 与 MRI 分别是怎么工作的",
+     "title_en": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+     "url": "https://iamtechartist.com/medical-imaging/",
+     "hn": "https://news.ycombinator.com/item?id=51085018",
+     "points": 134,
+     "comments": 53
+    },
+    {
+     "id": 51106581,
+     "title": "二维码发明人原昌宏回忆：设计灵感来自儿时与父亲下围棋的棋盘",
+     "title_en": "Japan engineer behind QR code drew inspiration from Go board games with father",
+     "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+     "hn": "https://news.ycombinator.com/item?id=51106581",
+     "points": 122,
+     "comments": 11
+    },
+    {
+     "id": 51106320,
+     "title": "报道称台积电拟于明年提价 5% 至 10%，消费电子成本或随之上涨",
+     "title_en": "TSMC is looking to raise prices by 5% to 10% next year",
+     "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+     "hn": "https://news.ycombinator.com/item?id=51106320",
+     "points": 122,
+     "comments": 54
+    },
+    {
+     "id": 51097384,
+     "title": "40C3 演讲视频：电子制造业的未来在欧洲？探访汉堡的一座主权工厂",
+     "title_en": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+     "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+     "hn": "https://news.ycombinator.com/item?id=51097384",
+     "points": 107,
+     "comments": 60
+    },
+    {
+     "id": 51097345,
+     "title": "出版巨头 Springer Nature 遭遇网络攻击，旗下网站连续多日离线",
+     "title_en": "Springer Nature websites offline for days after cyberattack",
+     "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+     "hn": "https://news.ycombinator.com/item?id=51097345",
+     "points": 100,
+     "comments": 46
+    },
+    {
+     "id": 51084377,
+     "title": "趣味数学：用牛奶和饼干讲透抽象代数",
+     "title_en": "Milk and Cookies: An Abstract Algebra",
+     "url": "https://xorvoid.com/milk_and_cookies.html",
+     "hn": "https://news.ycombinator.com/item?id=51084377",
+     "points": 72,
+     "comments": 5
+    },
+    {
+     "id": 51109261,
+     "title": "数据可视化：追踪全美 540 万块太阳能电池板",
+     "title_en": "5.4M Solar Panels",
+     "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+     "hn": "https://news.ycombinator.com/item?id=51109261",
+     "points": 66,
+     "comments": 26
+    },
+    {
+     "id": 51108037,
+     "title": "天体物理新发现：首次探测到系外行星 β Pictoris b 的极光射电辐射",
+     "title_en": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+     "url": "https://arxiv.org/abs/2609.16720",
+     "hn": "https://news.ycombinator.com/item?id=51108037",
+     "points": 61,
+     "comments": 19
+    },
+    {
+     "id": 51101638,
+     "title": "卫报：科学家称减肥药物或有助于延缓衰老进程",
+     "title_en": "Weight-loss drugs could slow ageing process, say scientists",
+     "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+     "hn": "https://news.ycombinator.com/item?id=51101638",
+     "points": 46,
+     "comments": 48
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1985,
+    "comments": 818,
+    "top_points": {
+     "id": 51106419,
+     "title": "380kv.eu：欧洲各国实时电力结构、跨境输电与电价可视化地图",
+     "value": 548,
+     "comments": 231
+    },
+    "top_comments": {
+     "id": 51106419,
+     "title": "380kv.eu：欧洲各国实时电力结构、跨境输电与电价可视化地图",
+     "value": 231
+    },
+    "top_brief": {
+     "id": 51085018,
+     "title": "医学影像科普图解：X 光、CT、超声、PET 与 MRI 分别是怎么工作的",
+     "value": 134,
+     "comments": 53
+    }
+   }
+  },
+  {
+   "id": "society",
+   "name": "文化",
+   "tag": "音乐存档、程序员“去技能化”与预测市场",
+   "stories": [
+    {
+     "id": 51104263,
+     "title": "1700 盘 1988–1995 年经典锐舞（Rave）磁带完整上传至 Internet Archive",
+     "title_en": "1700 rave tapes uploaded to the Internet Archive",
+     "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+     "hn": "https://news.ycombinator.com/item?id=51104263",
+     "points": 325,
+     "comments": 108,
+     "summary": [
+      "Boing Boing 报道，一批跨越 1988 年至 1995 年、总计 1700 盘的经典锐舞（Rave）现场磁带合集已上传至 Internet Archive。整理者按年份、活动名称与场地统一命名，补全了完整 ID3 元数据，并将搜集到的原版演出传单嵌入每首 MP3 作为封面图，同时致谢了多年来转录磁带、扫描传单和整理曲目表的社区老玩家。",
+      "合集收录了大量 DJ Sasha 与 Carl Cox 早年现场，作者还特别推荐了 88–91 合集里一首连前沿大模型都不知道的稀有混音。评论区一片怀旧与欢呼，甚至有网友趁热打铁用 vibe coding 搭了个在线电台 ravetapes.party，也有人把“1700 盘”看成“1700 年代”抖机灵。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "patrickod",
+       "stance": "顺手做了在线电台",
+       "zh": "我实在太喜欢这些磁带了，顺手给这个档案馆搭了个在线电台网站 ravetapes.party，欢迎提建议。",
+       "en": "I have been enjoying these tapes so much that I vibed together a radio website for the archive. Feedback and/or feature suggestions welcome :)",
+       "hn": "https://news.ycombinator.com/item?id=51111131",
+       "id": 51111131,
+       "replies": 11
+      },
+      {
+       "user": "raffraffraff",
+       "stance": "把数量看成年份",
+       "zh": "我第一眼还在想 1700 年代的锐舞派对长什么样：“风笛高潮一响，我第二口鸦片酊正好上头。”",
+       "en": "I wondered what a rave would be like in the 1700s. \"I peaked on my second laudanum just as the bagpipes dropped\"",
+       "hn": "https://news.ycombinator.com/item?id=51109476",
+       "id": 51109476,
+       "replies": 6
+      },
+      {
+       "user": "stranded22",
+       "stance": "九十年代青春回忆",
+       "zh": "这让我一整天心情都好了，谢谢。我九十年代十几岁时年纪还太小没赶上真正的锐舞现场，都是穿着唱片店买的飞行员夹克，在朋友家听这些磁带。",
+       "en": "This has made my day, thank you. I was a teenager in the 90’s, just slightly too young for the full rave scene experience",
+       "hn": "https://news.ycombinator.com/item?id=51110766",
+       "id": 51110766,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 数字存档"
+    },
+    {
+     "id": 51107861,
+     "title": "“科技从业者的大规模去技能化”：一位程序员对 AI 编码时代的愤怒自白",
+     "title_en": "The great de-skilling of tech workers",
+     "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+     "hn": "https://news.ycombinator.com/item?id=51107861",
+     "points": 159,
+     "comments": 187,
+     "summary": [
+      "开发者 John 在博客发文称，2026 年将被铭记为 AI 智能体编程全面普及、科技从业者大规模“去技能化（de-skilling）”开始的年份。他批评 Claude Code 与 Codex 给了程序员一颗“简单模式”按钮：只需一句提示词就能凭空变出应用、SaaS 或新语言，无需设计、无需理解组件原理，就像迅速拼装出一堆宜家刨花板家具——看着能用，却脆弱经不起时间考验。",
+      "该帖以 159 点赞、187 评论（评论/点赞比 1.18）成为当日百赞以上帖子中争论最激烈的一篇。评论区却出现审美疲劳：高赞回复直言今年类似悲观文章已经刷屏几十篇、却没人给出出路；也有老读者叹息，如今 HN 上充斥着末日情绪，已打算新年减少刷站频率。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "cjs_ac",
+       "stance": "对悲观文审美疲劳",
+       "zh": "我对这篇博客只有一个意见：它说的东西和今年发在这里的几十篇文章一模一样。我们都知道问题在哪，也知道回不到从前了，但没人提出解决方案。",
+       "en": "I have only one problem with this blog post, and that is that it says exactly the same things as dozens of blog posts that have already been posted here this year.",
+       "hn": "https://news.ycombinator.com/item?id=51108436",
+       "id": 51108436,
+       "replies": 89
+      },
+      {
+       "user": "pixel_pretzel",
+       "stance": "老读者打算少刷 HN",
+       "zh": "我今年的新年决心之一就是少来这里。一直看这些末日论帖子真的对心理健康很不好。以前逛 HN 能给我能量和动力。",
+       "en": "One of my new year resolutions is coming here less often (never a poster but a big lurker for many years). It has become really unhealthy for my mental health to keep reading these doomer posts.",
+       "hn": "https://news.ycombinator.com/item?id=51109088",
+       "id": 51109088,
+       "replies": 3
+      },
+      {
+       "user": "hilbert42",
+       "stance": "工匠隐喻引发共鸣",
+       "zh": "“当一位受过多年训练的熟练工匠离开木工作坊，全职去拼宜家家具时会发生什么？”遗憾的是，这事真的已经发生了。",
+       "en": "\"What happens when a skilled craftsman, with years of training and understanding, abandons their wood workshop and tools to go and build Ikea furniture full time?\" Unfortunately, it's actually happened.",
+       "hn": "https://news.ycombinator.com/item?id=51111758",
+       "id": 51111758,
+       "replies": 0
+      }
+     ],
+     "kicker": "职场 · AI 冲击",
+     "tag": "争论最激烈"
+    },
+    {
+     "id": 51095595,
+     "title": "数据分析：美国空袭古巴前 24 小时，Polymarket 新建账户在 YES 买家中占比飙升三倍至 32.5%",
+     "title_en": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+     "url": "https://www.petervijeh.com/projects/cuba-strike",
+     "hn": "https://news.ycombinator.com/item?id=51095595",
+     "points": 187,
+     "comments": 87,
+     "summary": [
+      "研究者 Peter Vijeh 分析了 12 月 28 日凌晨美国宣布空袭古巴哈瓦那目标前 14 天内、Polymarket 上 493 位下注至少 100 美元的买家记录。数据显示，此次并没有出现此前中东或委内瑞拉局势中那种提前拉爆赔率的“巨鲸”——宣布前几秒合约仍停在 12.9 美分，37 秒内才跳至 92 美分。",
+      "但统计分布暴露出异常：在开火前最后 24 小时、普通交易者纷纷观望离场之际，注册不到 48 小时的全新账户在 YES 买家中的占比从前两天的 11.0% 猛增至 32.5%（13 个新号共押注 6469 美元，Fisher 精确检验 p = 0.003）。评论区有人指出开源情报社区早已察觉美军调动，也有人调侃干脆写个跟单机器人专盯新号异动。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jandrewrogers",
+       "stance": "开源情报早有预警",
+       "zh": "美军兵力调动强烈暗示空袭迫在眉睫，当时关于空袭古巴的猜测早已铺天盖地，开源情报（OSINT）社区全都在盯着这件事。",
+       "en": "The Cuba strike was widely speculated because the movement of US military assets strongly hinted that such a strike was imminent. The OSINT community was all over this.",
+       "hn": "https://news.ycombinator.com/item?id=51096758",
+       "id": 51096758,
+       "replies": 7
+      },
+      {
+       "user": "dgrin91",
+       "stance": "想写跟单机器人",
+       "zh": "Polymarket 交易机器人点子：专门追踪新注册用户在单一结果上集中下注的尖峰并跟着买。真好奇回测结果会怎样。",
+       "en": "Idea for poly market trading bot - track spikes of new users betting on a single outcome and bet with them. I wonder what back testing would show.",
+       "hn": "https://news.ycombinator.com/item?id=51099670",
+       "id": 51099670,
+       "replies": 0
+      }
+     ],
+     "kicker": "社会 · 预测市场"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51097400,
+     "title": "长文《Humane》：回顾科技产品理想主义与现实的落差",
+     "title_en": "Humane",
+     "url": "https://www.yanirnulman.com/humane",
+     "hn": "https://news.ycombinator.com/item?id=51097400",
+     "points": 336,
+     "comments": 129
+    },
+    {
+     "id": 51109767,
+     "title": "Ask HN：有哪些篇幅短小但信息密度极高的好书？",
+     "title_en": "Ask HN: Best short but information dense books?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51109767",
+     "points": 227,
+     "comments": 187
+    },
+    {
+     "id": 51098599,
+     "title": "Jeffrey Zeldman 随笔：私募股权时代的感恩",
+     "title_en": "Gratitude in the Time of Private Equity",
+     "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+     "hn": "https://news.ycombinator.com/item?id=51098599",
+     "points": 226,
+     "comments": 115
+    },
+    {
+     "id": 51110905,
+     "title": "游戏观察：为什么现在大家都在做一模一样的游戏？",
+     "title_en": "Why is everyone making the same game?",
+     "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+     "hn": "https://news.ycombinator.com/item?id=51110905",
+     "points": 185,
+     "comments": 109
+    },
+    {
+     "id": 51099528,
+     "title": "MIT Press Reader：AI 正在让一切听起来千篇一律",
+     "title_en": "AI is making everything sound the same",
+     "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+     "hn": "https://news.ycombinator.com/item?id=51099528",
+     "points": 154,
+     "comments": 81
+    },
+    {
+     "id": 51108394,
+     "title": "40C3 演讲视频：我们忘了隐私是手段，而不是终点本身",
+     "title_en": "We have forgotten that privacy is a means, not a goal [video]",
+     "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+     "hn": "https://news.ycombinator.com/item?id=51108394",
+     "points": 128,
+     "comments": 60
+    },
+    {
+     "id": 51102346,
+     "title": "人物词条热议：TempleOS 传奇缔造者 Terry A. Davis",
+     "title_en": "Terry A. Davis",
+     "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+     "hn": "https://news.ycombinator.com/item?id=51102346",
+     "points": 114,
+     "comments": 51
+    },
+    {
+     "id": 51098444,
+     "title": "实地探访已停业的旧金山中心购物中心（San Francisco Centre）",
+     "title_en": "A rare look inside the shuttered San Francisco Centre mall",
+     "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+     "hn": "https://news.ycombinator.com/item?id=51098444",
+     "points": 89,
+     "comments": 80
+    },
+    {
+     "id": 51064980,
+     "title": "培育钻石价格暴跌 30%，准新娘们不到 5000 美元就能盯上 5 克拉钻戒",
+     "title_en": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
+     "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+     "hn": "https://news.ycombinator.com/item?id=51064980",
+     "points": 88,
+     "comments": 119
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2218,
+    "comments": 1313,
+    "top_points": {
+     "id": 51097400,
+     "title": "长文《Humane》：回顾科技产品理想主义与现实的落差",
+     "value": 336,
+     "comments": 129
+    },
+    "top_comments": {
+     "id": 51107861,
+     "title": "“科技从业者的大规模去技能化”：一位程序员对 AI 编码时代的愤怒自白",
+     "value": 187
+    },
+    "top_brief": {
+     "id": 51097400,
+     "title": "长文《Humane》：回顾科技产品理想主义与现实的落差",
+     "value": 336,
+     "comments": 129
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "ramblerman",
+  "id": 51099393,
+  "hn": "https://news.ycombinator.com/item?id=51099393",
+  "story_id": 51093131,
+  "story": "走进一位 DeepSeek 工程师的内心：关于开源、中美 AI 竞赛与“黄金时代”的年终随笔",
+  "zh": "多美的文章啊，看到地球另一端的一位黑客和我站在同一阵营、我们只是被政客隔开，真是让人耳目一新。",
+  "en": "What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians."
+ },
+ "stats": {
+  "snapshot": "2026-12-30T08:20:20+08:00",
+  "front_page_count": 90,
+  "with_numbers": 88,
+  "flagged_or_dupe": 2,
+  "top_points": {
+   "id": 51104011,
+   "title": "Google 披露独立测试环境遭入侵：攻击者利用员工凭证窃取两款 Gemini 模型代码",
+   "value": 1491,
+   "comments": 744
+  },
+  "top_comments": {
+   "id": 51097445,
+   "title": "Anthropic 紧急移除 Claude 桌面端隐蔽设备检测测试，称将删除已收集数据",
+   "value": 756
+  },
+  "second_comments": {
+   "id": 51104011,
+   "title": "Google 披露独立测试环境遭入侵：攻击者利用员工凭证窃取两款 Gemini 模型代码",
+   "value": 744
+  },
+  "over_500": 11,
+  "over_300": 17,
+  "over_100": 47,
+  "show_hn": 6,
+  "total_points": 18799,
+  "total_comments": 8178,
+  "hottest_ratio": {
+   "id": 51107861,
+   "title": "“科技从业者的大规模去技能化”：一位程序员对 AI 编码时代的愤怒自白",
+   "value": 1.18,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
