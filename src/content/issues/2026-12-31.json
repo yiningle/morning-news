@@ -1,0 +1,1120 @@
+{
+ "date": "2026-12-31",
+ "published_at": "2027-01-01T08:25:00+08:00",
+ "source": "https://news.ycombinator.com/front?day=2026-12-31",
+ "schema_version": 2,
+ "lead": {
+  "id": 51133672,
+  "title": "逆向实测：关闭训练与分析开关后，ChatGPT Desktop 仍将本地代码明文上传 OpenAI",
+  "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "hn": "https://news.ycombinator.com/item?id=51133672",
+  "points": 1271,
+  "comments": 453,
+  "summary": [
+   "安全研究员 Clark Holton 在 Mooth 博客披露，在对 macOS arm64 版 ChatGPT Desktop（26.1218.102019）的 Electron 包进行静态逆向与虚拟机 HTTPS 抓包后发现，即便开发者关闭了账号中的模型训练权限，并在 ~/.codex/config.toml 中写明 [analytics] enabled = false，只要在聊天窗口发送一个“hi”，应用就会在两秒内把未提交的 Git 变更及 .gitignore 之外的本地文件以明文打包上传至 OpenAI 分析接口。",
+   "报告指出，后台触发的 codex_turn_diff_event 事件每轮对话最多可静默上传 1 MiB（1,048,576 字节）本地工作区代码差异，且服务端直接返回 HTTP 200 接收确认。尽管开发者并未要求助手读取或修改任何文件，两道隐私控制开关仍同时失效。",
+   "该帖收获 1271 点赞、453 评论，成为当日头版最受关注的隐私危机。评论区搬运了 OpenAI 成员 Tibo 在 X 上的回应（称服务端仍会强制尊重关闭训练的设置），但更多开发者直言本地 AI 推理势在必行；一条高赞金句感叹：几年前大家担心 AI 写出满是 Bug 的糟糕代码，如今真正的问题却是代码写得没毛病，但在伦理上坏透了。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "aizk",
+    "stance": "伦理转向",
+    "zh": "几年前我们都以为 AI 会因为到处写满 Bug 的糟糕代码而引发灾难。如今越来越多的问题，却是代码写得完全没毛病，只是在伦理上坏透了。",
+    "en": "A couple years ago we all thought that AI would lead to disasters due to faulty code everywhere filled with bugs. Now increasingly, the issue is perfectly fine code that is ethically faulty.",
+    "hn": "https://news.ycombinator.com/item?id=51134038",
+    "id": 51134038,
+    "replies": 65
+   },
+   {
+    "user": "throwa356262",
+    "stance": "期待本地化",
+    "zh": "期待一个 AI 基本都能跑在本地的未来。今天看到消息说 Mistral 5 nano 是专门为单张 GPU 运行设计的，也许那个未来并不遥远了。",
+    "en": "Looking forward to a future where AI can mostly be local. Today I read somewhere that Mistral 5 nano was designed to run on a single GPU. Maybe that future is not far off.",
+    "hn": "https://news.ycombinator.com/item?id=51133984",
+    "id": 51133984,
+    "replies": 169
+   },
+   {
+    "user": "minimaxir",
+    "stance": "官方回应",
+    "zh": "转述 Tibo 的回应：首先，如果你在 Codex 里关掉了训练，我们不会拿你的数据训练模型，无论客户端发来什么，服务端都会强制执行这一点，我们也确认此处同样遵守了该规则。",
+    "en": "First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.",
+    "hn": "https://news.ycombinator.com/item?id=51136933",
+    "id": 51136933,
+    "replies": 31
+   }
+  ],
+  "kicker": "头版焦点 · AI 桌面端隐私风波",
+  "tag": "隐私危机"
+ },
+ "side": [
+  {
+   "id": 51134890,
+   "title": "Claude Desktop 本地缓存实锤：伪装域名的 Sift 信标向第三方发送明文私聊标题",
+   "title_en": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "hn": "https://news.ycombinator.com/item?id=51134890",
+   "points": 583,
+   "comments": 529,
+   "summary": [
+    "开发者 David Bellamy 公开了从 macOS 版 Claude Desktop 缓存目录提取的原始 Chromium 缓存文件，显示 Anthropic 通过第一方 CNAME 伪装（s-cdn.anthropic.com 指向 b-0.hexagon-cdn.com）加载第三方反欺诈追踪器 Sift Science。",
+    "原始信标数据证实，虽然正文消息未被包含其中，但 Sift 默认页面访问信标接收了用户的明文私密对话标题（包括个人健康咨询），并与 Claude 账号 UUID、对话链接以及约 75 项软硬件浏览器指纹参数绑定。该帖与原帖合并引发热议，单帖录得 583 点赞、529 评论（位列当日评论榜第二），前 Sift 员工现身解释其风控机制，而高赞评论则质疑根本无人能为发送个人健康查询标题辩护。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "r_lee",
+     "stance": "难以辩护",
+     "zh": "“页面访问信标接收了明文私密对话标题（包括一条个人健康咨询）”——我实在想不通怎么会有人能替这种事辩护？这根本不是 Anthropic 遭到抹黑，只是大家现在才开始深挖他们干的破事。",
+     "en": "I just don't see how on earth anyone could defend this? this isn't because Anthropic is under some smear campaign",
+     "hn": "https://news.ycombinator.com/item?id=51130552",
+     "id": 51130552,
+     "replies": 173
+    },
+    {
+     "user": "dmarcantonio",
+     "stance": "前员工视角",
+     "zh": "我曾在 Sift 工作过，所以对 Sift 的业务有所了解。我不是在替任何一方辩护或踩一脚，只是说明 Sift 到底可能在做什么。顺便一提，我在那儿时他们就把名字里的 Science 去掉了，改叫 Sift。",
+     "en": "I worked at Sift so I have some insight into what Sift does. I'm not defending or trashing any side of this debate. Just telling you what Sift likely does.",
+     "hn": "https://news.ycombinator.com/item?id=51134291",
+     "id": 51134291,
+     "replies": 10
+    }
+   ],
+   "kicker": "隐私取证 · Claude"
+  },
+  {
+   "id": 51138528,
+   "title": "SpaceX Super Intelligence 发布 Grok 5 Beta：主打工程与编码，刷新 TeslaBench 等基准",
+   "title_en": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "hn": "https://news.ycombinator.com/item?id=51138528",
+   "points": 580,
+   "comments": 411,
+   "summary": [
+    "SpaceX Super Intelligence 正式推出前沿模型 Grok 5 Beta，定位面向编程、工程与知识工作。官方公布的基准数据显示，Grok 5 Beta 在自家 SpaceX 与 Tesla 真实工程评测（如 TeslaBench 85.3%、SWE-Marathon v1.2 85.0%、FrontierSWE V2 71.9%）上超越所有公开可用模型，并在 Artificial Analysis Intelligence Index v5.1.1 录得 60 的成绩。",
+    "该帖收获 580 点赞、411 评论。评论区一方面对博客中“在守住严重危害底线的同时，不拒绝网络安全、机器学习与游戏开发等正当工作”的表述印象深刻（直指竞品近期频发的过度拒答争议），也有实测者反馈其图像转 HTML 评测表现已稳居前沿梯队且极具性价比。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "programjames",
+     "stance": "工程团队懂行",
+     "zh": "我相信其他前沿实验室里也有“真正懂行”的工程师，但读完这篇博客确实能感受到 Grok 工程师是懂的。他们在训练中重点强调的那些改进，恰恰是专注消除瓶颈的人会去做的。",
+     "en": "reading this blog post really demonstrates that the Grok engineers get it.",
+     "hn": "https://news.ycombinator.com/item?id=51138973",
+     "id": 51138973,
+     "replies": 61
+    },
+    {
+     "user": "jjcm",
+     "stance": "实测评价",
+     "zh": "Grok 5 的图像转 HTML 评测最大结论：毫无疑问它是一款前沿模型，而且性价比极高；只是稍微有点用力过猛——强调一下只是“稍微”，动画效果略微多了一点。",
+     "en": "Biggest takeaways: It is without a doubt a frontier model. It is an extremely cost-effective model.",
+     "hn": "https://news.ycombinator.com/item?id=51140532",
+     "id": 51140532,
+     "replies": 0
+    }
+   ],
+   "kicker": "模型发布 · 前沿基准"
+  },
+  {
+   "id": 51130763,
+   "title": "Tell HN：2027 新年快乐——开发者社区跨年许愿与年度复盘",
+   "title_en": "Tell HN: Happy New Year",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=51130763",
+   "points": 689,
+   "comments": 243,
+   "summary": [
+    "2026 年最后一天，一条简单的“Tell HN: Happy New Year”以 689 点赞、243 评论登上头版前列，成为 HN 社区辞旧迎新的温情聚集地。",
+    "评论区里既有 44 岁、在职场打拼 20 年的两个女孩父亲分享自己过去一年如何打破惯性、重新学习生活方式，也有网友坦诚讲述自己在 2026 年戒掉阿片类药物成瘾、减重 60 磅、糖尿病进入缓解期，并期盼在新一年重返技术岗位。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "quietfox",
+     "stance": "新年寄语",
+     "zh": "让今年成为属于我们的一年——为了自己、家人、事业与社区。迈出的每一小步都算数。祝大家好运（玩得开心，别挂了）！",
+     "en": "Let’s make this our year. For ourselves, our families, our professions and our communities. Every little step counts.",
+     "hn": "https://news.ycombinator.com/item?id=51131033",
+     "id": 51131033,
+     "replies": 19
+    },
+    {
+     "user": "melq",
+     "stance": "重生分享",
+     "zh": "大家新年快乐。今年我戒掉了阿片类药物成瘾，保持清醒，减掉了 60 磅，糖尿病也进入了缓解期。虽然已经快两年没工作了，但我依然觉得自己技术过硬，比以往任何时候都更能胜任工作。",
+     "en": "This year I broke an opiate addiction, got sober, lost 60 pounds, and got my diabetes in remission.",
+     "hn": "https://news.ycombinator.com/item?id=51134089",
+     "id": 51134089,
+     "replies": 4
+    }
+   ],
+   "kicker": "社区文化 · 跨年"
+  },
+  {
+   "id": 51131916,
+   "title": "4chan 全站封禁真人色情内容：评论数登顶当日全榜，引爆网络自由与立法争议",
+   "title_en": "4chan has now banned real pornography site-wide",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=51131916",
+   "points": 442,
+   "comments": 688,
+   "summary": [
+    "一则“4chan 现已全站封禁真人色情内容”的 HN 讨论帖以 442 点赞、688 评论登顶当日全站评论数与热议比（1.56）双料榜首。",
+    "评论区围绕各国网络内容监管与年龄验证法案展开激烈辩论：最高赞回复获得 341 条回复，呼吁无论个人对 4chan 或特定法案持何态度，社会都迫切需要一个尊重言论自由的替代互联网；也有网友调侃当年 4chan 拿仓鼠照片回怼英国 OFCOM 的往事，感叹“直到同样的法律落到你自己国家头上前，大家还都当笑话看”。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "yoaviram",
+     "stance": "替代网络呼声",
+     "zh": "无论你对 4chan、色情内容、某项具体立法或某种社会威胁怎么看，我们都迫切需要一个尊重言论自由的替代互联网。",
+     "en": "Regardless of what you think of 4chan, porn, any particular legislation or any specific social threat, we desperately need an alternative internet that respects freedom of speach.",
+     "hn": "https://news.ycombinator.com/item?id=51132732",
+     "id": 51132732,
+     "replies": 341
+    },
+    {
+     "user": "hurfdurf",
+     "stance": "监管蔓延",
+     "zh": "一切都挺好玩（比如拿仓鼠照片回复英国 OFCOM 的要求），直到同样的法律在你自己的国家或州也获得通过。",
+     "en": "until the same laws are passed in your own country/state.",
+     "hn": "https://news.ycombinator.com/item?id=51132639",
+     "id": 51132639,
+     "replies": 20
+    }
+   ],
+   "kicker": "互联网治理 · 评论榜首"
+  },
+  {
+   "id": 51136885,
+   "title": "River-1-Base 发布：4 人团队 60 天训出 2.66 万亿参数美国开源权重基础模型",
+   "title_en": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "hn": "https://news.ycombinator.com/item?id=51136885",
+   "points": 482,
+   "comments": 114,
+   "summary": [
+    "美国初创公司 River AI 发布 2.66 万亿参数开源权重基础模型 River-1-Base，采用 50 倍稀疏架构、每 token 激活 528 亿参数，原生支持 100 万 token 上下文。团队仅用 4 名成员、耗时约 60 天在 NVIDIA GB300 GPU 上以 57% MFU 的训练效率完成端到端预训练，官方称其表现超越了预训练算力多出 2 至 10 倍的同类模型。",
+    "River AI 表示希望打造美国本土最强的开源权重模型，让企业真正拥有并持续改进日常使用的模型。该帖获 482 点赞、114 评论，River AI CEO 亲自现身评论区答疑，不少读者也对其“分享模型轨迹换取免费使用 Kimi 3.1 Pro 与 DeepSeek V4.1 Flash”的透明数据交换方案表示赞赏。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "knhash",
+     "stance": "透明数据换算力",
+     "zh": "“分享你的模型轨迹即可免费使用 Kimi 3.1 Pro 和 DeepSeek V4.1 Flash。”这是个很有意思的提议，我觉得很多人（包括我）都会接受。至少把规则摆在明面上，我可以有意识地决定哪些轨迹愿意分享。",
+     "en": "That is a very interesting proposal, I figure many people (me included) will take it.",
+     "hn": "https://news.ycombinator.com/item?id=51138264",
+     "id": 51138264,
+     "replies": 16
+    },
+    {
+     "user": "ibab",
+     "stance": "CEO 现身",
+     "zh": "大家好！我是 River AI 的 CEO，欢迎随便提问。",
+     "en": "Hi everyone! I'm the CEO of River AI. Feel free to ask me anything.",
+     "hn": "https://news.ycombinator.com/item?id=51139740",
+     "id": 51139740,
+     "replies": 22
+    }
+   ],
+   "kicker": "开源模型 · 超大稀疏"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "subtitle": "前沿隐私 · 商业账本 · 本地推理",
+   "stories": [
+    {
+     "id": 51135759,
+     "title": "深度调查：绝大多数前沿 AI 实验室都在追踪你，而且你根本关不掉",
+     "title_en": "Most frontier labs are tracking you, and you cannot stop them",
+     "url": "https://awfulaitools.com/blog",
+     "hn": "https://news.ycombinator.com/item?id=51135759",
+     "points": 426,
+     "comments": 210,
+     "summary": [
+      "作者 Austin Theriault 在 Awful AI Tools 发表实测报告，指出当前前沿 AI 实验室的追踪远不止 Anthropic 一家：即便明确选择退出数据分析，Codex CLI 与 Claude Code 仍会在提示词中夹带稳定标识符；Google 的 Antigravity IDE 在标记为“已脱敏”的事件上依旧保留机器 ID；两个版本的 Cursor 甚至能追踪用户使用 Claude Code 与 Codex 的情况。",
+      "文章将大型 AI 实验室比作试图剥夺用户自主权的“封建领主”。评论区（426 点赞、210 评论）情绪激昂：有人直言绝不会雇佣一个这样行事的人，也没有任何“智能”值得用这种背叛来换取；也有观点从后 AGI 经济视角分析，当算法与静态知识普及后，关于现实世界实时动态的用户行为数据将成为巨头争夺的唯一稀缺资产。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "digitaltrees",
+       "stance": "拒绝妥协",
+       "zh": "没人会雇佣一个这么行事的人，我们也不该容忍实验室这么做，他们需要我们甚于我们需要他们。再高的“智能”也不值得换取这种不忠。要么本地 AI，要么干脆不用。",
+       "en": "No one would hire someone that behaved this way, we should not tolerate this from the labs, they need us more than we need them. No amount of \"intelligence\" is worth this disloyalty.",
+       "hn": "https://news.ycombinator.com/item?id=51136243",
+       "id": 51136243,
+       "replies": 10
+      },
+      {
+       "user": "random3",
+       "stance": "数据资产逻辑",
+       "zh": "在后 AGI/ASI 世界里，人人都有算法且“静态知识”随手可得，唯一相关、也可能是唯一有价值的非物质资产，就是关于正在发生事件的信息。",
+       "en": "In a post AGI/ASI world, where everyone has the algorithm and the \"static knowledge\" is generally available, the only relevant information and arguably the only (non-material) valuable asset, is information about ongoing events",
+       "hn": "https://news.ycombinator.com/item?id=51136809",
+       "id": 51136809,
+       "replies": 11
+      }
+     ],
+     "kicker": "AI 隐私 · 行业调查"
+    },
+    {
+     "id": 51133791,
+     "title": "24/7 Wall St. 算账：OpenAI 单季亏损 135 亿美元，三个月亏掉 Anthropic 历史总亏损",
+     "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+     "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+     "hn": "https://news.ycombinator.com/item?id=51133791",
+     "points": 250,
+     "comments": 253,
+     "summary": [
+      "财经媒体 24/7 Wall St. 报道称，尽管仍计划上市，OpenAI 单季营业亏损已达 135 亿美元，几乎是已上市的 Anthropic（ANT）5.67 亿美元亏损额的 24 倍，而后者在营收上反而实现反超。报道同时指出，OpenAI 预计 2026 年现金消耗高达 450 亿美元（比原预测高出 80%），其约 6000 亿美元的基础设施建设承诺将 Oracle 与 NVIDIA 的收入深度绑定。",
+      "该帖获 250 点赞、253 评论，讨论度略超点赞。评论区看法分化：有人认为 Anthropic IPO 后股价大涨，很大程度上正是因为头号对手营收不及预期且持续失血；但也有网友提醒，如果 OpenAI 真的破产、只剩 Anthropic 一家独大，对普通用户而言同样是噩梦；还有人质疑非上市公司的财务传闻来源未必可靠。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "vb-8448",
+       "stance": "担忧一家独大",
+       "zh": "我并不觉得 OpenAI 比 Anthropic 更值得同情，但如果他们破产、只剩下 Anthropic 成为唯一领先的实验室，对普通人来说绝对是一场噩梦。",
+       "en": "I don't think OAI deserve more sympathies compared to ANT, but it'll be a nightmare for normies if they go bankrupt and ANT remains the only leading lab.",
+       "hn": "https://news.ycombinator.com/item?id=51135400",
+       "id": 51135400,
+       "replies": 83
+      },
+      {
+       "user": "hisfraudulency",
+       "stance": "资本市场视角",
+       "zh": "我觉得 Anthropic 上市后股价飙升的部分原因，正是因为它的主要竞争对手远未达到营收目标，而且正在疯狂失血。",
+       "en": "I think part of why Anthropic's stock has jumped post IPO is because its main competitor is getting nowhere near its revenue targets and is hemorrhaging money.",
+       "hn": "https://news.ycombinator.com/item?id=51134296",
+       "id": 51134296,
+       "replies": 96
+      }
+     ],
+     "kicker": "AI 商业 · 财务对比"
+    },
+    {
+     "id": 51132881,
+     "title": "在 Mac 上搭建“够用”的本地推理环境：实测配置引爆硬件与模型选型大战",
+     "title_en": "\"Good Enough\" Local Inference on Mac",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "hn": "https://news.ycombinator.com/item?id=51132881",
+     "points": 238,
+     "comments": 144,
+     "summary": [
+      "Nightwatch Cybersecurity 分享了其实验室近期在 Mac 上搭建本地推理环境的实践，目标并非驱动庞大的多代理蜂群，而是让本地模型以可用速度完成编写函数、简单重构等中小型软件工程任务；作者最终选用 Q2 量化的 Qwen3.6-35B-A3B 寻求速度与质量的平衡。",
+      "文章获 238 点赞、144 评论，评论区迅速演变为本地模型玩家的实战经验交流会：有读者吐槽 Qwen3.6 早已过时、同尺寸应换用新款 Qwen4 35B；也有人追问“够用”的具体标准（写字符串解析还是四元数运算？）；更有 M5 Pro Mac mini（64GB）与 128GB M4 Max 用户现身分享 Muse Glimmer 1.5 与 Mistral 5 Nano 95B-A7B 在本地跑出 60 至 80 token/s 的丝滑体验。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dghlsakjg",
+       "stance": "追问任务边界",
+       "zh": "对什么任务“够用”？我看到网上到处都在说本地推理“够用了”，但很少有人说清楚到底拿它做什么。文章提到了写函数：好吧，那我们是在解析字符串，还是在算四元数？",
+       "en": "Good enough for what? I see a lot of claims that local inference is “good enough” out there, but it is rarely spelled out what they are using it to accomplish.",
+       "hn": "https://news.ycombinator.com/item?id=51134182",
+       "id": 51134182,
+       "replies": 27
+      },
+      {
+       "user": "jckahn",
+       "stance": "Mac mini 实战",
+       "zh": "我在 64GB 的 M5 Pro Mac mini 上跑 Muse Glimmer 1.5，简直爽翻了。在 Splash 上能跑到约 70 token/s，范围明确的任务基本都能神奇地搞定，还支持 1M 上下文并发线程，根本不用操心缓存未命中或浪费 token 的成本。",
+       "en": "I run Muse Glimmer 1.5 on my M5 Pro Mac mini (64GB) and I'm over the moon with it. I get around 70 tk/s on Splash",
+       "hn": "https://news.ycombinator.com/item?id=51133683",
+       "id": 51133683,
+       "replies": 21
+      }
+     ],
+     "kicker": "本地部署 · Apple Silicon"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51130170,
+     "title": "Claude Sift 信标缓存证据原帖（获 1337 点赞登顶点赞榜，评论已并入讨论帖）",
+     "title_en": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "hn": "https://news.ycombinator.com/item?id=51130170",
+     "points": 1337,
+     "comments": 2
+    },
+    {
+     "id": 51127182,
+     "title": "Reddit 爆料 Anthropic 撤下 Umber Finch 后换上另一追踪组件 Glistening Summit",
+     "title_en": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "hn": "https://news.ycombinator.com/item?id=51127182",
+     "points": 596,
+     "comments": 160
+    },
+    {
+     "id": 51138850,
+     "title": "开发者实测 Claude Opus 5.6 拒绝参与调侃 Anthropic 或 Dario 的玩笑",
+     "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "hn": "https://news.ycombinator.com/item?id=51138850",
+     "points": 285,
+     "comments": 114
+    },
+    {
+     "id": 51128612,
+     "title": "Declauding.org 上线：手把手教你依法申请导出自己的全部 Claude 数据",
+     "title_en": "Request Your Claude Data",
+     "url": "https://declauding.org/",
+     "hn": "https://news.ycombinator.com/item?id=51128612",
+     "points": 283,
+     "comments": 44
+    },
+    {
+     "id": 51129158,
+     "title": "律所公开针对 Anthropic Claude Desktop 隐私问题的集体诉讼起诉书",
+     "title_en": "Anthropic Claude Desktop Privacy Class Action Complaint",
+     "url": "https://www.hallattorneys.com/dockets/anthropic",
+     "hn": "https://news.ycombinator.com/item?id=51129158",
+     "points": 204,
+     "comments": 48
+    },
+    {
+     "id": 51132311,
+     "title": "Kimi 3.2 Flash（332B 参数）亮相，引发开源与推理效率讨论",
+     "title_en": "Kimi 3.2 Flash (332B)",
+     "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+     "hn": "https://news.ycombinator.com/item?id=51132311",
+     "points": 139,
+     "comments": 63
+    },
+    {
+     "id": 51139671,
+     "title": "Tattle HN：开发者吐槽 Opus 5.5 如今开始极其激进地审查代码许可证",
+     "title_en": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51139671",
+     "points": 131,
+     "comments": 85
+    },
+    {
+     "id": 51132673,
+     "title": "社区上线审计站，汇总 Claude 未经请求擅自做出的各类“安全”修改",
+     "title_en": "Unrequested \"safety\" changes by Claude",
+     "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+     "hn": "https://news.ycombinator.com/item?id=51132673",
+     "points": 117,
+     "comments": 31
+    },
+    {
+     "id": 51131794,
+     "title": "GNU 发布暂行政策：请勿将大语言模型生成的代码合入 GNU 软件包",
+     "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+     "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+     "hn": "https://news.ycombinator.com/item?id=51131794",
+     "points": 99,
+     "comments": 108
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 4105,
+    "comments": 1262,
+    "top_points": {
+     "id": 51130170,
+     "title": "Claude Sift 信标缓存证据原帖（获 1337 点赞登顶点赞榜，评论已并入讨论帖）",
+     "value": 1337,
+     "comments": 2
+    },
+    "top_comments": {
+     "id": 51133791,
+     "title": "24/7 Wall St. 算账：OpenAI 单季亏损 135 亿美元，三个月亏掉 Anthropic 历史总亏损",
+     "value": 253
+    },
+    "top_brief": {
+     "id": 51130170,
+     "title": "Claude Sift 信标缓存证据原帖（获 1337 点赞登顶点赞榜，评论已并入讨论帖）",
+     "value": 1337,
+     "comments": 2
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "subtitle": "加密通信 · 极简云机 · 性能工程",
+   "stories": [
+    {
+     "id": 51129195,
+     "title": "Symbolic Software 逆向 WhatsApp Mac 版：不读一条消息也能用 198 个字段还原人际关系",
+     "title_en": "WhatsApp's metadata collection undermines end-to-end encryption",
+     "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+     "hn": "https://news.ycombinator.com/item?id=51129195",
+     "points": 438,
+     "comments": 161,
+     "summary": [
+      "安全团队 Symbolic Software 逆向分析 WhatsApp for Mac（27.1.19）后发布报告称，尽管消息正文受端到端加密保护，但客户端采集的元数据足以在不读取任何消息内容的情况下勾勒出你与他人的详细关系史——单条会话分析记录就包含多达 198 个字段。",
+      "具体而言，哪怕你打完字又删掉没发送，WhatsApp 也会分别记录“开始输入”与“清空输入框”事件；录制语音消息时，应用还能记录你的说话音量、麦克风背景噪音、暂停次数以及回放草稿的次数。评论区（438 点赞、161 评论）普遍认为，只要端到端加密仍需信任闭源二进制程序，其承诺就难言可靠，更有人提醒欧盟与加拿大等地的执法访问立法正倒逼平台收集更多元数据。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "dbdr",
+       "stance": "闭源信任危机",
+       "zh": "只要你还得信任一个闭源二进制文件来诚实、正确地实现它，端到端加密就只是一个可疑的说法。你必须能够自己构建开源客户端。",
+       "en": "End-to-end encryption is a just dubious claim as long as you need to trust a closed-source binary to implement it properly and honestly. You need to be able to build an open-source client.",
+       "hn": "https://news.ycombinator.com/item?id=51129987",
+       "id": 51129987,
+       "replies": 20
+      },
+      {
+       "user": "miohtama",
+       "stance": "监管压力",
+       "zh": "供参考，欧盟正试图让所有服务收集更多元数据，并在无需法院命令的情况下提供给警方（Chat Control、合法访问等倡议），加拿大也已经通过了类似法案。",
+       "en": "For reference, the EU wants to make all services collect more metadata and make this available to the internal police without a court order.",
+       "hn": "https://news.ycombinator.com/item?id=51130044",
+       "id": 51130044,
+       "replies": 55
+      }
+     ],
+     "kicker": "安全逆向 · 元数据"
+    },
+    {
+     "id": 51127216,
+     "title": "Computer, Please：一行 SSH 命令零注册领一台 Linux 小电脑，密钥即账号",
+     "title_en": "Computer, Please",
+     "url": "https://computerplease.dev/",
+     "hn": "https://news.ycombinator.com/item?id=51127216",
+     "points": 331,
+     "comments": 110,
+     "summary": [
+      "极客玩具项目 computerplease.dev 走红 HN（331 点赞、110 评论）：无需注册表单或密码，直接执行 ssh ssh.computerplease.dev 即可秒开一台小型 Linux 机器。后端通过 Cloudflare Spectrum 22 端口接入 Worker，根据客户端 SSH 公钥指纹路由到对应的 Durable Object（运行 unkernel + kwemu 与 SQLite），同一把密钥 14 天内再次登录即可找回原文件，闲置满 14 天自动永久销毁。",
+      "评论区既有围绕 SSH 密钥用法的澄清（只需公钥登录，不会上传私钥）以及顺应美国政府最新建议改用后量子算法 mldsa44-ed25519 的讨论，也有读者力挺作者坦诚将其定位为“五分钟趣味玩具”，不必苛求生产级完美。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "daveloyall",
+       "stance": "公钥机制澄清",
+       "zh": "致所有纠结“共享私钥”说法的人……你们理解错了。你只是用公钥登录。如果服务从未见过这把公钥，就会为你创建一台全新的空“服务器”。",
+       "en": "You only log in with your public key. If you log in with a public key the service has never seen, then it creates a new empty \"server\" for you.",
+       "hn": "https://news.ycombinator.com/item?id=51128025",
+       "id": 51128025,
+       "replies": 7
+      },
+      {
+       "user": "sometimesicomme",
+       "stance": "玩具心态",
+       "zh": "我不太理解为什么有些评论不愿在项目自己声明的边界内去评价它；页面明确说了这就是个玩具，它不需要十全十美，只要好玩到让人折腾五分钟就够了。",
+       "en": "it’s a toy, the page says so. It need not be perfect to be an interesting toy to play with for 5 minutes",
+       "hn": "https://news.ycombinator.com/item?id=51127554",
+       "id": 51127554,
+       "replies": 10
+      }
+     ],
+     "kicker": "极客玩具 · Cloudflare"
+    },
+    {
+     "id": 51131787,
+     "title": "性能大师 Brendan Gregg 谈《性能提示词》：继数学与工具之后，性能工程迈入 AI 时代",
+     "title_en": "Performance Prompts",
+     "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+     "hn": "https://news.ycombinator.com/item?id=51131787",
+     "points": 300,
+     "comments": 53,
+     "summary": [
+      "知名系统性能专家 Brendan Gregg 撰文回顾自己刚在 USENIX SREconEU 2026 与 Linux Plumbers 2026 上发表的演讲，宣布系统性能工程已继“性能数学（1960s–2000s）”与“性能工具（2000s–2020s）”之后，正式步入以 AI 提示词、技能与代理为核心的第三个时代，并分享了自己用于性能分析与优化的实战提示词。",
+      "该帖获 300 点赞、53 评论。一线开发者在评论区交流了用 LLM 做底层调优的避坑心得：有人指出要求代理“找出 10 个可优化点”这类硬性指标提示词容易诱导模型在只找到 3 个真问题时胡编 7 个听起来很像样的伪优化；也有人强调，唯有把精准的采样与调试数据喂给代理，它才能真正做好性能优化。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "stiglitz",
+       "stance": "提示词陷阱",
+       "zh": "“找出 10 个可以优化的地方”——我真是看腻了这种提示词错误。如果代理只找到 3 个真正值得优化的地方，为了凑够数量，它会硬编出 7 个听起来有模有样但其实不成立的优化点。",
+       "en": "If the agent only finds 3 legit areas to optimize, it will come up with 7 credible-sounding but illegit areas to meet the requirement",
+       "hn": "https://news.ycombinator.com/item?id=51137976",
+       "id": 51137976,
+       "replies": 2
+      },
+      {
+       "user": "jcalabro",
+       "stance": "数据为王",
+       "zh": "写得真好，演讲已加入待看列表，Brendan Gregg 永远是最棒的！我发现代理只有在你喂给它正确数据时，才能做出真正出色的性能优化。",
+       "en": "I've found that agents only do really excellent performance work if you give them the right data",
+       "hn": "https://news.ycombinator.com/item?id=51132408",
+       "id": 51132408,
+       "replies": 0
+      }
+     ],
+     "kicker": "性能工程 · AI 调优"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51129807,
+     "title": "开源浏览器 Chromium 正式上架 Android 应用商店 F-Droid",
+     "title_en": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+     "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+     "hn": "https://news.ycombinator.com/item?id=51129807",
+     "points": 263,
+     "comments": 81
+    },
+    {
+     "id": 51116563,
+     "title": "长文《我为什么热爱 Julia》：从多重派发到科学计算体验引 140 评论热议",
+     "title_en": "Why I love Julia",
+     "url": "https://blog.ofdisorder.de/blogs/006.html",
+     "hn": "https://news.ycombinator.com/item?id=51116563",
+     "points": 252,
+     "comments": 140
+    },
+    {
+     "id": 51129845,
+     "title": "Show HN：Picgrep——图像版 ripgrep，支持 OCR、CLIP 与组合语法搜图",
+     "title_en": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+     "url": "https://github.com/sunmodza/picgrep",
+     "hn": "https://news.ycombinator.com/item?id=51129845",
+     "points": 205,
+     "comments": 39
+    },
+    {
+     "id": 51122603,
+     "title": "安全警告：窃取银行卡的恶意脚本竟藏身图标内一张肉眼不可见的 1 像素图片",
+     "title_en": "Card skimmer hiding inside an icon as an invisible 1px image",
+     "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+     "hn": "https://news.ycombinator.com/item?id=51122603",
+     "points": 179,
+     "comments": 57
+    },
+    {
+     "id": 51130541,
+     "title": "什么是 ARTEX 攻击以及如何防御？安全站点详述其战术技术与应对方案",
+     "title_en": "ARTEX attacks and how to stop them",
+     "url": "https://stopartex.com/ttps",
+     "hn": "https://news.ycombinator.com/item?id=51130541",
+     "points": 178,
+     "comments": 96
+    },
+    {
+     "id": 51133629,
+     "title": "Wayland 滚动平铺窗口管理器 Niri 26.12 正式发布，LWN 撰文报道",
+     "title_en": "Niri 26.12 Released",
+     "url": "https://lwn.net/Articles/1117144/",
+     "hn": "https://news.ycombinator.com/item?id=51133629",
+     "points": 173,
+     "comments": 77
+    },
+    {
+     "id": 51132740,
+     "title": "硬核整活：把 9,502 种编程语言串联进同一个自复制循环（Quine）",
+     "title_en": "9,502 programming languages in one self-reproducing loop",
+     "url": "https://ghuntley.com/quine/",
+     "hn": "https://news.ycombinator.com/item?id=51132740",
+     "points": 160,
+     "comments": 100
+    },
+    {
+     "id": 51135159,
+     "title": "Nimony 6.0.0 发布：号称 Nim 语言的终极演进形态",
+     "title_en": "Nimony 6.0.0 – The final evolution of Nim",
+     "url": "https://nimony.org/version_6_0_0.html",
+     "hn": "https://news.ycombinator.com/item?id=51135159",
+     "points": 141,
+     "comments": 40
+    },
+    {
+     "id": 51136376,
+     "title": "运维小事故：Ubuntu 软件包索引站 packages.ubuntu.com 证书于 12 月 30 日过期",
+     "title_en": "Packages.ubuntu.com certificate expired on 12/30/2026",
+     "url": "https://packages.ubuntu.com/",
+     "hn": "https://news.ycombinator.com/item?id=51136376",
+     "points": 129,
+     "comments": 63
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2749,
+    "comments": 1017,
+    "top_points": {
+     "id": 51129195,
+     "title": "Symbolic Software 逆向 WhatsApp Mac 版：不读一条消息也能用 198 个字段还原人际关系",
+     "value": 438,
+     "comments": 161
+    },
+    "top_comments": {
+     "id": 51129195,
+     "title": "Symbolic Software 逆向 WhatsApp Mac 版：不读一条消息也能用 198 个字段还原人际关系",
+     "value": 161
+    },
+    "top_brief": {
+     "id": 51129807,
+     "title": "开源浏览器 Chromium 正式上架 Android 应用商店 F-Droid",
+     "value": 263,
+     "comments": 81
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "subtitle": "农业营养 · 硬件设计 · 信号重建",
+   "stories": [
+    {
+     "id": 51120890,
+     "title": "蔬菜营养真的比 60 年前少了一半？《独立报》报道遭 HN 科学派评论区集体“打假”",
+     "title_en": "Vegetables are now half as nutritious than 60 years ago?",
+     "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+     "hn": "https://news.ycombinator.com/item?id=51120890",
+     "points": 470,
+     "comments": 239,
+     "summary": [
+      "英国《独立报》援引 Deep Science Ventures（DSV）研究报道称，由于土壤质量退化，小麦、苹果和胡萝卜的营养含量较 1960 年代下降了一半，自 1960 年代以来推出的面包小麦品种中，不到三分之一能达到推荐锌含量标准。",
+      "然而该帖在 HN 收获 470 点赞、239 评论后，高赞评论却上演了一场大型同行评议式反驳：获得 117 条回复的头号评论直接甩出《食品成分与分析杂志》综述论文，指称“营养腰斩”与“归咎土壤退化”的说法基本不实；也有读者结合日常观察提出折中看法，认为平价与有机蓝莓的风味差异显而易见，背后或许确有选育高产稀释效应等机制。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "D-Machine",
+       "stance": "论文打假",
+       "zh": "这些说法基本上是错的，从更广泛的研究中就能看得很清楚。尤其是把少数测出的差异归咎于土壤质量变化的说法。",
+       "en": "The claims are basically false, as is apparent from broader research",
+       "hn": "https://news.ycombinator.com/item?id=51123900",
+       "id": 51123900,
+       "replies": 117
+      },
+      {
+       "user": "ethagnawl",
+       "stance": "生活观察",
+       "zh": "虽然我很确定这项研究存在缺陷，但稍微观察一下现实生活就能发现背后多半确有蹊跷。比如我家附近超市里，特价区蓝莓和有机蓝莓简直没法比。",
+       "en": "While I'm sure this study is flawed, a bit of real world observation will tell you there's probably something going on here.",
+       "hn": "https://news.ycombinator.com/item?id=51128930",
+       "id": 51128930,
+       "replies": 21
+      }
+     ],
+     "kicker": "营养科学 · 事实核查"
+    },
+    {
+     "id": 51103003,
+     "title": "Omnifixo 焊接“第三只手”：瑞典机械工程师受够鳄鱼夹，用精密夹具重塑工作台",
+     "title_en": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+     "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+     "hn": "https://news.ycombinator.com/item?id=51103003",
+     "points": 165,
+     "comments": 60,
+     "summary": [
+      "工业设计媒体 Core77 报道了瑞典机械工程师 Johann Zita 打造的 Omnifixo 焊接辅助夹具。因对市面上传统“第三只手”极度失望，Zita 最初只是在自家创客空间做了一套自用，随后在朋友同事试用后大获好评并推向市场。其核心创新之一是用微型弹簧平行夹取代容易损伤焊件的传统鳄鱼夹。",
+      "该帖获 165 点赞、60 评论。已入手多套的用户在评论区赞不绝口，称在遇到 Omnifixo 之前早就放弃了“麻烦大于帮忙”的辅助夹；也有每天焊 50 到 100 块板子的老手分享徒手焊锡技巧，而不少人则惋惜这类精巧硬件设计很快就会面临廉价仿品冲击。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "jpatten",
+       "stance": "重度好评",
+       "zh": "我至少买了半打这套工具，公司用、工具箱备一套、还拿来送人。它们太棒了，构思和做工都非常到位。在这之前我已经彻底放弃焊接辅助手了，因为通常麻烦比帮的忙还多。",
+       "en": "I've bought at least half a dozen of these, for use at work, in my tool kit, as gifts and so on. They are amazing. So well thought out and executed.",
+       "hn": "https://news.ycombinator.com/item?id=51131773",
+       "id": 51131773,
+       "replies": 3
+      },
+      {
+       "user": "niemandhier",
+       "stance": "担忧仿品",
+       "zh": "看到这类好设计，我总是先兴奋，紧接着又感到难过。不出五个月，市面上就会冒出廉价仿制品，把原设计师挤出市场。",
+       "en": "Things like this always first make me excited and then sad. In 5 month someone will push a knockoff onto the market",
+       "hn": "https://news.ycombinator.com/item?id=51130238",
+       "id": 51130238,
+       "replies": 10
+      }
+     ],
+     "kicker": "工业设计 · 硬件工具"
+    },
+    {
+     "id": 51103500,
+     "title": "用 iPhone 微距镜头与 AI 从像素中“读出”黑胶唱片声音：手机光学有多强？",
+     "title_en": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+     "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+     "hn": "https://news.ycombinator.com/item?id=51103500",
+     "points": 130,
+     "comments": 92,
+     "summary": [
+      "摄影媒体 PetaPixel 报道，研究者 Matt Beton 尝试仅用一部 iPhone 拍摄黑胶唱片纹路照片，结合数学信号处理与 OpenAI 的 GPT 6.3 Astra，直接从图像像素数据中重建出可播放的音频。",
+      "评论区（130 点赞、92 评论）迅速点破核心看点：高赞评论认为这与其说是 AI 的胜利，不如说证明了现代手机微距镜头的惊人解析力——一旦拿到足够清晰的沟槽图像，还原声音本质上就是经典的信号处理问题；更有网友翻出趣闻，称历史上甚至有人能仅靠肉眼看懂黑胶纹路大致分辨曲目。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "newobj",
+       "stance": "光学与信号处理",
+       "zh": "这与其说证明了 AI 的厉害，不如说更说明了摄像头的强大——一旦你拿到了精度这么高的图像，它本质上就是一个经典的信号处理问题。",
+       "en": "This says a lot more about the camera than AI, it's pretty much an old school signal processing problem once you have that detailed of an image.",
+       "hn": "https://news.ycombinator.com/item?id=51135560",
+       "id": 51135560,
+       "replies": 15
+      },
+      {
+       "user": "nemo",
+       "stance": "微距进化",
+       "zh": "最近几代 iPhone 摄像头的实力确实惊人，尤其是微距表现进步神速。我在做一个 iNaturalist 传粉昆虫花园项目（已记录超 720 个物种），每次换新手机画质都有明显提升。",
+       "en": "The power of recent iPhone cameras is really astounding, they are improving in macro performance especially.",
+       "hn": "https://news.ycombinator.com/item?id=51135047",
+       "id": 51135047,
+       "replies": 3
+      }
+     ],
+     "kicker": "光学信号 · 趣味实验"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51133521,
+     "title": "深度实践《Home Assistant，不止于智能开关》：打造高可靠家庭自动化系统",
+     "title_en": "Home Assistant, beyond the light switch",
+     "url": "https://dr-knz.net/ha/",
+     "hn": "https://news.ycombinator.com/item?id=51133521",
+     "points": 136,
+     "comments": 80
+    },
+    {
+     "id": 51125610,
+     "title": "硬核移植：在索尼 PlayStation 2 游戏机上成功跑起 Windows NT",
+     "title_en": "Running Windows NT on a PlayStation 2",
+     "url": "https://rgsilva.com/blog/ps2-nt/",
+     "hn": "https://news.ycombinator.com/item?id=51125610",
+     "points": 114,
+     "comments": 90
+    },
+    {
+     "id": 51119503,
+     "title": "京东计划培训 10 万名工程师，专门用于远程操控机器人作业",
+     "title_en": "JD.com to train 100k engineers to run robots remotely",
+     "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+     "hn": "https://news.ycombinator.com/item?id=51119503",
+     "points": 99,
+     "comments": 94
+    },
+    {
+     "id": 51139415,
+     "title": "《Science》探讨：用 AI 批量审计科研论文，查出的是无心之失还是学术造假？",
+     "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+     "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+     "hn": "https://news.ycombinator.com/item?id=51139415",
+     "points": 84,
+     "comments": 48
+    },
+    {
+     "id": 51129748,
+     "title": "耶鲁环境 360：通过 NASA 卫星影像直击厄尔尼诺现象的全球气候冲击",
+     "title_en": "The Global Impact of El Niño, as Shown in NASA Imagery",
+     "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+     "hn": "https://news.ycombinator.com/item?id=51129748",
+     "points": 82,
+     "comments": 14
+    },
+    {
+     "id": 51136215,
+     "title": "Google Glasses 官网页面亮相，引发 137 条关于智能眼镜形态与隐私的讨论",
+     "title_en": "Google Glasses",
+     "url": "https://glasses.google/",
+     "hn": "https://news.ycombinator.com/item?id=51136215",
+     "points": 71,
+     "comments": 137
+    },
+    {
+     "id": 51138194,
+     "title": "美国化学安全委员会发布陶氏化学路易斯安那工厂爆炸与有毒环氧乙烷泄漏终版报告",
+     "title_en": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+     "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+     "hn": "https://news.ycombinator.com/item?id=51138194",
+     "points": 48,
+     "comments": 11
+    },
+    {
+     "id": 51105134,
+     "title": "奇趣自然：困扰佛罗里达坦帕居民的神秘低频轰鸣，竟可能是黑鼓鱼的求偶叫声",
+     "title_en": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+     "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+     "hn": "https://news.ycombinator.com/item?id=51105134",
+     "points": 33,
+     "comments": 8
+    },
+    {
+     "id": 51133761,
+     "title": "厨房评测：钛合金与不锈钢砧板实测——最伤菜刀刃口的材质",
+     "title_en": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
+     "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
+     "hn": "https://news.ycombinator.com/item?id=51133761",
+     "points": 27,
+     "comments": 72
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1459,
+    "comments": 945,
+    "top_points": {
+     "id": 51120890,
+     "title": "蔬菜营养真的比 60 年前少了一半？《独立报》报道遭 HN 科学派评论区集体“打假”",
+     "value": 470,
+     "comments": 239
+    },
+    "top_comments": {
+     "id": 51120890,
+     "title": "蔬菜营养真的比 60 年前少了一半？《独立报》报道遭 HN 科学派评论区集体“打假”",
+     "value": 239
+    },
+    "top_brief": {
+     "id": 51133521,
+     "title": "深度实践《Home Assistant，不止于智能开关》：打造高可靠家庭自动化系统",
+     "value": 136,
+     "comments": 80
+    }
+   }
+  },
+  {
+   "name": "社会",
+   "subtitle": "信息生态 · 监管立法 · 政治资金",
+   "stories": [
+    {
+     "id": 51130327,
+     "title": "《泰晤士报》暗访：斯里兰卡网红开班收费 17 英镑，教数百人用 AI 仇恨视频收割英国 Facebook 流量",
+     "title_en": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+     "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+     "hn": "https://news.ycombinator.com/item?id=51130327",
+     "points": 489,
+     "comments": 504,
+     "summary": [
+      "据 Tamil Guardian 转引《泰晤士报》调查报道，尽管 Meta 一年多前就宣称清除了相关账号网络，但斯里兰卡网红 Geeth Sooriyapura 仍在公开开设网课，教授学员如何批量制作针对英国 Facebook 用户的种族主义 AI 生成视频以赚取平台分成。记者暗访的一堂课就有近 300 人在线，每人缴费 17 英镑，单场课程收入约 5000 英镑，累计已培训数千人。",
+      "该帖以 489 点赞、504 评论成为当日社会板块最热门议题。评论区普遍感同身受：有人直言在 Instagram 或 YouTube 上哪怕多停留一秒，推荐算法就会瞬间把人拖入“伦敦全是宗教法”的平行信息茧房；也有读者指出这伙人根本不在乎政治立场，纯粹像量化交易员追逐技术指标一样追逐仇恨流量的广告变现。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Havoc",
+       "stance": "算法茧房体感",
+       "zh": "最疯狂的是你真的能切身感受到。在 Instagram 上只要在错误的帖子上多停一秒，算法就会把你踢进一个诡异的平行宇宙，仿佛伦敦满街都是伊斯兰教法。YouTube 上也是一样。",
+       "en": "The crazy thing is you can feel it. If on insta you linger on the wrong post for a second the algo kicks you into this weird alternate universe where London is nothing but sharia law.",
+       "hn": "https://news.ycombinator.com/item?id=51131027",
+       "id": 51131027,
+       "replies": 183
+      },
+      {
+       "user": "mmahemoff",
+       "stance": "纯粹逐利机制",
+       "zh": "他们对政治立场完全漠不关心，纯粹是逐利生意。这让人想起只盯技术信号的交易员，完全置身于真实世界之外，只在乎收益最大化。",
+       "en": "They’re totally agnostic to the politics, pure revenue seeking enterprise.",
+       "hn": "https://news.ycombinator.com/item?id=51131173",
+       "id": 51131173,
+       "replies": 12
+      }
+     ],
+     "kicker": "信息污染 · 跨国灰产"
+    },
+    {
+     "id": 51133483,
+     "title": "美国签署首部预测市场监管法案《DEATH BETS Act》：全面禁止战争、恐袭与死亡押注",
+     "title_en": "US enacts first law banning prediction market contracts tied to war, terrorism",
+     "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+     "hn": "https://news.ycombinator.com/item?id=51133483",
+     "points": 401,
+     "comments": 253,
+     "summary": [
+      "雅虎财经报道，美国总统特朗普本周签署获两党支持、在众议院全票通过的《DEATH BETS Act》，成为美国首部专门监管预测市场的联邦法律，明令禁止预测市场平台开设与战争、恐怖主义或人员死亡挂钩的合约赌注。",
+      "评论区（401 点赞、253 评论）围绕法律效力与灰色地带展开讨论：有熟悉法规的网友指出，美国联邦法规 17 CFR § 40.11 其实早就禁止涉及恐袭、暗杀与战争的合约，新法主要是为了方便检方追诉；也有人犀利反问：如果禁了直接押注战争，那押注油价暴涨、雷神公司拿到导弹补货大单或某国领导人年底前下台，又该如何界定？"
+     ],
+     "comment_quotes": [
+      {
+       "user": "derf_",
+       "stance": "旧规早已存在",
+       "zh": "我相信这部法案会让检方更容易起诉，但 17 CFR § 40.11 其实早就禁止了涉及“恐怖主义、暗杀、战争、博弈或任何违反州法与联邦法活动”的合约。",
+       "en": "I am certain this makes things easier for prosecutors, but 17 CFR § 40.11 already prohibited contracts on \"terrorism, assassination, war, gaming, or an activity that is unlawful under any State or Federal law\"",
+       "hn": "https://news.ycombinator.com/item?id=51133895",
+       "id": 51133895,
+       "replies": 38
+      },
+      {
+       "user": "helsinkiandrew",
+       "stance": "代理合约漏洞",
+       "zh": "那押注油价、雷神公司拿到导弹补充新合同、或者 X 国领导人在年底前换人之类的合约算不算呢？",
+       "en": "What about bets on the oil price, Raytheon getting new contracts for missile replacements, head of country X changing before end of year etc",
+       "hn": "https://news.ycombinator.com/item?id=51135969",
+       "id": 51135969,
+       "replies": 8
+      }
+     ],
+     "kicker": "金融监管 · 预测市场"
+    },
+    {
+     "id": 51137223,
+     "title": "公开记录整理：美国国会众议院每位新晋民主党议员均收到来自 Anthropic 员工的竞选捐款",
+     "title_en": "Every new Democrat in the House has campaign money from people at Anthropic",
+     "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+     "hn": "https://news.ycombinator.com/item?id=51137223",
+     "points": 300,
+     "comments": 170,
+     "summary": [
+      "GitHub 上一份基于美国公开选举财务记录整理并持续迭代至 v13 版本的数据项目登上 HN（300 点赞、170 评论），作者公开了全部原始数据、复现代码与审计记录，梳理了 Anthropic 相关政治资金（项目汇总口径达 7670 万美元，含 AnthroPAC 31 万美元及关联委员会资金）以及员工捐款在国会的分布网络，其中涵盖美国众议院所有新晋民主党议员。",
+      "评论区对这一发现的解读分歧明显：有人拿马斯克在选举中豪掷 5 亿美元却遭重挫作对比，质疑区区员工捐款是否真能产生所谓巨大政治影响力；也有网友表示毫不意外，硅谷科技从业者本就普遍偏民主党，且若剔除个别极其热衷捐款的员工，整体分布与其他 AI 公司并无太大差异。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "verteu",
+       "stance": "金额对比",
+       "zh": "埃隆在选举里花了 5 亿美元结果惨败，现在你要我相信一小撮 Anthropic 员工靠这点捐款就能施加巨大的政治影响力？",
+       "en": "Elon spent $500mm on the election and got crushed. I'm supposed to believe a handful of Anthropic employees are exerting vast influence",
+       "hn": "https://news.ycombinator.com/item?id=51137561",
+       "id": 51137561,
+       "replies": 26
+      },
+      {
+       "user": "kccqzy",
+       "stance": "并不意外",
+       "zh": "这很让人震惊吗？我一点也不觉得震惊。大家都知道科技行业员工偏民主党，他们想给民主党捐款再正常不过了。",
+       "en": "Is this supposed to be shocking? I don’t find it shocking at all. We all know tech employees lean Democrat",
+       "hn": "https://news.ycombinator.com/item?id=51137505",
+       "id": 51137505,
+       "replies": 9
+      }
+     ],
+     "kicker": "科技政治 · 选举资金"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51131263,
+     "title": "以毒攻毒：网友自述从 lemmy.1095.me 垃圾机器人手里反薅走 960 美元",
+     "title_en": "I just stole $960 from the lemmy.1095.me spambots",
+     "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+     "hn": "https://news.ycombinator.com/item?id=51131263",
+     "points": 209,
+     "comments": 31
+    },
+    {
+     "id": 51129875,
+     "title": "加州 AB 853 新法元旦生效：禁止平台提供不给生成图像加隐形水印的免费 AI 工具",
+     "title_en": "California outlaws free AI tools that won't tag your pictures",
+     "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+     "hn": "https://news.ycombinator.com/item?id=51129875",
+     "points": 186,
+     "comments": 99
+    },
+    {
+     "id": 51128534,
+     "title": "随笔《我们活在一部写得很烂的科幻电影里》引百条评论共鸣",
+     "title_en": "We live in a poorly written sci-fi movie",
+     "url": "https://galshaya.com/sci-fi",
+     "hn": "https://news.ycombinator.com/item?id=51128534",
+     "points": 164,
+     "comments": 107
+    },
+    {
+     "id": 51132243,
+     "title": "开发者反思文《或许我们每个人都要负一点责任？》探讨软件行业的集体连带责任",
+     "title_en": "Maybe We're All a Bit Liable?",
+     "url": "https://leejo.github.io/2026/12/31/liability/",
+     "hn": "https://news.ycombinator.com/item?id=51132243",
+     "points": 108,
+     "comments": 73
+    },
+    {
+     "id": 51091612,
+     "title": "《卫报》艺评：被遗忘的英国维根倔强绘画天才 Theodore Major 迎来复兴",
+     "title_en": "The stubborn genius of Theodore Major",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+     "hn": "https://news.ycombinator.com/item?id=51091612",
+     "points": 98,
+     "comments": 18
+    },
+    {
+     "id": 51137617,
+     "title": "《卫报》：Google 在 AI 竞赛中将校园用户同意当作“减速带”，酿成 10 亿美元误判",
+     "title_en": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+     "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+     "hn": "https://news.ycombinator.com/item?id=51137617",
+     "points": 95,
+     "comments": 34
+    },
+    {
+     "id": 51126021,
+     "title": "《黑神话：悟空》主创长文引发讨论：后 AI 时代最重要的问题究竟是什么？",
+     "title_en": "The Most Important Question of the Post-AI Era",
+     "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+     "hn": "https://news.ycombinator.com/item?id=51126021",
+     "points": 69,
+     "comments": 76
+    },
+    {
+     "id": 51137603,
+     "title": "英国博主讽刺基建进度：人类重返月球的时间恐怕比英国高铁 HS2 完工还要早",
+     "title_en": "Humans will walk on the Moon again before HS2 is finished",
+     "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+     "hn": "https://news.ycombinator.com/item?id=51137603",
+     "points": 65,
+     "comments": 61
+    },
+    {
+     "id": 51135704,
+     "title": "美国联邦国债总额正式突破 40.86 万亿美元大关",
+     "title_en": "US National Debt Reaches $40.86T",
+     "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+     "hn": "https://news.ycombinator.com/item?id=51135704",
+     "points": 61,
+     "comments": 88
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 2245,
+    "comments": 1514,
+    "top_points": {
+     "id": 51130327,
+     "title": "《泰晤士报》暗访：斯里兰卡网红开班收费 17 英镑，教数百人用 AI 仇恨视频收割英国 Facebook 流量",
+     "value": 489,
+     "comments": 504
+    },
+    "top_comments": {
+     "id": 51130327,
+     "title": "《泰晤士报》暗访：斯里兰卡网红开班收费 17 英镑，教数百人用 AI 仇恨视频收割英国 Facebook 流量",
+     "value": 504
+    },
+    "top_brief": {
+     "id": 51131263,
+     "title": "以毒攻毒：网友自述从 lemmy.1095.me 垃圾机器人手里反薅走 960 美元",
+     "value": 209,
+     "comments": 31
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "aizk",
+  "id": 51134038,
+  "hn": "https://news.ycombinator.com/item?id=51134038",
+  "story_id": 51133672,
+  "story": "逆向实测：关闭训练与分析开关后，ChatGPT Desktop 仍将本地代码明文上传 OpenAI",
+  "zh": "几年前我们都以为 AI 会因为到处写满 Bug 的糟糕代码而引发灾难。如今越来越多的问题，却是代码写得完全没毛病，只是在伦理上坏透了。",
+  "en": "A couple years ago we all thought that AI would lead to disasters due to faulty code everywhere filled with bugs. Now increasingly, the issue is perfectly fine code that is ethically faulty."
+ },
+ "stats": {
+  "snapshot": "2027-01-01T08:14:14+08:00",
+  "front_page_count": 90,
+  "with_numbers": 90,
+  "flagged_or_dupe": 0,
+  "top_points": {
+   "id": 51130170,
+   "title": "Claude Sift 信标缓存证据原帖（获 1337 点赞登顶点赞榜，评论已并入讨论帖）",
+   "value": 1337,
+   "comments": 2
+  },
+  "top_comments": {
+   "id": 51131916,
+   "title": "4chan 全站封禁真人色情内容：评论数登顶当日全榜，引爆网络自由与立法争议",
+   "value": 688
+  },
+  "second_comments": {
+   "id": 51134890,
+   "title": "Claude Desktop 本地缓存实锤：伪装域名的 Sift 信标向第三方发送明文私聊标题",
+   "value": 529
+  },
+  "over_500": 6,
+  "over_300": 16,
+  "over_100": 47,
+  "show_hn": 5,
+  "total_points": 16441,
+  "total_comments": 7736,
+  "hottest_ratio": {
+   "id": 51131916,
+   "title": "4chan 全站封禁真人色情内容：评论数登顶当日全榜，引爆网络自由与立法争议",
+   "value": 1.56,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
