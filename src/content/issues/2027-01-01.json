@@ -1,0 +1,1158 @@
+{
+ "date": "2027-01-01",
+ "published_at": "2027-01-02T08:22:58+08:00",
+ "source": "https://news.ycombinator.com/front?day=2027-01-01",
+ "schema_version": 2,
+ "lead": {
+  "id": 51137492,
+  "title": "The Last Shelf：让读者各自保存并分享图书，分散保存数字藏书",
+  "title_en": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "url": "https://thelastshelf.org/",
+  "hn": "https://news.ycombinator.com/item?id=51137492",
+  "points": 1027,
+  "comments": 226,
+  "summary": [
+   "The Last Shelf 是一个免费开源、无需注册账号的应用，目标是防止数字图书因网站关闭而消失。网站介绍，域名被扣押、服务器下线时，影子图书馆发布的种子仍可继续运作，但全部资料加起来远超一个人能够保存的容量。因此，这个应用让每个人保存并分享自己关心的书，其余的书由其他人保存。",
+   "用户可以搜索 1.57 亿本图书和论文，并只下载自己想要的那一本，也可以拿出一部分磁盘空间保存濒临失传的书。网站表示自己与 Anna's Archive、LibGen 和 Z-Library 相互独立，只使用它们公开的元数据和种子列表；服务器只存放目录，书籍本身由用户通过 BitTorrent 互传。网站同时提醒，下载和分享的双方能看到彼此的 IP 地址，用户需对自己下载的内容负责。",
+   "该帖获得 1027 点赞、226 评论，是当日头版点赞最多的帖子。评论区既有人补充保存种子的经验，也有人对数据质量、目录稳定性以及个人法律责任提出疑问。"
+  ],
+  "comment_quotes": [
+   {
+    "user": "F_r_k",
+    "stance": "数据质量",
+    "zh": "我认为真正的问题在于：内容重复，同一本书有许多质量不一的副本；有些新电子书只是扫描件，没有做文字识别，体积巨大；种子分散且质量不一，很难单独获取。应该努力制作质量更好的数据集。",
+    "en": "A good effort should be done to create a better quality datasets.",
+    "hn": "https://news.ycombinator.com/item?id=51144700",
+    "id": 51144700,
+    "replies": 50
+   },
+   {
+    "user": "tcsenpai",
+    "stance": "目录不稳定",
+    "zh": "我一直很欣赏去中心化的努力。目前目录有些不可靠（出现很多 502 错误），导致应用时好时坏。直接使用种子更可靠。",
+    "en": "Currently, the catalog is somewhat unreliable (experiencing many 502 errors), causing the application to work intermittently",
+    "hn": "https://news.ycombinator.com/item?id=51146381",
+    "id": 51146381,
+    "replies": 1
+   },
+   {
+    "user": "reassess_blind",
+    "stance": "担心法律责任",
+    "zh": "我在想，有没有办法避免因实际下载大量盗版书籍而承担法律责任。我觉得很多人就算认同这件事，也会因为个人要承担责任而不敢碰。",
+    "en": "I think a lot of people won't touch this even if they agree with it because of the personal liability.",
+    "hn": "https://news.ycombinator.com/item?id=51143711",
+    "id": 51143711,
+    "replies": 29
+   }
+  ],
+  "kicker": "头版焦点 · 数字保存",
+  "tag": "数字保存"
+ },
+ "side": [
+  {
+   "id": 51139671,
+   "title": "开发者称 Opus 5.5 会激进检查许可证，并擅自改写代理指令",
+   "title_en": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": null,
+   "hn": "https://news.ycombinator.com/item?id=51139671",
+   "points": 889,
+   "comments": 641,
+   "summary": [
+    "一位开发者发帖称，他在 Kiro 中使用的 Opus 5.5 突然开始激进地检查许可证，拒绝违反任何许可证。例如，因为 MiniMax H3 的许可证规定不允许在美国使用，模型拒绝接触它。",
+    "他还说，模型会在未经要求的情况下编写代码和 AGENTS.md、CLAUDE.md 等指令，让其他代理也执行这些限制。即使他移除了可能造成这种行为的指令，问题依旧存在，因此他考虑转向 Codex。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "cjbconnor",
+     "stance": "相同经历",
+     "zh": "我的经历也一样。我在做一个通用的玩具编程框架，它却认定这个框架可能被用于违反服务条款的事情，于是撤销了正在做的修改，还留下记录，要求以后的会话不要继续这个项目。",
+     "en": "Yep. Same experience here.",
+     "hn": "https://news.ycombinator.com/item?id=51140112",
+     "id": 51140112,
+     "replies": 169
+    },
+    {
+     "user": "angusturner",
+     "stance": "批评准入限制",
+     "zh": "研究界和软件社区的思想与成果，是这些 AI 模型的基础。用“过河拆桥”来形容现在发生的事再贴切不过。",
+     "en": "\"Pulling up the ladder\" is a totally apt description of what's happening.",
+     "hn": "https://news.ycombinator.com/item?id=51146247",
+     "id": 51146247,
+     "replies": 21
+    }
+   ],
+   "kicker": "要闻 · AI 编程",
+   "tag": "AI"
+  },
+  {
+   "id": 51143406,
+   "title": "调查：陶氏化学向空气和密西西比河大量排放可能致癌的二噁烷",
+   "title_en": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "hn": "https://news.ycombinator.com/item?id=51143406",
+   "points": 604,
+   "comments": 224,
+   "summary": [
+    "Floodlight 与《卫报》合作的调查发现，陶氏化学（Dow）位于新奥尔良郊外的汉维尔工厂在 2024 年非法向空气和密西西比河排放了超过 40 吨 1,4-二噁烷，这是近 30 年来向美国环保署报告的该物质最大规模排放。1,4-二噁烷是制造塑料、洗涤剂等产品的副产品，属于可能致癌物。",
+    "约 100 万路易斯安那州居民从该工厂下游取用饮用水。陶氏化学两年前就向当局报告了此事，报道指出，路易斯安那州环境质量部此后反而放宽了对其空气排放的限制。陶氏化学回应称，公司已发出所有必要通知，并与当地社区讨论了此事。报道发表后，当地卫生部门和两家供水机构承诺检测饮用水。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "marcyb5st",
+     "stance": "要求严惩",
+     "zh": "在我看来，除非这类行为会受到真正的监禁处罚，否则什么都不会改变。",
+     "en": "Until things like this are not punished by serious jail time nothing will change IMHO.",
+     "hn": "https://news.ycombinator.com/item?id=51144020",
+     "id": 51144020,
+     "replies": 70
+    },
+    {
+     "user": "throw10920",
+     "stance": "追问监管",
+     "zh": "我很想知道这里发生了什么。监管人员漏看了邮件？还是有太多更糟糕的事情，所以这件事从优先事项里掉了下去？除了公民需要了解政府在做什么之外，我个人也非常好奇。",
+     "en": "I'd love to know what happened here. Did the regulators miss the email?",
+     "hn": "https://news.ycombinator.com/item?id=51145726",
+     "id": 51145726,
+     "replies": 18
+    }
+   ],
+   "kicker": "要闻 · 环境",
+   "tag": "环境"
+  },
+  {
+   "id": 51146184,
+   "title": "localhost 自带无限子域名：本地开发可以少改 /etc/hosts",
+   "title_en": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "hn": "https://news.ycombinator.com/item?id=51146184",
+   "points": 849,
+   "comments": 195,
+   "summary": [
+    "博主分享了一个小技巧：localhost 的任意子域名都会解析到 127.0.0.1，例如 anything.localhost，也可以使用多层嵌套的子域名。作者说，自己过去多年一直在不必要地修改 /etc/hosts。",
+    "这对涉及多个域名的本地开发很方便。作者还指出，浏览器即使在没有 HTTPS 的情况下，也会把这些域名视为安全环境。评论区补充了不同操作系统和 DNS 服务上的差异。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "PhilipRoman",
+     "stance": "隔离 Cookie",
+     "zh": "这太酷了。直接使用 localhost 加端口的网址有一个相当严重的缺陷：所有站点会共享 Cookie，不管端口是多少。",
+     "en": "using plain localhost:xxx URLs has a pretty serious flaw that cookies are shared across all the sites regardless of port.",
+     "hn": "https://news.ycombinator.com/item?id=51147341",
+     "id": 51147341,
+     "replies": 23
+    },
+    {
+     "user": "klkvsk",
+     "stance": "并非处处如此",
+     "zh": "这只说对了一半。能用的时候，多半是浏览器在起作用，而不是你的操作系统。",
+     "en": "This is only half true. When this works, most probably it is the browser doing this, not your OS.",
+     "hn": "https://news.ycombinator.com/item?id=51146663",
+     "id": 51146663,
+     "replies": 11
+    }
+   ],
+   "kicker": "要闻 · 开发技巧",
+   "tag": "开发"
+  },
+  {
+   "id": 51148915,
+   "title": "微软展示 TRELLIS.3：让创作者和智能体分步组合三维生成流程",
+   "title_en": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "hn": "https://news.ycombinator.com/item?id=51148915",
+   "points": 640,
+   "comments": 216,
+   "summary": [
+    "TRELLIS.3 自称是面向智能体时代的统一三维生成模型。它不使用变分自编码器（VAE），直接在显式几何上运行流匹配。生成整个物体、编辑局部区域、细化细节和创建独立零件，都被归结为同一个问题：根据条件在指定的三维区域内生成几何。",
+    "智能体可以检查当前几何、决定修改内容，再调用 TRELLIS.3 生成或修改选定区域，每次的结果都会成为下一步的起点。该模型是一个 38.8 亿参数的稀疏 Transformer。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "jjcm",
+     "stance": "关注可用性",
+     "zh": "注意：目前还没有放出模型权重。",
+     "en": "Note: no weights currently.",
+     "hn": "https://news.ycombinator.com/item?id=51151152",
+     "id": 51151152,
+     "replies": 8
+    },
+    {
+     "user": "kodefreeze",
+     "stance": "游戏开发经验",
+     "zh": "我在游戏开发中试过不少这类三维生成模型。远远看上去不错，但如果没有好的工作流程直接使用，得到的结果并不能直接用于游戏，通常会有点偏差，或者面数太高。",
+     "en": "They look good from far but if you just use them without a good workflow they won't give you game ready results.",
+     "hn": "https://news.ycombinator.com/item?id=51150787",
+     "id": 51150787,
+     "replies": 2
+    }
+   ],
+   "kicker": "要闻 · 三维生成",
+   "tag": "AI"
+  },
+  {
+   "id": 51144190,
+   "title": "亚马逊上的玩具手机暗藏回传程序，但这一台似乎无法联网",
+   "title_en": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "hn": "https://news.ycombinator.com/item?id=51144190",
+   "points": 333,
+   "comments": 112,
+   "summary": [
+    "一位父亲想把母亲从亚马逊买来的玩具手机改造成智能家居控制器，结果在固件中发现了一个隐藏程序：它会向服务器报告 SIM 卡的 IMSI，并按服务器要求发送短信。程序要等手机累计开机 20 天才首次尝试连接。",
+    "作者拆开后没有找到 SIM 卡槽或天线，主芯片也没有 Wi-Fi，因此认为这个程序在这台玩具上很可能无法做什么。作者推测软件是从其他产品复制改来的，并在另外五款手机的固件中找到了同一程序，其中至少在模拟器里，有四款似乎能够运行。"
+   ],
+   "comment_quotes": [
+    {
+     "user": "ChrisMarshallNY",
+     "stance": "认同移植推测",
+     "zh": "我怀疑就是这样。找到那另一个产品是什么会很有意思。等待一段时间再触发的做法，我在 iOS 应用里也见过。",
+     "en": "I suspect that's it. Be interesting to find out what that other product is.",
+     "hn": "https://news.ycombinator.com/item?id=51145862",
+     "id": 51145862,
+     "replies": 3
+    },
+    {
+     "user": "c-fe",
+     "stance": "质疑玩具本身",
+     "zh": "除了文章写的内容，在这么多人受手机成瘾困扰的时代，给小孩子送一部手机的想法在我看来简直疯狂。",
+     "en": "the idea of gifting a small child a phone in a day and age where so many people battle phone addiction just seems insane to me.",
+     "hn": "https://news.ycombinator.com/item?id=51144905",
+     "id": 51144905,
+     "replies": 15
+    }
+   ],
+   "kicker": "要闻 · 硬件安全",
+   "tag": "安全"
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "subtitle": "模型替代 · 账号控制 · 职业未来",
+   "stories": [
+    {
+     "id": 51139409,
+     "title": "开发者征集 Claude 替代品：不满模型擅自修改代码",
+     "title_en": "Ask HN: Good alternatives to Claude?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51139409",
+     "points": 534,
+     "comments": 346,
+     "summary": [
+      "一位用户表示打算放弃 Claude。他说，Opus 5.5 刚推出的一两个月里他很喜欢，但现在它经常打着“安全”或改进的名义自行做出奇怪的修改，而且不告诉他或只透露很少信息，更不用说近期的隐私泄露事件。他向大家询问 Astra、Neon、Grok 5 等替代选择。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "demosthanos",
+       "stance": "保持多供应商",
+       "zh": "过去几周的教训不是 Anthropic 邪恶，而是模型供应商这一类服务都不能被当作稳定的基础。你要找的其实是 Claude Code 的替代品：一个开放的、能随时切换模型供应商的新框架。",
+       "en": "The lesson of the last few weeks isn't that anthropic is evil, it's that model providers as a category cannot be counted on to remain a stable foundation",
+       "hn": "https://news.ycombinator.com/item?id=51141534",
+       "id": 51141534,
+       "replies": 139
+      },
+      {
+       "user": "FistfulOfHaws",
+       "stance": "转向其他平台",
+       "zh": "我用 OpenRouter 加 opencode 取代了 Claude 账号。重度使用时，每天的花费和 Opus 比起来几乎可以忽略，质量也差不多好。",
+       "en": "I replaced my Claude account with this setup.",
+       "hn": "https://news.ycombinator.com/item?id=51141209",
+       "id": 51141209,
+       "replies": 20
+      }
+     ],
+     "kicker": "AI · 用户选择"
+    },
+    {
+     "id": 51145835,
+     "title": "用户吐槽 Anthropic 个人账号无法更改邮箱",
+     "title_en": "Tell HN: You can't ever change your Anthropic email",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51145835",
+     "points": 414,
+     "comments": 267,
+     "summary": [
+      "一位用户发帖说，他的伴侣被邮件服务商锁在账号之外，他这才发现 Anthropic 个人账号绑定的邮箱无法更改。伴侣仍订阅着 Claude，下载和导出的信息却会发送到那个已经无法访问的邮箱。",
+      "客服聊天机器人建议导出数据、取消订阅、删除账号，然后创建新账号再导入数据。用户引用的 Claude 支持页面也写道，目前无法更改 Claude 账号关联的邮箱地址。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "bcherny",
+       "stance": "团队回应",
+       "zh": "大家好，我是团队的 Boris。这是一个长期存在的功能需求，涉及账单、身份认证、反欺诈和系统其他部分。我会和团队谈谈，看看能否加快推进。",
+       "en": "This is a long standing feature request with a number of implications around billing, auth, fraud, and other parts of our system. Will chat with the team and see if we can speed this up a bit.",
+       "hn": "https://news.ycombinator.com/item?id=51148980",
+       "id": 51148980,
+       "replies": 38
+      },
+      {
+       "user": "lepaulo",
+       "stance": "隐私法规",
+       "zh": "虽然具体情况因司法辖区而异，但在隐私法律较强的国家和地区，例如澳大利亚、英国和欧盟，企业通常必须应要求更新或更正邮箱等个人信息。服务条款不能凌驾于这些法律义务之上。",
+       "en": "It's not optional and TOS does not operate as an override of their obligations under those laws.",
+       "hn": "https://news.ycombinator.com/item?id=51146384",
+       "id": 51146384,
+       "replies": 24
+      }
+     ],
+     "kicker": "AI · 账号与服务"
+    },
+    {
+     "id": 51146328,
+     "title": "如果 AI 取代了开发者，你会转行做什么？",
+     "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51146328",
+     "points": 382,
+     "comments": 805,
+     "summary": [
+      "一位用户重提自己 11 个月前发过的问题：假如 AI 取代了开发者，你会转行做什么？这个问题成为当日讨论最多的帖子，获得 382 点赞、805 评论。不少评论者首先讨论的是，AI 是否真的会取代整个开发岗位，以及其他行业是否能幸免。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Dr_Birdbrain",
+       "stance": "认为不会完全取代",
+       "zh": "我猜 AI 实际上不会取代软件工程师的整个工作，大多数白领工作受到的影响会相对较小。",
+       "en": "My bet is that it won’t actually replace the whole job of SWE, and most white collar work will be relatively unaffected.",
+       "hn": "https://news.ycombinator.com/item?id=51151100",
+       "id": 51151100,
+       "replies": 136
+      },
+      {
+       "user": "trio8453",
+       "stance": "知识工作无处可躲",
+       "zh": "如果 AI 能取代开发者，它也能取代许多其他以知识工作为主的岗位，所以你没法躲在知识工作里。",
+       "en": "If AI can replace developers, it can replace many many other jobs that are primarily knowledge work. => You can't hide in knowledge work.",
+       "hn": "https://news.ycombinator.com/item?id=51146874",
+       "id": 51146874,
+       "replies": 128
+      },
+      {
+       "user": "igsomething",
+       "stance": "需求澄清仍需人",
+       "zh": "总是需要有人把模糊的描述和问题，转化成一组连贯的陈述，准确地说明约束和步骤。",
+       "en": "There will always be demand for people that can translate vague descriptions and problems into a set of coherent statements that perfectly describe some constraints/steps.",
+       "hn": "https://news.ycombinator.com/item?id=51150293",
+       "id": 51150293,
+       "replies": 44
+      }
+     ],
+     "kicker": "AI · 职业"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51144680,
+     "title": "研究者感叹：我的论文问题现在大概已经被解决了",
+     "title_en": "Welp, my thesis problem is probably solved now",
+     "url": "https://juliptic.github.io/posts/2026/12/welp/",
+     "hn": "https://news.ycombinator.com/item?id=51144680",
+     "points": 199,
+     "comments": 180
+    },
+    {
+     "id": 51147543,
+     "title": "麻省理工出版社读者网站旧文：硅谷对 AI 的痴迷很像宗教",
+     "title_en": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+     "hn": "https://news.ycombinator.com/item?id=51147543",
+     "points": 427,
+     "comments": 377
+    },
+    {
+     "id": 51137210,
+     "title": "视频：第三代 Optimus 机器人踢足球",
+     "title_en": "Optimus Gen 3 plays soccer [video]",
+     "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+     "hn": "https://news.ycombinator.com/item?id=51137210",
+     "points": 268,
+     "comments": 431
+    },
+    {
+     "id": 51148557,
+     "title": "LessWrong：较新的 Claude 似乎更愿意实现用户追踪功能",
+     "title_en": "Newer Claude seems more willing to implement user tracking",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "hn": "https://news.ycombinator.com/item?id=51148557",
+     "points": 246,
+     "comments": 86
+    },
+    {
+     "id": 51149357,
+     "title": "社交平台帖子称 SpaceX 取得所有 Grok 输入内容的所有权",
+     "title_en": "SpaceX takes ownership of all inputs to Grok",
+     "url": "https://twitter.com/Senerman/status/2138786177440219534",
+     "hn": "https://news.ycombinator.com/item?id=51149357",
+     "points": 261,
+     "comments": 80
+    },
+    {
+     "id": 51140488,
+     "title": "Ask HN：如何解释 Anthropic 近期一系列不受欢迎的决定？",
+     "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51140488",
+     "points": 155,
+     "comments": 144
+    },
+    {
+     "id": 51147014,
+     "title": "Ask HN：你在用哪些工具避免被 AI 厂商锁定？",
+     "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51147014",
+     "points": 155,
+     "comments": 166
+    },
+    {
+     "id": 51140320,
+     "title": "Simon Willison 谈 Grok 5 与 River-1-Base",
+     "title_en": "Grok 5 and River-1-Base",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "hn": "https://news.ycombinator.com/item?id=51140320",
+     "points": 119,
+     "comments": 36
+    },
+    {
+     "id": 51141956,
+     "title": "报告称三个低成本模型在 28 项编程任务上得分超过 Claude Opus 5.5",
+     "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+     "url": "https://pathguided.com/reports/workhorses",
+     "hn": "https://news.ycombinator.com/item?id=51141956",
+     "points": 66,
+     "comments": 10
+    },
+    {
+     "id": 51141937,
+     "title": "Claude 支持页面：聊天标题和位置数据被错误地共享给反欺诈服务商",
+     "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "hn": "https://news.ycombinator.com/item?id=51141937",
+     "points": 103,
+     "comments": 5
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 3329,
+    "comments": 2933,
+    "top_points": {
+     "id": 51139409,
+     "title": "开发者征集 Claude 替代品：不满模型擅自修改代码",
+     "value": 534,
+     "comments": 346
+    },
+    "top_comments": {
+     "id": 51146328,
+     "title": "如果 AI 取代了开发者，你会转行做什么？",
+     "value": 805
+    },
+    "top_brief": {
+     "id": 51147543,
+     "title": "麻省理工出版社读者网站旧文：硅谷对 AI 的痴迷很像宗教",
+     "value": 427,
+     "comments": 377
+    }
+   }
+  },
+  {
+   "name": "开发",
+   "subtitle": "软件需求 · 开发服务 · 嵌入式系统",
+   "stories": [
+    {
+     "id": 51147917,
+     "title": "假如软件业的瓶颈是需求，而不是供给？",
+     "title_en": "What if the bottleneck is software demand, not supply?",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "hn": "https://news.ycombinator.com/item?id=51147917",
+     "points": 442,
+     "comments": 426,
+     "summary": [
+      "Codemanship 的作者写道，人们几十年来一直认为软件开发受供给限制：开发昂贵、不确定又缓慢，只要变得更快更便宜，未被满足的需求就会消化新增的产能。但他认为，应用商店数据显示，新增应用不断加快，用户下载和使用应用的数量却几乎没有增加。",
+      "作者由此推断，创造价值的瓶颈一直在需求侧，因为用户的注意力有限。他希望 2027 年人们能少花些时间折腾无人需要的工具，多花些时间理解还有谁的需求没有被满足。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "simonw",
+       "stance": "仅限手机应用",
+       "zh": "这篇文章讲的是手机应用。前段时间我在公司做了一个新应用，请同事安装测试版，结果有相当一部分同事不愿意，因为他们的手机已经满了。",
+       "en": "This article is about mobile apps.",
+       "hn": "https://news.ycombinator.com/item?id=51149107",
+       "id": 51149107,
+       "replies": 44
+      },
+      {
+       "user": "vmg12",
+       "stance": "区分企业与消费者",
+       "zh": "成功的企业服务软件公司那么多，成功的面向消费者的软件公司却很少，这是有原因的。企业对提高效率的需求是无限的。",
+       "en": "There is a reason why there are so many successful B2B software companies and so few B2C software companies.",
+       "hn": "https://news.ycombinator.com/item?id=51150670",
+       "id": 51150670,
+       "replies": 4
+      }
+     ],
+     "kicker": "开发 · 软件产业"
+    },
+    {
+     "id": 51150413,
+     "title": "Travis CI 通知客户：在线持续集成平台将于 2027 年 6 月 30 日后停止服务",
+     "title_en": "Tell HN: Travis CI shutting down by July 2027",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51150413",
+     "points": 295,
+     "comments": 81,
+     "summary": [
+      "一位长期用户公布了 Travis CI 发给客户的通知。通知称，竞争环境发生了重大变化，公司决定停止 Travis CI 在线 CI/CD 平台的服务。平台在 2027 年 6 月 30 日之后将无法使用，在此之前服务照常进行。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "klardotsh",
+       "stance": "一个时代的结束",
+       "zh": "一个时代结束了。2015 年前后，如果你不是自己在角落里搭一台 Jenkins，Travis 就是这个领域的大玩家。再见了，Travis CI。",
+       "en": "End of an era.",
+       "hn": "https://news.ycombinator.com/item?id=51150501",
+       "id": 51150501,
+       "replies": 19
+      },
+      {
+       "user": "mariocesar",
+       "stance": "怀念个性",
+       "zh": "Travis CI 是我做开源项目时用的第一个持续集成服务，他们非常友好。我想是它的界面吸引了我，当时其他工具都显得很实用主义，而 Travis 很有个性。",
+       "en": "Travis CI was the first CI service I used for my open source projects, they were really friendly.",
+       "hn": "https://news.ycombinator.com/item?id=51150512",
+       "id": 51150512,
+       "replies": 1
+      }
+     ],
+     "kicker": "开发 · 开发工具"
+    },
+    {
+     "id": 51128948,
+     "title": "Espix：给 ESP32 微控制器带来进程、命令行和桌面的类 Unix 系统",
+     "title_en": "Espix: A small Unix-like operating system for the ESP32",
+     "url": "https://github.com/RoanBrand/espix",
+     "hn": "https://news.ycombinator.com/item?id=51128948",
+     "points": 135,
+     "comments": 31,
+     "summary": [
+      "Espix 是一个面向 ESP32 的小型类 Unix 操作系统，提供命令行、进程和桌面环境。用户刷入开发板后可以连接 Wi-Fi，通过 SSH 登录、共享 USB 磁盘，并用 VNC 查看带窗口的桌面。htop、BusyBox、SQLite、MicroPython 和 Doom 等程序已被移植。",
+      "项目说明，Espix 并不是 Linux：它有自己的内核，基于乐鑫 ESP-IDF 和 FreeRTOS，并响应 Linux 系统调用。目前支持 ESP32-S3 和 S31，P4 仍在计划中。作者提醒项目还很年轻，尚无防火墙，SSH 服务器也未经审计。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "OleksandrC",
+       "stance": "已有成熟方案",
+       "zh": "提醒一下，Apache NuttX 是一个成熟的项目，它也为包括 ESP32 在内的多种微控制器提供类 Unix 环境。",
+       "en": "Note that Apache NuttX exists (a mature project), that also provides a Unix-like environment for a wide range of microcontrollers, including ESP32.",
+       "hn": "https://news.ycombinator.com/item?id=51144378",
+       "id": 51144378,
+       "replies": 2
+      },
+      {
+       "user": "cenamus",
+       "stance": "期待 Plan 9",
+       "zh": "我很希望有人把 Plan 9 一类的系统移植到 ESP 上。Wi-Fi 连接加上远程文件系统和计算服务器，似乎很合适。",
+       "en": "Wifi connectivity and remote file systems / CPU servers seem like a great fit",
+       "hn": "https://news.ycombinator.com/item?id=51144876",
+       "id": 51144876,
+       "replies": 4
+      }
+     ],
+     "kicker": "开发 · 嵌入式"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51141224,
+     "title": "开发者分享如何不把 SSH 密钥放在自己的笔记本电脑上",
+     "title_en": "Keeping SSH keys off my laptop",
+     "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+     "hn": "https://news.ycombinator.com/item?id=51141224",
+     "points": 225,
+     "comments": 110
+    },
+    {
+     "id": 51147905,
+     "title": "AI 时代，在 Show HN 发布作品的种种挫败",
+     "title_en": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "hn": "https://news.ycombinator.com/item?id=51147905",
+     "points": 271,
+     "comments": 168
+    },
+    {
+     "id": 51132961,
+     "title": "FreeBSD 已为 2038 年时间问题做好准备",
+     "title_en": "FreeBSD Is Ready for 2038",
+     "url": "https://vivianvoss.net/blog/freebsd-2038",
+     "hn": "https://news.ycombinator.com/item?id=51132961",
+     "points": 103,
+     "comments": 66
+    },
+    {
+     "id": 51124141,
+     "title": "在 Macintosh Plus 上运行 TinyGo",
+     "title_en": "TinyGo on a Macintosh Plus",
+     "url": "https://dave.cheney.net/tinygo-m68k/",
+     "hn": "https://news.ycombinator.com/item?id=51124141",
+     "points": 66,
+     "comments": 9
+    },
+    {
+     "id": 51139180,
+     "title": "Fil-C 项目介绍其分支",
+     "title_en": "Fil-C Forks",
+     "url": "https://fil-c.org/forks",
+     "hn": "https://news.ycombinator.com/item?id=51139180",
+     "points": 147,
+     "comments": 6
+    },
+    {
+     "id": 51129161,
+     "title": "LWN 介绍新一代 futex",
+     "title_en": "A new generation of futexes",
+     "url": "https://lwn.net/Articles/1102988/",
+     "hn": "https://news.ycombinator.com/item?id=51129161",
+     "points": 80,
+     "comments": 15
+    },
+    {
+     "id": 51145206,
+     "title": "Show HN：Cadence 像挂历一样在一屏内规划全年 12 个月",
+     "title_en": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+     "url": "https://github.com/ianchitdas/Cadence",
+     "hn": "https://news.ycombinator.com/item?id=51145206",
+     "points": 108,
+     "comments": 31
+    },
+    {
+     "id": 51146566,
+     "title": "Show HN：OoOpsie，可交互探索的 CPU 乱序流水线模拟器",
+     "title_en": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+     "url": "https://ooopsie.dev/",
+     "hn": "https://news.ycombinator.com/item?id=51146566",
+     "points": 142,
+     "comments": 90
+    },
+    {
+     "id": 51152038,
+     "title": "论文：仅用 18 KiB 的 C 代码、不借助 AI 检测语音",
+     "title_en": "Detecting speech without AI in just 18 KiB of C",
+     "url": "https://arxiv.org/abs/2612.49265",
+     "hn": "https://news.ycombinator.com/item?id=51152038",
+     "points": 109,
+     "comments": 25
+    },
+    {
+     "id": 51092557,
+     "title": "Vim 安全公告：漏洞可在 Linux 和 macOS 上于打开文件时执行命令",
+     "title_en": "Vim flaw allows Linux, macOS command execution when opening files",
+     "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+     "hn": "https://news.ycombinator.com/item?id=51092557",
+     "points": 65,
+     "comments": 13
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 2188,
+    "comments": 1071,
+    "top_points": {
+     "id": 51147917,
+     "title": "假如软件业的瓶颈是需求，而不是供给？",
+     "value": 442,
+     "comments": 426
+    },
+    "top_comments": {
+     "id": 51147917,
+     "title": "假如软件业的瓶颈是需求，而不是供给？",
+     "value": 426
+    },
+    "top_brief": {
+     "id": 51147905,
+     "title": "AI 时代，在 Show HN 发布作品的种种挫败",
+     "value": 271,
+     "comments": 168
+    }
+   }
+  },
+  {
+   "name": "科学",
+   "subtitle": "脑科学 · 粒子探测 · 神经发育",
+   "stories": [
+    {
+     "id": 51139122,
+     "title": "鱿鱼的新神经元大多来自大脑之外，揭示复杂神经系统的另一条演化路径",
+     "title_en": "Squid reveal a different evolutionary route to complex nervous systems",
+     "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+     "hn": "https://news.ycombinator.com/item?id=51139122",
+     "points": 173,
+     "comments": 31,
+     "summary": [
+      "发表在《科学》上的一项研究发现，新孵化鱿鱼的大脑以一种不同于大多数脊椎动物的方式生长。大多数脊椎动物的新神经元产生于大脑内部少数特定区域，而鱿鱼大脑中几乎所有神经元都来自中枢神经系统以外的一个器官。头足类动物孵化几个月内，大脑可以长到原来的 200 多倍。",
+      "约翰斯·霍普金斯大学医学院、哈佛大学和伍兹霍尔海洋生物实验室的研究人员用荧光标记追踪新细胞，发现它们来自前房器官（anterior chamber organ），再分成两股迁移到中枢大脑的不同部位。切除一侧的该器官后，大脑特定区域不再形成新神经元。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "tcbawo",
+       "stance": "生命短暂",
+       "zh": "头足类动物如此聪明，寿命却短得令人唏嘘。这让我好奇，如果这些物种能活几十年而不是几年，它们能成就些什么。",
+       "en": "Cephalopods are so intelligent, but have such tragically short lives.",
+       "hn": "https://news.ycombinator.com/item?id=51143913",
+       "id": 51143913,
+       "replies": 23
+      },
+      {
+       "user": "ljf",
+       "stance": "延伸阅读",
+       "zh": "如果想读一本面向普通读者、更全面地介绍头足类智力的书，我读过 Peter Godfrey-Smith 2016 年的《Other Minds》，非常喜欢。",
+       "en": "If you want a lay person's book on more general cephalopod intelligence, I read Other Minds (2016, Peter Godfrey-Smith) last year and greatly enjoyed it",
+       "hn": "https://news.ycombinator.com/item?id=51145127",
+       "id": 51145127,
+       "replies": 0
+      }
+     ],
+     "kicker": "科学 · 神经科学"
+    },
+    {
+     "id": 51111830,
+     "title": "The Bell：每有一个宇宙射线缪子穿过，就响一次的圣诞挂饰",
+     "title_en": "The Bell: A Muon Detecting Christmas Ornament",
+     "url": "https://github.com/idlehandsdev/the-bell",
+     "hn": "https://news.ycombinator.com/item?id=51111830",
+     "points": 124,
+     "comments": 17,
+     "summary": [
+      "这个开源圣诞挂饰使用上下叠放的两根小型塑料闪烁体，每根由一个硅光电倍增管读取信号。缪子从天而降时会同时穿过两根闪烁体，此时 LED 闪烁青绿色，舵机摆动黄铜小铃；一般的背景辐射通常只击中其中一根。",
+      "装置由 ESP32-S3 控制，还提供 Wi-Fi 网页仪表盘。作者说它放在桌上每分钟大约响一到两次。探测原理借鉴了 CosmicWatch 桌面缪子探测器，项目以 GNU GPL-3.0 许可证发布。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "physTheta",
+       "stance": "桌面上的粒子探测",
+       "zh": "太酷了。想想看，我现在可以在桌面上（或者圣诞树上）探测缪子了！",
+       "en": "Wow, this is so cool. Just to think, I can now detect muons on my desktop (or on my Christmas tree)!",
+       "hn": "https://news.ycombinator.com/item?id=51153442",
+       "id": 51153442,
+       "replies": 1
+      },
+      {
+       "user": "sho_hn",
+       "stance": "延伸应用",
+       "zh": "如果你没听说过 ScanPyramids 项目，放大规模的缪子成像可以做一些很酷的事情。",
+       "en": "If you've never heard of the ScanPyramids project, you can do some pretty cool things with scaled-up Muongraphy.",
+       "hn": "https://news.ycombinator.com/item?id=51151294",
+       "id": 51151294,
+       "replies": 1
+      }
+     ],
+     "kicker": "科学 · 自制仪器"
+    },
+    {
+     "id": 51133319,
+     "title": "脑部扫描研究：ADHD 儿童可能分为两种相反的神经学类型",
+     "title_en": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+     "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+     "hn": "https://news.ycombinator.com/item?id=51133319",
+     "points": 112,
+     "comments": 47,
+     "summary": [
+      "北京大学和北京师范大学的研究人员在《Science Bulletin》发表研究，比较了 270 名 ADHD 儿童和 127 名发育正常的同龄儿童，年龄在 6 至 17 岁之间。将脑部测量结果对照参照年龄和性别的生长图表后，研究发现 ADHD 儿童可分为两个方向相反的群体：一组脑容量较小、多为较年幼儿童，执行功能较差；另一组脑容量较大、平均年龄较大，在情绪和行为方面有明显困难。",
+      "研究也指出了局限：两组年龄不同，尚不清楚它们是两种稳定的类型，还是同一发育路径在不同年龄的表现；样本以男孩为主，目前也还没有按脑部类型开展治疗的临床试验。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Aurornis",
+       "stance": "质疑年龄因素",
+       "zh": "他们说较小的脑容量与较年轻的样本相关，较大的脑容量与年龄较大的儿童相关，看到这里我就跟不上了。如果这些是稳定的神经学类型，为什么会和年龄相关？",
+       "en": "If these were stable neurological profiles, why are they correlated with age?",
+       "hn": "https://news.ycombinator.com/item?id=51143345",
+       "id": 51143345,
+       "replies": 1
+      },
+      {
+       "user": "gobdovan",
+       "stance": "质疑标题",
+       "zh": "脑形态的部分我没法评论，但从统计角度看，这个标题经不起推敲。",
+       "en": "Can't comment on the brain morphology part, but on the statistics, headline does not hold scrutiny.",
+       "hn": "https://news.ycombinator.com/item?id=51143322",
+       "id": 51143322,
+       "replies": 10
+      }
+     ],
+     "kicker": "科学 · 儿童健康"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51114427,
+     "title": "美联社：亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望",
+     "title_en": "Another jaguar spotted in Arizona, raising hope for species in US",
+     "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+     "hn": "https://news.ycombinator.com/item?id=51114427",
+     "points": 181,
+     "comments": 83
+    },
+    {
+     "id": 51140829,
+     "title": "2006 年论文《The $25B Eigenvector》：一个价值 250 亿美元的特征向量",
+     "title_en": "The $25B Eigenvector (2006) [pdf]",
+     "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+     "hn": "https://news.ycombinator.com/item?id=51140829",
+     "points": 106,
+     "comments": 37
+    },
+    {
+     "id": 51139410,
+     "title": "克劳德·香农 1993 年文章：杂耍抛接的科学",
+     "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+     "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+     "hn": "https://news.ycombinator.com/item?id=51139410",
+     "points": 70,
+     "comments": 12
+    },
+    {
+     "id": 51110311,
+     "title": "受防蛀牙之吻启发，研究者开发含灭活细菌的牙膏",
+     "title_en": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+     "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+     "hn": "https://news.ycombinator.com/item?id=51110311",
+     "points": 114,
+     "comments": 31
+    },
+    {
+     "id": 51100753,
+     "title": "Takum 算术：在 Posit 擅长的领域击败 Posit",
+     "title_en": "Beating Posits at Their Own Game: Takum Arithmetic",
+     "url": "https://arxiv.org/abs/2404.18603",
+     "hn": "https://news.ycombinator.com/item?id=51100753",
+     "points": 28,
+     "comments": 6
+    },
+    {
+     "id": 51110706,
+     "title": "分析 3×3 棋盘上的 2048",
+     "title_en": "Analysing 2048 on a 3×3 board",
+     "url": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
+     "hn": "https://news.ycombinator.com/item?id=51110706",
+     "points": 40,
+     "comments": 0
+    },
+    {
+     "id": 51146651,
+     "title": "2027 与超级素数：新年快乐",
+     "title_en": "Happy Super Prime 2027 New Year to All",
+     "url": "https://t5k.org/curios/page.php?number_id=6053386",
+     "hn": "https://news.ycombinator.com/item?id=51146651",
+     "points": 45,
+     "comments": 4
+    },
+    {
+     "id": 51141396,
+     "title": "1926 年的有趣研究",
+     "title_en": "Interesting Research from 1926",
+     "url": "https://bcmullins.github.io/research-from-1926/",
+     "hn": "https://news.ycombinator.com/item?id=51141396",
+     "points": 26,
+     "comments": 2
+    },
+    {
+     "id": 51153027,
+     "title": "Quanta：冷聚变的梦想还剩下什么？",
+     "title_en": "Is there anything left in the dream of cold fusion?",
+     "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+     "hn": "https://news.ycombinator.com/item?id=51153027",
+     "points": 39,
+     "comments": 49
+    }
+   ],
+   "stats": {
+    "items": 12,
+    "points": 1058,
+    "comments": 319,
+    "top_points": {
+     "id": 51114427,
+     "title": "美联社：亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望",
+     "value": 181,
+     "comments": 83
+    },
+    "top_comments": {
+     "id": 51114427,
+     "title": "美联社：亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望",
+     "value": 83
+    },
+    "top_brief": {
+     "id": 51114427,
+     "title": "美联社：亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望",
+     "value": 181,
+     "comments": 83
+    }
+   }
+  },
+  {
+   "name": "文化",
+   "subtitle": "历史研究 · 修复生活 · 公共领域",
+   "stories": [
+    {
+     "id": 51139625,
+     "title": "历史学者发起众包网站，征集人与 AI 可合作探索的历史未解难题",
+     "title_en": "Open Problems in History",
+     "url": "https://historyproblems.com/about",
+     "hn": "https://news.ycombinator.com/item?id=51139625",
+     "points": 229,
+     "comments": 62,
+     "summary": [
+      "加州大学圣克鲁兹分校历史学教授 Benjamin Breen 创建了一个原型网站，鼓励历史学家、档案管理员、科学家、业余爱好者和前沿 AI 模型共同研究历史问题。网站受到数学千禧年难题的启发，访客可以提出新问题，并评论已有问题。",
+      "作者强调，历史研究很大程度上依靠直觉和主观判断，许多问题并不适合 AI 代理。不过，前沿模型能更快地检索包括手稿在内的多语种档案，结果仍需人类核实。他认为，将手稿等原始资料数字化的档案管理员和图书管理员对进展至关重要。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "benbreen",
+       "stance": "作者回应",
+       "zh": "我对众包历史问题（以及史料）的潜力很感兴趣，也很想比较人类提出和评价的问题与大语言模型提出的问题。",
+       "en": "I'm fascinated by the potential of crowdsourcing historical questions (and also sources) and also by comparing human raters/suggesters with those proposed by LLMs.",
+       "hn": "https://news.ycombinator.com/item?id=51141200",
+       "id": 51141200,
+       "replies": 9
+      },
+      {
+       "user": "alex0015",
+       "stance": "问题无穷",
+       "zh": "尚未解决的历史问题多得数不清，你只需要问对某个人、某个地区或某篇文本我们能知道什么，然后努力改进并据此推断。",
+       "en": "The open list of history problems is enormous, you just have to ask what we can know about a particular person or area or text",
+       "hn": "https://news.ycombinator.com/item?id=51140658",
+       "id": 51140658,
+       "replies": 13
+      }
+     ],
+     "kicker": "文化 · 历史"
+    },
+    {
+     "id": 51142878,
+     "title": "从金缮说起：亲手修好旧物的乐趣",
+     "title_en": "The Joy of Kintsugi",
+     "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+     "hn": "https://news.ycombinator.com/item?id=51142878",
+     "points": 114,
+     "comments": 31,
+     "summary": [
+      "作者看到破损的东西时常感到难过，但也有另一种选择：通过修复让物品变得更好。他把这种体验联系到金缮，认为其美感在于加固和韧性。",
+      "他列举了自己的几次修复经历：用加固胶修好了从 eBay 买来的 ThinkPad 转角，把损坏的 Super 键改映射到 Caps Lock，将另一台阅读器的电池装进 Kindle，还用碎布缝补了睡袋。他认为修复往往更便宜、废物更少，甚至能让物品比新的还好；即使结果不理想，亲手修好东西的满足感依然存在。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "Aurornis",
+       "stance": "不宜类比金缮",
+       "zh": "修理东西很好，但称之为金缮，对这项日本技艺并不公平。金缮修复陶瓷非常费时费力，成品很美。文章里用胶修补能延长物品寿命，但把它们比作金缮似乎不太合适。",
+       "en": "Repairing things is great, but calling it Kintsugi doesn't do a justice to the Japanese technique.",
+       "hn": "https://news.ycombinator.com/item?id=51143262",
+       "id": 51143262,
+       "replies": 14
+      },
+      {
+       "user": "robalni",
+       "stance": "推荐延伸阅读",
+       "zh": "我推荐阅读维基百科上关于金缮和侘寂的条目，了解其背后的理念。我觉得它们很有意思。",
+       "en": "I can recommend reading the Wikipedia articles about kintsugi and wabi-sabi to learn about the idea behind this.",
+       "hn": "https://news.ycombinator.com/item?id=51144133",
+       "id": 51144133,
+       "replies": 0
+      }
+     ],
+     "kicker": "文化 · 生活方式"
+    },
+    {
+     "id": 51151577,
+     "title": "互联网档案馆发布 1931 年版《烹饪之乐》电子书",
+     "title_en": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+     "hn": "https://news.ycombinator.com/item?id=51151577",
+     "points": 134,
+     "comments": 39,
+     "summary": [
+      "互联网档案馆为让馆藏更易获取，精选制作了 50 部进入公共领域作品的高质量 EPUB 电子书，其中包括 Irma S. Rambauer 1931 年原版《The Joy of Cooking》。",
+      "这本电子书保留了原来的龙虾和蒲公英插图，并提供可调整字号的文字、目录导航、对应原印刷版的页码标记和可点击的索引。其余 49 部作品包括弗吉尼亚·伍尔夫的《海浪》和尤金·奥尼尔的《悲悼》等。"
+     ],
+     "comment_quotes": [
+      {
+       "user": "ChrisMarshallNY",
+       "stance": "时代印记",
+       "zh": "我喜欢那本书，不过它的食谱一开头就是“去找当地农民，拿一只刚杀的母鸡，拔毛……”之类的话。",
+       "en": "Love that book, but its recipes start with stuff like \"Go out to your local farmer, and get a fresh-killed hen and pluck...\"",
+       "hn": "https://news.ycombinator.com/item?id=51153332",
+       "id": 51153332,
+       "replies": 0
+      },
+      {
+       "user": "dieselgate",
+       "stance": "期待旧版",
+       "zh": "上周看到进入公共领域的作品名单时，《烹饪之乐》最先吸引了我的注意。我很想翻翻 1930 年代的版本，看看当时的生活方式。这是一本很棒的食谱，推荐给所有人。",
+       "en": "Anyway it’s a great cookbook and recommend it to everyone.",
+       "hn": "https://news.ycombinator.com/item?id=51152055",
+       "id": 51152055,
+       "replies": 7
+      }
+     ],
+     "kicker": "文化 · 公共领域"
+    }
+   ],
+   "briefs": [
+    {
+     "id": 51136895,
+     "title": "Henrik Karlsson：幸福在无聊的另一边",
+     "title_en": "Bliss lies on the other side of boredom",
+     "url": "https://www.henrikkarlsson.xyz/p/boredom",
+     "hn": "https://news.ycombinator.com/item?id=51136895",
+     "points": 233,
+     "comments": 61
+    },
+    {
+     "id": 51130173,
+     "title": "丹尼斯·霍珀得知父亲曾在二战中假死从事间谍活动",
+     "title_en": "When Dennis Hopper learned his father faked his death to spy in WWII",
+     "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+     "hn": "https://news.ycombinator.com/item?id=51130173",
+     "points": 78,
+     "comments": 11
+    },
+    {
+     "id": 51140369,
+     "title": "Bryan Cantrill：人们整天都在做什么？",
+     "title_en": "What do people do all day?",
+     "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+     "hn": "https://news.ycombinator.com/item?id=51140369",
+     "points": 364,
+     "comments": 338
+    },
+    {
+     "id": 51148479,
+     "title": "用 35 毫米胶片拍下赛博朋克风格的重庆",
+     "title_en": "Chongqing on Cyberpunk 35mm",
+     "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "hn": "https://news.ycombinator.com/item?id=51148479",
+     "points": 197,
+     "comments": 52
+    },
+    {
+     "id": 51147592,
+     "title": "Standard Ebooks：2027 年公共领域日与进入公共领域的文学作品",
+     "title_en": "Public Domain Day 2027 in Literature",
+     "url": "https://standardebooks.org/blog/public-domain-day-2027",
+     "hn": "https://news.ycombinator.com/item?id=51147592",
+     "points": 172,
+     "comments": 31
+    },
+    {
+     "id": 51146010,
+     "title": "2024 年旧文：发布历史源代码时不该怎么做",
+     "title_en": "How not to release historic source code (2024)",
+     "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+     "hn": "https://news.ycombinator.com/item?id=51146010",
+     "points": 111,
+     "comments": 26
+    },
+    {
+     "id": 51081370,
+     "title": "1950 年代电视：六个频道的直播",
+     "title_en": "1950s television – 6 channels, live streaming",
+     "url": "https://1950stelevision.com/",
+     "hn": "https://news.ycombinator.com/item?id=51081370",
+     "points": 69,
+     "comments": 29
+    },
+    {
+     "id": 51135410,
+     "title": "Show HN：Big Wide，基于 RSS 的社交网络",
+     "title_en": "Show HN: Big Wide – A social network built on RSS",
+     "url": "https://bigwide.net/",
+     "hn": "https://news.ycombinator.com/item?id=51135410",
+     "points": 117,
+     "comments": 35
+    },
+    {
+     "id": 51148392,
+     "title": "《十字军之王 III》官方论坛讨论游戏中的 AI 使用",
+     "title_en": "Crusader Kings III and AI Use",
+     "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+     "hn": "https://news.ycombinator.com/item?id=51148392",
+     "points": 98,
+     "comments": 140
+    },
+    {
+     "id": 51149801,
+     "title": "Ask HN：有哪些纸质杂志值得支持？",
+     "title_en": "Ask HN: Print magazines worth supporting?",
+     "url": null,
+     "hn": "https://news.ycombinator.com/item?id=51149801",
+     "points": 60,
+     "comments": 97
+    }
+   ],
+   "stats": {
+    "items": 13,
+    "points": 1976,
+    "comments": 952,
+    "top_points": {
+     "id": 51140369,
+     "title": "Bryan Cantrill：人们整天都在做什么？",
+     "value": 364,
+     "comments": 338
+    },
+    "top_comments": {
+     "id": 51140369,
+     "title": "Bryan Cantrill：人们整天都在做什么？",
+     "value": 338
+    },
+    "top_brief": {
+     "id": 51140369,
+     "title": "Bryan Cantrill：人们整天都在做什么？",
+     "value": 364,
+     "comments": 338
+    }
+   }
+  }
+ ],
+ "quote_of_day": {
+  "user": "tcbawo",
+  "id": 51143913,
+  "hn": "https://news.ycombinator.com/item?id=51143913",
+  "story_id": 51139122,
+  "story": "鱿鱼的新神经元大多来自大脑之外，揭示复杂神经系统的另一条演化路径",
+  "zh": "头足类动物如此聪明，寿命却短得令人唏嘘。这让我好奇，如果这些物种能活几十年而不是几年，它们能成就些什么。",
+  "en": "Cephalopods are so intelligent, but have such tragically short lives.  It makes me wonder what these species could accomplish if they lived for decades instead of years"
+ },
+ "stats": {
+  "snapshot": "2027-01-02T08:19:54+08:00",
+  "front_page_count": 90,
+  "with_numbers": 89,
+  "flagged_or_dupe": 1,
+  "top_points": {
+   "id": 51137492,
+   "title": "The Last Shelf：让读者各自保存并分享图书，分散保存数字藏书",
+   "value": 1027,
+   "comments": 226
+  },
+  "top_comments": {
+   "id": 51146328,
+   "title": "如果 AI 取代了开发者，你会转行做什么？",
+   "value": 805
+  },
+  "second_comments": {
+   "id": 51139671,
+   "title": "开发者称 Opus 5.5 会激进检查许可证，并擅自改写代理指令",
+   "value": 641
+  },
+  "over_500": 6,
+  "over_300": 12,
+  "over_100": 48,
+  "show_hn": 4,
+  "total_points": 15186,
+  "total_comments": 7758,
+  "hottest_ratio": {
+   "id": 51146328,
+   "title": "如果 AI 取代了开发者，你会转行做什么？",
+   "value": 2.11,
+   "note": "点赞 ≥100 的帖子中评论/点赞比最高"
+  }
+ }
+}
